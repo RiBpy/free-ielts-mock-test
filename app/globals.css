@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+
+  /* One accent colour: a deep, calm blue. */
+  --color-accent-50: #eef3fb;
+  --color-accent-100: #dbe5f5;
+  --color-accent-200: #b8cbeb;
+  --color-accent-500: #3563b3;
+  --color-accent-600: #23519e;
+  --color-accent-700: #1c4384;
+  --color-accent-800: #18376b;
+  --color-accent-900: #142c55;
+
+  /* Neutral surfaces */
+  --color-canvas: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-line: #e4e4e0;
+  --color-line-strong: #cfcfc9;
+  --color-ink: #1b1d21;
+  --color-ink-soft: #4a4e57;
+  --color-ink-muted: #6e727b;
+
+  /* Status colours, used sparingly and always with text or an icon */
+  --color-success-50: #edf7f0;
+  --color-success-700: #1f6b3a;
+  --color-danger-50: #fbefee;
+  --color-danger-700: #a12a22;
+  --color-warning-50: #fdf6e7;
+  --color-warning-700: #8a5a00;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas text-ink antialiased;
+    font-feature-settings: "kern", "liga";
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent-600);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-accent-100);
+  }
+  dialog::backdrop {
+    background: rgb(20 22 26 / 0.45);
+  }
+}
+
+@layer components {
+  .prose-exam p {
+    @apply mb-4 leading-7;
+  }
+  .num-badge {
+    @apply inline-flex h-6 min-w-6 items-center justify-center rounded border border-line-strong bg-surface px-1 text-xs font-semibold text-ink-soft tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  .print-break {
+    break-before: page;
+  }
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+}
