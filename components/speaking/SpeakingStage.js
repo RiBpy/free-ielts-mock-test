@@ -1,13 +1,14 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Mic, Square, RotateCcw, ArrowRight, Volume2, Play } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
 import { Badge } from "@/components/ui/Badge";
 import { ProgressBar } from "@/components/ui/Progress";
 import { LevelMeter } from "./MicCheck";
-import { speakingSteps, examinerAudioSrc } from "@/lib/tests/speaking";
+import { speakingSteps, examinerAudioSrc, examinerLines } from "@/lib/tests/speaking";
+import { speakText, stopSpeaking } from "@/lib/listening/browser-voices";
 import { formatClock } from "@/lib/hooks/useNow";
 
 const PART_NAMES = { part1: "Part 1 · Interview", part2: "Part 2 · Long turn", part3: "Part 3 · Discussion" };
@@ -34,9 +35,22 @@ export function SpeakingStage({ test, mode, recorder, onFinished }) {
   recordingsRef.current = recordings;
   const step = steps[index];
 
+  // Generated tests have no recorded examiner, so the browser speaks each line.
+  const examinerText = useMemo(() => (test.tts ? Object.fromEntries(examinerLines(test).map((l) => [l.id, l.text])) : null), [test]);
+
+  const stopExaminer = useCallback(() => {
+    audioRef.current?.pause();
+    if (examinerText) stopSpeaking();
+  }, [examinerText]);
+
   const playExaminer = useCallback(
     (lineId) =>
       new Promise((resolve) => {
+        if (examinerText) {
+          setAudioBlocked(false);
+          speakText(examinerText[lineId] ?? "", { gender: "male", onBlocked: () => setAudioBlocked(true) }).then(resolve);
+          return;
+        }
         const el = audioRef.current;
         if (!el) return resolve();
         const done = () => {
@@ -56,8 +70,10 @@ export function SpeakingStage({ test, mode, recorder, onFinished }) {
           },
         );
       }),
-    [test.id],
+    [examinerText, test.id],
   );
+
+  useEffect(() => () => stopSpeaking(), []);
 
   const finish = useCallback(async () => {
     const token = ++runId.current;
@@ -68,15 +84,15 @@ export function SpeakingStage({ test, mode, recorder, onFinished }) {
   }, [notes, onFinished, playExaminer]);
 
   const next = useCallback(() => {
-    audioRef.current?.pause();
+    stopExaminer();
     if (index < stepsRef.current.length - 1) setIndex((i) => i + 1);
     else finish();
-  }, [finish, index]);
+  }, [finish, index, stopExaminer]);
 
   const beginAnswer = useCallback(async () => {
     const current = stepsRef.current[index];
     const token = runId.current;
-    audioRef.current?.pause();
+    stopExaminer();
     setStage("recording");
     const rec = await recorder.start(current.maxAnswerSeconds);
     if (token !== runId.current) return;
@@ -101,7 +117,7 @@ export function SpeakingStage({ test, mode, recorder, onFinished }) {
       );
     }
     setStage("recorded");
-  }, [index, recorder]);
+  }, [index, recorder, stopExaminer]);
 
   // Run each step when it becomes current.
   useEffect(() => {
@@ -219,7 +235,7 @@ export function SpeakingStage({ test, mode, recorder, onFinished }) {
       )}
 
       {stage === "recording" && (
-        <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-[#f1cfcb] bg-danger-50 p-5" role="status">
+        <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-danger-200 bg-danger-50 p-5" role="status">
           <div className="flex items-center gap-3">
             <span className="relative flex size-3">
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-danger-700 opacity-50" />

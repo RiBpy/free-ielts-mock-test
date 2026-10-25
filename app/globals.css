@@ -1,10 +1,13 @@
 @import "tailwindcss";
 
+/* Dark mode follows the `dark` class on <html>, set before paint by the theme script in app/layout.js. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
 
-  /* One accent colour: a deep, calm blue. */
+  /* One accent colour: a deep, calm blue. 600 is the solid fill behind white text. */
   --color-accent-50: #eef3fb;
   --color-accent-100: #dbe5f5;
   --color-accent-200: #b8cbeb;
@@ -13,6 +16,8 @@
   --color-accent-700: #1c4384;
   --color-accent-800: #18376b;
   --color-accent-900: #142c55;
+  --color-accent-hover: #1c4384;
+  --color-accent-active: #18376b;
 
   /* Neutral surfaces */
   --color-canvas: #f7f7f5;
@@ -25,17 +30,74 @@
 
   /* Status colours, used sparingly and always with text or an icon */
   --color-success-50: #edf7f0;
+  --color-success-200: #cfe8d7;
   --color-success-700: #1f6b3a;
+  --color-success-900: #164d2a;
   --color-danger-50: #fbefee;
+  --color-danger-200: #f1cfcb;
   --color-danger-700: #a12a22;
+  --color-danger-900: #6e1c17;
+  --color-danger-solid: #a12a22;
+  --color-danger-solid-hover: #8a221c;
   --color-warning-50: #fdf6e7;
+  --color-warning-200: #f2e0b5;
   --color-warning-700: #8a5a00;
+  --color-warning-900: #5c3d00;
+
+  /* Writing Task 1 chart series */
+  --color-chart-1: #1c4384;
+  --color-chart-2: #5b87cc;
+  --color-chart-3: #9a9a94;
+  --color-chart-4: #c9a227;
 }
 
 @layer base {
+  :root.dark {
+    --color-accent-50: #16213a;
+    --color-accent-100: #1d2d4c;
+    --color-accent-200: #2e4672;
+    --color-accent-500: #6d97e3;
+    --color-accent-600: #3f72d0;
+    --color-accent-700: #93b4ee;
+    --color-accent-800: #b7cdf5;
+    --color-accent-900: #d3e1fa;
+    --color-accent-hover: #3565c0;
+    --color-accent-active: #2c56a6;
+
+    --color-canvas: #101216;
+    --color-surface: #191c21;
+    --color-line: #2b2f37;
+    --color-line-strong: #3c414b;
+    --color-ink: #e6e7ea;
+    --color-ink-soft: #b3b7c0;
+    --color-ink-muted: #8c919b;
+
+    --color-success-50: #13261b;
+    --color-success-200: #24452f;
+    --color-success-700: #6fcf8e;
+    --color-success-900: #b6ebc6;
+    --color-danger-50: #2d1716;
+    --color-danger-200: #5a2a26;
+    --color-danger-700: #f2877d;
+    --color-danger-900: #f9c4be;
+    --color-danger-solid: #b8352c;
+    --color-danger-solid-hover: #9e2d25;
+    --color-warning-50: #2a2112;
+    --color-warning-200: #5a4520;
+    --color-warning-700: #e6b450;
+    --color-warning-900: #f4d899;
+
+    --color-chart-1: #7aa5f0;
+    --color-chart-2: #3d68b8;
+    --color-chart-3: #a3a39c;
+    --color-chart-4: #d9b43a;
+  }
   html {
     color-scheme: light;
     -webkit-text-size-adjust: 100%;
+  }
+  html.dark {
+    color-scheme: dark;
   }
   body {
     @apply bg-canvas text-ink antialiased;
@@ -50,6 +112,9 @@
   }
   dialog::backdrop {
     background: rgb(20 22 26 / 0.45);
+  }
+  .dark dialog::backdrop {
+    background: rgb(0 0 0 / 0.65);
   }
 }
 
@@ -74,6 +139,28 @@
 @media print {
   .no-print {
     display: none !important;
+  }
+  /* Always print in the light theme. */
+  :root.dark {
+    color-scheme: light;
+    --color-canvas: #ffffff;
+    --color-surface: #ffffff;
+    --color-line: #e4e4e0;
+    --color-line-strong: #cfcfc9;
+    --color-ink: #1b1d21;
+    --color-ink-soft: #4a4e57;
+    --color-ink-muted: #6e727b;
+    --color-accent-50: #eef3fb;
+    --color-accent-100: #dbe5f5;
+    --color-accent-200: #b8cbeb;
+    --color-accent-700: #1c4384;
+    --color-accent-900: #142c55;
+    --color-success-50: #edf7f0;
+    --color-success-700: #1f6b3a;
+    --color-danger-50: #fbefee;
+    --color-danger-700: #a12a22;
+    --color-warning-50: #fdf6e7;
+    --color-warning-700: #8a5a00;
   }
   body {
     background: white;

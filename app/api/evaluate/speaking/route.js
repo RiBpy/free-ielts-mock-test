@@ -5,7 +5,7 @@ import { getAIConfig } from "@/lib/ai/config";
 import { evaluateSpeaking, prepareSpeakingResponses } from "@/lib/ai/evaluate-speaking";
 import { EvaluationError, errorStatus } from "@/lib/ai/errors";
 import { checkRateLimit, clientKey } from "@/lib/server/rate-limit";
-import { getTest } from "@/lib/tests/test-data";
+import { isGeneratedId, resolveTest } from "@/lib/tests/resolve";
 import { findSpeakingQuestion } from "@/lib/tests/speaking";
 
 export const maxDuration = 300;
@@ -32,8 +32,8 @@ export async function POST(request) {
   } catch {
     return fail("invalid_input", "Request body must be JSON.");
   }
-  const test = getTest("speaking", body?.testId);
-  if (!test) return fail("invalid_input", "Unknown speaking test.");
+  const test = resolveTest("speaking", body?.testId, body?.token);
+  if (!test) return fail("invalid_input", isGeneratedId(body?.testId) ? "This AI-generated test could not be verified (it may be more than 30 days old)." : "Unknown speaking test.");
   const responses = body.responses;
   if (!Array.isArray(responses) || responses.length === 0 || responses.length > 30) return fail("invalid_input", "No responses were provided.");
   for (const r of responses) {

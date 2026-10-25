@@ -5,6 +5,8 @@ A Next.js (App Router, JavaScript) site where anyone can take full IELTS-format 
 - **Listening and Reading** are marked deterministically against an answer key on the server, with explanations, evidence (passage quotes, transcript lines and audio timestamps) and an estimated band from a configurable conversion table.
 - **Writing** is assessed by an AI model against the four public criteria, with criterion bands, quoted corrections, an improvement plan and an illustrative revision.
 - **Speaking** is recorded in the browser, transcribed with word timestamps, measured (speech rate, pauses) and assessed on Fluency and Coherence, Lexical Resource and Grammar. **Pronunciation is not scored from a transcript**: it needs an audio-based assessor (see below).
+- **Tests are not the same every time**: there are several ready-made tests per module (3 Listening, 3 Reading, 4 Writing, 3 Speaking), "Random new test" picks one not yet taken in this browser, and **"New AI test" writes a brand-new test** in any module on demand (see [Ready-made and AI-generated tests](#ready-made-and-ai-generated-tests)).
+- **Light and dark themes**, following the system setting by default, with a toggle in every header.
 
 The site is independent and not affiliated with IELTS. All bands are estimates.
 
@@ -26,10 +28,13 @@ All configuration is server-side environment variables (see `.env.example`). Key
 
 | Feature | Variables |
 | --- | --- |
-| Writing and Speaking assessment | `AI_PROVIDER` (`anthropic` by default, or `gemini`, `groq`, `openrouter`, `ollama`, `openai-compatible`), that provider's key, optional `AI_MODEL`. See [Running it for free](#running-it-for-free). |
+| Writing and Speaking assessment, and AI test generation | `AI_PROVIDER` (`anthropic` by default, or `gemini`, `groq`, `openrouter`, `ollama`, `openai-compatible`), that provider's key, optional `AI_MODEL`. See [Running it for free](#running-it-for-free). |
 | Speaking transcription | `TRANSCRIPTION_PROVIDER=groq` or `openai`, that provider's key, optional `TRANSCRIPTION_BASE_URL`, `TRANSCRIPTION_MODEL` (must return word timestamps) |
 | Pronunciation | `PRONUNCIATION_PROVIDER` (no provider ships yet) |
-| Abuse limits | `RATE_LIMIT_*_PER_HOUR` (in-memory, per instance, best effort) |
+| Generated-test tokens | `GENERATED_TEST_SECRET` (recommended in production; any long random string, the same on every instance) |
+| Abuse limits | `RATE_LIMIT_*_PER_HOUR`, including `RATE_LIMIT_GENERATE_PER_HOUR` (default 8). In-memory, per instance, best effort. |
+
+Each key variable must appear **once** in `.env.local`. If a variable is listed twice, the last line wins, so a second empty `GEMINI_API_KEY=` line switches the key off.
 
 AI evaluation through a paid API costs money per request. The per-IP limits are deliberately conservative and are not a substitute for a shared rate limiter (for example Redis) if the site is public.
 
@@ -39,29 +44,36 @@ AI evaluation through a paid API costs money per request. The per-IP limits are 
 app/
   (site)/                 home, mock test list, reports, scoring, about, privacy
   test/[module]/[testId]  exam interfaces (no site chrome)
+  test/[module]/ai        writes a new test with AI, then runs it
   api/mark                answer-key marking for Listening/Reading
   api/evaluate/writing    AI Writing assessment
   api/evaluate/speaking   AI Speaking assessment
   api/speaking/transcribe speech-to-text for one recording
+  api/generate            AI test generation (returns the test without answers + a sealed token)
   api/status              which AI features are configured
 components/
   ui/                     design system: Button, Card, Badge, Alert, Dialog, Tabs, ProgressBar
-  test/                   exam header, question navigation, question renderers, figures
+  layout/                 site header and footer, theme toggle
+  test/                   exam header, question navigation, question renderers, figures, generated-test loader
   listening/ reading/ writing/ speaking/   module runners
   report/                 report views
 lib/
-  tests/data/             test content (original material) + listening script and timings
+  tests/data/             test content (original material) + listening scripts and timings
   tests/public.js         strips answers before tests are sent to the browser
+  tests/sealed.js         encrypts generated tests into tokens; tests/resolve.js finds a test for an API call
+  listening/              browser speech playback for generated Listening tests
   scoring/                band tables and rounding, answer-key marking, speech metrics
   ai/                     provider interface, prompts, schemas, rubric summaries, evaluators, evidence checks
-  storage/local.js        localStorage helpers (progress, reports, clear-all)
+  ai/generate/            AI test writers for each module, with topic seeds and validation
+  storage/local.js        localStorage helpers (progress, reports, generated tests, clear-all)
+  theme.js                theme preference and the no-flash script
 scripts/                  audio generation (Kokoro TTS)
 tests/                    node:test suites
 ```
 
 ## How evaluation is kept honest
 
-- Answer keys, explanations and transcripts are stripped from the test before it reaches the browser (`lib/tests/public.js`), and marking happens on the server after submission.
+- Answer keys, explanations and transcripts are stripped from the test before it reaches the browser (`lib/tests/public.js`), and marking happens on the server after submission. For AI-generated tests the full test travels only inside an encrypted, tamper-proof token.
 - AI output is constrained to a Zod schema (structured outputs) and validated again before use.
 - Every quoted excerpt in an AI report is checked against the candidate's text; quotes that do not appear are removed and the report says how many were removed (`lib/ai/verify.js`).
 - The AI only produces criterion bands. Task, Writing and Speaking bands are calculated by fixed rules in `lib/scoring/ielts-bands.js`.
@@ -70,13 +82,25 @@ tests/                    node:test suites
 - Prompts explicitly prohibit inflated scores, generic praise, invented evidence, rewarding vocabulary for its own sake, penalising varieties of English or accents, and calling the result official. Candidate text is wrapped and treated as data.
 - Current Claude models do not accept sampling parameters such as temperature, so consistency comes from a fixed effort level, the rubric and the schema.
 
+## Ready-made and AI-generated tests
+
+**Ready-made tests** live in `lib/tests/data/` and are registered in `lib/tests/test-data.js`. On the mock-test page, "Random new test" picks one that has no report in this browser yet, and each card shows "In progress" or "Completed".
+
+**AI-generated tests** ("New AI test", at `/test/<module>/ai`) are written on demand by the configured AI provider:
+
+- Listening is written part by part (four requests in parallel), Reading passage by passage (three), Writing and Speaking in one request each. Random topic seeds and a high temperature keep tests different from one another.
+- Every part is checked before it is used: question numbers 1–40, answers within the word limit, every text answer present in the script line or passage it refers to (wrong references are repaired, unfixable parts are regenerated once), evidence quotes matched to the passage, valid option letters and chart data.
+- Tests are not stored on the server. The browser receives the test without answers plus a token holding the complete test, encrypted and authenticated with AES-256-GCM (`lib/tests/sealed.js`). The token is sent back with the answers, so marking and evaluation work exactly as for ready-made tests and a modified token is rejected. Tokens expire after 30 days. The key comes from `GENERATED_TEST_SECRET`, or else is derived from the AI provider key.
+- Generated Listening tests have no audio files: the browser reads the script aloud with its built-in voices (`lib/listening/speech-player.js`), choosing different voices for different speakers. Exam timing uses estimated durations. Because the browser needs the words to speak them, the script (not the answers) is part of what is sent to the browser. Generated Speaking tests use browser voices for the examiner.
+- Generation typically takes 1–3 minutes on a free Gemini key. It uses low reasoning effort (`reasoning_effort: low`, or `effort: low` for Claude), because writing a test needs far less deliberation than strict assessment.
+
 ## Running it for free
 
 **A Claude subscription (Free, Pro or Max) does not power this site.** A deployed website calls an AI *API* with a key that belongs to whoever runs the site, and API usage is billed separately from a chat subscription. So the site keeps working, or not, independently of any subscription. To run it at no cost, use a provider with a free tier:
 
 | Option | Set in `.env.local` | Notes |
 | --- | --- | --- |
-| **Recommended: Gemini + Groq** | `AI_PROVIDER=gemini`, `GEMINI_API_KEY=…` (from Google AI Studio)<br>`TRANSCRIPTION_PROVIDER=groq`, `GROQ_API_KEY=…` (from console.groq.com) | Gemini's free tier gives a strong model with long output, so the full A–H reports fit. Groq's free Whisper gives the word timestamps Speaking needs. |
+| **Recommended: Gemini + Groq** | `AI_PROVIDER=gemini`, `GEMINI_API_KEY=…` (from Google AI Studio)<br>`TRANSCRIPTION_PROVIDER=groq`, `GROQ_API_KEY=…` (from console.groq.com) | Gemini's free tier gives a strong model with long output, so the full A–H reports fit. The default model is `gemini-3.8-flash` (Google no longer offers `gemini-2.5-flash` to new keys); if it is retired (404) or busy (503), `gemini-3.5-flash` and then `gemini-flash-latest` are tried. Setting `AI_MODEL` pins one model and turns the fallback off. Groq's free Whisper gives the word timestamps Speaking needs. |
 | Groq only | `AI_PROVIDER=groq`, `TRANSCRIPTION_PROVIDER=groq`, `GROQ_API_KEY=…` | One free key for everything (default model `openai/gpt-oss-120b`). Free tokens-per-minute limits are tight, so several users at once will hit "try again later". |
 | OpenRouter free models | `AI_PROVIDER=openrouter`, `OPENROUTER_API_KEY=…`, `AI_MODEL=<a model ending in :free>` | Which models are free changes often; check openrouter.ai/models. Daily request caps are low. No transcription, so pair it with Groq. |
 | Ollama (your own computer) | `AI_PROVIDER=ollama`, optional `AI_MODEL` (default `qwen2.5:14b`) | Free and private with no limits, but only works where the Next.js server can reach Ollama (not on Vercel or similar hosts). Needs a strong machine; small models give noticeably worse feedback. |
@@ -104,23 +128,27 @@ All passages, scripts, questions and prompts are original. Chart and table data 
 
 - every Listening/Reading test has questions 1–40 exactly once, with answers within the stated word limits;
 - every Reading evidence quote appears verbatim in its passage and contains the answer;
-- every Listening reference points to a real script line with an audio timestamp.
+- every Listening reference points to a real script line with an audio timestamp, and the line contains the answer (questions marked `spokenDifferently`, such as spelled names or numbers said in words, are exempt);
+- the AI test writers, run against canned model output, produce tests that pass the same checks, and sealed tokens reject tampering.
 
 ### Regenerating audio
 
-Audio is produced with [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) (Apache 2.0 weights). Download `kokoro-v1.0.int8.onnx` and `voices-v1.0.bin` into `scripts/tts-models/`, install `pip install kokoro-onnx soundfile`, make sure `ffmpeg` is on your PATH, then:
+Audio is produced with [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) (Apache 2.0 weights) in Node, through `kokoro-js` and `lamejs`; no Python or ffmpeg is needed. These packages are large (they include the ONNX runtime), so they are not in `package.json` and are not installed on deploys. Install them once, locally, when you need to make audio. The model (about 90 MB) downloads into `scripts/tts-models/` on first use.
 
 ```bash
-python scripts/generate-listening-audio.py lib/tests/data/listening-1.script.json
-node --import ./tests/register.mjs scripts/export-speaking-lines.mjs speaking-1 > scripts/.audio-build/speaking-1.json
-python scripts/generate-speaking-audio.py scripts/.audio-build/speaking-1.json
+npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
+node scripts/generate-audio.mjs listening listening-2
+node --import ./tests/register.mjs scripts/generate-audio.mjs speaking speaking-2
 ```
 
-The listening script regenerates `lib/tests/data/listening-1.timings.json`, which links questions to audio timestamps.
+The Listening command writes `public/audio/<test-id>/part1-4.mp3` and regenerates `lib/tests/data/<test-id>.timings.json`, which links questions to audio timestamps. Generating a full Listening test takes roughly as long as the audio itself on a laptop CPU. The original Python scripts (`generate-listening-audio.py`, `generate-speaking-audio.py`) still work if you prefer them.
+
+To add a ready-made test: write its data file (and, for Listening, a `.script.json`), register it in `lib/tests/test-data.js`, generate the audio, then run `npm test`.
 
 ## Known limitations
 
-- One complete test per module (two Writing sets). Listening audio is synthetic and about 17 minutes long, shorter than the real 30 minutes.
+- Ready-made Listening audio is synthetic and about 16–18 minutes long per test, shorter than the real 30 minutes. AI-generated Listening uses the browser's voices, whose quality varies by device (Chrome and Edge on desktop are usually best).
+- AI-generated tests are validated automatically but not reviewed by a person, and occasional mistakes (an ambiguous question, a debatable answer) are possible.
 - Raw-to-band tables are indicative, not calibrated for these tests.
 - AI bands are not validated against certified examiners. Free models are likely to be less accurate than the default.
 - Speaking recordings live only in the open tab; reloading during the Speaking test loses them (the page warns before unload).

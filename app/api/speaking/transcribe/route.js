@@ -4,7 +4,7 @@ import { getPronunciationAssessor } from "@/lib/ai/pronunciation";
 import { getAIConfig } from "@/lib/ai/config";
 import { EvaluationError, errorStatus } from "@/lib/ai/errors";
 import { checkRateLimit, clientKey } from "@/lib/server/rate-limit";
-import { getTest } from "@/lib/tests/test-data";
+import { resolveTest } from "@/lib/tests/resolve";
 import { findSpeakingQuestion } from "@/lib/tests/speaking";
 
 export const maxDuration = 120;
@@ -33,7 +33,7 @@ export async function POST(request) {
   const file = form.get("file");
   const testId = form.get("testId");
   const responseId = form.get("responseId");
-  const test = getTest("speaking", testId);
+  const test = resolveTest("speaking", testId, form.get("token"));
   if (!test || typeof responseId !== "string" || !findSpeakingQuestion(test, responseId)) return fail("invalid_input", "Unknown test or question.");
   if (!file || typeof file === "string") return fail("invalid_input", "No recording was uploaded.");
   if (file.size === 0) return fail("invalid_input", "The recording is empty.");

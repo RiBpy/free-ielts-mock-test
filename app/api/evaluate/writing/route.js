@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getTest } from "@/lib/tests/test-data";
+import { isGeneratedId, resolveTest } from "@/lib/tests/resolve";
 import { getEvaluationProvider } from "@/lib/ai/provider";
 import { getAIConfig } from "@/lib/ai/config";
 import { evaluateWritingTask, combineWritingResults, MAX_RESPONSE_CHARS } from "@/lib/ai/evaluate-writing";
@@ -24,9 +24,9 @@ export async function POST(request) {
   } catch {
     return fail("invalid_input", "Request body must be JSON.");
   }
-  const { testId, variant, task1, task2 } = body ?? {};
-  const test = getTest("writing", testId);
-  if (!test) return fail("invalid_input", "Unknown writing test.");
+  const { testId, variant, task1, task2, token } = body ?? {};
+  const test = resolveTest("writing", testId, token);
+  if (!test) return fail("invalid_input", isGeneratedId(testId) ? "This AI-generated test could not be verified (it may be more than 30 days old)." : "Unknown writing test.");
   if (variant !== "academic" && variant !== "general") return fail("invalid_input", "Variant must be academic or general.");
   if (typeof task1 !== "string" || typeof task2 !== "string") return fail("invalid_input", "Both task responses must be text.");
   if (task1.length > MAX_RESPONSE_CHARS || task2.length > MAX_RESPONSE_CHARS) {

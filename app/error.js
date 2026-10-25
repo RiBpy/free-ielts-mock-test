@@ -7,7 +7,7 @@ export default function Error({ reset }) {
       <p className="mt-2 text-ink-soft">
         An unexpected error occurred. If you were taking a test, your saved answers are still in this browser.
       </p>
-      <button type="button" onClick={reset} className="mt-6 rounded-md bg-accent-600 px-4 py-2 text-sm font-medium text-white hover:bg-accent-700">
+      <button type="button" onClick={reset} className="mt-6 rounded-md bg-accent-600 px-4 py-2 text-sm font-medium text-white hover:bg-accent-hover">
         Try again
       </button>
     </main>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { ButtonLink } from "@/components/ui/Button";
+import { ThemeToggle } from "./ThemeToggle";
 
 const NAV = [
   { href: "/mock-test", label: "Mock tests" },
@@ -35,9 +36,12 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <ButtonLink href="/mock-test" size="sm">
-          Start free test
-        </ButtonLink>
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
+          <ButtonLink href="/mock-test" size="sm">
+            Start free test
+          </ButtonLink>
+        </div>
       </div>
       <nav aria-label="Main (mobile)" className="relative flex gap-1 overflow-x-auto border-t border-line px-2 py-1 md:hidden">
         {NAV.map((item) => (

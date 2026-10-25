@@ -23,6 +23,10 @@ const FAQ = [
     q: "Are the test materials copied from real exams?",
     a: "No. All passages, recordings, questions and prompts were written for this site in the IELTS format. The listening audio is generated with an open-source speech synthesis model, so voices are less natural than in the real exam.",
   },
+  {
+    q: "Will I get the same test every time?",
+    a: "No. There are several ready-made tests for each module, and Random new test picks one you have not taken in this browser. New AI test writes a completely new test for you each time, with its own passages, recordings, questions and prompts. AI-generated tests are checked automatically (every answer must appear in the passage or recording), but they are not reviewed by a person, and their Listening audio is read aloud by your browser's built-in voices.",
+  },
 ];
 
 export function Faq() {

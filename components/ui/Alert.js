@@ -3,9 +3,9 @@ import { cn } from "@/lib/cn";
 
 const TONES = {
   info: { box: "border-accent-100 bg-accent-50 text-accent-900", Icon: Info },
-  warning: { box: "border-[#f2e0b5] bg-warning-50 text-[#5c3d00]", Icon: AlertTriangle },
-  danger: { box: "border-[#f1cfcb] bg-danger-50 text-[#6e1c17]", Icon: CircleX },
-  success: { box: "border-[#cfe8d7] bg-success-50 text-[#164d2a]", Icon: CircleCheck },
+  warning: { box: "border-warning-200 bg-warning-50 text-warning-900", Icon: AlertTriangle },
+  danger: { box: "border-danger-200 bg-danger-50 text-danger-900", Icon: CircleX },
+  success: { box: "border-success-200 bg-success-50 text-success-900", Icon: CircleCheck },
 };
 
 export function Alert({ tone = "info", title, children, className, role }) {

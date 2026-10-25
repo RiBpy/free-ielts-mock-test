@@ -16,6 +16,12 @@ export default function AboutPage() {
         No official or copyrighted exam papers are used. Chart and table data in writing tasks is invented for practice. Listening recordings and examiner
         questions are produced with Kokoro, an open-source speech-synthesis model released under the Apache 2.0 licence.
       </p>
+      <p className="mt-2 text-ink-soft">
+        You can also ask for a brand-new AI-generated test in any module. It is written on demand by the same AI service that assesses Writing and
+        Speaking, checked automatically (for example, every answer must appear in the passage or recording) and read aloud by your browser&apos;s
+        built-in voices where audio is needed. Generated tests are not reviewed by a person, so they are a useful source of extra practice rather than a
+        replacement for the ready-made tests.
+      </p>
       <h2 className="mt-10 text-xl font-semibold">Feedback philosophy</h2>
       <p className="mt-2 text-ink-soft">
         Feedback is meant to be useful, not comforting. Bands are not inflated, praise is given only where there is evidence for it, and when the evidence

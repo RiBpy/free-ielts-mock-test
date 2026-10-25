@@ -1,46 +1,138 @@
 /** Charts and tables for Academic Writing Task 1. Each includes a screen-reader table. */
 
-const COLORS = ["#1c4384", "#5b87cc", "#9a9a94", "#c9a227"];
+// Series colours are theme tokens (see app/globals.css), so charts work in light and dark mode.
+const SERIES_FILL = ["fill-chart-1", "fill-chart-2", "fill-chart-3", "fill-chart-4"];
+const SERIES_STROKE = ["stroke-chart-1", "stroke-chart-2", "stroke-chart-3", "stroke-chart-4"];
+const SERIES_BG = ["bg-chart-1", "bg-chart-2", "bg-chart-3", "bg-chart-4"];
+const DASHES = [undefined, "6 4", "2 4", "10 4"];
 
-function GroupedBar({ figure }) {
-  const W = 560;
-  const H = 300;
-  const pad = { l: 44, r: 12, t: 16, b: 40 };
-  const innerW = W - pad.l - pad.r;
-  const innerH = H - pad.t - pad.b;
-  const groupW = innerW / figure.categories.length;
-  const barW = (groupW * 0.72) / figure.series.length;
-  const ticks = [];
-  for (let v = 0; v <= figure.max; v += 10) ticks.push(v);
-  const y = (v) => pad.t + innerH - (v / figure.max) * innerH;
+const W = 560;
+const H = 300;
+const PAD = { l: 48, r: 16, t: 16, b: 40 };
 
+function ticksFor(figure) {
+  const step = figure.step ?? (figure.max > 100 ? Math.ceil(figure.max / 50) * 10 : 10);
+  const count = Math.round(figure.max / step);
+  return Array.from({ length: count + 1 }, (_, i) => Math.round(i * step * 1000) / 1000);
+}
+
+function Axes({ figure, y }) {
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" aria-hidden="true">
-      {ticks.map((t) => (
+    <>
+      {ticksFor(figure).map((t) => (
         <g key={t}>
-          <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} stroke="#e4e4e0" />
-          <text x={pad.l - 8} y={y(t) + 4} textAnchor="end" fontSize="11" fill="#6e727b">
+          <line x1={PAD.l} x2={W - PAD.r} y1={y(t)} y2={y(t)} className="stroke-line" />
+          <text x={PAD.l - 8} y={y(t) + 4} textAnchor="end" fontSize="11" className="fill-ink-muted">
             {t}
             {figure.unit}
           </text>
         </g>
       ))}
+      <line x1={PAD.l} x2={W - PAD.r} y1={y(0)} y2={y(0)} className="stroke-ink-soft" />
+    </>
+  );
+}
+
+function GroupedBar({ figure }) {
+  const innerW = W - PAD.l - PAD.r;
+  const innerH = H - PAD.t - PAD.b;
+  const groupW = innerW / figure.categories.length;
+  const barW = (groupW * 0.72) / figure.series.length;
+  const y = (v) => PAD.t + innerH - (v / figure.max) * innerH;
+
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" aria-hidden="true">
+      <Axes figure={figure} y={y} />
       {figure.categories.map((cat, ci) => {
-        const gx = pad.l + ci * groupW + groupW * 0.14;
+        const gx = PAD.l + ci * groupW + groupW * 0.14;
         return (
           <g key={cat}>
             {figure.series.map((s, si) => {
               const v = s.values[ci];
-              return <rect key={s.name} x={gx + si * barW} y={y(v)} width={barW - 2} height={y(0) - y(v)} fill={COLORS[si % COLORS.length]} />;
+              return <rect key={s.name} x={gx + si * barW} y={y(v)} width={barW - 2} height={y(0) - y(v)} className={SERIES_FILL[si % SERIES_FILL.length]} />;
             })}
-            <text x={pad.l + ci * groupW + groupW / 2} y={H - pad.b + 18} textAnchor="middle" fontSize="12" fill="#1b1d21">
+            <text x={PAD.l + ci * groupW + groupW / 2} y={H - PAD.b + 18} textAnchor="middle" fontSize="12" className="fill-ink">
               {cat}
             </text>
           </g>
         );
       })}
-      <line x1={pad.l} x2={W - pad.r} y1={y(0)} y2={y(0)} stroke="#4a4e57" />
     </svg>
+  );
+}
+
+function LineChart({ figure }) {
+  const innerW = W - PAD.l - PAD.r;
+  const innerH = H - PAD.t - PAD.b;
+  const n = figure.categories.length;
+  const x = (i) => PAD.l + (n === 1 ? innerW / 2 : (i / (n - 1)) * (innerW - 24) + 12);
+  const y = (v) => PAD.t + innerH - (v / figure.max) * innerH;
+
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" aria-hidden="true">
+      <Axes figure={figure} y={y} />
+      {figure.categories.map((cat, i) => (
+        <text key={cat} x={x(i)} y={H - PAD.b + 18} textAnchor="middle" fontSize="12" className="fill-ink">
+          {cat}
+        </text>
+      ))}
+      {figure.series.map((s, si) => (
+        <g key={s.name} className={SERIES_STROKE[si % SERIES_STROKE.length]}>
+          <polyline
+            points={s.values.map((v, i) => `${x(i)},${y(v)}`).join(" ")}
+            fill="none"
+            strokeWidth="2.5"
+            strokeDasharray={DASHES[si % DASHES.length]}
+            strokeLinejoin="round"
+          />
+          {s.values.map((v, i) => (
+            <circle key={i} cx={x(i)} cy={y(v)} r="3.5" className={`${SERIES_FILL[si % SERIES_FILL.length]} stroke-surface`} strokeWidth="1.5" />
+          ))}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+function SeriesFigure({ figure, Chart }) {
+  return (
+    <>
+      <Chart figure={figure} />
+      <ul className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-ink-soft" aria-hidden="true">
+        {figure.series.map((s, i) => (
+          <li key={s.name} className="flex items-center gap-1.5">
+            <span className={`inline-block size-3 rounded-sm ${SERIES_BG[i % SERIES_BG.length]}`} />
+            {s.name}
+          </li>
+        ))}
+      </ul>
+      <table className="sr-only">
+        <caption>{figure.title}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{figure.seriesLabel ?? "Series"}</th>
+            {figure.categories.map((c) => (
+              <th key={c} scope="col">
+                {c}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {figure.series.map((s) => (
+            <tr key={s.name}>
+              <th scope="row">{s.name}</th>
+              {s.values.map((v, i) => (
+                <td key={i}>
+                  {v}
+                  {figure.unit}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </>
   );
 }
 
@@ -49,45 +141,8 @@ export function WritingFigure({ figure }) {
   return (
     <figure className="rounded-md border border-line bg-surface p-4">
       <figcaption className="mb-3 text-center text-sm font-semibold">{figure.title}</figcaption>
-      {figure.kind === "grouped-bar" && (
-        <>
-          <GroupedBar figure={figure} />
-          <ul className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-ink-soft" aria-hidden="true">
-            {figure.series.map((s, i) => (
-              <li key={s.name} className="flex items-center gap-1.5">
-                <span className="inline-block size-3 rounded-sm" style={{ background: COLORS[i % COLORS.length] }} />
-                {s.name}
-              </li>
-            ))}
-          </ul>
-          <table className="sr-only">
-            <caption>{figure.title}</caption>
-            <thead>
-              <tr>
-                <th scope="col">Heating type</th>
-                {figure.categories.map((c) => (
-                  <th key={c} scope="col">
-                    {c}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {figure.series.map((s) => (
-                <tr key={s.name}>
-                  <th scope="row">{s.name}</th>
-                  {s.values.map((v, i) => (
-                    <td key={i}>
-                      {v}
-                      {figure.unit}
-                    </td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </>
-      )}
+      {figure.kind === "grouped-bar" && <SeriesFigure figure={figure} Chart={GroupedBar} />}
+      {figure.kind === "line" && <SeriesFigure figure={figure} Chart={LineChart} />}
       {figure.kind === "table" && (
         <div className="relative overflow-x-auto">
           <table className="w-full min-w-[28rem] border-collapse text-sm">

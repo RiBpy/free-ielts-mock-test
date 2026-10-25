@@ -15,7 +15,7 @@ import { Badge } from "@/components/ui/Badge";
 import { useNow } from "@/lib/hooks/useNow";
 import { useServiceStatus } from "@/lib/hooks/useServiceStatus";
 import { countWords } from "@/lib/ai/text";
-import { progressKey, readJSON, writeJSON, removeKey, saveReport, newReportId } from "@/lib/storage/local";
+import { progressKey, readJSON, writeJSON, removeKey, saveReport, newReportId, clearGenerated } from "@/lib/storage/local";
 import { cn } from "@/lib/cn";
 
 const MODES = [
@@ -141,6 +141,7 @@ function WritingExam({ test, initial, storageKey, status }) {
       module: "writing",
       testId: test.id,
       title: test.title,
+      generated: Boolean(test.generated),
       variant: s.variant,
       mode: s.mode,
       createdAt: new Date().toISOString(),
@@ -165,9 +166,10 @@ function WritingExam({ test, initial, storageKey, status }) {
         return;
       }
       removeKey(storageKey);
+      if (test.generated) clearGenerated("writing", test.id);
       router.replace(`/report/${report.id}`);
     },
-    [router, storageKey],
+    [router, storageKey, test],
   );
 
   const submit = useCallback(async () => {
@@ -187,7 +189,7 @@ function WritingExam({ test, initial, storageKey, status }) {
       const res = await fetch("/api/evaluate/writing", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ testId: test.id, variant: s.variant, task1: s.task1, task2: s.task2 }),
+        body: JSON.stringify({ testId: test.id, variant: s.variant, task1: s.task1, task2: s.task2, token: test.token }),
         signal: controller.signal,
       });
       const data = await res.json().catch(() => null);

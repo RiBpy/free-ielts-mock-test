@@ -11,7 +11,7 @@ import { Alert } from "@/components/ui/Alert";
 import { useRecorder } from "@/lib/hooks/useRecorder";
 import { useServiceStatus } from "@/lib/hooks/useServiceStatus";
 import { useNow } from "@/lib/hooks/useNow";
-import { saveReport, newReportId } from "@/lib/storage/local";
+import { saveReport, newReportId, clearGenerated } from "@/lib/storage/local";
 import { MicCheck } from "./MicCheck";
 import { SpeakingStage } from "./SpeakingStage";
 import { SpeakingReview } from "./SpeakingReview";
@@ -88,6 +88,7 @@ export function SpeakingRunner({ test }) {
         module: "speaking",
         testId: test.id,
         title: test.title,
+        generated: Boolean(test.generated),
         mode,
         createdAt: new Date().toISOString(),
         durationSeconds: startedAt ? Math.round((Date.now() - startedAt) / 1000) : null,
@@ -114,6 +115,7 @@ export function SpeakingRunner({ test }) {
         return;
       }
       recorder.release();
+      if (test.generated) clearGenerated("speaking", test.id);
       router.replace(`/report/${report.id}`);
     },
     [mode, recorder, result, router, startedAt, test],
@@ -134,6 +136,7 @@ export function SpeakingRunner({ test }) {
         form.append("file", rec.blob, `answer.${extensionFor(rec.mimeType)}`);
         form.append("testId", test.id);
         form.append("responseId", step.id);
+        if (test.token) form.append("token", test.token);
         let data;
         try {
           data = await postWithTimeout("/api/speaking/transcribe", { method: "POST", body: form }, TRANSCRIBE_TIMEOUT_MS);
@@ -156,7 +159,7 @@ export function SpeakingRunner({ test }) {
         }));
       const evaluation = await postWithTimeout(
         "/api/evaluate/speaking",
-        { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ testId: test.id, mode, responses }) },
+        { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ testId: test.id, mode, responses, token: test.token }) },
         EVALUATE_TIMEOUT_MS,
       );
       saveAndOpen(evaluation);
@@ -178,7 +181,10 @@ export function SpeakingRunner({ test }) {
                 <li>Part 1: short questions about familiar topics, one at a time.</li>
                 <li>Part 2: a cue card. You get one minute to prepare and make notes, then speak for up to two minutes. Recording stops automatically at two minutes.</li>
                 <li>Part 3: a discussion of more abstract questions linked to Part 2.</li>
-                <li>The examiner&apos;s voice is computer-generated. Each question is also shown on screen.</li>
+                <li>
+                  The examiner&apos;s voice is computer-generated
+                  {test.tts ? " by your browser, so it depends on the voices installed on your device" : ""}. Each question is also shown on screen.
+                </li>
                 <li>Find a quiet room and speak at your normal volume. The whole test takes 11–14 minutes.</li>
               </ul>
             </section>

@@ -1,5 +1,6 @@
 import "./globals.css";
 import { SITE } from "@/lib/site";
+import { THEME_SCRIPT } from "@/lib/theme";
 
 export const metadata = {
   title: { default: `${SITE.name} – Free IELTS mock tests`, template: `%s · ${SITE.name}` },
@@ -10,12 +11,19 @@ export const metadata = {
 export const viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#ffffff",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#191c21" },
+  ],
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-GB">
+    // The theme script adds the "dark" class before hydration, so React must not warn about it.
+    <html lang="en-GB" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="min-h-dvh">{children}</body>
     </html>
   );

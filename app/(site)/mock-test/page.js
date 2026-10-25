@@ -4,6 +4,7 @@ import { MODULE_ICONS } from "@/components/home/ModuleCards";
 import { ButtonLink } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
 import { ProgressBadge } from "@/components/mock/ProgressBadge";
+import { ModuleActions } from "@/components/mock/ModuleActions";
 
 export const metadata = { title: "Choose a mock test" };
 
@@ -22,6 +23,10 @@ export default function MockTestPage() {
         Each test can be taken in <strong className="font-medium text-ink">exam mode</strong>, which follows the real timing and playback
         rules, or <strong className="font-medium text-ink">practice mode</strong>, which relaxes them. You choose the mode on the next screen.
       </p>
+      <p className="mt-2 max-w-2xl text-ink-soft">
+        Pick a ready-made test, press <strong className="font-medium text-ink">Random new test</strong> for one you have not taken yet, or press{" "}
+        <strong className="font-medium text-ink">New AI test</strong> to have a brand-new test written for you.
+      </p>
       <Alert tone="info" className="mt-6 max-w-3xl">
         Your answers are saved in this browser while you work, so you can recover a test if the page reloads. They are lost if you clear
         your browser data or switch devices.
@@ -33,16 +38,21 @@ export default function MockTestPage() {
           const Icon = MODULE_ICONS[id];
           return (
             <section key={id} id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-8">
-              <div className="flex items-center gap-3">
-                <span className="grid size-9 place-items-center rounded-md bg-accent-50 text-accent-700">
-                  <Icon className="size-5" aria-hidden />
-                </span>
-                <div>
-                  <h2 id={`${id}-heading`} className="text-xl font-semibold">
-                    {m.name}
-                  </h2>
-                  <p className="text-sm text-ink-muted">{m.format}</p>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex items-center gap-3">
+                  <span className="grid size-9 place-items-center rounded-md bg-accent-50 text-accent-700">
+                    <Icon className="size-5" aria-hidden />
+                  </span>
+                  <div>
+                    <h2 id={`${id}-heading`} className="text-xl font-semibold">
+                      {m.name}
+                    </h2>
+                    <p className="text-sm text-ink-muted">
+                      {m.format} · {m.tests.length} ready-made tests
+                    </p>
+                  </div>
                 </div>
+                <ModuleActions module={id} testIds={m.tests.map((t) => t.id)} />
               </div>
               <ul className="mt-4 grid gap-4 md:grid-cols-2">
                 {m.tests.map((t) => (

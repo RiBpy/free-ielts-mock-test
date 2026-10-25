@@ -62,6 +62,25 @@ test("schema mode falls back to JSON mode when the endpoint rejects the schema",
   }
 });
 
+test("a retired or busy default model falls back to the next one, but a pinned model does not", async () => {
+  const srv = await fakeServer([{ status: 404 }, { status: 503 }, { content: '{"band": 7, "note": "n"}' }, { content: '{"band": 6, "note": "n"}' }, { status: 404 }]);
+  try {
+    const p = createOpenAICompatibleProvider({ ...base, provider: "gemini", apiKey: "k", baseUrl: srv.url });
+    assert.equal((await p.generateStructured({ system: "s", prompt: "p", schema: Schema })).band, 7);
+    assert.deepEqual(srv.requests.map((r) => r.body.model), ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest"]);
+    // The retired model is skipped from now on; the busy one is tried again.
+    await p.generateStructured({ system: "s", prompt: "p", schema: Schema });
+    assert.equal(srv.requests[3].body.model, "gemini-3.5-flash");
+
+    const pinned = createOpenAICompatibleProvider({ ...base, provider: "gemini", apiKey: "k", baseUrl: srv.url, model: "my-model" });
+    srv.requests.length = 0;
+    await assert.rejects(pinned.generateStructured({ system: "s", prompt: "p", schema: Schema }));
+    assert.deepEqual(srv.requests.map((r) => r.body.model), ["my-model"]);
+  } finally {
+    srv.close();
+  }
+});
+
 test("Ollama needs no key, and a usage limit is reported as rate limiting", async () => {
   const srv = await fakeServer([{ status: 429 }]);
   try {

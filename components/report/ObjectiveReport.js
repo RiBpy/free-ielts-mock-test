@@ -1,7 +1,8 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { CircleCheck, CircleX, Play } from "lucide-react";
+import { CircleCheck, CircleX, Play, Volume2 } from "lucide-react";
+import { speakText } from "@/lib/listening/browser-voices";
 import { BandCard } from "./BandCard";
 import { Tabs } from "@/components/ui/Tabs";
 import { Alert } from "@/components/ui/Alert";
@@ -138,6 +139,16 @@ export function ObjectiveReport({ report }) {
                               {r.evidence.map((e, i) => (
                                 <blockquote key={i} className="border-l-2 border-accent-200 pl-3 text-sm leading-6 text-ink-soft">
                                   {e.speaker && <span className="font-medium text-ink">{e.speaker}: </span>}“{e.text}”
+                                  {report.tts && typeof e.time !== "number" && (
+                                    <button
+                                      type="button"
+                                      onClick={() => speakText(e.text, { gender: e.speaker === "Narrator" ? "female" : e.gender })}
+                                      className="no-print ml-2 inline-flex items-center gap-1 rounded border border-line px-1.5 text-xs text-accent-700 hover:bg-accent-50"
+                                      aria-label="Listen to this line"
+                                    >
+                                      <Volume2 className="size-3" aria-hidden /> Listen
+                                    </button>
+                                  )}
                                   {typeof e.time === "number" && (
                                     <button
                                       type="button"

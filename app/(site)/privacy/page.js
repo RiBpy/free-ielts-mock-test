@@ -17,6 +17,10 @@ export default function PrivacyPage() {
       <ul className="mt-2 list-disc space-y-2 pl-5 text-ink-soft">
         <li>Listening and Reading: your answers are sent to this site&apos;s server to be marked, and are not stored.</li>
         <li>
+          AI-generated tests: asking for a new test sends only the module name to the AI provider, never anything about you. The finished test is kept in
+          your browser, with its answers encrypted so that they cannot be read before you submit.
+        </li>
+        <li>
           Writing: when you submit, your two responses are sent through this site&apos;s server to an AI provider for assessment. They are not stored by
           this site.
         </li>

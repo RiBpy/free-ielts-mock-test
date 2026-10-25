@@ -59,9 +59,8 @@ test("reading evidence quotes appear verbatim in the passage", () => {
   }
 });
 
-// Q1 is spelled letter by letter; Q5 and Q7 are said in words but must be written as numbers.
-const SPOKEN_DIFFERENTLY = new Set([1, 5, 7]);
-
+// Questions marked spokenDifferently are spelled letter by letter, or said in
+// words but written as numbers, so the answer does not appear in the line text.
 test("listening references point to real script lines that contain text answers", () => {
   for (const t of MODULES.listening.tests) {
     const index = scriptLineIndex(t.script);
@@ -77,7 +76,7 @@ test("listening references point to real script lines that contain text answers"
           if (g.inputType === "text") {
             const line = index[q.ref].text.toLowerCase();
             assert.ok(
-              q.answer.some((a) => line.includes(a.toLowerCase())) || SPOKEN_DIFFERENTLY.has(q.number),
+              q.answer.some((a) => line.includes(a.toLowerCase())) || q.spokenDifferently,
               `Q${q.number}: no accepted answer appears in line ${q.ref}`,
             );
           }

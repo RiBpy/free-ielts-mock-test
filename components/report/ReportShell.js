@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Download, Printer, RotateCcw, Trash2 } from "lucide-react";
+import { Download, Printer, RotateCcw, Shuffle, Sparkles, Trash2 } from "lucide-react";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { Dialog } from "@/components/ui/Dialog";
 import { Badge } from "@/components/ui/Badge";
@@ -27,6 +27,8 @@ export function ReportShell({ report, children }) {
   const router = useRouter();
   const [confirmDelete, setConfirmDelete] = useState(false);
   const date = new Date(report.createdAt);
+  // A generated test cannot be retaken: its content exists only in the report.
+  const generated = report.generated || report.testId?.startsWith("gen-");
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
@@ -40,11 +42,21 @@ export function ReportShell({ report, children }) {
             </span>
             {report.mode && <Badge>{report.mode === "exam" ? "Exam mode" : "Practice mode"}</Badge>}
             {report.variant && <Badge>{report.variant === "general" ? "General Training" : "Academic"}</Badge>}
+            {generated && <Badge tone="accent">AI-generated test</Badge>}
           </p>
         </div>
         <div className="no-print flex flex-wrap gap-2">
-          <ButtonLink href={`/test/${report.module}/${report.testId}`} variant="secondary" size="sm">
-            <RotateCcw className="size-4" aria-hidden /> Retake
+          {generated ? (
+            <ButtonLink href={`/test/${report.module}/ai?new=1`} variant="secondary" size="sm">
+              <Sparkles className="size-4" aria-hidden /> New AI test
+            </ButtonLink>
+          ) : (
+            <ButtonLink href={`/test/${report.module}/${report.testId}`} variant="secondary" size="sm">
+              <RotateCcw className="size-4" aria-hidden /> Retake
+            </ButtonLink>
+          )}
+          <ButtonLink href={`/mock-test#${report.module}`} variant="secondary" size="sm">
+            <Shuffle className="size-4" aria-hidden /> Different test
           </ButtonLink>
           <Button variant="secondary" size="sm" onClick={() => window.print()}>
             <Printer className="size-4" aria-hidden /> Print / PDF

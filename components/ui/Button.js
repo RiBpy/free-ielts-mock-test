@@ -2,10 +2,10 @@ import Link from "next/link";
 import { cn } from "@/lib/cn";
 
 const VARIANTS = {
-  primary: "bg-accent-600 text-white hover:bg-accent-700 active:bg-accent-800 disabled:bg-accent-200",
+  primary: "bg-accent-600 text-white hover:bg-accent-hover active:bg-accent-active disabled:bg-accent-200",
   secondary: "border border-line-strong bg-surface text-ink hover:bg-canvas active:bg-line disabled:text-ink-muted",
   ghost: "text-ink-soft hover:bg-line/60 hover:text-ink disabled:text-ink-muted",
-  danger: "bg-danger-700 text-white hover:bg-[#8a221c] disabled:opacity-50",
+  danger: "bg-danger-solid text-white hover:bg-danger-solid-hover disabled:opacity-50",
 };
 
 const SIZES = {

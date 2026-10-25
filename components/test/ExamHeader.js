@@ -6,6 +6,7 @@ import { Clock, LogOut, Send } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import { Dialog } from "@/components/ui/Dialog";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { formatClock } from "@/lib/hooks/useNow";
 import { cn } from "@/lib/cn";
 
@@ -37,7 +38,7 @@ export function ExamHeader({ title, mode, timer, onSubmit, submitLabel = "Submit
           <div
             className={cn(
               "flex items-center gap-2 rounded-md border px-3 py-1.5 tabular-nums",
-              warn ? "border-[#f1cfcb] bg-danger-50 text-danger-700" : "border-line bg-canvas",
+              warn ? "border-danger-200 bg-danger-50 text-danger-700" : "border-line bg-canvas",
             )}
             role="timer"
             aria-live={warn ? "polite" : "off"}
@@ -49,6 +50,7 @@ export function ExamHeader({ title, mode, timer, onSubmit, submitLabel = "Submit
           </div>
         )}
 
+        <ThemeToggle />
         <Button variant="ghost" size="sm" onClick={() => setConfirmExit(true)} aria-label="Exit test">
           <LogOut className="size-4" aria-hidden />
           <span className="hidden sm:inline">Exit</span>
