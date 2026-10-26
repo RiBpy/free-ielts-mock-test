@@ -118,6 +118,14 @@
   }
 }
 
+/* Still scrollable by touch, wheel and keyboard; only the bar is hidden. */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 @layer components {
   .prose-exam p {
     @apply mb-4 leading-7;
