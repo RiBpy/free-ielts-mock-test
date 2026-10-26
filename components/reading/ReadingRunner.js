@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, ListChecks } from "lucide-react";
 import { useObjectiveAttempt } from "@/lib/hooks/useObjectiveAttempt";
 import { useNow } from "@/lib/hooks/useNow";
 import { ExamHeader } from "@/components/test/ExamHeader";
@@ -16,7 +15,6 @@ import { Button } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
 import { Passage } from "./Passage";
 import { buildNumberIndex, countAnswered } from "@/lib/tests/answers";
-import { cn } from "@/lib/cn";
 
 const MODES = [
   { id: "exam", title: "Exam mode", points: ["60 minutes, counting down", "Answers are submitted automatically when time runs out"] },
@@ -60,7 +58,6 @@ export function ReadingRunner({ test }) {
 function ReadingExam({ test, a }) {
   const { attempt } = a;
   const now = useNow(true);
-  const [mobileView, setMobileView] = useState("passage");
   const autoSubmitted = useRef(false);
   const section = test.sections.find((s) => s.id === attempt.sectionId) ?? test.sections[0];
   const limit = test.durationMinutes * 60;
@@ -83,7 +80,6 @@ function ReadingExam({ test, a }) {
     const info = a.index[n];
     if (info.sectionId !== attempt.sectionId) a.setSection(info.sectionId);
     a.setCurrent(n);
-    setMobileView("questions");
     focusQuestion(n);
   }
 
@@ -114,27 +110,8 @@ function ReadingExam({ test, a }) {
             idPrefix="passage"
             items={test.sections.map((s) => ({ id: s.id, label: s.title }))}
             value={section.id}
-            onChange={(id) => {
-              a.setSection(id);
-              setMobileView("passage");
-            }}
+            onChange={(id) => a.setSection(id)}
           />
-          <div className="flex rounded-md border border-line p-0.5 lg:hidden" role="group" aria-label="Show">
-            {[
-              { id: "passage", label: "Passage", Icon: BookOpen },
-              { id: "questions", label: "Questions", Icon: ListChecks },
-            ].map(({ id, label, Icon }) => (
-              <button
-                key={id}
-                type="button"
-                aria-pressed={mobileView === id}
-                onClick={() => setMobileView(id)}
-                className={cn("inline-flex items-center gap-1.5 rounded px-3 py-1 text-sm", mobileView === id ? "bg-accent-50 font-medium text-accent-700" : "text-ink-soft")}
-              >
-                <Icon className="size-4" aria-hidden /> {label}
-              </button>
-            ))}
-          </div>
         </div>
       </div>
 
@@ -149,16 +126,18 @@ function ReadingExam({ test, a }) {
         </div>
       )}
 
+      {/* Below lg the passage takes the top half and the questions the bottom half, each scrolling on its own,
+          so the passage stays in view while answering. Keyed by section so a new passage starts at the top. */}
       <div
         id={`passage-panel-${section.id}`}
         role="tabpanel"
         aria-labelledby={`passage-${section.id}`}
-        className="mx-auto grid min-h-0 w-full max-w-[1600px] flex-1 lg:grid-cols-2"
+        className="mx-auto grid min-h-0 w-full max-w-[1600px] flex-1 grid-rows-2 lg:grid-cols-2 lg:grid-rows-1"
       >
-        <div className={cn("min-h-0 overflow-y-auto border-line bg-surface px-4 py-6 sm:px-8 lg:block lg:border-r", mobileView === "passage" ? "block" : "hidden")}>
+        <div key={`p-${section.id}`} className="min-h-0 overflow-y-auto overscroll-contain border-b border-line bg-surface px-4 py-4 max-lg:scrollbar-none sm:px-8 lg:border-r lg:border-b-0 lg:py-6">
           <Passage passage={section.passage} sectionTitle={section.title} />
         </div>
-        <div className={cn("min-h-0 overflow-y-auto px-4 py-6 sm:px-8 lg:block", mobileView === "questions" ? "block" : "hidden")}>
+        <div key={`q-${section.id}`} className="min-h-0 overflow-y-auto overscroll-contain px-4 py-4 max-lg:scrollbar-none sm:px-8 lg:py-6">
           <p className="mb-6 text-sm text-ink-muted">{section.context}</p>
           <div className="space-y-10 pb-10">
             {section.groups.map((g) => (
