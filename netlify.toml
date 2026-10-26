@@ -1,0 +1,5 @@
+[build.environment]
+  # AI_PROVIDER and TRANSCRIPTION_PROVIDER hold provider names (e.g. "gemini"),
+  # not credentials. Those words appear in the compiled app, so Netlify's secret
+  # scanner would flag them and fail the build. Real API keys are still scanned.
+  SECRETS_SCAN_OMIT_KEYS = "AI_PROVIDER,TRANSCRIPTION_PROVIDER"
