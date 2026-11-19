@@ -9,7 +9,8 @@ export default function PrivacyPage() {
       <h2 className="mt-10 text-xl font-semibold">What is stored in your browser</h2>
       <p className="mt-2 text-ink-soft">
         Unfinished tests and finished reports are saved in your browser&apos;s local storage so you can recover a test after a reload and review reports
-        later. This data never leaves your device unless you submit it for evaluation. It is lost if you clear your browser data, use a private window or
+        later. News Today also remembers where you stopped listening and your playback speed. This data never leaves your device unless you submit it
+        for evaluation. It is lost if you clear your browser data, use a private window or
         switch devices. You can delete it at any time from <a href="/reports" className="text-accent-700 underline">My reports</a>.
       </p>
 

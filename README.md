@@ -67,7 +67,11 @@ lib/
   ai/generate/            AI test writers for each module, with topic seeds and validation
   storage/local.js        localStorage helpers (progress, reports, generated tests, clear-all)
   theme.js                theme preference and the no-flash script
-scripts/                  audio generation (Kokoro TTS)
+  news/                   News Today: feed reader, bulletin writer and checks, dates, saved bulletin
+components/news/          News Today player (kept in the site layout so it plays across pages) and page
+content/news/             the latest News Today bulletin (JSON, committed by the daily job)
+scripts/                  audio generation (Kokoro TTS) and the News Today job (news-today.mjs)
+.github/workflows/        daily News Today job
 tests/                    node:test suites
 ```
 
@@ -144,6 +148,31 @@ node --import ./tests/register.mjs scripts/generate-audio.mjs speaking speaking-
 The Listening command writes `public/audio/<test-id>/part1-4.mp3` and regenerates `lib/tests/data/<test-id>.timings.json`, which links questions to audio timestamps. Generating a full Listening test takes roughly as long as the audio itself on a laptop CPU. The original Python scripts (`generate-listening-audio.py`, `generate-speaking-audio.py`) still work if you prefer them.
 
 To add a ready-made test: write its data file (and, for Listening, a `.script.json`), register it in `lib/tests/test-data.js`, generate the audio, then run `npm test`.
+
+## News Today
+
+`/news` plays an evening bulletin of the day's news from Bangladesh, in English, with a transcript, links to every source and a few useful words for IELTS. It is a real MP3, so it keeps playing with the phone screen locked, and the lock screen and headphone controls work (play, pause, skip, next and previous story). It keeps playing while the listener moves around the site, and stops when a test starts.
+
+How it is made (`scripts/news-today.mjs`, run by `.github/workflows/news-today.yml` every day at 21:00 Bangladesh time):
+
+1. The RSS feeds of The Daily Star, The Business Standard, Dhaka Tribune and Prothom Alo English, plus Google News for other outlets, are read (`lib/news/feeds.js`). Only headlines, short summaries and links are used.
+2. The configured AI provider (`AI_PROVIDER`, as for the rest of the site, so the free Gemini tier works) writes 14–18 stories for listening (`lib/news/bulletin.js`). It must use only facts in the items and cite the items it used; stories without a valid source and vocabulary that is not in the text are dropped.
+3. Kokoro reads it aloud and the MP3 goes to Vercel Blob with an unguessable URL.
+4. `content/news/<date>.json` is committed, which redeploys the site. **Only the latest bulletin is kept**: each run deletes the previous one and its audio, so storage stays at about one MP3 (~4 MB).
+
+To set it up on GitHub and Vercel:
+
+1. In Vercel, create a Blob store (Storage → Blob) and copy its `BLOB_READ_WRITE_TOKEN`.
+2. In the GitHub repository (Settings → Secrets and variables → Actions), add the secrets `GEMINI_API_KEY` (or the key for your provider) and `BLOB_READ_WRITE_TOKEN`. Optionally add the variables `AI_PROVIDER` (default `gemini`) and `NEWS_VOICE` (default `af_heart`).
+3. Run the workflow once from the Actions tab (Run workflow) to make the first bulletin.
+
+To try it on your computer (the audio is saved to `public/news-audio/`, which is not committed):
+
+```bash
+npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
+npm run news                 # takes about as long as the audio on a laptop CPU
+npm run news -- --no-audio   # text only, to check the writing quickly
+```
 
 ## Known limitations
 

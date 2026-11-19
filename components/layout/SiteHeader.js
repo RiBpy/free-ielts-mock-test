@@ -3,6 +3,7 @@ import { SITE } from "@/lib/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { ThemeToggle } from "./ThemeToggle";
 
+// The test site's own pages. News Today is an extra with its own floating button (components/news/NewsButton.js).
 const NAV = [
   { href: "/mock-test", label: "Mock tests" },
   { href: "/scoring", label: "How scoring works" },
@@ -11,7 +12,8 @@ const NAV = [
 
 export function SiteHeader() {
   return (
-    <header className="no-print border-b border-line bg-surface">
+    // Sticky: --site-header-height in globals.css must match its height.
+    <header data-site-header className="no-print sticky top-0 z-30 border-b border-line bg-surface">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded focus:bg-surface focus:px-3 focus:py-2 focus:shadow"

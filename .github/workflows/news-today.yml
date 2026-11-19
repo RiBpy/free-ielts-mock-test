@@ -1,0 +1,68 @@
+# Writes and records News Today every evening, then commits the bulletin so
+# the site redeploys with it. The audio goes to Vercel Blob; only the latest
+# bulletin and its audio are kept.
+#
+# Repository settings needed (Settings → Secrets and variables → Actions):
+#   secrets:   GEMINI_API_KEY (or the key for your AI_PROVIDER), BLOB_READ_WRITE_TOKEN
+#   variables: AI_PROVIDER (optional, default gemini), NEWS_VOICE (optional)
+name: News Today
+
+on:
+  schedule:
+    - cron: "0 15 * * *" # 21:00 in Bangladesh (UTC+6). GitHub may start scheduled runs a little late.
+  workflow_dispatch: # "Run workflow" button, for a fresh bulletin on demand
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-today
+  cancel-in-progress: false
+
+jobs:
+  bulletin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install
+        run: |
+          npm ci
+          npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
+
+      - name: Cache the voice model
+        uses: actions/cache@v6
+        with:
+          path: scripts/tts-models
+          key: kokoro-82m-v1.0-onnx-q8
+
+      - name: Write and record today's bulletin
+        run: npm run news
+        env:
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          NEWS_AUDIO_STORE: blob
+          NEWS_VOICE: ${{ vars.NEWS_VOICE }}
+
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content/news
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "News Today: $(TZ=Asia/Dhaka date +%F)"
+          git push

@@ -99,6 +99,23 @@
   html.dark {
     color-scheme: dark;
   }
+  /* The site header is sticky, so anchor targets and other sticky elements on
+     site pages sit below it. Its height: the logo row, plus the menu row below md. */
+  :root {
+    --site-header-height: 6.625rem; /* 106px: 64px logo row + 41px menu row + border */
+  }
+  @media (width >= 48rem) {
+    :root {
+      --site-header-height: 4.0625rem; /* 65px: logo row + border */
+    }
+  }
+  html:has([data-site-header]) {
+    scroll-padding-top: var(--site-header-height);
+  }
+  /* Main receives focus from "Skip to content" and "Back to top"; no outline round the whole page. */
+  main[tabindex="-1"]:focus-visible {
+    outline: none;
+  }
   body {
     @apply bg-canvas text-ink antialiased;
     font-feature-settings: "kern", "liga";
@@ -115,6 +132,17 @@
   }
   .dark dialog::backdrop {
     background: rgb(0 0 0 / 0.65);
+  }
+}
+
+/* News Today button: bars that move while a bulletin plays. */
+@keyframes news-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
   }
 }
 
