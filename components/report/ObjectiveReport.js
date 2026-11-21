@@ -1,11 +1,12 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { CircleCheck, CircleX, Play, Volume2 } from "lucide-react";
+import { CircleCheck, CircleX, FileText, Play, Volume2, X } from "lucide-react";
 import { speakText } from "@/lib/listening/browser-voices";
 import { BandCard } from "./BandCard";
 import { Tabs } from "@/components/ui/Tabs";
-import { Alert } from "@/components/ui/Alert";
+import { buttonClasses } from "@/components/ui/Button";
+import { useNewsAudio } from "@/components/news/NewsAudioProvider";
 import { CONVERSION_TABLES } from "@/lib/scoring/ielts-bands";
 import { formatClock } from "@/lib/hooks/useNow";
 import { cn } from "@/lib/cn";
@@ -18,6 +19,9 @@ function answerLabel(key, text) {
 export function ObjectiveReport({ report }) {
   const [filter, setFilter] = useState("all");
   const audioRef = useRef(null);
+  // Shown once a line of the recording has been played, so it can be paused.
+  const [playerShown, setPlayerShown] = useState(false);
+  const news = useNewsAudio();
   const table = CONVERSION_TABLES[report.conversionTable];
   const isListening = report.module === "listening";
 
@@ -37,9 +41,16 @@ export function ObjectiveReport({ report }) {
     const part = report.audio?.[partId];
     const el = audioRef.current;
     if (!el || !part) return;
+    if (news?.playing) news.toggle(); // never two recordings at once
     if (!el.src.endsWith(part)) el.src = part;
     el.currentTime = Math.max(0, time - 1);
     el.play().catch(() => {});
+    setPlayerShown(true);
+  }
+
+  function closePlayer() {
+    audioRef.current?.pause();
+    setPlayerShown(false);
   }
 
   return (
@@ -72,6 +83,11 @@ export function ObjectiveReport({ report }) {
             a slightly different band. See How scoring works for the full table.
             {report.autoSubmitted && " This attempt was submitted automatically when time ran out."}
           </p>
+          {isListening && report.transcript && (
+            <a href="#listening-script" className={buttonClasses({ variant: "secondary", size: "sm", className: "no-print mt-4" })}>
+              <FileText className="size-4" aria-hidden /> Read the listening script
+            </a>
+          )}
         </div>
       </div>
 
@@ -93,7 +109,20 @@ export function ObjectiveReport({ report }) {
             ]}
           />
         </div>
-        {isListening && <audio ref={audioRef} className="hidden" preload="none" />}
+        {isListening && (
+          <div
+            className={cn(
+              "no-print fixed bottom-4 left-4 right-20 z-40 items-center gap-1 rounded-full border border-line bg-surface p-1 shadow-lg sm:right-auto sm:w-[26rem]",
+              playerShown ? "flex" : "hidden",
+            )}
+          >
+            {/* eslint-disable-next-line jsx-a11y/media-has-caption -- the listening script below is the transcript */}
+            <audio ref={audioRef} controls preload="none" className="h-10 min-w-0 flex-1" aria-label="Test recording" />
+            <button type="button" onClick={closePlayer} aria-label="Stop and close the recording" className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-canvas hover:text-ink">
+              <X className="size-4" aria-hidden />
+            </button>
+          </div>
+        )}
         <div className="mt-4 space-y-8">
           {sections.map((s) => {
             const items = s.items.filter(visible);
@@ -174,39 +203,116 @@ export function ObjectiveReport({ report }) {
         </div>
       </section>
 
-      {report.transcript && <Transcript transcript={report.transcript} timings={report.timings} />}
+      {report.transcript && <ListeningScript report={report} onPlay={playFrom} />}
       {report.passages && <Passages passages={report.passages} />}
     </>
   );
 }
 
-function Transcript({ transcript, timings }) {
+/**
+ * The script of the test the candidate has just finished (the report only ever
+ * holds that one; scripts are never sent before submission). Lines that hold an
+ * answer are marked with the question number, green if it was answered
+ * correctly and red if not.
+ */
+function ListeningScript({ report, onPlay }) {
+  const { transcript, timings } = report;
+  const [open, setOpen] = useState(() => transcript.parts.map((_, i) => i === 0));
+  const allOpen = open.every(Boolean);
+
+  // Answer lines, matched by part and exact line text (works for older saved reports too).
+  const answers = useMemo(() => {
+    const map = new Map();
+    for (const r of report.results) {
+      for (const e of r.evidence ?? []) {
+        if (!e.partId || !e.text) continue;
+        const key = `${e.partId}|${e.text}`;
+        if (!map.has(key)) map.set(key, []);
+        if (!map.get(key).some((m) => m.number === r.number)) map.get(key).push({ number: r.number, isCorrect: r.isCorrect });
+      }
+    }
+    return map;
+  }, [report.results]);
+
+  const recorded = Boolean(report.audio) && Object.keys(timings ?? {}).length > 0;
+  const toggle = (i, isOpen) => setOpen((prev) => (prev[i] === isOpen ? prev : prev.map((v, j) => (j === i ? isOpen : v))));
+
   return (
-    <section aria-labelledby="transcript-heading" className="print-break">
-      <h2 id="transcript-heading" className="text-xl font-semibold">
-        Transcript
-      </h2>
-      <Alert tone="info" className="mt-3">
-        The transcript is shown only after submission. Narrator instructions are included; pauses are omitted.
-      </Alert>
+    <section aria-labelledby="listening-script" className="print-break">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 id="listening-script" className="text-xl font-semibold">
+          Listening script
+        </h2>
+        <button type="button" onClick={() => setOpen(transcript.parts.map(() => !allOpen))} className={buttonClasses({ variant: "secondary", size: "sm", className: "no-print" })}>
+          {allOpen ? "Hide all parts" : "Show all parts"}
+        </button>
+      </div>
+      <p className="mt-1 text-sm leading-6 text-ink-muted">
+        Everything you heard in {report.title}. Lines that contain an answer are marked with the question number:{" "}
+        <span className="font-medium text-success-700">green</span> if you got it right, <span className="font-medium text-danger-700">red</span> if not.{" "}
+        {recorded ? "Tap a time to play the recording from that line. " : report.tts ? "Press Listen to hear a line again. " : ""}
+        Narrator instructions are included; pauses are left out.
+      </p>
       <div className="mt-4 space-y-3">
-        {transcript.parts.map((p, i) => (
-          <details key={p.id} className="rounded-lg border border-line bg-surface px-5 py-3" open={i === 0}>
-            <summary className="cursor-pointer font-medium">Part {i + 1}</summary>
-            <div className="mt-3 space-y-2 text-sm leading-6">
-              {p.lines
-                .filter((l) => l.id)
-                .map((l) => (
-                  <p key={l.id} className={l.speaker === "Narrator" ? "italic text-ink-muted" : ""}>
-                    {typeof timings?.[p.id]?.[l.id] === "number" && (
-                      <span className="mr-2 font-mono text-xs text-ink-muted">{formatClock(timings[p.id][l.id])}</span>
-                    )}
-                    <span className="font-medium">{l.speaker}:</span> {l.text}
-                  </p>
-                ))}
-            </div>
-          </details>
-        ))}
+        {transcript.parts.map((p, i) => {
+          const lines = p.lines.filter((l) => l.id);
+          // Distinct questions: some answers draw on more than one line.
+          const marked = new Set(lines.flatMap((l) => (answers.get(`${p.id}|${l.text}`) ?? []).map((m) => m.number))).size;
+          return (
+            <details key={p.id} open={open[i]} onToggle={(e) => toggle(i, e.currentTarget.open)} className="rounded-lg border border-line bg-surface px-4 py-3 sm:px-5">
+              <summary className="cursor-pointer font-medium">
+                Part {i + 1}
+                {marked > 0 && <span className="ml-2 text-sm font-normal text-ink-muted">· answers to {marked} questions</span>}
+              </summary>
+              <div className="mt-3 space-y-1.5 text-sm leading-6">
+                {lines.map((l) => {
+                  const time = timings?.[p.id]?.[l.id];
+                  const marks = answers.get(`${p.id}|${l.text}`) ?? [];
+                  return (
+                    <div key={l.id} className={cn("flex gap-3 rounded-md px-2 py-1", marks.length > 0 && "bg-canvas", l.speaker === "Narrator" && "italic text-ink-muted")}>
+                      <div className="w-14 shrink-0 pt-px not-italic">
+                        {recorded && typeof time === "number" ? (
+                          <button
+                            type="button"
+                            onClick={() => onPlay(p.id, time)}
+                            aria-label={`Play the recording from ${formatClock(time)}`}
+                            className="no-print inline-flex items-center gap-1 rounded font-mono text-xs text-accent-700 hover:underline"
+                          >
+                            <Play className="size-3" aria-hidden /> {formatClock(time)}
+                          </button>
+                        ) : report.tts ? (
+                          <button
+                            type="button"
+                            onClick={() => speakText(l.text, { gender: l.speaker === "Narrator" ? "female" : l.gender })}
+                            aria-label="Listen to this line"
+                            className="no-print inline-flex items-center gap-1 rounded text-xs text-accent-700 hover:underline"
+                          >
+                            <Volume2 className="size-3" aria-hidden /> Listen
+                          </button>
+                        ) : null}
+                      </div>
+                      <p className="min-w-0 flex-1">
+                        {marks.map((m) => (
+                          <span
+                            key={m.number}
+                            title={`Answer to question ${m.number} (${m.isCorrect ? "correct" : "incorrect"})`}
+                            className={cn(
+                              "mr-1.5 inline-flex h-5 items-center rounded border px-1.5 align-[1px] text-xs font-semibold not-italic tabular-nums",
+                              m.isCorrect ? "border-success-200 bg-success-50 text-success-700" : "border-danger-200 bg-danger-50 text-danger-700",
+                            )}
+                          >
+                            Q{m.number}
+                          </span>
+                        ))}
+                        <span className="font-medium not-italic">{l.speaker}:</span> {l.text}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
+            </details>
+          );
+        })}
       </div>
     </section>
   );
