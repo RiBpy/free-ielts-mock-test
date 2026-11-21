@@ -5,7 +5,7 @@ import { longDate, minutesLabel, shortDate } from "@/lib/news/dates";
 
 export const metadata = {
   title: "News Today",
-  description: "Today's news from Bangladesh in English, read aloud as a calm ten-minute bulletin.",
+  description: "Today's news from Bangladesh in English, read aloud as a calm bulletin of up to 20 minutes.",
   // Built from newspapers' reporting for listening practice; not for search engines.
   robots: { index: false, follow: false },
 };
@@ -46,8 +46,8 @@ export default function NewsPage() {
         <h2 className="font-semibold text-ink">How News Today is made</h2>
         <p className="mt-2">
           Each evening, the headlines and short summaries that The Daily Star, The Business Standard, Dhaka Tribune and Prothom Alo English publish in
-          their news feeds are collected, along with headlines from other outlets through Google News. An AI chooses the main stories and rewrites them
-          for listening, using only the facts in those reports, and every story links to its sources. AI can still make mistakes, so follow the links
+          their news feeds are collected. An AI chooses the main stories and rewrites them for listening, using only the facts in those reports, and
+          every story links to its sources. AI can still make mistakes, so follow the links
           for the full reports.
         </p>
         <p className="mt-2">

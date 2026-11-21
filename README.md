@@ -155,8 +155,8 @@ To add a ready-made test: write its data file (and, for Listening, a `.script.js
 
 How it is made (`scripts/news-today.mjs`, run by `.github/workflows/news-today.yml` every day at 21:00 Bangladesh time):
 
-1. The RSS feeds of The Daily Star, The Business Standard, Dhaka Tribune and Prothom Alo English, plus Google News for other outlets, are read (`lib/news/feeds.js`). Only headlines, short summaries and links are used.
-2. The configured AI provider (`AI_PROVIDER`, as for the rest of the site, so the free Gemini tier works) writes 14–18 stories for listening (`lib/news/bulletin.js`). It must use only facts in the items and cite the items it used; stories without a valid source and vocabulary that is not in the text are dropped.
+1. The RSS feeds of four papers are read (`lib/news/feeds.js`): The Daily Star, The Business Standard (top news), Dhaka Tribune and Prothom Alo English. Only headlines, short summaries and links are used. Dhaka Tribune refuses GitHub's servers, so the job falls back to its headlines through Google News.
+2. The configured AI provider (`AI_PROVIDER`, as for the rest of the site, so the free Gemini tier works) writes 22–30 stories for listening (`lib/news/bulletin.js`), about 2,000 words (≈17 minutes) and never more than 20 minutes: if it writes too much, the last, least important stories are left out. It must use only facts in the items and cite the items it used; stories without a valid source and vocabulary that is not in the text are dropped.
 3. Kokoro reads it aloud and the MP3 goes to Vercel Blob with an unguessable URL.
 4. `content/news/<date>.json` is committed, which redeploys the site. **Only the latest bulletin is kept**: each run deletes the previous one and its audio, so storage stays at about one MP3 (~4 MB).
 

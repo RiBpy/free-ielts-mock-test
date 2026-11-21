@@ -14,7 +14,8 @@
  *   npm run news -- --date 2026-11-19
  *
  * Environment: AI_PROVIDER and its key; BLOB_READ_WRITE_TOKEN for blob storage;
- * NEWS_VOICE (default af_heart) and NEWS_SPEED (default 0.95) to change the reading.
+ * NEWS_VOICE (default af_heart) and NEWS_SPEED (default 0.95) to change the reading;
+ * NEWS_AI_TIMEOUT_MS (default 10 minutes) for how long to wait for the AI.
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -31,6 +32,13 @@ const SPEED = Number(process.env.NEWS_SPEED) || 0.95;
 const GAP_AFTER_INTRO = 0.9;
 const GAP_BETWEEN_STORIES = 1.1;
 const MIN_ITEMS = 15;
+// The site's AI time limit (AI_TIMEOUT_MS, 4 minutes) suits a visitor waiting for
+// marking. This job runs in the background, and a free model writing a whole
+// bulletin can take longer, so it gets its own, longer limit.
+process.env.AI_TIMEOUT_MS = process.env.NEWS_AI_TIMEOUT_MS || String(10 * 60_000);
+const AI_ATTEMPTS = 3;
+const AI_RETRY_WAIT_MS = 30_000;
+const TRANSIENT_AI_ERRORS = new Set(["timeout", "unavailable", "rate_limited"]);
 
 function options(argv) {
   const out = { audio: true, date: null };
@@ -53,12 +61,27 @@ if (!provider) throw new Error("No AI provider is configured. Set AI_PROVIDER an
 
 console.log(`News Today for ${longDate(date)}`);
 const { items, report } = await fetchNewsItems();
-for (const r of report) console.log(r.ok ? `  ${r.feed}: ${r.recent} recent of ${r.total}` : `  ${r.feed}: FAILED (${r.error})`);
+for (const r of report) {
+  console.log(r.ok ? `  ${r.feed}: ${r.recent} recent of ${r.total}${r.via ? `, via ${r.via}` : ""}` : `  ${r.feed}: FAILED (${r.error})`);
+}
 console.log(`  ${items.length} items after removing repeats`);
 if (items.length < MIN_ITEMS) throw new Error(`Only ${items.length} news items were found; not enough for a bulletin.`);
 
-console.log(`Writing the bulletin with ${provider.name} (${provider.model})…`);
-const bulletin = await writeBulletin(provider, items, { date });
+/** Write the bulletin, trying again if the AI service times out, is busy or is rate-limited. */
+async function writeWithRetries() {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await writeBulletin(provider, items, { date });
+    } catch (err) {
+      if (!TRANSIENT_AI_ERRORS.has(err?.code) || attempt === AI_ATTEMPTS) throw err;
+      console.log(`  ${err.message} Trying again in ${AI_RETRY_WAIT_MS / 1000}s (attempt ${attempt + 1} of ${AI_ATTEMPTS}, ${elapsed()})…`);
+      await new Promise((resolve) => setTimeout(resolve, AI_RETRY_WAIT_MS));
+    }
+  }
+}
+
+console.log(`Writing the bulletin with ${provider.name} (${provider.model}), up to ${Number(process.env.AI_TIMEOUT_MS) / 60_000} min per try…`);
+const bulletin = await writeWithRetries();
 console.log(`  ${bulletin.stories.length} stories, ${bulletin.words} words, ${bulletin.vocabulary.length} vocabulary items (${elapsed()})`);
 
 let audio = null;

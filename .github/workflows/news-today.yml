@@ -22,7 +22,9 @@ concurrency:
 jobs:
   bulletin:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # Usually ~40-50 min (recording up to 20 minutes of audio is the slow part); up to 3 slow
+    # AI attempts (10 min each) can add more.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v7
 

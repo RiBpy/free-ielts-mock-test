@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { FEEDS, cleanText, dedupeItems, fetchNewsItems, normaliseItems, parseRss, recentItems } from "@/lib/news/feeds";
-import { BulletinSchema, assembleBulletin, bulletinPrompt, cleanHeadline, writeBulletin } from "@/lib/news/bulletin";
+import { BulletinSchema, MAX_WORDS, WORDS_PER_MINUTE, assembleBulletin, bulletinPrompt, cleanHeadline, writeBulletin } from "@/lib/news/bulletin";
 import { datesToPrune } from "@/lib/news/content";
 import { dhakaDate, isNewsDate, longDate, spokenDate } from "@/lib/news/dates";
 import { speechPieces } from "../scripts/lib/speech-text.mjs";
@@ -27,13 +27,18 @@ const DHAKA_TRIBUNE = `<rss><channel><item>
   <media:description type="html">ignored</media:description>
 </item></channel></rss>`;
 
-const GOOGLE_NEWS = `<rss><channel><item>
-  <title>Violent protests in Bangladesh ahead of Hasina&#8217;s planned return - The Guardian</title>
+// Dhaka Tribune headlines through Google News (the fallback when its own feed refuses GitHub).
+const GOOGLE_NEWS_DT = `<rss><channel><item>
+  <title>Myanmar says international court&#8217;s genocide ruling &#8216;not fair&#8217; - Dhaka Tribune</title>
   <link>https://news.google.com/rss/articles/abc?oc=5</link>
   <pubDate>Thu, 19 Nov 2026 13:59:00 GMT</pubDate>
-  <description>&lt;a href="https://news.google.com/rss/articles/abc"&gt;Violent protests&lt;/a&gt;&amp;nbsp;&lt;font color="#6f6f6f"&gt;The Guardian&lt;/font&gt;</description>
-  <source url="https://www.theguardian.com">The Guardian</source>
+  <description>&lt;a href="https://news.google.com/rss/articles/abc"&gt;Myanmar says&lt;/a&gt;&amp;nbsp;&lt;font color="#6f6f6f"&gt;Dhaka Tribune&lt;/font&gt;</description>
+  <source url="https://www.dhakatribune.com">Dhaka Tribune</source>
 </item></channel></rss>`;
+
+test("only the four newspapers are read", () => {
+  assert.deepEqual([...new Set(FEEDS.map((f) => f.name))], ["The Daily Star", "The Business Standard", "Dhaka Tribune", "Prothom Alo English"]);
+});
 
 test("RSS items are parsed from each newspaper's format", () => {
   const [ds] = normaliseItems(feed("daily-star-bangladesh"), parseRss(DAILY_STAR));
@@ -47,9 +52,9 @@ test("RSS items are parsed from each newspaper's format", () => {
   assert.equal(dt.title, "74 vehicles torched, crude bomb blasts reported");
   assert.equal(dt.summary, "Police filed 38 cases & arrested 63 people");
 
-  const [gn] = normaliseItems(feed("google-news"), parseRss(GOOGLE_NEWS));
-  assert.equal(gn.title, "Violent protests in Bangladesh ahead of Hasina’s planned return");
-  assert.equal(gn.source, "The Guardian");
+  const [gn] = normaliseItems(feed("dhaka-tribune"), parseRss(GOOGLE_NEWS_DT), { viaGoogle: true });
+  assert.equal(gn.title, "Myanmar says international court’s genocide ruling ‘not fair’");
+  assert.equal(gn.source, "Dhaka Tribune");
   assert.equal(gn.summary, "");
 });
 
@@ -66,7 +71,7 @@ test("summaries that repeat the headline are trimmed", () => {
   assert.equal(item.summary, "The new bridge links two districts.");
 });
 
-test("only recent items are kept, and repeats are removed with newspapers preferred", () => {
+test("only recent items are kept, and of repeated stories the copy with a summary is kept", () => {
   const now = Date.parse("2026-11-19T15:00:00Z");
   const items = [
     { title: "Old", link: "https://a/1", published: Date.parse("2026-11-17T10:00:00Z"), source: "A", feed: "x" },
@@ -79,12 +84,22 @@ test("only recent items are kept, and repeats are removed with newspapers prefer
   );
 
   const deduped = dedupeItems([
-    { title: "Train services suspended", link: "https://news.google.com/1", source: "New Age", feed: "google-news" },
-    { title: "Train services suspended", link: "https://www.tbsnews.net/t?utm=1", source: "The Business Standard", feed: "tbs-top" },
-    { title: "Train services suspended!", link: "https://www.tbsnews.net/t", source: "The Business Standard", feed: "tbs-latest" },
+    { title: "Train services suspended", link: "https://news.google.com/1", source: "Dhaka Tribune", summary: "", feed: "dhaka-tribune" },
+    { title: "Train services suspended", link: "https://www.tbsnews.net/t?utm=1", source: "The Business Standard", summary: "Four services stop.", feed: "tbs-top" },
+    { title: "Train services suspended!", link: "https://www.tbsnews.net/t", source: "The Business Standard", summary: "", feed: "tbs-top" },
   ]);
   assert.equal(deduped.length, 1);
-  assert.equal(deduped[0].source, "The Business Standard");
+  assert.equal(deduped[0].summary, "Four services stop.");
+});
+
+test("Dhaka Tribune falls back to Google News when its own feed refuses us", async () => {
+  const fetchImpl = async (url) =>
+    url.includes("dhakatribune.com/feed") ? new Response("blocked", { status: 403 }) : new Response(GOOGLE_NEWS_DT, { status: 200 });
+  const { items, report } = await fetchNewsItems({ now: Date.parse("2026-11-19T15:00:00Z"), feeds: [feed("dhaka-tribune")], fetchImpl });
+  assert.equal(items.length, 1);
+  assert.equal(items[0].source, "Dhaka Tribune");
+  assert.ok(report[0].ok);
+  assert.match(report[0].via, /Google News.*403/);
 });
 
 test("a failing feed is reported but does not stop the others", async () => {
@@ -164,6 +179,15 @@ test("stories without a valid source are dropped, and too few stories is an erro
 
   raw.stories = raw.stories.slice(0, 5);
   assert.throws(() => assembleBulletin(raw, ITEMS), /usable stories/);
+});
+
+test("a bulletin that would run over 20 minutes loses its last, least important stories", () => {
+  assert.ok((MAX_WORDS + 60) / WORDS_PER_MINUTE <= 20);
+  // Each sample story is 104 words: six fit within 700, a seventh would not.
+  const b = assembleBulletin(rawBulletin(), ITEMS, { maxWords: 700 });
+  assert.equal(b.stories.length, 6);
+  assert.equal(b.stories.at(-1).headline, "Story 6");
+  assert.ok(b.words <= 700);
 });
 
 test("headlines lose spoken lead-ins", () => {
