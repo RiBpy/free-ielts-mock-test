@@ -35,6 +35,10 @@ jobs:
         run: |
           npm ci
           npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
+        env:
+          # The voice model runs on the CPU. Without this, onnxruntime-node tries to
+          # download its GPU (CUDA) build on Linux, and that download fails.
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
 
       - name: Cache the voice model
         uses: actions/cache@v6

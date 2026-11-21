@@ -162,14 +162,14 @@ How it is made (`scripts/news-today.mjs`, run by `.github/workflows/news-today.y
 
 To set it up on GitHub and Vercel:
 
-1. In Vercel, create a Blob store (Storage → Blob) and copy its `BLOB_READ_WRITE_TOKEN`.
+1. In Vercel, create a Blob store (Storage → Blob) with **Public** access (the page plays the MP3 straight from its URL; a private store would need a streaming route) and copy its `BLOB_READ_WRITE_TOKEN`.
 2. In the GitHub repository (Settings → Secrets and variables → Actions), add the secrets `GEMINI_API_KEY` (or the key for your provider) and `BLOB_READ_WRITE_TOKEN`. Optionally add the variables `AI_PROVIDER` (default `gemini`) and `NEWS_VOICE` (default `af_heart`).
 3. Run the workflow once from the Actions tab (Run workflow) to make the first bulletin.
 
 To try it on your computer (the audio is saved to `public/news-audio/`, which is not committed):
 
 ```bash
-npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
+npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7   # on Linux: ONNXRUNTIME_NODE_INSTALL_CUDA=skip npm install ...
 npm run news                 # takes about as long as the audio on a laptop CPU
 npm run news -- --no-audio   # text only, to check the writing quickly
 ```

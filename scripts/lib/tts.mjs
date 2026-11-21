@@ -6,6 +6,8 @@
  *
  * The packages are large, so they are not project dependencies. Install them once:
  *   npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
+ * On Linux, set ONNXRUNTIME_NODE_INSTALL_CUDA=skip first, or the install tries
+ * (and fails) to download a GPU build the model does not need.
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
