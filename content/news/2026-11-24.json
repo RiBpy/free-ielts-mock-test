@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "date": "2026-11-24",
+  "generatedAt": "2026-11-24T02:10:44.500Z",
+  "model": "gemini/gemini-3.8-flash",
+  "voice": "af_heart",
+  "audio": {
+    "store": "blob",
+    "url": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/news/2026-11-24-qAbkg6EoYzXFCl5Pik57ZRv9VrQbeo.mp3",
+    "duration": 718.4,
+    "bytes": 4311072
+  },
+  "intro": "Good evening. This is News Today from Bandscope, with the news from Bangladesh for Tuesday, the 24th of November.",
+  "outro": "That is the end of today's news. Thank you for listening, and good night.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "Economy",
+      "headline": "Garment wage talks drag on as factory owners offer lower amount",
+      "text": "Negotiations over new wages for ready-made garment workers are continuing after factory owners offered a minimum wage of 15,000 taka. Workers gathered outside the talks in Dhaka, shouting slogans to demand a minimum wage of at least 32,000 taka. Meanwhile, in Gazipur, 12 factories were closed down following attempts by workers to block highways. The ongoing wage discussions come as survivors of the Tazreen factory fire marked 14 years since the disaster, saying they still await justice and remain haunted by their memories.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "14 years on, Tazreen fire survivors remain haunted by memories, still await justice",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbk1maExmYWtKWHBjRGRna201RF82X1U5SzZTNTZpT1poZEctMXZ6SjVtblhwTmVISHVMVlZDREZJbjJMYnBzQ2VER2JvWEM0MmNrVXdRTm45WDhvZlREUlRiT0l4OWtvdDZmb2J1Z0JVSGdYVW9TYVBobjc1RkdwcGl0TEo5eVVSQ1B0ZEQ3c3BmaDRNc2wtTk9JUzNyWk1BV3fSAaIBQVVfeXFMTW5NZmhMZmFrSlhwY0RkZ2ttNURfNl9VOUs2UzU2aU9aaGRHLTF2eko1bW5YcE5lSEh1TFZWQ0RGSW4yTGJwc0NlREdib1hDNDJja1V3UU5uOVg4b2ZURFJUYk9JeDlrb3Q2Zm9idWdCVUhnWFVvU2FQaG43NUZHcHBpdExKOXlVUkNQdGREN3NwZmg0TXNsLU5PSVMzclpNQVd3?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "title": "New RMG wage: Talks drag on after owners’ ‘Tk 15k’ offer",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/new-rmg-wage-talks-drag-after-owners-tk-15k-offer-4331771"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "12 factories shut amid highway blockade attempts in Gazipur",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMi1WZmNTb25KdU9pNWlwNDFqUWhVWkdSUm5GcVItUUZPQlZNSkFiLXNrYXQ3Y1pRSy1MNzNlZG1lajlJbVdQMTlpZHV4cWJQczRqeS16dG1ONG5WaTZuS3Ayb0JpMlRUWVVrX2dwR0hPdWpEbTBxV1RrblZHT2xsT1pIWWVGemRDckR4RGEtYktsN2dOU3gyNi05c9IBoAFBVV95cUxQal9Sc1hsUHdDZDNVUlA3SUxkZlRXcDdNSDZMbTFncG9CRDFhM1NxNmRVQkE4a3pzallVcUhRSjZPYmltemFSTDVIaTVVb1U4Zi1VUFRuejZ4OFlmY3h0WEJJVlZKMjVxaXRnN0NhRUt1Y29XNEJDb3lXTmZvcnlvX0tVdWRrWExWdjJiYmkwN0loM0EzMmdWMXdBUHZsZVpI?oc=5"
+        }
+      ],
+      "start": 9.1
+    },
+    {
+      "id": "s2",
+      "section": "Economy",
+      "headline": "Non performing loans in Bangladesh banks rise sharp to record levels",
+      "text": "Non-performing loans in Bangladesh have increased sharply by 20,849 crore taka, raising the overall default rate in the banking sector to 33.80 per cent in September. Although the provisioning shortfall dropped by 4,000 crore taka, it still remains high at 2.18 lakh crore taka. Analysts say recovery measures introduced by Bangladesh Bank have so far failed to stop the continuous rise in defaulted loans across the country.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Bad loans spiral, defying all efforts",
+          "url": "https://www.tbsnews.net/economy/banking/bad-loans-spiral-defying-all-efforts-1612126"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "One-third of total loans are in default: what is the impact on the economy?",
+          "url": "https://www.tbsnews.net/podcast/one-third-total-loans-are-default-what-impact-economy-1612051"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Banking sector's provisioning shortfall drops Tk4,000cr, still stands at Tk2.18 lakh crore",
+          "url": "https://www.tbsnews.net/economy/banking/banking-sectors-provisioning-shortfall-drops-tk4000cr-still-stands-tk218-lakh-crore"
+        }
+      ],
+      "start": 49.6
+    },
+    {
+      "id": "s3",
+      "section": "National",
+      "headline": "Supreme Court clears public universities to hold scheduled admission tests",
+      "text": "The Appellate Division of the Supreme Court has cleared the way for public universities and medical colleges to hold their entrance examinations as planned. The top court stayed a previous High Court order that had banned public universities and medical colleges from conducting honours and medical admission tests before the 31st of December. Institutions are now free to proceed with their published schedules.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Public univs free to hold admission tests as scheduled",
+          "url": "https://www.thedailystar.net/news/education/news/public-univs-free-hold-admission-tests-scheduled-4331691"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Public university admission tests can proceed, rules top court",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORTdNMGZad3NiZUNnQzRUTVdvNURXMlBCTTl0TGJ5cXZ1aDlDYldwdkZJNUd2YndFVkQzZnRJTEtXcDd6eUJ3VHZoeTJzdkgzR0hpNDZXX1ZmYnlaLUdIY0ZQUDhvZWhfNEdhLUR6Z09kZkdGVWVRY0xZR3pQSEw4VGZ2eGI4YWtSdW1FWXBDVFNGVFpONlNJRjIxdEMwWTjSAaQBQVVfeXFMTXJfN2VjclBHUDJmUm96b0Nna09rMjM0X0xtRVYxWm1hcWpEMHRtSzFGalhwYzNOR2twdzhVQkVTb3g1ZmM0ZFZINGdjb1VwbUpPeERfeG9zYzRsQmp6MmFZNE92MjFnYzQzc2o1VUhMTWJhM3pMNmxNTVFDNFVNUUNjd1lVbDkzeEJlSFE2TXhVZ3pxb3JabVdDT29kajFxNmNGcUY?oc=5"
+        }
+      ],
+      "start": 85.2
+    },
+    {
+      "id": "s4",
+      "section": "Politics",
+      "headline": "National Citizen Party urges Prime Minister to ban Awami League",
+      "text": "A delegation from the National Citizen Party has met Prime Minister Tarique Rahman to urge the government to impose a full ban on the Awami League. The call comes as 20 people were injured and four shot during clashes between two rival Awami League factions in Gopalganj. Meanwhile, Gono Odhikar Parishad leader Rashed Khan accused India of violating international law by allowing fleeing Awami League leaders to hold meetings on Indian soil.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "NCP delegation meets PM, urges full ban on AL",
+          "url": "https://www.thedailystar.net/news/politics/news/ncp-delegation-meets-pm-urges-full-ban-al-4331756"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Clashes between two Awami League groups in Gopalganj leave 20 injured, 4 shot",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUkZfaUlWbkN6OTY2dGxHZm9LTm9FQU41WjRXazZtZFptams4a0FvV185VXpfaGxxSWFOaDVCMWpvRW9VV3FaSXlTWEJfd2FjQVU3eXFnZDlLcGdMUm9BV2NxSmlqNkhhOUJ5cWxYcDNyNWdCWDMwYVZJT2lPWm9FaGNWWXA5eklVbEMxQi1CYmF1SXNhdktmUjlEbUU1V0FJOGNGcTdn0gGrAUFVX3lxTE1td0xPWGluQ2pBNUVmOHJ6ZGYwcHRRekN2dm9vSGJRd3dhOTBYUkZCSzVySFlOM0J3c3BuOGY3YUtzQUZYMWZrd2dWLVdLcGJnNzlrNHJ5b0dDcUpvSHRycUFYZVlCSDdoN0VfZ2xWTXJRelJQODBxcEkyRTh3MnZVVlhLVWVvOU1VTXdEbzItckpBRHdnNlRQQmZSRkVreUhyb3FnZVFJa24zaw?oc=5"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "At least 20 injured in clash between two AL factions in Gopalganj",
+          "url": "https://www.tbsnews.net/bangladesh/least-20-injured-clash-between-two-al-factions-gopalganj-1612076"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "India violating international law by allowing convicted AL leaders to hold meetings: Rashed Khan",
+          "url": "https://www.tbsnews.net/bangladesh/india-violating-international-law-allowing-convicted-al-leaders-hold-meetings-rashed-khan"
+        }
+      ],
+      "start": 113.8
+    },
+    {
+      "id": "s5",
+      "section": "World",
+      "headline": "European Union ambassador describes government response to violence as proportionate",
+      "text": "The European Union Ambassador to Bangladesh, Michael Miller, has stated that political violence is unacceptable and that the Bangladeshi authorities have responded proportionately to recent unlawful activities. The European Union has also set out a broad agenda to build stronger strategic cooperation with Bangladesh. Separately, Amnesty International warned that proposed amendments to Bangladesh's cyber law contain vague provisions that could allow authorities to block or remove online content.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Amnesty warns Bangladesh's proposed cyber law amendment could restrict online speech",
+          "url": "https://www.tbsnews.net/bangladesh/amnesty-warns-bangladeshs-proposed-cyber-law-amendment-could-restrict-online-speech"
+        },
+        {
+          "name": "The Daily Star",
+          "title": "Nationwide violence: Govt response proportionate",
+          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/nationwide-violence-govt-response-proportionate-4331706"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "EU outlines broad agenda for stronger strategic cooperation with Bangladesh",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkR5Y3R0Nmd5bDZlQXduSUZXUHA2MVZFdzRENlhySkJTQTdaVTJJVWxLdEJNUFUzZlAtb2tjN05Sd012dlBLMzczc25xWTg3MmE2c3BYMEVXYldTd1hYVy03a2xEUUVncWFaa1pGMTdYN01KUUlwdV9uaEJ6eXg4UDUyY3p0ZFpkRGo5aXVUcDR5cXBWdUFObFdEYzVKdG15LUU2dHFYRFhlY29nUlBF0gG0AUFVX3lxTE5GakZsRXFzczNXTU03OHJwV3dmdlBMM0JoSHp3MFozMk80dHVaVWNqazh5SkxQNExyWi1aZEhzRHMtSWxWVl9qbzU2djd3YlJyMlZQQm5ycnRNdzRGSnJLZ185ckdKaG10NXBfWGNKQ0toMFNaUmxSUmdtS0tCTkVLdklFeTBQdlpEelJxLWE0WDhlLTRKQUN2WjBuOXFxV2FFdGl0RXJlajlkZnlqemJYVWtDcQ?oc=5"
+        }
+      ],
+      "start": 147
+    },
+    {
+      "id": "s6",
+      "section": "National",
+      "headline": "Rooppur Nuclear Power Plant begins second national grid connection test",
+      "text": "The Rooppur Nuclear Power Plant has begun its second grid connection test. Engineers expect Unit One of the facility to supply between 300 and 350 megawatts of electricity to the national grid during the trial period. The test marks another step towards integrating nuclear power into the country's energy supply network.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Rooppur plant begins 2nd grid connection test",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/rooppur-plant-begins-2nd-grid-connection-test-4331736"
+        }
+      ],
+      "start": 182.9
+    },
+    {
+      "id": "s7",
+      "section": "National",
+      "headline": "Government to receive 27 per cent revenue from Dhaka Airport terminal",
+      "text": "The government of Bangladesh will receive 27 per cent of the total revenue generated from passenger and cargo operations at the Third Terminal of Hazrat Shahjalal International Airport in Dhaka. The new arrangement comes as gold smuggling networks continue to use international flights arriving from the Middle East and Southeast Asia to bring gold into Bangladesh before moving it onward to India.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Passenger, cargo handling: Govt to get 27% of the revenue from Terminal-3",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/passenger-cargo-handling-govt-get-27-the-revenue-terminal-3-4331766"
+        },
+        {
+          "name": "The Daily Star",
+          "title": "Gold smugglers flying under the radar",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/gold-smugglers-flying-under-the-radar-4331721"
+        }
+      ],
+      "start": 207.6
+    },
+    {
+      "id": "s8",
+      "section": "National",
+      "headline": "Hajj pilgrims told to complete final registration by 10th December",
+      "text": "The Ministry of Religious Affairs has warned citizens intending to perform the Hajj in 2027 that they must complete their final registration by the 10th of December. Pilgrims who fail to pay their remaining package fees and complete the registration process by the deadline will have their preliminary registrations cancelled.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Hajj 2027 pilgrims must complete final registration by 10 Dec or lose preliminary status",
+          "url": "https://www.tbsnews.net/bangladesh/hajj-2027-pilgrims-must-complete-final-registration-10-dec-or-lose-preliminary-status"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Hajj pilgrims asked to complete final registration by Dec 10",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS25lRXBXTE0tT2dyOXFGZ19vWHZBZFhOOWVEUGxDVFR2NzdxSDVYY01ENGo0RGhnLVJKYVp3aTB6NWIyZ1NkaEhyeGNhcXYySUxLR0RCYjFpSWFZdlZDdXFJUS1RZkd4X0FpdlZobVJ2LXkwVF91SEI5QVZ6aWZDaXRKYXR6SEdMOWZMUG1lR2FDclZvQU56VUJDcEV2UHc1VkZR0gGjAUFVX3lxTE9LbmVFcFdMTS1PZ3I5cUZnX29YdkFkWE45ZURQbENUVHY3N3FINVhjTUQ0ajREaGctUkphWndpMHo1YjJnU2RoSHJ4Y2FxdjJJTEtHREJiMWlJYVl2VkN1cUlRLVFmR3hfQWl2VmhtUnYteTBUX3VIQjlBVnppZkNpdEphdHpIR0w5ZkxQbWVHYUNyVm9BTnpVQkNwRXZQdzVWRlE?oc=5"
+        }
+      ],
+      "start": 236.3
+    },
+    {
+      "id": "s9",
+      "section": "Economy",
+      "headline": "Trading Corporation of Bangladesh to boost essential goods trade with Pakistan",
+      "text": "The Trading Corporation of Bangladesh is preparing to expand trade in essential goods with Pakistan's Trading Corporation. Officials from both state trading agencies are expected to sign a memorandum of understanding on the 29th of November to formalise the agreement. Separately, the state-owned Bangladesh Gas Fields Company reported a pre-tax profit of 148 crore taka for the 2026 financial year after depositing nearly 1,049 crore taka into the government exchequer.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "TCB set to boost essential goods trade with Pakistan's TCP",
+          "url": "https://www.tbsnews.net/economy/tcb-set-boost-essential-goods-trade-pakistans-tcp-1612131"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Bangladesh Gas Fields Company earns Tk148cr pre-tax profit from gas, condensate sales in FY26",
+          "url": "https://www.tbsnews.net/economy/energy/bangladesh-gas-fields-company-earns-tk148cr-pre-tax-profit-gas-condensate-sales-fy26"
+        }
+      ],
+      "start": 259.8
+    },
+    {
+      "id": "s10",
+      "section": "National",
+      "headline": "Railway station masters threaten train strike over pay disparities",
+      "text": "Railway station masters have threatened to halt train services across Bangladesh if their pay complaints are not addressed within one month. The station masters' union set the 23rd of December as the deadline for the government to issue an official order resolving pay disparities. They cited a 2019 High Court verdict and a 2021 Finance Ministry notification in support of their demands. In a separate case, two former railway officials were jailed over exam forgery.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Railway station masters give 1-month ultimatum, threaten to halt trains over pay discrimination",
+          "url": "https://www.tbsnews.net/bangladesh/railway-station-masters-give-1-month-ultimatum-threaten-halt-trains-over-pay"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Two ex-railway officials jailed over recruitment exam forgery",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1FIY09EblgzZ1RYV05ldWdQZFdPMUo1eVR4OUtaT3RNZl93Y2NSbGFnTFZONmFnalJ0WS1XMFNoVTdfdUE4NUdqSjVmVDVpTWtiME1ibS1XUWxoY3JGRHlUS2Jlem9wOFVQVmVEdGdfRGx0NDNZUVk0TWMzYmxNaGN6MXBvVnJ4MWZQVzlaN0h6cGhvdXRDZnlVVEVLMkNfYWxVc9IBqgFBVV95cUxPWXJSck5vV1U3RXdKOVY3SklXSE1KZEs4TEU0QjNlam5fY1NoQU1JVmdGdHluOFpLVk15ajhaUHY1UmdrTkRteUpFQVFRX251RmE1d2x4dTI2NmxyMHF6VnhrQmZETXpHWWRXa3o2eWxRMXo3MFZxTlZ4SjhHMFlla2RqeU5DdnN0RjN1bjZDQjg5TThIRFlveXNxdmlaclBkNWxCdDFtc1hVUQ?oc=5"
+        }
+      ],
+      "start": 296.8
+    },
+    {
+      "id": "s11",
+      "section": "National",
+      "headline": "Jhum cultivation shrinks by 19 per cent in Chittagong Hill Tracts",
+      "text": "Local production of rice through traditional Jhum cultivation in the Chittagong Hill Tracts has fallen significantly, shrinking by 19 per cent over five years. The three hill districts produce less than 44,000 tonnes of rice annually against a demand of 247,000 tonnes. This leaves a deficit of nearly 203,000 tonnes, forcing residents to rely heavily on food supplies brought in from outside the region.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Jhum cultivation shrinks 19% in CHT over 5 years, raising food insecurity risks",
+          "url": "https://www.tbsnews.net/agriculture/jhum-cultivation-shrinks-19-cht-over-5-years-raising-food-insecurity-risks-1612136"
+        }
+      ],
+      "start": 331.9
+    },
+    {
+      "id": "s12",
+      "section": "National",
+      "headline": "Government reviews use of weedkiller Roundup following international legal settlement",
+      "text": "The Bangladeshi government is reviewing the use of the weedkiller Roundup following news of a massive legal settlement in the United States. Agriculture Minister Mohammed Aminur Rashid confirmed the review after the product's manufacturer, German pharmaceutical firm Bayer, agreed to pay 7.25 billion dollars to resolve cancer lawsuits in America.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Use of weedkiller ‘Roundup’ under govt review",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/use-weedkiller-roundup-under-govt-review-4331746"
+        }
+      ],
+      "start": 364.2
+    },
+    {
+      "id": "s13",
+      "section": "National",
+      "headline": "Prime Minister to observe joint military exercise in Swarnadwip",
+      "text": "The Prime Minister is scheduled to visit Swarnadwip in Noakhali district to watch the final phase of the Joint Special Forces Exercise. The military exercise features participating units from the Bangladesh Army, Navy and Air Force working together in joint operations.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "PM to visit Noakhali's Swarnadwip tomorrow to witness joint military exercise",
+          "url": "https://www.tbsnews.net/bangladesh/pm-visit-noakhalis-swarnadwip-tomorrow-witness-joint-military-exercise-1612041"
+        }
+      ],
+      "start": 390.3
+    },
+    {
+      "id": "s14",
+      "section": "National",
+      "headline": "Results changed for over 33,000 students after HSC exam re-scrutiny",
+      "text": "The re-scrutiny of Higher Secondary Certificate examination papers has resulted in changed grades for 33,349 students. Candidates can now check their updated results through the official channels. Separately, Bangladesh outlined its national education initiatives during discussions with a United Nations special rapporteur.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Bangladesh outlines education initiatives to UN rapporteur",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHk1VXZWckpCOUtoMGtvUFhhd2MtUFpVNUE2WlBpam5LMlB6TG5kYjh0c2NMUGNSS05YRDdBeEJXakxLTU1lQm82VHZUQmZDdXZaVG01Z2pOb3g0NVB2TUNFM3V3WDM4bkhiR2VSakgtWmIwZjgxYjVfbHg0aXRtTHFrc1JUR0t4aEdPYXdfU1V5YWw5S2VSMDBR0gGfAUFVX3lxTE1ldEktMFZsY2pRb0J6OEdKMkVpdjI1OGdQWUw3Z2RCdU1lMlJQU1d0cnR6Z3FkZlBoVFJNQkhCTllFZmtSQTJZTnJydHZwSDFJdXJrcW9uVlU5Sk9xeFgyM0FSQVFPQzhDN0NSTkhNa3RiWkcwdHFVMWZjU0JqSW5tdkRYcWd1Q1NGWkY2d0M5eElDb3A2enY3UFdfQ1VpVQ?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "HSC re-scrutiny changes results of 33,349 students; how to check",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3pRR1JHNnhuOHFHVmtVQi1BaDhab3psc3BVTzNBMlQyM2FYSDVvLVBJWm5fNTIwQ1J4QkkzWHltemJCMHNxN3pRQkZWajI4UDBFanloOGZoSlg5ZDlTdzZiTUhDNVF0VUNucEJIMmF3Yi1NN3RFeUMwVTJNb3E0WWhXWWxZZlRfRlcwNDgxV1ZPdlZfSVVvSmprM2dEa1nSAaQBQVVfeXFMUGI2VExlbWtKOVJPRDBaTFgwZHNtd1lFREFOU0J4dGpySWQ5djRJaXA5RWQ0bjBzMjhoLWgwdmZTbnEtdmdaMFdjMUxkMFZjM1ZnbVdWS0t3WUZnZXFBTXBDSlIzaV84b0ZBN0ZYZmhsMTJEczhxZG9leXhidEQwLUVxX1Q4ZDc3a3lyMVpQeWdJWi00NTdMRGlrOEo4V3phWVk0WUg?oc=5"
+        }
+      ],
+      "start": 410.1
+    },
+    {
+      "id": "s15",
+      "section": "National",
+      "headline": "Chicago names street after former Bangladeshi Prime Minister Khaleda Zia",
+      "text": "A street in the American city of Chicago has been named 'Mother of Democracy Begum Khaleda Zia Way' in honour of the former prime minister of Bangladesh. An official street sign bearing her name was unveiled during a ceremony in the city.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Chicago unveils ‘Mother of Democracy Begum Khaleda Zia Way’",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/chicago-unveils-mother-democracy-begum-khaleda-zia-way-4331751"
+        }
+      ],
+      "start": 435.7
+    },
+    {
+      "id": "s16",
+      "section": "National",
+      "headline": "Malaysia denies entry to over 27,000 Bangladeshi travellers",
+      "text": "Malaysian immigration authorities issued more than 41,000 not-to-land notices to foreign travellers during the first ten months of 2026. Citizens of Bangladesh formed the second-largest national group denied entry, receiving 27,504 notices. Malaysian officials cited insufficient funds, unclear travel plans and immigration rule violations as reasons for turning travellers away.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Bangladeshis second among foreigners denied entry to Malaysia, with 27,504 notices",
+          "url": "https://www.tbsnews.net/bangladesh/bangladeshis-second-among-foreigners-denied-entry-malaysia-27504-notices-1612101"
+        }
+      ],
+      "start": 453.6
+    },
+    {
+      "id": "s17",
+      "section": "National",
+      "headline": "57 platoons of Ansar security personnel deployed in nine districts",
+      "text": "The government has deployed 57 platoons of the Ansar security force across nine districts to maintain order. The deployment comes amidst scattered incidents elsewhere in the country, including an attempt by unidentified miscreants to set fire to a Chittagong University shuttle train, and three people being injured in a drive-by shooting in Fatikchhari.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "3 injured in shooting from moving CNG-run auto-rickshaw in Fatikchhari",
+          "url": "https://www.tbsnews.net/bangladesh/3-injured-shooting-moving-cng-run-auto-rickshaw-fatikchhari-1612116"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "57 platoons of Ansar deployed in nine districts",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSURQRXRsdU5vYXd3M3lYU3JZelVSQ3NEQ0o0Y25pOEt3RVFrTDV3MXEwbnBWcndOVnRFTkNpVm5nYjBieWVyZnBZNTNBWkhXbzBrVjlzMVRUQTN5YkVZRDNNX2UxNDE4MldyUGFCcmpFVVplU09Cd2gwMk5Hc3o1S2JGbVBma0tqaElYVXRNckk2cUlIY0JRanZB0gGfAUFVX3lxTE5XbnFyYlZ3SkJWU3lZTGROMTZSckRjWGhrYWpXMDNzQWcwcGRpMkxpVldHdUtuRk82Mi1DbXFUZnh2RzRkeDdYMGcwWVFrSkx2dS0wQVlpQmVIdW9wZDhVelptUWNMaHQwdzJKMEpSOElEVEZ6QlFBdzlpd0R3cDlFc1FRX01oSHMxYlhaR2VCNTFuV3RtUHo3emdSVEhfUQ?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Miscreants attempt to set fire to CU shuttle train",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX3hENDI5NTNUNEE4ZVhUYUZuQml0NWxNSGJrZzVydmViS3ByQi1jM09VNmxHZGhvODUtSWtyR3dlMHpEZjVSMnZKUm43OG9BRVRZeVoxRmdLLVFfX1lpSlJjbldPNXY4c1JsUEpENm1XVEZUem1lYkd6d0duSGd5SU1jR3c3R0JlbTRvZmY5OEJ2MTl1b19rLWF3NXUxd9IBowFBVV95cUxPWUFpc2dEam1NTnNSWmpmWmthbFNWcFJSeHhlQWdXNTQ3VWJDOTFLZzZOOG1jYVY2WHU2b0E2SXp3OXhnM0p5aVJqNFZ2OVptQVlXUDlNcGozcnlZS0NfeDZoSC1penJCYnI0dGU2NEZLSG1SNUJFX0dlaERYa0pZb1lnbldDS1Q5R20zMElNeUpxUjE2UmVHLWdJQWxFSGN1V2JF?oc=5"
+        }
+      ],
+      "start": 485.3
+    },
+    {
+      "id": "s18",
+      "section": "National",
+      "headline": "Three month tourism festival launches in Cox's Bazar",
+      "text": "A three-month-long tourism carnival has officially begun in the coastal district of Cox's Bazar to attract domestic and international visitors. Meanwhile, health authorities noted that air quality in Dhaka was ranked the ninth worst in the world on Monday morning, as global dengue cases reached 34 times their level from three decades ago.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Three-month-long tourism carnival begins in Cox’s Bazar",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDVwUUxMbVBpNnhXbExqUFRpUkFkWm9FVVlTcDNGUmUzeDhqa2VUVk85UDlfVGxFdG1JMXdiZTFOSmNtM2dNMXJrWUQ1Rl9ZLV9Gckd5UmdaYWZTMDctRVB4S0hxTnNaRjNjMjJ2UUJzUlRwb2phOG4tNHpDVHNLbGQ2WnA4eHR1WllSeWsxc2M1ODhWMnY0N1U3SDZMM3cxekNjOElMTHQ1SExYS3E0NmtGN2pKaV9K0gG-AUFVX3lxTFB6OEdyZEg1bENXVVdoTlF4VG1MeWE3SWg2ZnUwbURPSmlLc3hhdzRlUlZianBmczdQQmlBQnYyOHFKVG9vWVYzUnozTDAxdnkzaTk0N0tuU3VjbVZ4WHJsVXVUSkcwS1FZUkZ1VXJ4V1FaRksyejZkWkhEY0RnM2plY3JOSmV2QmQ0X0c1eXVLbVF3S24xaGhpMFBMaVJ6Vm1jb3YtR2ttZWFkTWdxbzlGWmhiNjlyX0x3UGRiS1E?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Global dengue cases rise 34-fold in three decades",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQclJOaFRUVWhKTHU3OGw3bldGMmR4TXc2S09TdTNqNGQzVjV2VmF5blY4b25HLW9xNmYxbTczTGlfMGV2aEVseFZUODJhNVVWX3ZicXMwRkY0eWlxSXNWaVljUFRzeV8yZ0xlVzRhM0N6S2hjTTNHMS1ZelQwREN6RnppZ3BmNjFsa1ZLUldURnVGYjdyRFVZUldKRdIBmwFBVV95cUxQclJOaFRUVWhKTHU3OGw3bldGMmR4TXc2S09TdTNqNGQzVjV2VmF5blY4b25HLW9xNmYxbTczTGlfMGV2aEVseFZUODJhNVVWX3ZicXMwRkY0eWlxSXNWaVljUFRzeV8yZ0xlVzRhM0N6S2hjTTNHMS1ZelQwREN6RnppZ3BmNjFsa1ZLUldURnVGYjdyRFVZUldKRQ?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Dhaka air 9th worst in world Monday morning",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2w2MmtiM2FlQVktTWItWGdnVGo0aWZNcEI4T1ZvMGFKVXVfSDZ4Sm9taXY3UVhyTWFCUVdIT0h3S2ZMNElkUnBIVkowQXF4a1ZrdzlHX1ZrT3Z0Q2dPTG5ORWk1SGdCZ0lIRHh4VHJsbVBaSHh6amZxQVNubHVhVDVseXVrdTVmNnZ2VnFOaGtubnNweG9LR2JRaHrSAaIBQVVfeXFMTWNQNENSNDNhb1R3ZDRGc2NKRXFYNTVRbGhMaWhwQkxMeDR1UjZqR29FUzhCNTN1RTNnRWR6d0NZV2loRVNPaU1LWk0yUWlHRnp2Z2NKUHZ3V0NkR1ZCdjhwUjhxUHlsOXh0QjNwM3R0dzY3Y3QyeUVtbEVPb2dfSnBzTFRkMHhSMnljT3ZsQzFSamJPbnNYdlNieG1FTE5OUUxn?oc=5"
+        }
+      ],
+      "start": 510.8
+    },
+    {
+      "id": "s19",
+      "section": "Economy",
+      "headline": "BSEC investigates ML Dyeing over factory closure and financial write off",
+      "text": "Turning to the economy, the Bangladesh Securities and Exchange Commission has launched an investigation into ML Dyeing Limited. The regulator formed a three-member committee to inspect the company's financial statements following the closure of its main operating unit and a write-off of 20.42 crore taka. In other market news, Fortune Shoes announced no dividend for the 2026 financial year after recording a loss, causing its share price to drop.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "BSEC launches probe into ML Dyeing over core unit closure, Tk20.42cr write-off",
+          "url": "https://www.tbsnews.net/economy/stocks/bsec-launches-probe-ml-dyeing-over-core-unit-closure-tk2042cr-write-1612011"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Fortune Shoes declares no dividend for FY26 as it slips into loss",
+          "url": "https://www.tbsnews.net/economy/stocks/fortune-shoes-declares-no-dividend-fy26-it-slips-loss-1612001"
+        }
+      ],
+      "start": 535.5
+    },
+    {
+      "id": "s20",
+      "section": "Economy",
+      "headline": "Gold prices rise sharply by over 3,000 taka per bhori",
+      "text": "Local gold prices in Bangladesh have risen by 3,149 taka per bhori, just one day after a price reduction was announced. In corporate developments, Mehmud Industries, part of the Anwar Group, announced plans to launch an initial public offering under the book-building method, appointing UCB Investment Limited as its issue manager subject to regulatory approval.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Anwar Group's Mehmud Industries plans IPO under book-building method",
+          "url": "https://www.tbsnews.net/economy/stocks/anwar-groups-mehmud-industries-plans-ipo-under-book-building-method-1612036"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Gold price rises by Tk3,149 per bhori a day after cut",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRDZWaDhrZmZvUEhxRE8yWFVON2l3ZUowakw5OTluU2ZmT1kxa1lpQU9vUFBhd2lObFNnbER3LVZkaW9HU3Z4a19NZFctTnJoQVBpS19IeHI5ZFJtYWZNcHBoOVJBekJUcmNRWWFzMlJKUlpoaDVoOXEzMzVkcTNVTGc3S1g5ZlVSNkEwSktyZlFtNGlVM1l0aXNjOTfSAaIBQVVfeXFMTjF6Q0FKZDYzVFZYNkgteDdYdFprWkVXeENmTjFzaGlVbDBJWG9DN1gzb2pmT1BPNTVfYzJJWlBZSU1qSklycUxjbTJTcW1ybVh5MWlQWENuZjFWTXlNRUZiNnFaS3FXUnMxX1pUSDI1WUJzR1JsVXBqeTNIVXE1NV9MSm81dWI5UXhIZHZXZTlPQnBTbmNMOTVMMENZNHY2eWNB?oc=5"
+        }
+      ],
+      "start": 568.4
+    },
+    {
+      "id": "s21",
+      "section": "World",
+      "headline": "Democrats secure largest US House majority since early 1990s",
+      "text": "In international news, the Democratic Party has secured its largest majority in the United States House of Representatives since the early 1990s following a victory in North Carolina. Hakeem Jeffries of New York, the House Democratic leader, noted the political milestone and is expected to become the first Black speaker of the chamber.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "North Carolina win gives Democrats biggest US House majority since early 1990s",
+          "url": "https://www.tbsnews.net/worldbiz/usa/north-carolina-win-gives-democrats-biggest-us-house-majority-early-1990s-1612071"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Democrats win largest US House majority since 1992",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3I1bGdrVV9rRWFlRkJUUDR0OFJzLWkweUpnckxGNS1uTlZRTFdTVHBOTVhjbUdXYS0ybGtRaVdKLXZOUXhWMjBUWVhvSXhFc3FPUEx2eWtQWXFaNDlOVEZUUGowaTVUWHZVbGpHZllKWVJWNFFVQk14RGg3bHNkWE13SWZiOU8wRHVJUlZzOWN3UFJNTkFabVIyMnpYWHVKazVGdG11NHZtQdIBrwFBVV95cUxNVzFqTVhSTGZKSFBOOVJsVzZLcUF1NkxDWUhZRjZwd3pNTFgwMGlLVHE2QUNISlc2YkZhbUhLWXhLMDVxckxubDVvbktVV2UzQm41UDBtOW55U0FpTk8xczRwOEN2Mkt5WUZaMmt2bXJlRk40elBMeHAxMGkta1p3aFczR3dXaGV1cWlMdmhRcDdLLWluMTZVNmFpSGNac3VyVG5LRkh4X2lrSnh4Rk9v?oc=5"
+        }
+      ],
+      "start": 596.1
+    },
+    {
+      "id": "s22",
+      "section": "World",
+      "headline": "Nvidia reinstates Jensen Huang as chief executive officer",
+      "text": "The board of technology firm Nvidia has reinstated co-founder Jensen Huang as chief executive officer. The decision was made after discussions with senior United States government officials satisfied the board that he posed no national security risk, less than two weeks after he resigned over an alleged espionage scandal.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Nvidia reinstates Huang as CEO",
+          "url": "https://www.thedailystar.net/news/world/news/nvidia-reinstates-huang-ceo-4331726"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Nvidia reinstates Jensen Huang as CEO after US government input",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2k0OElWNC1TNXhDZWFib3dlQnl3MkVfWktvaS1xdXFwTDdkOU96aXM0czJHallzTnZDYzZLU0xGR1ZEbmhKY3NSb05sSXhGOGlLc3VWbGMtMkhDcjZpWTJ3RmZETlRTMnAzazlZcWZYb2JfRjVKRHZLNHQyck1ncnkzelhpU1NlUFdtU2hWZE52V1B3N3hyd1doR0xsQmxQeGhlcEFSWTFJUdIBqgFBVV95cUxQZ2k0OElWNC1TNXhDZWFib3dlQnl3MkVfWktvaS1xdXFwTDdkOU96aXM0czJHallzTnZDYzZLU0xGR1ZEbmhKY3NSb05sSXhGOGlLc3VWbGMtMkhDcjZpWTJ3RmZETlRTMnAzazlZcWZYb2JfRjVKRHZLNHQyck1ncnkzelhpU1NlUFdtU2hWZE52V1B3N3hyd1doR0xsQmxQeGhlcEFSWTFJUQ?oc=5"
+        }
+      ],
+      "start": 620.6
+    },
+    {
+      "id": "s23",
+      "section": "World",
+      "headline": "Ukraine sinks Russian warship in Libyan port using naval drones",
+      "text": "Ukrainian military forces have destroyed a Russian naval corvette, the Merkury, inside a port in Libya using seven uncrewed naval drones. Ukrainian President Volodymyr Zelensky confirmed the strike shortly after a separate drone attack targeted a Russian military-linked cargo vessel in the Gulf of Finland. Zelensky has called for four-way peace talks with Russia to begin as soon as possible. Elsewhere, Syria and the United States are discussing military training programmes for Syrian forces following the fall of the Assad government.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Ukraine sinks Russian naval corvette in Libya",
+          "url": "https://www.thedailystar.net/news/world/news/ukraine-sinks-russian-naval-corvette-libya-4331776"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "US discussing military training for Syrian forces",
+          "url": "https://www.tbsnews.net/world/us-discussing-military-training-syrian-forces-1612066"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Zelensky calls for four-way talks with Russia ‘as soon as possible’",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQXUtT2R2OWs2N0J3Rmg1dEMwcWZleWlva3gySmo5SENuZDNpTnhqb294WHNvcWZ2TmZ3M29QNzdVaW1vWUZHVmJ0OTczRWVOay0yQmQzdFk3enBrN2RLQmw1bHZpd19DWTdIVUtyNGQ5VXo2dmg4cFlGN1lHS3FzR0xjWkc2TlRrUU1GVHAyZV9UR2l2RlMxUzFJd1MtX2hxRVNDWkhDTXV5emRVXzhB0gGvAUFVX3lxTE1BdS1PZHY5azY3QndGaDV0QzBxZmV5aW9reDJKajlIQ25kM2lOeGpvb3hYc29xZnZOZnczb1A3N1VpbW9ZRkdWYnQ5NzNFZU5rLTJCZDN0WTd6cGs3ZEtCbDVsdml3X0NZN0hVS3I0ZDlVejZ2aDhwWUY3WUdLcXNHTGNaRzZOVGtRTUZUcDJlX1RHaXZGUzFTMUl3Uy1faHFFU0NaSENNdXl6ZFVfOEE?oc=5"
+        }
+      ],
+      "start": 644
+    },
+    {
+      "id": "s24",
+      "section": "Sport",
+      "headline": "Litton Das to captain Bangladesh ODI squad against South Africa",
+      "text": "In sport, Litton Das will captain the Bangladesh national cricket team during the upcoming One Day International series in South Africa. Selectors recalled Yasir Ali, Khaled Ahmed, Mohammad Naim and Jaker Ali to the 15-member squad, while pace bowler Hasan Mahmud misses out due to an elbow injury. The announcement comes after South Africa dominated the second Test match, bowling Bangladesh out cheaply.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Bangladesh skittled as South Africa take control of 2nd Test",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSi0yb1hfUGhjWGxISUtVSTFRSXRLOUFyZlJNQXBMdGdsMHpOcU41d0VDb2RmSlRnbG5JdmlMVFVKUndyUlFIeGxrOHdHZWhUejZGY2N3ZENlLW4xT2F1amRMUk5hSDRtRVNPMXhncnRVUThFdldMOGRCbndOMllCOS15dVoyN1NoU2EzZUlxanlxM2c5SEhOYk96dERKblZ3VFBRT9IBpAFBVV95cUxNSi0yb1hfUGhjWGxISUtVSTFRSXRLOUFyZlJNQXBMdGdsMHpOcU41d0VDb2RmSlRnbG5JdmlMVFVKUndyUlFIeGxrOHdHZWhUejZGY2N3ZENlLW4xT2F1amRMUk5hSDRtRVNPMXhncnRVUThFdldMOGRCbndOMllCOS15dVoyN1NoU2EzZUlxanlxM2c5SEhOYk96dERKblZ3VFBRTw?oc=5"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Litton to lead Bangladesh in South Africa ODIs, Yasir and Khaled recalled",
+          "url": "https://www.tbsnews.net/sports/cricket/litton-lead-bangladesh-south-africa-odis-yasir-and-khaled-recalled-1612111"
+        }
+      ],
+      "start": 682.9
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "non-performing loans",
+      "meaning": "loans that borrowers are failing to pay back on time",
+      "example": "Non-performing loans in Bangladesh have increased sharply by 20,849 crore taka, raising the overall default rate in the banking sector to 33.80 per cent in September."
+    },
+    {
+      "word": "pre-tax profit",
+      "meaning": "the money a business makes before paying income taxes",
+      "example": "Separately, the state-owned Bangladesh Gas Fields Company reported a pre-tax profit of 148 crore taka for the 2026 financial year after depositing nearly 1,049 crore taka into the government exchequer."
+    },
+    {
+      "word": "write-off",
+      "meaning": "a reduction in the official value of an asset or unpaid debt",
+      "example": "The regulator formed a three-member committee to inspect the company's financial statements following the closure of its main operating unit and a write-off of 20.42 crore taka."
+    },
+    {
+      "word": "initial public offering",
+      "meaning": "the first time a company sells its shares to the general public",
+      "example": "In corporate developments, Mehmud Industries, part of the Anwar Group, announced plans to launch an initial public offering under the book-building method, appointing UCB Investment Limited as its issue manager subject to regulatory approval."
+    },
+    {
+      "word": "corvette",
+      "meaning": "a small, fast type of military warship",
+      "example": "Ukrainian military forces have destroyed a Russian naval corvette, the Merkury, inside a port in Libya using seven uncrewed naval drones."
+    }
+  ],
+  "feeds": [
+    {
+      "name": "The Daily Star",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "The Daily Star",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "The Business Standard",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "name": "Dhaka Tribune",
+      "ok": true,
+      "items": 28
+    },
+    {
+      "name": "Prothom Alo English",
+      "ok": true,
+      "items": 0
+    }
+  ]
+}
