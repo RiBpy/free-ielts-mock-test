@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "date": "2026-11-25",
+  "generatedAt": "2026-11-25T00:05:01.874Z",
+  "model": "gemini/gemini-3.8-flash",
+  "voice": "af_heart",
+  "audio": {
+    "store": "blob",
+    "url": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/news/2026-11-25-wi54rsKMp0yFuoKSKtU3A2hdX4fmzn.mp3",
+    "duration": 578.7,
+    "bytes": 3472416
+  },
+  "intro": "Good evening. This is News Today from Bandscope, with the news from Bangladesh for Wednesday, the 25th of November.",
+  "outro": "That is the end of today's news. Thank you for listening, and good night.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "Economy",
+      "headline": "Garment wage board sets minimum pay at 17,000 taka",
+      "text": "The minimum wage board for Bangladesh's garment industry has recommended setting the monthly minimum pay for workers at 17,000 taka. This represents an increase of 36 per cent following a vote by board members. The Labour Ministry will make the final decision and has the authority to increase rates further before issuing an official notification. Meanwhile, garment workers in Gazipur protested following rumours of a colleague's death after a factory scuffle, though the woman involved was found alive. Work stoppages were also reported at 10 garment factories in Savar amid ongoing wage unrest.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Wage board fixes Tk17,000 minimum wage for garment workers, up 36%",
+          "url": "https://www.tbsnews.net/economy/rmg/wage-board-fixes-tk17000-minimum-wage-garment-workers-36-1613156"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Gazipur RMG workers protest over rumour of colleague's death; 'dead' woman turns up alive",
+          "url": "https://www.tbsnews.net/bangladesh/gazipur-rmg-workers-protest-over-rumour-colleagues-death-dead-woman-turns-alive-1613151"
+        },
+        {
+          "name": "The Daily Star",
+          "title": "New RMG pay scale: Minimum wage set at Tk 17k after vote",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/new-rmg-pay-scale-minimum-wage-set-tk-17k-after-vote-4332751"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Workers block Dhaka-Mymensingh highway in Gazipur, disrupt traffic",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU3A0OUd4UzZkNU9RaHY0MlhHUGJWd25kS3g5a1Y2em9HYWdoT1pQUFoyYlhDMGI1M1MxZ3FmUEVzRUx3ZFBuSkR5Q09iNFBGNnFhalJINmxtS1d4ZnpnZlg4Nmx5SnNoSDUxMUdnZnc2Vmw2ZVhvOWFjSjE0Wm9CM2FsMERmNTlvVkZmT2dud2RJdWtsUUdhWG1WTWPSAaIBQVVfeXFMUHo2OWFZQnZLVVdVSHV3OWlrbTdGRXhYX1p5WWp5OTRWYnAwYVhoV05aYXZxa09ZeDhkTjNVb015bDZtQlNNbDMzUF9ldnNFbGM4NEMxMTliWS1FTUtMVDhXbmx2MzVPeWQ0cmhYSmxES2hyNE1vVzZlNGh6ZmdHU3BKWlVSQ3FxUWNUVFVkSzV6cGxkaUl3aFMtVzZTS1FPWVBn?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Work stoppages at 10 Savar garment factories amid wage unrest",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUs5LTZLWnpRV3l6MUpPdHJGUjQwSWlxdVlXZ0hUa2dPX0N1bkMyemdXczk1RlFGbmxvN3h5Vm5TekNmd29CTk1yRzg5VUFNUktlcV85NEVFZXdQbVlNdHdaVlF1WXM1RTk5RFlNUFp3ZUVISHdfZ1B2RTgwWl9Hakc5eVpPRzhLenl4ZXZwa2w5d2JibmJlU3dZVUpTcTlUaUHSAaIBQVVfeXFMTmVLOS02S1p6UVd5ejFKT3RyRlI0MElpcXVZV2dIVGtnT19DdW5DMnpnV3M5NUZRRm5sbzd4eVZuU3pDZndvQk5Nckc4OVVBTVJLZXFfOTRFRWV3UG1ZTXR3WlZRdVlzNUU5OURZTVBad2VFSEh3X2dQdkU4MFpfR2pHOXlaT0c4S3p5eGV2cGtsOXdiYm5iZVN3WVVKU3E5VGlB?oc=5"
+        }
+      ],
+      "start": 9.1
+    },
+    {
+      "id": "s2",
+      "section": "Politics",
+      "headline": "Bangladesh insists Sheikh Hasina must be extradited from India",
+      "text": "The government has reiterated that ousted Prime Minister Sheikh Hasina must be returned from India under the bilateral extradition treaty. Officials stated there are no legal obstacles to her handover, emphasising that discussions will take place with the Indian government rather than with a convict. The government has also informed foreign diplomats that individuals linked to the former ruling Awami League are attempting to create an atmosphere of fear across the country.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Hasina’s extradition: Talks will be with India, not with a convict",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/hasinas-extradition-talks-will-be-india-not-convict-4332626"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "'Awami terrorists' trying to create atmosphere of fear, govt tells diplomats",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXg0aVFaREdpbEQ5RURWTmlzeTdHSnRBRm1BSlIzRVA3R3pMZGUtcTJsQ1NCZ3FlT0NpVkFnSndvWkxCMDVNVXl5dzdsQ000RXZ4Sy10b3BicXpSWDRJXzkyTnFvdXlrcGo3Z0FpeXM5c19RS1pGMS15UmpOQzZuekVwSzZxSWtOM2xGUlRjU05jcFlUY0trMUdyaUhzd2tHcG9fU3BpOFNUNXBPbF9V0gG0AUFVX3lxTFB3QUtLVS1hZGlxS3ZMajktVGxaYnZyb09XeWJFdF9WOEM5QmRvSHQ5Mjh2WGNJNmdoVXVKLW5pTmRkQ0o1OXl0YS05YjVNTjY3M0RpWDNGaVEydlpnZENpdzZHYkFYYUZZb3lhbVV0X2Z2S0ppQlhvUUdsa1hMcTNSZGRFdUhVSF9CMFljbHhfNldhdUx1cE5od0xsNl9rNWtralVsVHNpNVRrV2JHenY4NUxtMA?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "State minister: No criminal will be allowed to return without extradition",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNHJWSkxsVnBJMl9ZTHlETnJHYjN2YmhJSUdtaFl6QTl5Q3Jrd2l3R1MzRTQyVEdyamozckZjV3QxTEdYWEs0UmxWU1dpT200Ul9wbHJfNVJDMUUxeEtPMW9aaE1KUUxac3pKY2k5aDRUVlFoRXRJN3dZMWptMDBlbE15azluWDIyOERiX01jMUhaLTFrMjhF0gGcAUFVX3lxTE9Uck5ha0VpSzZtU3h4N1d6al9YU2hYV1U5X19jT2dDaEtVWXhFTExWYmUyajA5dk1DcF9Ud3lMU3ZxSG5nN2FlQU1MUnR4OWdRbm9iekZPQmRBTEtsclgwNUhtQ1l0YTJUSk5UYmN4cjVEaTd6MGZWc1ppeGNoZ3k0bzBzQzd3a29lMTdneWx1SmZhOUpqS2x0TDdxag?oc=5"
+        }
+      ],
+      "start": 53
+    },
+    {
+      "id": "s3",
+      "section": "Politics",
+      "headline": "Tribunal hears allegations against former major general Ziaul Ahsan",
+      "text": "Prosecutions at the International Crimes Tribunal-1 have described former major general Ziaul Ahsan as the central figure behind a systematic campaign of enforced disappearances and extrajudicial killings. The tribunal was presented with details alleging his leading role in the operations during his period in service.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Ziaul ‘Mohanayok’ of killings, enforced disappearances",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/ziaul-mohanayok-killings-enforced-disappearances-4332676"
+        }
+      ],
+      "start": 85.3
+    },
+    {
+      "id": "s4",
+      "section": "National",
+      "headline": "Badal Farazi released on parole after 18 years in prison",
+      "text": "Bangladeshi national Badal Farazi has been released on four weeks of parole after spending nearly 18 years in prison. He had been wrongly convicted by an Indian court in a murder case involving mistaken identity before being transferred to Bangladesh to serve his sentence. His family spent years seeking his release, during which time his father died while attempting to clear his name. Farazi has now returned home to visit his seriously ill mother.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Badal Farazi out on parole after 18yrs",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/badal-farazi-out-parole-after-18yrs-4332736"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "'Jailed for 18 years over mistaken identity in India': Badal Farazi returns home on 4-week parole",
+          "url": "https://www.tbsnews.net/bangladesh/badal-farazi-returns-home-four-week-parole-after-18-years-jail-1613096"
+        }
+      ],
+      "start": 109.1
+    },
+    {
+      "id": "s5",
+      "section": "National",
+      "headline": "First free flight for Bangladeshi workers to Malaysia scheduled for Thursday",
+      "text": "A group of 112 Bangladeshi workers will travel to Malaysia free of charge on Thursday aboard a flight operated by Biman Bangladesh Airlines. The flight is scheduled to depart from Hazrat Shahjalal International Airport in Dhaka at seven o'clock in the evening, bound for Kuala Lumpur.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "First flight carrying 112 workers to Malaysia free of cost on Thursday",
+          "url": "https://www.tbsnews.net/bangladesh/migration/first-flight-carrying-112-workers-malaysia-free-cost-thursday-1613081"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "112 Bangladeshi workers to fly to Malaysia free of charge on Thursday",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGxyVE5nNjFLbUZhbFVIU1h0d1hzSG1EUm5qc1o4MW9TLXVsZWhkUGRieXRCS1MtYk40Z1g2bzFwZEVRZmtyNUtjNmZoai1LU3NFMWsxaHZjdVg5MnlSaWlxdmxRSXB2TWF3c3huZU9UcmpnMEwtc1I0bUw4Z2pUcE1FR3J3elZ4R1M0NDlBcXVMdDJaTTNJTmE5Q1RfNDdLU2ZjdkVSbEF3SWlJdkowajFXZ9IBuAFBVV95cUxNaFpXazVwaDZ5Vl9mbmJaTDFpX096Q1g5Y1RjUi1keExrOUgtaVpfTHNNREw2ek5UM1owdWVTa3lSNVRuMWhGOTQ0VDl0bFAzekxCN0FlWFpjcmF6bUpCTWI5NU9RRnNjTUFlaHRVUXpma2JDYWl5TWRLUFRGTVZYWVVJOUdlRG9aS2JrVUZYUjE4UmpyRFljZHQ0UmZUbGFfMWtjLUVaeTNvQ0R3MHRET2NZaE05MlJ4?oc=5"
+        }
+      ],
+      "start": 141.2
+    },
+    {
+      "id": "s6",
+      "section": "National",
+      "headline": "Survey reveals almost all Dhaka e-rickshaw drivers lack permits",
+      "text": "A study conducted by BRAC and the BRAC Institute of Governance and Development shows that nearly 96 per cent of battery-run rickshaw drivers surveyed in Dhaka and Barishal operate without a licence or permit. The research also found that nearly 63 per cent of the surveyed drivers could not support their families for even a week without their daily earnings.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "96% e-rickshaw drivers lack licences, permits",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/96-e-rickshaw-drivers-lack-licences-permits-4332551"
+        }
+      ],
+      "start": 162.4
+    },
+    {
+      "id": "s7",
+      "section": "National",
+      "headline": "Education requirements raised for private school governing bodies",
+      "text": "The government has made holding a bachelor's degree mandatory for individuals serving as heads of governing bodies in private educational institutions. However, officials noted that this academic requirement may be relaxed for individuals who have made significant personal contributions to the expansion and development of education.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Bachelor's degree mandatory for heads of private educational institutions' governing bodies",
+          "url": "https://www.tbsnews.net/bangladesh/education/bachelors-degree-mandatory-heads-private-educational-institutions-governing"
+        }
+      ],
+      "start": 187.8
+    },
+    {
+      "id": "s8",
+      "section": "National",
+      "headline": "Former Awami League leader killed in Khulna shooting",
+      "text": "Unidentified attackers shot dead a former Awami League leader in the Daulatpur area of Khulna city on Tuesday night. The incident was one of six reported shooting events in Khulna within a single day. Following the recent violence, senior police leadership in the city has been restructured, with the Khulna Metropolitan Police commissioner transferred to the Criminal Investigation Department alongside reshuffles involving 13 other senior police officers.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Khulna sees six shooting incidents in a day, leaving former AL leader dead",
+          "url": "https://www.tbsnews.net/bangladesh/crime/khulna-sees-six-shooting-incidents-day-leaving-former-al-leader-dead-1613126"
+        },
+        {
+          "name": "The Daily Star",
+          "title": "Ex-AL leader shot dead in Khulna",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/ex-al-leader-shot-dead-khulna-4332721"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "KMP commissioner, 13 other senior police officials transferred",
+          "url": "https://www.tbsnews.net/bangladesh/kmp-commissioner-13-other-senior-police-officials-transferred-1613071"
+        }
+      ],
+      "start": 211
+    },
+    {
+      "id": "s9",
+      "section": "National",
+      "headline": "National Bank freezes accounts of 97 people over Gopalganj violence",
+      "text": "The National Board of Revenue has frozen the bank accounts of 97 individuals and four companies in connection with the funding of recent violence in Gopalganj. Among those affected by the order are former health secretary Sirajul Haque Khan and his wife, as well as local leaders from the banned Awami League.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "NBR freezes bank accounts of 97 individuals, 4 firms over funding of Gopalganj violence",
+          "url": "https://www.tbsnews.net/nbr/nbr-freezes-bank-accounts-97-individuals-4-firms-over-funding-gopalganj-violence-1613136"
+        }
+      ],
+      "start": 243.5
+    },
+    {
+      "id": "s10",
+      "section": "National",
+      "headline": "Five killed in highway collision in Cox's Bazar",
+      "text": "Five people died when a passenger bus collided with an auto-rickshaw on the Cox's Bazar-Chattogram highway. According to authorities, all six people involved in the collision were travelling inside the auto-rickshaw at the time of the impact.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "5 killed as bus collides with auto-rickshaw in Cox's Bazar",
+          "url": "https://www.tbsnews.net/bangladesh/5-killed-1-injured-bus-collides-auto-rickshaw-coxs-bazar-1613046"
+        }
+      ],
+      "start": 265.8
+    },
+    {
+      "id": "s11",
+      "section": "National",
+      "headline": "Coast Guard detains 101 fishermen near Saint Martin's Island",
+      "text": "The Bangladesh Coast Guard has detained 101 fishermen and seized over 13 tonnes of fish during an operation 20 nautical miles southwest of Saint Martin's Island. Officers also confiscated five illegal trawlers and 28 fishing nets during the patrol.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Coast Guard detains 101 fishermen, seizes 13.2 tonnes of fish near Saint Martin's",
+          "url": "https://www.tbsnews.net/bangladesh/coast-guard-detains-101-fishermen-seizes-132-tonnes-fish-near-saint-martins-1613041"
+        }
+      ],
+      "start": 282.9
+    },
+    {
+      "id": "s12",
+      "section": "National",
+      "headline": "Over half of Bangladeshi rape victims since 2001 were children",
+      "text": "Data published by the human rights organisation Odhikar reveals that more than half of the 21,627 rape victims recorded in Bangladesh between 2001 and October 2026 were children. Rights groups have highlighted the urgent need to address violence against women and children across the country.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "The need to confront violence against women",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTdhZHdDZkFPNzBidl9zd0VXZEdncnVFU1VoR0dTcG9JUHVMQ056bTZuQi1rZFBwVlpyYm92b3kxOFJia2Z0MTFMWkFhUGFuSUQ2eVFXamd3MkZES25saFlhTTl1YVhrTGZIMUNsb3RMdDRlaG5vUGFEbWtHWEZnYTU1RjZBQUJ5alJ1djBQUzFmQ3ltQmxNdzU2QUt4QdIBowFBVV95cUxORkswREs1VndaNGlxeHc1TnJXYlFjbnBreWN2Vm1yeDNTWi1jbDlqNDRmMzQxMW53bG1pTVZvbl85OUFXSG1DSjlzWDVjTU9jaklvRmZmcGQ4TUVKSWJOTkoxcU1OQ3R4a3VoOHFLOFJ2cGgxb2k0OTJNUHFOWGdacGtHQmFySVd1LUZYeDZudTA3TFRydDNiaFpsSm82LW9zR2sw?oc=5"
+        },
+        {
+          "name": "The Daily Star",
+          "title": "Over half of rape victims since 2001 were girls",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/over-half-rape-victims-2001-were-girls-4332531"
+        }
+      ],
+      "start": 303.1
+    },
+    {
+      "id": "s13",
+      "section": "National",
+      "headline": "Government moves to revive Karnaphuli Paper Mills",
+      "text": "The government has taken steps to restart operations at the ailing Karnaphuli Paper Mills. The state-owned enterprise has faced operational challenges, and plans are being put in place to restore its production capacity.",
+      "sources": [
+        {
+          "name": "Prothom Alo English",
+          "title": "Govt moves to revive ailing Karnaphuli Paper Mills",
+          "url": "https://en.prothomalo.com/business/local/oqjftm1pwo"
+        }
+      ],
+      "start": 327.6
+    },
+    {
+      "id": "s14",
+      "section": "National",
+      "headline": "Two workers die from toxic gas in Satkhira septic tank",
+      "text": "Two men have died in Satkhira after inhaling toxic gas inside a septic tank. Local residents reported that one of the men, identified as Mahananda, entered the tank at a private home to clean it and died instantly from the fumes.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "2 die after inhaling toxic gas in Satkhira septic tank",
+          "url": "https://www.tbsnews.net/bangladesh/2-die-after-inhaling-toxic-gas-satkhira-septic-tank-1613061"
+        }
+      ],
+      "start": 344.1
+    },
+    {
+      "id": "s15",
+      "section": "National",
+      "headline": "Overcrowding in Bangladesh prisons poses human rights concerns",
+      "text": "A surge in the number of inmates across Bangladeshi prisons has pushed facilities past their official capacity. Rights experts warn that the overcrowding is placing the fundamental rights of prisoners at risk due to limited space and resources.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Inmate surge pushes prisons beyond capacity, putting rights at risk",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzNxM1lwcUw1bVNBSUJLOUhncjE2Tk1lOUItdUx5Y2d1eFR6YmpZQ2pDX3ZVNml3dGVOMVJocHY0Nmt5X3ZfNE44c3h1OXB6VW5MOTZjaDZscjRvUEsyT0htWXF2U1h5N0hOMTJ2ZkZpVW9BTlNqekZwX25vWDdaVTlWbHN2aHJUVHJsVld0OFg2UXdBMjVhMFJTd0o1UdIBowFBVV95cUxPY19MbXc4eDZNMWV1Z3NfQ2JENkpHdzJYcFlERUVqVmV1Rno5cEo0aEE0X0VUZi1MUnA3SHJUWVRsekE2ZTlnTFhUcThlSktjUlBiWWJXNWRlZzJtNGMzWU9yRmRHek5RU3d3U3N4SDBXWG5ISHNpOTVZeUs4Q2xwaG8tVVFQWkF2b3p6TGRrSElIVklfTm11RnUwUldHU25WNG80?oc=5"
+        }
+      ],
+      "start": 361.7
+    },
+    {
+      "id": "s16",
+      "section": "National",
+      "headline": "Manipuri community celebrates Ras festival in Kamalganj",
+      "text": "Members of the Manipuri community gathered in Moulvibazar's Kamalganj upazila to celebrate the annual Ras festival. The traditional event featured traditional music and dance performances.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Music, dance mark Ras festival in Kamalganj",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/music-dance-mark-ras-festival-kamalganj-4332541"
+        }
+      ],
+      "start": 379
+    },
+    {
+      "id": "s17",
+      "section": "Economy",
+      "headline": "Finance minister stresses media independence for better policy",
+      "text": "Turning to the economy, the Finance Minister has stated that independent feedback from journalists is vital for effective policymaking. He warned that government attempts to control media outlets might work temporarily but cannot ensure sustainable governance. Separately, business experts speaking at an industry event noted that developing stronger links between large corporations and small enterprises is key to expanding national exports.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Large-firm linkages key to expanding CMSME exports: Experts",
+          "url": "https://www.tbsnews.net/economy/large-firm-linkages-key-expanding-cmsme-exports-experts-1613036"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Journalists' independent feedback vital for better policymaking: Finance minister",
+          "url": "https://www.tbsnews.net/bangladesh/journalists-independent-feedback-vital-better-policymaking-finance-minister-1613031"
+        }
+      ],
+      "start": 393.4
+    },
+    {
+      "id": "s18",
+      "section": "Economy",
+      "headline": "Contraceptive product launched for global healthcare market",
+      "text": "Incepta Pharmaceuticals has launched Medogen SubQ, a self-injectable contraceptive developed through more than a decade of research. The company aims to supply the generic product to both domestic and international reproductive healthcare markets.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Country’s first self-injectable contraceptive launched",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/countrys-first-self-injectable-contraceptive-launched-4332671"
+        }
+      ],
+      "start": 424.4
+    },
+    {
+      "id": "s19",
+      "section": "World",
+      "headline": "UN Security Council meets on ICJ Rohingya genocide ruling",
+      "text": "In international news, the United Nations Security Council is holding an emergency meeting to discuss the International Court of Justice ruling regarding Myanmar's genocide against the Rohingya population. Fourteen countries have formally acknowledged the court's judgment. Meanwhile, neighbouring Malaysia has announced plans to repatriate thousands of unregistered Myanmar migrants.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Rohingya genocide: UNSC meets today to discuss ICJ ruling",
+          "url": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-unsc-meets-today-discuss-icj-ruling-4332726"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "14 countries ‘acknowledge’ ICJ ruling on Rohingya ‘genocide’",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnRnRTNyLTRLcmZtMXptTHNGaWR1Y0hjd3lZTVpKWkVlcGhDXzZId2FEaE12SXZkZEZnZWpwblVGeUFHbHFxMFNyZ2hTamhHMjVRTmxUWnpzUG9YNVVhOGFQdHVRQzBma2NnYXZTZmI0RmE2cjVwOUswUjRELXk4cEVqaGNhb0xtZC1TNnVyMkxLR3hYYTA3VG82VE9XWVNmTXI4RmtCaUVUa1oyVG9HU25iSEpOMmvSAbcBQVVfeXFMT250Z0Uzci00S3JmbTF6bUxzRmlkdWNIY3d5WU1aSlpFZXBoQ182SHdhRGhNdkl2ZGRGZ2VqcG5VRnlBR2xxcTBTcmdoU2poRzI1UU5sVFp6c1BvWDVVYThhUHR1UUMwZmtjZ2F2U2ZiNEZhNnI1cDlLMFI0RC15OHBFamhjYW9MbWQtUzZ1cjJMS0d4WGEwN1RvNlRPV1lTZk1yOEZrQmlFVGtaMlRvR1NuYkhKTjJr?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Malaysia to repatriate thousands more Myanmar migrants",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNC01TEhiWEw2LXFSOEQzd0F1TmpFclAyX0NzeFBaYW4yUHZLeU9iOUE3d0JqQjgzZ25JLXJzblFJV3Yxcm5ya0ZIMjRNeURmclk4ZW9NcW1KTWQzZEw2ZkFLT0I1UGQwZGE2ZmIzb05hanJIYllOOFd1M04zblMzSkZ0SW5ZYWpWclpZR1FPaFdlTVg4cWxUd1ZIODDSAZwBQVVfeXFMUDQtNUxIYlhMNi1xUjhEM3dBdU5qRXJQMl9Dc3hQWmFuMlB2S3lPYjlBN3dCakI4M2duSS1yc25RSVd2MXJucmtGSDI0TXlEZnJZOGVvTXFtSk1kM2RMNmZBS09CNVBkMGRhNmZiM29OYWpySGJZTjhXdTNOM25TM0pGdEluWWFqVnJaWUdRT2hXZU1YOHFsVHdWSDgw?oc=5"
+        }
+      ],
+      "start": 443
+    },
+    {
+      "id": "s20",
+      "section": "World",
+      "headline": "UN report shows global domestic violence deaths unchanged",
+      "text": "A report by the United Nations shows that more than 47,000 women and girls were killed worldwide by intimate partners or family members in 2025. The total equates to approximately five deaths every hour, a figure that remains largely unchanged from previous years.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "5 women killed each hour by relatives in 2025",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/5-women-killed-each-hour-relatives-2025-4332761"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "UN: Five women killed each hour by relatives in 2025",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHJvU1BQREM5Nnd6VExIOEluVjZZZ2xZU0UtZEdaeW9sc1g4UTlDdnNTeEYwSlNwRFB6NmxmYlFGS0R5X0JzWmEyQzQwTWRNUzBzd3B4bjJQOEV2anhpS1kydnoydXNPRVhGMEVYQTNCTERmdHpOcGsxbGctall6VWU3RFA1MlJ4YkpqbHFsUHZjT1M3Wm5N0gGXAUFVX3lxTFBYcm9TUFBEQzk2d3pUTEg4SW5WNllnbFlTRS1kR1p5b2xzWDhROUN2c1N4RjBKU3BEUHo2bGZiUUZLRHlfQnNaYTJDNDBNZE1TMHN3cHhuMlA4RXZqeGlLWTJ2ejJ1c09FWEYwRVhBM0JMRGZ0ek5wazFsZy1qWXpVZTdEUDUyUnhiSmpscWxQdmNPUzdabk0?oc=5"
+        }
+      ],
+      "start": 471
+    },
+    {
+      "id": "s21",
+      "section": "World",
+      "headline": "Suspected strike hits capital tower in Saudi Arabia",
+      "text": "Eleven people were injured in Riyadh after a suspected strike hit the city's tallest tower. Images showed structural damage to the middle of the building's facade, marking the second such attack on the skyscraper within a week. Meanwhile, Iran has ruled out negotiations with the United States until seven preliminary conditions are met.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "11 injured in second suspected Houthi strike on Riyadh's tallest tower in days",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/11-injured-second-suspected-houthi-strike-riyadhs-tallest-tower-days-1613121"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Iran rules out US talks until seven conditions are met",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-rules-out-us-talks-until-seven-conditions-are-met-1613091"
+        }
+      ],
+      "start": 492.5
+    },
+    {
+      "id": "s22",
+      "section": "World",
+      "headline": "Car bomb damages government buildings in Colombia",
+      "text": "A car bomb has exploded in the central Colombian city of Villavicencio, destroying a regional governor's office and nearby commercial buildings. Colombian President Abelardo de la Espriella confirmed the attack, and emergency services were deployed to secure the area.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Car bomb destroys buildings in central Colombian city",
+          "url": "https://www.thedailystar.net/news/world/news/car-bomb-destroys-buildings-central-colombian-city-4332696"
+        }
+      ],
+      "start": 516.5
+    },
+    {
+      "id": "s23",
+      "section": "World",
+      "headline": "British police arrest two after royal residence break-in",
+      "text": "Police in the United Kingdom have arrested two men on suspicion of burglary following a break-in at the countryside retreat of Prince William and his wife Catherine. Authorities confirmed that the royal family members were not at the property during the incident.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "UK police arrest two men after break-in at William and Kate's home",
+          "url": "https://www.thedailystar.net/news/world/news/uk-police-arrest-two-men-after-break-william-and-kates-home-4332741"
+        }
+      ],
+      "start": 536
+    },
+    {
+      "id": "s24",
+      "section": "Sport",
+      "headline": "Brentford defeat Everton to climb into Premier League top six",
+      "text": "In sport, Brentford secured a four-nil victory against Everton to move into the top six of the English Premier League. In other sports news, India's bid to host the Olympic Games has come under scrutiny from international sports bodies following administrative disputes.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Brentford hit Everton for four to soar into Premier League top six",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGVtTmpjMERROFE4OUlyaVlmNV9uS3VvcmNyNEJSbGt4LUZMbkFsR3FpR1lnVzZBSmc4aENVZGVaQ2QzZXc5WWFTUUNSWnZKLVZJdTFrLVBTcGEyN2RVbDI4QTR2TWZ5OUVtRTBrakpiNmRHaTVGTmI2Q0QtNEQ3TUVaaXUxXzIxNC1PYzNwby0weXNDeW9BNFZ30gGfAUFVX3lxTE42VVEyS1NUM0xYWE9oajd1cnJBM1ZmTGQ4RjVsWm1HTnFfLWNBaHlHalp1b2lDOWs2WGN0REJDVnRrc0VlZU0tdWJfU19TUkZoVVJJWGRTcnBNeEJlOTN5bnA3R09qOV9DelJGNUhBeWxzTVdPU2ZOaHhfVS1lVnRjUzVCeFZCTEp2Ni13RzdOZS12R05FZ096OVFFdXdSTQ?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "'Issues and disputes' put India's Olympic bid under scrutiny",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUluZWticy16VWRLb1BwME9ocEUtNWhiODVlWG5PVkhSSy04cC1uVmhNMTBKVFhOWDdZcUxpS0FCYVNza1RZTWxnaF9FR1BDSHJqTmFKOHU1UTRpZ1VuUzZSNXU0MnFnVTBvR0xVTEExSkhkZU9XUmxMSmRhRjFubmlLSWdDU1BiVGdFeXJn0gGTAUFVX3lxTE5Bb2JYZ0VDdHRZaTFnWkVoT0JSbTFmblBtNzRvMXpHdVRmMTloYXhmR0JFZktHSXppeU1tMzlhU1Y4QTkwWlFPQnFHVThtOGVUZGI4c250OWNaNGNQWjI1RWVuRWE1MEdCVVVWdmJoUlU1VFFnVlIzS1B5WmdUM2NrSVU2QkFSZlVXSHZfV25iYk9hVQ?oc=5"
+        }
+      ],
+      "start": 554
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "extradition",
+      "meaning": "The formal legal process of handing over a accused or convicted person to another country.",
+      "example": "The government has reiterated that ousted Prime Minister Sheikh Hasina must be returned from India under the bilateral extradition treaty."
+    },
+    {
+      "word": "parole",
+      "meaning": "The temporary release of a prisoner before the completion of a sentence, on the promise of good behaviour.",
+      "example": "Bangladeshi national Badal Farazi has been released on four weeks of parole after spending nearly 18 years in prison."
+    },
+    {
+      "word": "mistaken identity",
+      "meaning": "A situation where a person is incorrectly believed to be someone else.",
+      "example": "He had been wrongly convicted by an Indian court in a murder case involving mistaken identity before being transferred to Bangladesh to serve his sentence."
+    },
+    {
+      "word": "capacity",
+      "meaning": "The maximum amount or number that something can hold or contain.",
+      "example": "The state-owned enterprise has faced operational challenges, and plans are being put in place to restore its production capacity."
+    },
+    {
+      "word": "sustainable",
+      "meaning": "Able to be maintained or continued over a long period of time.",
+      "example": "He warned that government attempts to control media outlets might work temporarily but cannot ensure sustainable governance."
+    },
+    {
+      "word": "genocide",
+      "meaning": "The deliberate killing or persecution of a large group of people belonging to a particular nation or ethnic group.",
+      "example": "In international news, the United Nations Security Council is holding an emergency meeting to discuss the International Court of Justice ruling regarding Myanmar's genocide against the Rohingya population."
+    }
+  ],
+  "feeds": [
+    {
+      "name": "The Daily Star",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "The Daily Star",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "The Business Standard",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "name": "Dhaka Tribune",
+      "ok": true,
+      "items": 40
+    },
+    {
+      "name": "Prothom Alo English",
+      "ok": true,
+      "items": 1
+    }
+  ]
+}
