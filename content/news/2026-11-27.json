@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "date": "2026-11-27",
+  "generatedAt": "2026-11-26T23:46:19.467Z",
+  "model": "gemini/gemini-3.8-flash",
+  "voice": "af_heart",
+  "audio": {
+    "store": "blob",
+    "url": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/news/2026-11-27-70G7XOVqz1T6dxIDhXFCl1YMykxzJS.mp3",
+    "duration": 566.2,
+    "bytes": 3397536
+  },
+  "intro": "Good evening. This is News Today from Bandscope, with the news from Bangladesh for Friday, the 27th of November.",
+  "outro": "That is the end of today's news. Thank you for listening, and good night.",
+  "stories": [
+    {
+      "id": "s1",
+      "section": "Politics",
+      "headline": "State minister says India recognises difficulties over Sheikh Hasina",
+      "text": "India has begun to recognise the difficulties of keeping the ousted prime minister Sheikh Hasina on its soil, according to State Minister for Foreign Affairs Humaiun Kobir. He said her presence in India is causing unnecessary irritation. In separate remarks, the state minister commented that Sheikh Hasina will not return in December, adding that only winter will come.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "India realising the problems of keeping Hasina",
+          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/india-realising-the-problems-keeping-hasina-4334321"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Humaiun Kobir: Not Hasina, only winter will come in December",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR3BNVzFCMm5FTndCM0dUc2k3SnVzc0RYMVNZVHRlTVZIS204dXhad3NCZXg1V1B2c2pCVmpQeWRKTWNlbGhaRzFSNll2ZkVFc0lzS3F3SmFiLWdBLURHUVZaMFhpNm5sZVItWGNCejdCQ1NWSTdfY1liOEhpcGFqZ29mYnd6ZXFFX2Q3MlNMWVVIc2h5WUQ0MFVmSnptYkRzVjg2YtIBqgFBVV95cUxNQWRzSGk2V1U5SkZpX1ZmakxYSUdkOUpZXzlNWHhuTW9KTTlmNWxjY1hHUTdkeVVMUU5RQUtzaVlOQm5yVUFwaWEzUHFCd2NncGpfSnhrZWRTaC12WFJfd2xvN19QVWQ2X0lKM0dCS1l4emRld3dIN2RLOG9nSmZJend3dmYwTllZS0lqZ0ttZm5JeHV6VzB1Znp1LS1xVTh4VG9XRG9YVHNXZw?oc=5"
+        }
+      ],
+      "start": 9.3
+    },
+    {
+      "id": "s2",
+      "section": "Politics",
+      "headline": "Former press aide to Sheikh Hasina sent to jail",
+      "text": "A court in Dhaka has sent three men to jail, including KM Shakhawat Moon, who previously served as deputy press secretary to the ousted prime minister Sheikh Hasina. The three individuals were sent to prison in connection with an anti-terrorism case.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Anti-terrorism case: Ex-Hasina aide, 2 others sent to jail",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/anti-terrorism-case-ex-hasina-aide-2-others-sent-jail-4334406"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Hasina’s ex-deputy press secretary Sakhawat Moon, two others sent to jail",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDAweWtwYkdBX1k1cERnMXBNYjhITmNzUW82T2JQRjFYSGF2LXhDV2hwejJwOVEtZ2pIYXhfZVJRQ2dJYmlmc1I4WjFFd2pzRHhtSV80YXU0VlJDTkxvTGtaeXI2R0FqRFROVGtvanNyQjlhNmQwQTNPOU9lYWRYbWU4YVNqY0FSZVFIVndYeWNPUE1DSzJPalppcUdKNHhlNEJZeVprNVJKZlJfOVHSAbMBQVVfeXFMTm1BajNVYXdyc2hFTzZkNE1leW5UWW05eTdSNlZzdnlzbTZhLUhsZ0t3eFc2SE83alAzbmlDcmJGV0FmZkduNjNtcTR2VHhkYXAzUWREd2VSWW42eEJ2ei1Hc200cWtrbXJWYVFYTEVJVVhGTnk3Y2lIRWticWt3ZU9fdklzelA2VGEwZlp4a1RVNmRxZkNJc09aYTNyNFh0eWRraXdVNU1QNzlHVlZSWGJ3TlU?oc=5"
+        }
+      ],
+      "start": 35.9
+    },
+    {
+      "id": "s3",
+      "section": "Politics",
+      "headline": "Man killed and another missing after BNP factional clash",
+      "text": "A man has died and another has gone missing following a violent confrontation between two factions of the Bangladesh Nationalist Party in Munshiganj Sadar upazila. The clash broke out at Mollakandi over establishing supremacy in the local area.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "One killed, another missing in BNP factional clash",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/one-killed-another-missing-bnp-factional-clash-4334401"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "One killed in clash between BNP factions in Munshiganj",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNXp6a3RNMkpjRTZaZ2l6MGZlUmxVVF8xN0pKMTFzNUJYSlA1OGlnZU1oR25XSE83STQ5c0xQYVVxdEExM0lHRlVtOS1RaFcwX05ZUkRvVkhJUnY4Vk5UNkhKYXVvbl9KWUxrOS1lNFlWeHFJWVQyNFBwRUFlRnJPeVVfeWF2QkRxVVJodEtZMWNQSWdydzJGSTNCaGJWQdIBowFBVV95cUxNR0c3SF9femZNbWs2YW96NUxJUHYwVTFyV0lpaDBISEJaR21HeXRSUVZxa1R5ZGp2NTZsb2tkd1gxZFI0ZlZFUDUteEY2TzZ0YWJVdTBlMVBiMzUtVnNpY0pfOUdleHBEcl9CMzN4d0ZNc2VUOEdCWlhVQ1lhM19zMHpsSVJJc1pNYS00dnFzNHZ1TUd4aEtTQ2pMQmtheFF4NmhN?oc=5"
+        }
+      ],
+      "start": 54.8
+    },
+    {
+      "id": "s4",
+      "section": "Politics",
+      "headline": "July uprising organisers plan to launch new political party",
+      "text": "Several prominent organisers of the July uprising are working to form a new political party. Some of those involved had previously helped establish the National Citizen Party, but later resigned from the organisation because of its alliance with Jamaat-e-Islami.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Ex-NCP leaders, July organisers eye new party",
+          "url": "https://www.thedailystar.net/news/politics/news/ex-ncp-leaders-july-organisers-eye-new-party-4334331"
+        }
+      ],
+      "start": 73.5
+    },
+    {
+      "id": "s5",
+      "section": "Politics",
+      "headline": "Two Awami League leaders arrested in Mohammadpur",
+      "text": "Police have arrested two leaders of the Awami League in the Mohammadpur area of the capital. Officers alleged that the two individuals were mobilising people for party processions, providing funding for rallies, and staying in regular contact with central party leaders.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Two AL leaders arrested in Mohammadpur",
+          "url": "https://www.tbsnews.net/bangladesh/two-al-leaders-arrested-mohammadpur-1615321"
+        }
+      ],
+      "start": 92.3
+    },
+    {
+      "id": "s6",
+      "section": "Politics",
+      "headline": "Experts urge stronger parliamentary oversight and greater freedom for lawmakers",
+      "text": "Governance experts have called for greater freedom for members of parliament, alongside stronger oversight mechanisms to improve the functioning of the legislature.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Experts call for greater freedom for MPs, stronger oversight",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSm5fM3V0cktjRDlLcDJ1M3RWOXNwVExydzV4MXJmYzBoc2EyUVQyMzRkZUlqYkxQR1VPUWdLcmw4YlJzZ3VwRUttV09fakpHMTRWNnctZVQ1bVl5RFRpY01KZUdnWWxSSVZsZTR3eTlBN1dlWDVGZ2ZpZ2FGR3cwaWMxc3VlcmZLVi1VZlVPcENBQ3lHdU1IYTVMeTfSAaIBQVVfeXFMTUN6RG9WNkJZUWVNRU9zalc0X2tJNlN5OVZJSDg5SHBNbnQ0UnVUQzBLNWlFUVJOSHZYREFRc1V4X1dKemtTNG1CQVFVU05pYl9BODEzUjJYaFZvRTFSNTRKQWlIbDBld3VfWF85NmtYUkdPb0pxLUcxZzdIUXlHZHU5ZTFaUDhPaTVuZ0tGLW13YXFTcU92TzNORjlFVVl5alpR?oc=5"
+        }
+      ],
+      "start": 111.1
+    },
+    {
+      "id": "s7",
+      "section": "National",
+      "headline": "Industrial unrest continues as over 300 garment factories remain closed",
+      "text": "Turning to national news, more than 300 garment factories remained shut yesterday as labour unrest continued across the industrial belts of Savar and Gazipur on the outskirts of Dhaka. The closures persist despite the recent announcement of a new wage structure. Meanwhile, in Gazipur, clashes broke out between workers and police, leaving an assistant superintendent of police injured.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "300 factories remain shut",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/300-factories-remain-shut-4334326"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Clash between police, workers in Gazipur; ASP injured",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRUk0bEpHZ0wzNXZhM1RScmh1OWFBcm1PNjRnRE9LeWw0Z2JqV1djSXVTWWJlbTZyT3R6ZjloT1NWVGphRXJwQXNyMjdMU0psRDhIQzVwQ3JwSWhJVFVsZ2FHeTlmazVkbVhKY0trRzBYZmRLa05QYmNZWVRWdW1wMzZZNktsaTQ4R1Y1c0tXbkxSUnF3S3B3T2ZB0gGaAUFVX3lxTFBFSTRsSkdnTDM1dmEzVFJyaHU5YUFybU82NGdET0t5bDRnYmpXV2NJdVNZYmVtNnJPdHpmOWhPU1ZUamFFcnBBc3IyN0xTSmxEOEhDNXBDcnBJaElUVWxnYUd5OWZrNWRtWEpjS2tHMFhmZEtrTlBiY1lZVFZ1bXAzNlk2S2xpNDhHVjVzS1duTFJScXdLcHdPZkE?oc=5"
+        }
+      ],
+      "start": 122.7
+    },
+    {
+      "id": "s8",
+      "section": "National",
+      "headline": "Three buses set ablaze in Mirpur and Badda",
+      "text": "Three buses have been set on fire in the Mirpur and Badda areas of the capital. One of the vehicles was torched while travelling to its bus stand after finishing dropping off passengers.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "3 buses set on fire in Mirpur, Badda",
+          "url": "https://www.tbsnews.net/bangladesh/3-buses-set-fire-mirpur-badda-1615381"
+        }
+      ],
+      "start": 151.5
+    },
+    {
+      "id": "s9",
+      "section": "National",
+      "headline": "Explosive devices found in Ashulia, Comilla and Kushtia",
+      "text": "Security forces have responded to explosive incidents across the country. In Ashulia, the bomb disposal unit of the Dhaka Metropolitan Police removed five objects resembling crude bombs. In Comilla, a crude bomb exploded near Comilla University, leaving two people injured, with smoke initially preventing security personnel from identifying the attackers. In Kushtia, unidentified assailants threw a tape-wrapped crude bomb over the prison wall at the district jail.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "5 crude bomb-like objects found in Ashulia",
+          "url": "https://www.tbsnews.net/bangladesh/5-crude-bomb-objects-found-ashulia-1615401"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Crude bomb explodes near Comilla University; 2 injured",
+          "url": "https://www.tbsnews.net/bangladesh/crime/crude-bomb-explodes-near-comilla-university-2-injured-1615366"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Another crude bomb thrown at Kushtia District Jail",
+          "url": "https://www.tbsnews.net/bangladesh/crime/another-crude-bomb-thrown-kushtia-district-jail-1615236"
+        }
+      ],
+      "start": 164.3
+    },
+    {
+      "id": "s10",
+      "section": "National",
+      "headline": "Public services face disruption across Gopalganj",
+      "text": "Public services across Gopalganj have been badly disrupted following recent violence, creating widespread difficulties for local residents. Services ranging from train operations to mobile financial services have faced interruptions. Officials also warned that the area could face electricity cuts if political attacks begin targeting utility installations.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "From trains to MFS, services stumble in Gopalganj",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/trains-mfs-services-stumble-gopalganj-4334356"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Gopalganj may face power cuts if political attacks target facilities",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlRQdzJYN1JXZ1lxckxwUGtTaUI3a25LdWsxa2otbFFBaHpNb3BtSy13T2hCZGQtd1VOSFRZS2VxTWVnX2NWbHQ1MEJPT2pGajlLUm03UkZPZE9TanlSNzU2MzBXMk5rRDVHNkJJbi1fWlZ3TVEtN2ZGR2RMZ0FtRXI5bndCaTFUUGZnTXZlT2gzd1phdEZ0c0JDOG5KVHhmaDgtVS02bERGcWlXZ2tB0gG0AUFVX3lxTE9ZeFNoSmJYNGU5RXI3bDQzNjZSSVJOazJOOEJXcjhZX2JMRkRsUG5lVzhVYVF3dG9iaW83NFkxZXNRRUo0U2VLazhHRTQ1WVAyVGstSnV4aDNKS0JGQ3hfT3VxT1VzM3hmUGFLWWpLUV96V3F5OWY5ejljUHZsSDRDUlA3ellZTFlNUzd6NERRdVZWazZudTByVmJvOVlSSDlwTVgwXzRsLWl0QjRNX01FWFByaA?oc=5"
+        }
+      ],
+      "start": 198.7
+    },
+    {
+      "id": "s11",
+      "section": "National",
+      "headline": "Bangladesh brings home 41 fishermen detained in Myanmar",
+      "text": "Forty-one Bangladeshi fishermen who were detained by the Arakan Army have been brought back home. Their return takes the total number of fishermen brought back from Myanmar this year to 323, following detentions at various times.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "41 more Bangladeshi fishermen detained by Arakan Army return home",
+          "url": "https://www.tbsnews.net/bangladesh/41-more-bangladeshi-fishermen-detained-arakan-army-return-home-1615246"
+        }
+      ],
+      "start": 225.6
+    },
+    {
+      "id": "s12",
+      "section": "National",
+      "headline": "Family card programme reaches over 74,000 households",
+      "text": "The government has brought 74,259 families under its allowance scheme as part of the pilot phase of the Family Card Programme, with the coverage milestone reached by September.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Over 74,000 families covered under Family Card by September",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/over-74000-families-covered-under-family-card-september-4334386"
+        }
+      ],
+      "start": 243.4
+    },
+    {
+      "id": "s13",
+      "section": "National",
+      "headline": "Unease inside police force following arrests and surveillance",
+      "text": "There is growing unease within the Bangladesh police following the recent arrests of four officers and intensified surveillance across the force. Many personnel are reported to be worried that they could also face potential arrest.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Bangladesh police: Unease after arrests, surveillance",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/bangladesh-police-unease-after-arrests-surveillance-4334376"
+        }
+      ],
+      "start": 257.4
+    },
+    {
+      "id": "s14",
+      "section": "National",
+      "headline": "Probe into newspaper attacks granted ninth extension",
+      "text": "The investigation into the arson attacks carried out against the offices of The Daily Star and Prothom Alo on the 18th of December last year has received a ninth extension. Investigators now have until the 3rd of January next year to submit their findings.",
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "title": "Probe into attacks on Star, Prothom Alo gets ninth extension",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/probe-attacks-star-prothom-alo-gets-ninth-extension-4334396"
+        }
+      ],
+      "start": 273.8
+    },
+    {
+      "id": "s15",
+      "section": "National",
+      "headline": "Suspected arson damages union land office in Sherpur",
+      "text": "A fire has damaged a union land office in the Jhenaigati area of Sherpur. Local land officials suspect arson, reporting that miscreants deliberately set fire to the building during the early hours.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "Fire damages Sherpur union land office, arson suspected",
+          "url": "https://www.tbsnews.net/bangladesh/fire-damages-sherpur-union-land-office-arson-suspected-1615261"
+        }
+      ],
+      "start": 293.3
+    },
+    {
+      "id": "s16",
+      "section": "National",
+      "headline": "One death and over 1,000 hospitalised with dengue",
+      "text": "Health authorities have reported one death from dengue in the latest 24-hour reporting period. A further 1,003 patients were admitted to hospitals across the country suffering from the mosquito-borne illness.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Dengue: One die, 1,003 hospitalized in 24 hours",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVk54NkVrUm5ad0RVWG1Qd0tNWlZWVWt1UzYxZVlGQjZyeDZCeFl4WHlhVF9pZG8zcXhsbHZzNTdvYnBLYlFCVUNYZ294SHNSRGlqY1VxYWswQ1RMUExfMkgwU1VidmNkektFbmRRVFpJcHNxbkQ1eTRCLUN5R2c1VXM0NnZhN09mc3NueEJ3cGhodHo1MTgta1lDQ3BpNjR00gGmAUFVX3lxTE5udE11UmJHd3o0bW5QUHJQSGo4Q0N3VHozOWpycWJEQUFZYWRlenMxU0FLR01mNFM2RXJDSEtyd0V5b3ptYWlsSWhyZHpkZlVzcXlSNWMyY2JWTE4wVWQ4VndCeUZKYW80RGtUaks2T1o3d2JfNm1ZdWs4YWEtbzJOZGpxYVFQSTZES2x2ekpzNllUWnhLVk1ueUpQVmV5NVNrMUh3MHc?oc=5"
+        }
+      ],
+      "start": 307.8
+    },
+    {
+      "id": "s17",
+      "section": "National",
+      "headline": "Bangladesh records highest child marriage rate in South Asia",
+      "text": "Bangladesh has recorded the highest rate of child marriage in South Asia, with nearly half of all young women in the country married before reaching the age of 18.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Bangladesh tops South Asia in child marriage, with nearly half of young women wed before 18",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWMxMHRjV3dIYTNaN3FrY3hucURBZXpWZk9taGhXN2hxLUhJNVR1bmc1bEE3RUlYcS1OUmJRLUtIVnZCdW5XdnVBOXREbGxSdVI2Ty05V2lTVTQ2TnMxT3FzTmFKSTRULURzWjZDVF9IOFVGV2RVRUp6ZWE3Z1E2TloxWnJZamxXd19TS3ZrWUJPc0ZIRmR3MjJhX3jSAaIBQVVfeXFMTjlLc25NZlk0dHY4REFyZVZLVTNsbjVJNHl6dFhhaTJ1MXpkZi03Nm1LTGNaR2F6WnhYWDVNVnNTMEJGeE45dUFELVM5UkU4TVM0S1hfbGVkOTVONEE3SmdOLXExNndWdmhfOUdFbHhrdmNMWGpPSEk4UUdiRzllTWFzR2xBejRZOERpZDc1eG4ydVBUSkxQZk9Oa09EaFVXSk9B?oc=5"
+        }
+      ],
+      "start": 323.4
+    },
+    {
+      "id": "s18",
+      "section": "National",
+      "headline": "Education minister discovers single student during college visit",
+      "text": "The education minister made an unannounced inspection visit to a college in Rajshahi, only to discover a single student present on the premises.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Edu minister finds just one student during surprise college visit in Rajshahi",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFpcWJZY3B1NlFXeHpndEl2dnNXVE1iX1N0Q2xONDB0X0V2TWZZUmxDLVZKVkZVWnEwLWVTWHhlV2NoSmU0bW1LaGVkMFBLN1IwcURyV0dZZTBGQ2JQNmlKTzgwRTlhUmRGcmd4bWhaR0FiRUZYTTJNU1UtS2VpcGZOUjlybWw5alZvMjNwQmpfLVlNWXBiZ3ExNHbSAaIBQVVfeXFMUFVRNm1KRERlLTJJOXhxR1l0T3dYeHJuNGJyX2VuOFNjM1ExWlhjQkktZ21BSVpVSFNWdFBCTmF3YmFDcG5DU2RHRjJXLWk3WkhPUU1FNnp4TFQxY0VfUkNkNDQ0ZEE1dmo2TlFWQ0diaWVjOW5zZjBINUVhQS01NlZUVDdwNkVzQlBneUc2NXZpNzlRcE5XTEp1WnVrLXBjT1JR?oc=5"
+        }
+      ],
+      "start": 335.1
+    },
+    {
+      "id": "s19",
+      "section": "Economy",
+      "headline": "Dhaka faces tariff risks despite rising imports of American goods",
+      "text": "Turning to the economy, Bangladesh has yet to receive promised duty-free access to the United States for garments manufactured with American cotton, despite committing to major purchases and sharply increasing imports. Washington is now proposing an additional 18 per cent tariff while urging Dhaka to purchase more American yarn. This proposed rate could give rival exporters such as India a significant competitive advantage if New Delhi reaches a trade agreement with the United States.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "How Trump's proposed tariffs for India compare with rival nations",
+          "url": "https://www.tbsnews.net/world/global-economy/how-trumps-proposed-tariffs-india-compare-rival-nations-1615356"
+        },
+        {
+          "name": "The Business Standard",
+          "title": "Boeings, more cotton imports, nothing could stop US tariff",
+          "url": "https://www.tbsnews.net/economy/boeings-more-cotton-imports-nothing-could-stop-us-tariff-1615351"
+        }
+      ],
+      "start": 346.3
+    },
+    {
+      "id": "s20",
+      "section": "Economy",
+      "headline": "Dhaka Stock Exchange extends losses as turnover drops",
+      "text": "The Dhaka Stock Exchange has extended its losing run, with daily market turnover falling by 23 per cent to 707 crore taka. The benchmark DSEX index lost nearly seven points, or 0.13 per cent, to finish the day at 5,526.38 points.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "DSE extends losing streak as turnover drops 23% to Tk707cr",
+          "url": "https://www.tbsnews.net/economy/stocks/dse-extends-losing-streak-turnover-drops-23-tk707cr-1615301"
+        }
+      ],
+      "start": 381.1
+    },
+    {
+      "id": "s21",
+      "section": "Economy",
+      "headline": "Mobile financial accounts blocked in Gopalganj over unusual activity",
+      "text": "Mobile financial service accounts in Gopalganj have been suspended due to excessive transactions. A spokesperson for Bangladesh Bank confirmed that the decision to block the accounts was taken independently by the service provider companies themselves.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "MFS accounts in Gopalganj blocked over excessive transactions: BB",
+          "url": "https://www.tbsnews.net/economy/banking/mfs-accounts-gopalganj-blocked-over-excessive-transactions-bb-1615291"
+        }
+      ],
+      "start": 404
+    },
+    {
+      "id": "s22",
+      "section": "Economy",
+      "headline": "Regulator moves to relax sponsor-director shareholding rule",
+      "text": "The Bangladesh Securities and Exchange Commission is moving to conditionally relax its rule requiring company sponsors and directors to hold a minimum 30 per cent shareholding. The market regulator is also drafting new rules for financial advisers, which will be released for public consultation after clearance.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "BSEC moves to relax 30% sponsor-director shareholding rule conditionally",
+          "url": "https://www.tbsnews.net/economy/stocks/bsec-moves-relax-30-sponsor-director-shareholding-rule-conditionally-1615286"
+        }
+      ],
+      "start": 422.2
+    },
+    {
+      "id": "s23",
+      "section": "Economy",
+      "headline": "Twenty-nine restaurants detected evading value added tax",
+      "text": "Tax authorities have found 29 restaurants evading value added tax on their online sales. Officials have recommended establishing the true sales volumes of these businesses to ensure proper tax collection.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "29 restaurants found evading VAT on online sales",
+          "url": "https://www.tbsnews.net/nbr/29-restaurants-found-evading-vat-online-sales-1615361"
+        }
+      ],
+      "start": 444.7
+    },
+    {
+      "id": "s24",
+      "section": "World",
+      "headline": "UN agencies renew agreement on Rohingya women's rights",
+      "text": "Turning to world news, two United Nations agencies, UN Women and the UNHCR, have renewed their formal partnership to advance the rights of Rohingya women. The announcement comes as Dhaka continues to urge renewed global diplomatic efforts to achieve the repatriation of Rohingya refugees to Myanmar.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "UN Women, UNHCR renew partnership to advance Rohingya women's rights",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2JHUVh5c2JmN3JpMENIU0pzN3ZLR1p4QWZiU3VJT0lWZ3FxSFdzVmVrVHNuTGF3NXdSVWtfZmczTGx5YkpCSkRqNG1hOGgxNVR1MHl4ZFF4TUYtWGQ5Z3lvSEhPLTBfdWNzb0hpcmxXZU5IQk4wRFJtUUhvdGZObmxOalE2eTZlQXNnM3pPeFlGdmFp0gGaAUFVX3lxTFBfUnVsME50QUJEWFlzTU51a1VMa3FQbmY4d2VMM1lBSFBHa3NBajF3WXVGNFRuaDUxM2FsbG9McmZ4d2JQbjJYSnhkVjNwSU1jdlJSTDc2VEZyX2lWejVxYWE0TmdnUVZSNWdvWlhFcWdEbm9Kd2dWTWN4RF9mSnJKSi1GSkNsYTlKdzF4V2pMR0ZTaTItX05KbXc?oc=5"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "title": "Dhaka urges renewed global efforts for Rohingya repatriation",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHlBQjVXZWdnTGh1Rkp1TTUwVUNOemJzc0txWGo4X3Y4b2hlejRTZ21EY2RTTGt1REhPYVFuQnA2QVhjdDVHcFdMMS1uMlNXMHFWODk2QlJyU2R0QTFBZDQwYXhHVGpzamxTRFFBX1pQX1lMOGpqb1c2RXp6T3pENmtRS3UtN0dheWdLUWlHZjI5T1Y5bDZUX1Rkd1FvdXhWN1F3c1Fvem45R0JxN0oza1lZbGrSAbQBQVVfeXFMT2R5QUI1V2VnZ0xodUZKdU01MFVDTnpic3NLcVhqOF92OG9oZXo0U2dtRGNkU0xrdURIT2FRbkJwNkFYY3Q1R3BXTDEtbjJTVzBxVjg5NkJSclNkdEExQWQ0MGF4R1Rqc2psU0RRQV9aUF9ZTDhqam9XNkV6ek96RDZrUUt1LTdHYXlnS1FpR2YyOU9WOWw2VF9UZHdRb3V4VjdRd3NRb3puOUdCcTdKM2tZWWxq?oc=5"
+        }
+      ],
+      "start": 460.4
+    },
+    {
+      "id": "s25",
+      "section": "World",
+      "headline": "India and UAE agree to accelerate joint defence development",
+      "text": "India and the United Arab Emirates have agreed to speed up the joint development of defence equipment. The two nations also pledged to deepen cooperation in military training, artificial intelligence, cyber security, maritime safety, and defence technology.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "India, UAE agree to speed up joint development of defence equipment",
+          "url": "https://www.tbsnews.net/worldbiz/asia/india-uae-agree-speed-joint-development-defence-equipment-1615386"
+        }
+      ],
+      "start": 483.5
+    },
+    {
+      "id": "s26",
+      "section": "World",
+      "headline": "Indonesian gold mine flood leaves 13 dead and many missing",
+      "text": "In Indonesia, the death toll from flooding at an illegal gold mine has risen to 13. Search and rescue operations are ongoing, with more than a dozen people still reported missing.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Indonesia mine flood death toll rises to 13, with over a dozen missing",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdTQ1Q3FRcWtsQzFsOTgxelQ3Sk1VVGVlZi03cjhkbUFkemFKSHBvaGxmZ3c1ejFwRS1CSkVmTUxDbkJlWm40UUtvTDhqeXFCdnF1RERmb181VlhuUzN2ejFEZkVYVjNJNGU0UGRsR1hIbGxiUnVSazVZdjhBcXN1R3J6R0plcFpTZm12eVZyWmpOYWt3WFJRU2J5SHZfaDF30gGgAUFVX3lxTFB1NDVDcVFxa2xDMWw5ODF6VDdKTVVUZWVmLTdyOGRtQWR6YUpIcG9obGZndzV6MXBFLUJKRWZNTENuQmVabjRRS29MOGp5cUJ2cXVERGZvXzVWWG5TM3Z6MURmRVhWM0k0ZTRQZGxHWEhsbGJSdVJrNVl2OEFxc3VHcnpHSmVwWlNmbXZ5VnJaak5ha3dYUlFTYnlIdl9oMXc?oc=5"
+        }
+      ],
+      "start": 502.9
+    },
+    {
+      "id": "s27",
+      "section": "World",
+      "headline": "Air strikes hit Yemeni capital following Houthi attack on Riyadh",
+      "text": "Air strikes have struck the Houthi-held capital of Yemen, Sanaa. The attacks followed an earlier offensive launched by the Houthi movement targeting the Saudi Arabian capital, Riyadh.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Yemen’s Houthi-held capital hit after group targets Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUVBaDNhR1kyeVVqWWNrcl82YU40aDVoOUVkdWRWZ1ZjanJ1TUlkQUtlb3VRLTJHdGdEbmN3RmRfVlpsalRVdGllTWhOTVJ3ZUFKellRVkhUdzJoOHFqOWpxWU0xMjEzZVRvcVFBVXBydEp4dDFKQmtCdHRScHJ5VVdUZmRZLVhTZUxMQ04yNzJUNnFSekpoU0JGaHd3RzgyTWxQT1pJQXBtb1F0OFHSAa4BQVVfeXFMTWVFQWgzYUdZMnlVallja3JfNmFONGg1aDlFZHVkVmdWY2pydU1JZEFLZW91US0yR3RnRG5jd0ZkX1ZabGpUVXRpZU1oTk1Sd2VBSnpZUVZIVHcyaDhxajlqcVlNMTIxM2VUb3FRQVVwcnRKeHQxSkJrQnR0UnByeVVXVGZkWS1YU2VMTENOMjcyVDZxUnpKaFNCRmh3d0c4Mk1sUE9aSUFwbW9RdDhR?oc=5"
+        }
+      ],
+      "start": 516.8
+    },
+    {
+      "id": "s28",
+      "section": "Sport",
+      "headline": "South Africa adjust cricket squads for Bangladesh series",
+      "text": "In sport, South Africa have made changes to their one-day international and Twenty20 squads for their upcoming series against Bangladesh. The alterations were made after pace bowler Gerald Coetzee suffered a muscle injury during a domestic match.",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "title": "South Africa make changes to squads for ODI, T20I series against Bangladesh",
+          "url": "https://www.tbsnews.net/sports/cricket/south-africa-make-changes-squads-odi-t20i-series-against-bangladesh-1615311"
+        }
+      ],
+      "start": 530.3
+    },
+    {
+      "id": "s29",
+      "section": "Sport",
+      "headline": "Sapna recalled to national squad for Singapore friendlies",
+      "text": "Forward Sirat Jahan Sapna has returned to the Bangladesh women's football team as the national squad was announced for upcoming friendly matches against Singapore.",
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "title": "Sapna returns as Bangladesh announce squad for Singapore friendlies",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ09BUzJjd1A1ZmhKTEJ4THByeEZSRFA3OTBERGg3dmFBRDJtSS1HbTdCTjB6UjJkZkZBT2tnWDdkODJ1NEtrX3F0LW5uUFpoa1pmczRfSmkyNk1ZZ1lpM2RfYkVQajNiSDJqY1RZVnRiSGVrc0F6SWpBN3BqbFhxY29SRklfX1RsbG5JN0luNUJTeGJuVTgzNXo3bF8xQdIBowFBVV95cUxPUl9TbUU0czU2SklzdWYyVlJZd2Z6clJkS3hUall6bW9fbE5FdWVtamNuOHItRWxrVnFocFJlODNqTE5ORzZ0MEI0YTRQQ19BY0tMdTdaQUd0OFVCdTdBMTFkdVdVMDB4NmtPUFRtVjMydW9fOENKNzZLMDlfTlVuOHBoeVlxaTVPMmhLaFVzY1BPUkhvUzk2U2YzYUNBNGt1UW00?oc=5"
+        }
+      ],
+      "start": 548.7
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "ousted",
+      "meaning": "removed from power or a position of authority",
+      "example": "India has begun to recognise the difficulties of keeping the ousted prime minister Sheikh Hasina on its soil, according to State Minister for Foreign Affairs Humaiun Kobir."
+    },
+    {
+      "word": "alliance",
+      "meaning": "an agreement between groups to work together towards a common aim",
+      "example": "Some of those involved had previously helped establish the National Citizen Party, but later resigned from the organisation because of its alliance with Jamaat-e-Islami."
+    },
+    {
+      "word": "mobilising",
+      "meaning": "organising people to take collective action or participate in an event",
+      "example": "Officers alleged that the two individuals were mobilising people for party processions, providing funding for rallies, and staying in regular contact with central party leaders."
+    },
+    {
+      "word": "unannounced",
+      "meaning": "happening without prior warning or notice",
+      "example": "The education minister made an unannounced inspection visit to a college in Rajshahi, only to discover a single student present on the premises."
+    },
+    {
+      "word": "advantage",
+      "meaning": "a condition that puts someone in a better or more favourable position",
+      "example": "This proposed rate could give rival exporters such as India a significant competitive advantage if New Delhi reaches a trade agreement with the United States."
+    },
+    {
+      "word": "repatriation",
+      "meaning": "the process of returning someone to their own country",
+      "example": "The announcement comes as Dhaka continues to urge renewed global diplomatic efforts to achieve the repatriation of Rohingya refugees to Myanmar."
+    }
+  ],
+  "feeds": [
+    {
+      "name": "The Daily Star",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "The Daily Star",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "The Business Standard",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "name": "Dhaka Tribune",
+      "ok": true,
+      "items": 28
+    },
+    {
+      "name": "Prothom Alo English",
+      "ok": true,
+      "items": 0
+    }
+  ]
+}
