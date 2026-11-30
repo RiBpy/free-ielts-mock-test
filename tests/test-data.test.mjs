@@ -71,7 +71,8 @@ test("listening references point to real script lines that contain text answers"
           for (const ref of [q.ref, ...(q.refs ?? [])]) {
             assert.ok(index[ref], `${g.id}: unknown ref ${ref}`);
             assert.equal(index[ref].partId, s.id, `${ref} is not in ${s.id}`);
-            assert.ok(s.audio.lines[ref] !== undefined, `${ref} has no audio timing`);
+            // Daily tests are read aloud by the browser, so they have no recorded timings.
+            if (!s.audio.tts) assert.ok(s.audio.lines[ref] !== undefined, `${ref} has no audio timing`);
           }
           if (g.inputType === "text") {
             const line = index[q.ref].text.toLowerCase();

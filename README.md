@@ -70,8 +70,8 @@ lib/
   news/                   News Today: feed reader, bulletin writer and checks, dates, saved bulletin
 components/news/          News Today player (kept in the site layout so it plays across pages) and page
 content/news/             the latest News Today bulletin (JSON, committed by the daily job)
-scripts/                  audio generation (Kokoro TTS) and the News Today job (news-today.mjs)
-.github/workflows/        daily News Today job
+scripts/                  audio generation (Kokoro TTS), the News Today job (news-today.mjs) and the daily tests job (daily-tests.mjs)
+.github/workflows/        daily News Today and daily Listening test jobs
 tests/                    node:test suites
 ```
 
@@ -104,7 +104,7 @@ tests/                    node:test suites
 
 | Option | Set in `.env.local` | Notes |
 | --- | --- | --- |
-| **Recommended: Gemini + Groq** | `AI_PROVIDER=gemini`, `GEMINI_API_KEY=…` (from Google AI Studio)<br>`TRANSCRIPTION_PROVIDER=groq`, `GROQ_API_KEY=…` (from console.groq.com) | Gemini's free tier gives a strong model with long output, so the full A–H reports fit. The default model is `gemini-3.8-flash` (Google no longer offers `gemini-2.5-flash` to new keys); if it is retired (404) or busy (503), `gemini-3.5-flash` and then `gemini-flash-latest` are tried. Setting `AI_MODEL` pins one model and turns the fallback off. Groq's free Whisper gives the word timestamps Speaking needs. |
+| **Recommended: Gemini + Groq** | `AI_PROVIDER=gemini`, `GEMINI_API_KEY=…` (from Google AI Studio)<br>`TRANSCRIPTION_PROVIDER=groq`, `GROQ_API_KEY=…` (from console.groq.com) | Gemini's free tier gives a strong model with long output, so the full A–H reports fit. The default model is `gemini-3.8-flash` (Google no longer offers `gemini-2.5-flash` to new keys); if it is retired (404), busy (503) or out of quota (429), `gemini-3.5-flash` and then `gemini-flash-latest` are tried. Setting `AI_MODEL` pins one model and turns the fallback off; `AI_MODEL=model-a,model-b` pins a list instead. **The free tier allows about 20 requests per model per day** (shared by every visitor, resetting at midnight Pacific time), and one new Listening test takes 4–10 requests. A model whose daily quota is used up is skipped until it resets, and visitors are told when that will be. `gemini-flash-latest` is an alias of `gemini-3.8-flash` and shares its quota. Turning on billing for the key's Google Cloud project removes these limits; a Google AI Pro (Gemini app) subscription does not. Groq's free Whisper gives the word timestamps Speaking needs. |
 | Groq only | `AI_PROVIDER=groq`, `TRANSCRIPTION_PROVIDER=groq`, `GROQ_API_KEY=…` | One free key for everything (default model `openai/gpt-oss-120b`). Free tokens-per-minute limits are tight, so several users at once will hit "try again later". |
 | OpenRouter free models | `AI_PROVIDER=openrouter`, `OPENROUTER_API_KEY=…`, `AI_MODEL=<a model ending in :free>` | Which models are free changes often; check openrouter.ai/models. Daily request caps are low. No transcription, so pair it with Groq. |
 | Ollama (your own computer) | `AI_PROVIDER=ollama`, optional `AI_MODEL` (default `qwen2.5:14b`) | Free and private with no limits, but only works where the Next.js server can reach Ollama (not on Vercel or similar hosts). Needs a strong machine; small models give noticeably worse feedback. |
@@ -148,6 +148,18 @@ node --import ./tests/register.mjs scripts/generate-audio.mjs speaking speaking-
 The Listening command writes `public/audio/<test-id>/part1-4.mp3` and regenerates `lib/tests/data/<test-id>.timings.json`, which links questions to audio timestamps. Generating a full Listening test takes roughly as long as the audio itself on a laptop CPU. The original Python scripts (`generate-listening-audio.py`, `generate-speaking-audio.py`) still work if you prefer them.
 
 To add a ready-made test: write its data file (and, for Listening, a `.script.json`), register it in `lib/tests/test-data.js`, generate the audio, then run `npm test`.
+
+## Daily Listening tests
+
+Every day a new AI-written Listening test is added to the list, so there is always something fresh without anyone waiting for **New AI test**. The newest 3 are kept, next to the ready-made tests; older ones are removed.
+
+How it is made (`scripts/daily-tests.mjs`, run by `.github/workflows/daily-tests.yml` every day at 14:30 Bangladesh time, just after Google's free quota resets):
+
+1. The same generator as **New AI test** writes all four parts, and every answer is checked against the script.
+2. The test is saved to `lib/tests/data/daily-listening.json` (newest first, at most 3; see `lib/tests/daily.js`) and committed, which redeploys the site. Like the ready-made tests, it lives on the server and its answers are stripped before it reaches the browser. It is read aloud by the browser's voices, so there is no audio to store.
+3. With Gemini, the job uses `gemini-3.5-flash` (falling back to `gemini-3.8-flash`), so it does not use up the quota of the model visitors use. Set the repository variable `DAILY_TESTS_AI_MODEL` to change this.
+
+To set it up, add the `GEMINI_API_KEY` secret (already there if News Today runs) and run the workflow once from the Actions tab. To try it locally: `npm run daily-tests` (add `-- --force` to write today's test again).
 
 ## News Today
 

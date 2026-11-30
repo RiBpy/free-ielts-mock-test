@@ -14,7 +14,7 @@ async function fakeServer(replies) {
       requests.push({ auth: req.headers.authorization, body: JSON.parse(body) });
       const next = replies.shift();
       res.writeHead(next.status ?? 200, { "Content-Type": "application/json" });
-      res.end(JSON.stringify(next.status ? { error: "x" } : { choices: [{ finish_reason: "stop", message: { content: next.content } }] }));
+      res.end(JSON.stringify(next.body ?? (next.status ? { error: "x" } : { choices: [{ finish_reason: "stop", message: { content: next.content } }] })));
     });
   });
   await new Promise((r) => server.listen(0, r));
@@ -76,6 +76,51 @@ test("a retired or busy default model falls back to the next one, but a pinned m
     srv.requests.length = 0;
     await assert.rejects(pinned.generateStructured({ system: "s", prompt: "p", schema: Schema }));
     assert.deepEqual(srv.requests.map((r) => r.body.model), ["my-model"]);
+  } finally {
+    srv.close();
+  }
+});
+
+// What Gemini sends when a model's free daily quota is used up.
+const dailyQuota = (model, seconds = 7200) => ({
+  status: 429,
+  body: [
+    {
+      error: {
+        code: 429,
+        status: "RESOURCE_EXHAUSTED",
+        details: [
+          { "@type": "type.googleapis.com/google.rpc.QuotaFailure", violations: [{ quotaId: "GenerateRequestsPerDayPerProjectPerModel-FreeTier", quotaDimensions: { model } }] },
+          { "@type": "type.googleapis.com/google.rpc.RetryInfo", retryDelay: `${seconds}s` },
+        ],
+      },
+    },
+  ],
+});
+
+test("a model out of daily quota falls back to the next one and is skipped afterwards", async () => {
+  const srv = await fakeServer([dailyQuota("gemini-3.8-flash"), { content: '{"band": 7, "note": "n"}' }, { content: '{"band": 6, "note": "n"}' }]);
+  try {
+    const p = createOpenAICompatibleProvider({ ...base, provider: "gemini", apiKey: "k", baseUrl: srv.url });
+    assert.equal((await p.generateStructured({ system: "s", prompt: "p", schema: Schema })).band, 7);
+    // A new provider (as each site request makes) still remembers the used-up quota.
+    const again = createOpenAICompatibleProvider({ ...base, provider: "gemini", apiKey: "k", baseUrl: srv.url });
+    assert.equal((await again.generateStructured({ system: "s", prompt: "p", schema: Schema })).band, 6);
+    assert.deepEqual(srv.requests.map((r) => r.body.model), ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash"]);
+  } finally {
+    srv.close();
+  }
+});
+
+test("AI_MODEL can list fallbacks, and a used-up daily quota says when it resets", async () => {
+  const srv = await fakeServer([dailyQuota("a", 3 * 3600), dailyQuota("b", 3 * 3600)]);
+  try {
+    const p = createOpenAICompatibleProvider({ ...base, provider: "gemini", apiKey: "k", baseUrl: srv.url, model: "a, b" });
+    assert.equal(p.model, "a");
+    await assert.rejects(p.generateStructured({ system: "s", prompt: "p", schema: Schema }), (e) => e.code === "quota_exhausted" && /about 3 hours/.test(e.message));
+    // Both are known to be used up, so no request is spent finding out again.
+    await assert.rejects(p.generateStructured({ system: "s", prompt: "p", schema: Schema }), (e) => e.code === "quota_exhausted");
+    assert.deepEqual(srv.requests.map((r) => r.body.model), ["a", "b"]);
   } finally {
     srv.close();
   }

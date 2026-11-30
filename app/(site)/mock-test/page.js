@@ -1,4 +1,5 @@
-import { Clock, ListOrdered, Gauge } from "lucide-react";
+import { CalendarDays, Clock, ListOrdered, Gauge } from "lucide-react";
+import { Badge } from "@/components/ui/Badge";
 import { MODULES, MODULE_ORDER } from "@/lib/tests/test-data";
 import { MODULE_ICONS } from "@/components/home/ModuleCards";
 import { ButtonLink } from "@/components/ui/Button";
@@ -61,6 +62,14 @@ export default function MockTestPage() {
                       <h3 className="font-semibold">{t.title}</h3>
                       <ProgressBadge module={id} testId={t.id} />
                     </div>
+                    {t.daily && (
+                      <div className="mt-2 flex flex-wrap gap-2">
+                        <Badge tone="accent">
+                          <CalendarDays className="size-3.5" aria-hidden /> Daily test
+                        </Badge>
+                        <Badge>Read aloud by your browser</Badge>
+                      </div>
+                    )}
                     <p className="mt-1 text-sm leading-6 text-ink-soft">{t.summary}</p>
                     <dl className="mt-4 grid gap-2 text-sm text-ink-soft sm:grid-cols-3">
                       <div className="flex items-center gap-2">

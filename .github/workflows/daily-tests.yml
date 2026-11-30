@@ -1,0 +1,63 @@
+# Writes one new AI Listening test every day and commits it, so the site
+# redeploys with it. Only the newest 3 daily tests are kept (lib/tests/daily.js).
+#
+# Repository settings needed (Settings → Secrets and variables → Actions):
+#   secrets:   GEMINI_API_KEY (or the key for your AI_PROVIDER)
+#   variables: AI_PROVIDER (optional, default gemini),
+#              DAILY_TESTS_AI_MODEL (optional; with Gemini the default is
+#              "gemini-3.5-flash,gemini-3.8-flash", see scripts/daily-tests.mjs)
+name: Daily tests
+
+on:
+  schedule:
+    # 14:30 in Bangladesh (UTC+6), just after Google's free daily quota resets
+    # at midnight Pacific time, so the job gets first use of the day's quota.
+    - cron: "30 8 * * *"
+  workflow_dispatch: # "Run workflow" button, to add today's test on demand
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-tests
+  cancel-in-progress: false
+
+jobs:
+  listening:
+    runs-on: ubuntu-latest
+    # Usually 2-5 minutes; one retry after a failed attempt can add more.
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Write today's Listening test
+        run: npm run daily-tests
+        env:
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+          AI_MODEL: ${{ vars.DAILY_TESTS_AI_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/tests/data/daily-listening.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "Daily Listening test: $(TZ=Asia/Dhaka date +%F)"
+          # News Today also pushes to this branch; pick up anything it pushed meanwhile.
+          git pull --rebase
+          git push
