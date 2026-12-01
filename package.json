@@ -8,8 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "test": "node --conditions=react-server --import ./tests/register.mjs --test tests/*.test.mjs",
-    "daily-tests": "node --conditions=react-server --env-file-if-exists=.env.local --import ./tests/register.mjs scripts/daily-tests.mjs",
-    "news": "node --conditions=react-server --env-file-if-exists=.env.local --import ./tests/register.mjs scripts/news-today.mjs"
+    "daily-tests": "node --conditions=react-server --env-file-if-exists=.env.local --import ./tests/register.mjs scripts/daily-tests.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.3.0",

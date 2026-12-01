@@ -3,17 +3,15 @@
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { useMiniPlayerVisible } from "@/components/news/NewsAudioProvider";
 
 const SHOW_AFTER_PX = 600;
 
 /**
  * A round "back to top" button that appears once the page has been scrolled
- * down. It sits above the News Today mini player when that is showing.
+ * down.
  */
 export function BackToTop() {
   const [shown, setShown] = useState(false);
-  const raised = useMiniPlayerVisible();
 
   useEffect(() => {
     let frame = 0;
@@ -51,7 +49,7 @@ export function BackToTop() {
       title="Back to top"
       className={cn(
         "no-print fixed right-4 z-40 grid size-11 place-items-center rounded-full border border-line-strong bg-surface text-ink-soft shadow-md transition-all duration-200 hover:bg-canvas hover:text-ink sm:right-6",
-        raised ? "bottom-20" : "bottom-4 sm:bottom-6",
+        "bottom-4 sm:bottom-6",
         shown ? "visible translate-y-0 opacity-100" : "invisible translate-y-2 opacity-0",
       )}
     >

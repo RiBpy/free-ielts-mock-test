@@ -6,13 +6,13 @@ import { ButtonLink } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
 import { ProgressBadge } from "@/components/mock/ProgressBadge";
 import { ModuleActions } from "@/components/mock/ModuleActions";
+import { GENERATORS } from "@/lib/ai/generate";
 
 export const metadata = { title: "Choose a mock test" };
 
 function questionLabel(test) {
   if (test.questionCount) return `${test.questionCount} questions`;
   if (test.module === "writing") return "Task 1 (150+ words) and Task 2 (250+ words)";
-  if (test.module === "speaking") return `${test.parts.length} parts, recorded`;
   return "";
 }
 
@@ -25,8 +25,9 @@ export default function MockTestPage() {
         rules, or <strong className="font-medium text-ink">practice mode</strong>, which relaxes them. You choose the mode on the next screen.
       </p>
       <p className="mt-2 max-w-2xl text-ink-soft">
-        Pick a ready-made test, press <strong className="font-medium text-ink">Random new test</strong> for one you have not taken yet, or press{" "}
-        <strong className="font-medium text-ink">New AI test</strong> to have a brand-new test written for you.
+        Two new Listening tests are added every day, each replacing one from the day before. Pick a test, or press{" "}
+        <strong className="font-medium text-ink">Random new test</strong> for one you have not taken yet. For Writing, <strong className="font-medium text-ink">New AI test</strong> writes
+        brand-new tasks for you.
       </p>
       <Alert tone="info" className="mt-6 max-w-3xl">
         Your answers are saved in this browser while you work, so you can recover a test if the page reloads. They are lost if you clear
@@ -53,7 +54,7 @@ export default function MockTestPage() {
                     </p>
                   </div>
                 </div>
-                <ModuleActions module={id} testIds={m.tests.map((t) => t.id)} />
+                <ModuleActions module={id} testIds={m.tests.map((t) => t.id)} aiTests={Boolean(GENERATORS[id])} />
               </div>
               <ul className="mt-4 grid gap-4 md:grid-cols-2">
                 {m.tests.map((t) => (
@@ -65,9 +66,8 @@ export default function MockTestPage() {
                     {t.daily && (
                       <div className="mt-2 flex flex-wrap gap-2">
                         <Badge tone="accent">
-                          <CalendarDays className="size-3.5" aria-hidden /> Daily test
+                          <CalendarDays className="size-3.5" aria-hidden /> New today
                         </Badge>
-                        <Badge>Read aloud by your browser</Badge>
                       </div>
                     )}
                     <p className="mt-1 text-sm leading-6 text-ink-soft">{t.summary}</p>

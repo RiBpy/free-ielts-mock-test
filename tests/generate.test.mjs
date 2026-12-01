@@ -2,13 +2,15 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { GENERATORS } from "@/lib/ai/generate";
+import { generateListeningTest } from "@/lib/ai/generate/listening";
+import { GenerationProblem } from "@/lib/ai/generate/shared";
+import { LISTENING_PART1 } from "@/lib/ai/generate/topics";
 import { stripOptionLetters } from "@/lib/ai/generate/shared";
 import { allNumbers, groupNumbers, scriptLineIndex } from "@/lib/tests/test-data";
 import { exceedsLimit } from "@/lib/scoring/answer-check";
 import { markObjectiveAttempt } from "@/lib/scoring/mark-objective";
 import { sealTest, openTest } from "@/lib/tests/sealed";
 import { toPublicTest } from "@/lib/tests/public";
-import { examinerLines, speakingSteps } from "@/lib/tests/speaking";
 
 /* ---------- Canned AI output, chosen by what the prompt asks for ---------- */
 
@@ -96,64 +98,6 @@ const LISTENING = {
   },
 };
 
-const para = (topic, n) => `${topic} paragraph ${n} describes an important idea. It explains how people studied ${topic} over many years. Scholars still discuss the evidence today.`;
-const judge = (statement, answer, evidence) => ({ statement, answer, evidence, explanation: "See the passage." });
-const rgap = (before, answer, evidence, after = "") => ({ before, after, answer, evidence, explanation: "See the passage." });
-const rmcq = (question, correct, evidence) => ({ question, options: ["one", "two", "three", "four"], correct, evidence, explanation: "See the passage." });
-
-const READING = {
-  1: {
-    title: "The History of Salt",
-    paragraphs: ["Salt was traded across deserts by camel caravans.", "Roman soldiers were sometimes paid an allowance to buy salt.", "Salt preserved fish and meat for long voyages.", "Many towns grew up near salt mines.", "Taxes on salt caused anger in several countries.", "Today salt is cheap and widely available."],
-    tfng: [
-      judge("Salt crossed deserts.", "TRUE", "Salt was traded across deserts by camel caravans."),
-      judge("Soldiers were paid in salt only.", "FALSE", "paid an allowance to buy salt"),
-      judge("Salt was used on voyages.", "TRUE", "Salt preserved fish and meat for long voyages."),
-      judge("Salt mines were dangerous.", "NOT GIVEN", "Many towns grew up near salt mines."),
-      judge("Salt taxes were popular.", "FALSE", "Taxes on salt caused anger in several countries."),
-      judge("Salt is expensive today.", "FALSE", "Today salt is cheap and widely available."),
-      judge("Caravans used horses.", "NOT GIVEN", "traded across deserts by camel caravans"),
-    ],
-    notesHeading: "Salt",
-    notes: [
-      { ...rgap("Carried by", "camel", "by camel caravans", "caravans"), section: "Trade" },
-      { ...rgap("Soldiers received an", "allowance", "paid an allowance to buy salt"), section: "Trade" },
-      { ...rgap("Preserved fish and", "meat", "Salt preserved fish and meat"), section: "Uses" },
-      { ...rgap("Towns grew near", "mines", "near salt mines"), section: "Uses" },
-      { ...rgap("Taxes caused", "anger", "caused anger"), section: "Politics" },
-      { ...rgap("Now salt is", "cheap", "salt is cheap"), section: "Politics" },
-    ],
-  },
-  2: {
-    title: "How Bridges Survive Earthquakes",
-    paragraphs: ["A", "B", "C", "D", "E", "F"].map((l, i) => ({ text: para("Bridges", i + 1) + ` Section ${l} mentions flexible bearings.`, heading: `Main idea ${l}` })),
-    extraHeadings: ["An unrelated idea", "A second distractor", "A third distractor"],
-    mcq: [rmcq("Q19?", "A", "Section A mentions flexible bearings."), rmcq("Q20?", "B", "Scholars still discuss the evidence today."), rmcq("Q21?", "C", "not in the passage at all"), rmcq("Q22?", "D", "explains how people studied Bridges")],
-    sentences: [rgap("Engineers use flexible", "bearings", "mentions flexible bearings"), rgap("People studied", "Bridges", "people studied Bridges"), rgap("Scholars discuss the", "evidence", "discuss the evidence"), rgap("It describes an important", "idea", "an important idea")],
-  },
-  3: {
-    title: "In Defence of Slow Travel",
-    paragraphs: ["I believe trains are better than planes for short trips.", "In my view, the journey itself has value.", "Critics say trains are too slow, and they are partly right.", "Prices must fall before most people will switch.", "Governments should invest in night trains.", "Slow travel will never suit everyone."],
-    ynng: [
-      judge("Trains suit short trips.", "YES", "I believe trains are better than planes for short trips."),
-      judge("Journeys have no value.", "NO", "the journey itself has value"),
-      judge("Critics are always wrong.", "NO", "they are partly right"),
-      judge("Trains are safer.", "NOT GIVEN", "Critics say trains are too slow"),
-      judge("Night trains need investment.", "YES", "Governments should invest in night trains."),
-    ],
-    mcq: [rmcq("Q32?", "A", "I believe trains"), rmcq("Q33?", "B", "the journey itself has value"), rmcq("Q34?", "C", "Prices must fall"), rmcq("Q35?", "D", "will never suit everyone")],
-    summaryHeading: "Slow travel",
-    summary: [
-      { before: "The writer prefers", answer: "trains", after: "for short trips.", evidence: "trains are better", explanation: "x" },
-      { before: "The journey has", answer: "value", after: ".", evidence: "has value", explanation: "x" },
-      { before: "Critics are partly", answer: "right", after: ".", evidence: "partly right", explanation: "x" },
-      { before: "Prices must", answer: "fall", after: ".", evidence: "Prices must fall", explanation: "x" },
-      { before: "Governments should fund night", answer: "services", after: ".", evidence: "invest in night trains", explanation: "x" },
-    ],
-    distractors: ["planes", "cars", "rise", "wrong"],
-  },
-};
-
 const WRITING = {
   academicTask1: {
     chartKind: "line",
@@ -173,22 +117,6 @@ const WRITING = {
   generalTask2: { type: "discussion", statement: "Some people prefer to work alone, while others prefer teams.", question: "Discuss both these views and give your own opinion." },
 };
 
-const SPEAKING = {
-  part1: [
-    { topic: "Music", questions: ["Let's talk about music. Do you like music", "What music do you listen to?", "Did you learn an instrument?"] },
-    { topic: "Mornings", questions: ["Let's talk about mornings. Are you a morning person?", "What do you do first?", "Do weekends differ?"] },
-  ],
-  cueCard: { task: "Describe a journey you remember well.", bullets: ["where you went", "who you went with", "what happened"], closing: "and explain why you remember it.", shortTopic: "a journey you remember well" },
-  roundOff: "Do you enjoy long journeys",
-  part3: [
-    { question: "Why do people travel?", followUp: "Is that changing?" },
-    { question: "Is travel too cheap?", followUp: "" },
-    { question: "How will travel change?", followUp: "Why?" },
-    { question: "Should flights be taxed?", followUp: "" },
-    { question: "Is tourism good for cities?", followUp: "Can you give an example?" },
-  ],
-};
-
 function fakeProvider() {
   const calls = [];
   return {
@@ -199,11 +127,8 @@ function fakeProvider() {
       calls.push(prompt);
       let raw;
       const listening = prompt.match(/Write Part (\d) of an original IELTS Listening/);
-      const reading = prompt.match(/Passage (\d) \(questions/);
       if (listening) raw = LISTENING[listening[1]];
-      else if (reading) raw = READING[reading[1]];
       else if (/four tasks of an original IELTS Writing/.test(prompt)) raw = WRITING;
-      else if (/original IELTS Speaking test/.test(prompt)) raw = SPEAKING;
       else throw new Error(`unexpected prompt: ${prompt.slice(0, 80)}`);
       // The canned output must itself satisfy the schema the generator asked for.
       return zodOutputFormat(schema).parse(JSON.stringify(raw));
@@ -233,7 +158,7 @@ function checkObjective(t) {
 }
 
 test("a generated Listening test is complete, valid and markable", async () => {
-  const t = await GENERATORS.listening(fakeProvider());
+  const t = await generateListeningTest(fakeProvider());
   checkObjective(t);
   assert.match(t.id, /^gen-listening-/);
   const lines = scriptLineIndex(t.script);
@@ -264,7 +189,7 @@ test("a generated Listening test is complete, valid and markable", async () => {
 });
 
 test("the public version of a generated Listening test carries speech but no answers", async () => {
-  const t = await GENERATORS.listening(fakeProvider());
+  const t = await generateListeningTest(fakeProvider());
   const pub = toPublicTest(t);
   const json = JSON.stringify(pub);
   assert.equal(pub.script, undefined);
@@ -274,29 +199,7 @@ test("the public version of a generated Listening test carries speech but no ans
   assert.deepEqual(Object.keys(pub.sections[0].audio).sort(), ["duration", "tts"]);
 });
 
-test("a generated Reading test is complete and every evidence quote is in its passage", async () => {
-  const t = await GENERATORS.reading(fakeProvider());
-  checkObjective(t);
-  for (const s of t.sections) {
-    const text = s.passage.paragraphs.map((p) => p.text).join("\n");
-    for (const g of s.groups) {
-      for (const q of g.questions) {
-        if (q.evidence) assert.ok(text.includes(q.evidence), `Q${q.number} evidence: ${q.evidence}`);
-        if (g.inputType === "text") assert.ok(q.answer.some((a) => q.evidence.toLowerCase().includes(a.toLowerCase())), `Q${q.number} answer in evidence`);
-      }
-    }
-  }
-  // Evidence that is not in the passage is dropped rather than shown.
-  assert.equal(t.sections[1].groups[1].questions[2].evidence, undefined);
-  // Headings: the example heading is not used again, and every answer is a different heading.
-  const headings = t.sections[1].groups[0];
-  const answers = headings.questions.map((q) => q.answer[0]);
-  assert.equal(new Set(answers).size, 5);
-  assert.ok(!answers.includes(headings.example.answer));
-  assert.equal(headings.options.length, 9);
-});
-
-test("generated Writing and Speaking tests have the shape the runners expect", async () => {
+test("a generated Writing test has the shape the runner expects", async () => {
   const w = await GENERATORS.writing(fakeProvider());
   const figure = w.variants.academic.task1.figure;
   if (figure.kind === "table") {
@@ -310,13 +213,6 @@ test("generated Writing and Speaking tests have the shape the runners expect", a
   assert.ok(w.variants.general.task1.prompt.includes("• say what you want the council to do"));
   assert.match(w.variants.academic.task2.prompt, /Give reasons for your answer/);
 
-  const s = await GENERATORS.speaking(fakeProvider());
-  assert.equal(s.tts, true);
-  const steps = speakingSteps(s);
-  assert.equal(steps.filter((x) => x.kind === "question").length, 6 + 1 + 5);
-  assert.equal(s.parts[2].questions.filter((q) => q.followUp).length, 3);
-  assert.ok(examinerLines(s).every((l) => l.text && l.id));
-  assert.equal(s.parts[1].roundOff.text, "Do you enjoy long journeys?");
 });
 
 test("letters the AI adds to option texts are removed, but only when every option has one", () => {
@@ -325,13 +221,75 @@ test("letters the AI adds to option texts are removed, but only when every optio
 });
 
 test("sealed tokens round-trip and reject tampering or the wrong test", async () => {
-  const t = await GENERATORS.speaking(fakeProvider());
+  const t = await GENERATORS.writing(fakeProvider());
   const token = sealTest(t);
-  assert.deepEqual(openTest(token, { module: "speaking", testId: t.id }), t);
-  assert.equal(openTest(token, { module: "writing" }), null);
-  assert.equal(openTest(token, { testId: "gen-speaking-other" }), null);
+  assert.deepEqual(openTest(token, { module: "writing", testId: t.id }), t);
+  assert.equal(openTest(token, { module: "listening" }), null);
+  assert.equal(openTest(token, { testId: "gen-writing-other" }), null);
   const parts = token.split(".");
   const flipped = parts[3][0] === "A" ? "B" : "A";
   assert.equal(openTest([...parts.slice(0, 3), flipped + parts[3].slice(1)].join("."), {}), null);
   assert.equal(openTest("nonsense"), null);
+});
+
+test("with a seed, topics are taken in turn, so consecutive tests differ", async () => {
+  const topicOf = async (seed) => {
+    const provider = fakeProvider();
+    await generateListeningTest(provider, { seed });
+    const prompt = provider.calls.find((c) => c.includes("Write Part 1"));
+    return LISTENING_PART1.find((t) => prompt.includes(t));
+  };
+  assert.equal(await topicOf(0), LISTENING_PART1[0]);
+  assert.equal(await topicOf(1), LISTENING_PART1[1]);
+  assert.equal(await topicOf(LISTENING_PART1.length), LISTENING_PART1[0]);
+});
+
+test("a part the reviewer rejects is written again, with the objections in the prompt", async () => {
+  const provider = fakeProvider();
+  const reviewed = [];
+  const review = async (partNo) => {
+    reviewed.push(partNo);
+    if (partNo === 2 && reviewed.filter((n) => n === 2).length === 1) throw new GenerationProblem("- Q12: two options are both correct.");
+  };
+  const t = await generateListeningTest(provider, { review, tries: 3 });
+  assert.equal(allNumbers(t).length, 40);
+  assert.equal(reviewed.filter((n) => n === 2).length, 2);
+  const part2Prompts = provider.calls.filter((c) => c.includes("Write Part 2"));
+  assert.equal(part2Prompts.length, 2);
+  assert.match(part2Prompts[1], /A reviewer rejected an earlier draft[\s\S]*Q12: two options are both correct/);
+
+  // A part the reviewer never accepts stops the test.
+  const never = async () => {
+    throw new GenerationProblem("- always wrong");
+  };
+  await assert.rejects(generateListeningTest(fakeProvider(), { review: never, tries: 2 }), (e) => e.code === "malformed");
+});
+
+test("the reviewer sees the script and answer key, rejects must-fix problems and waits out rate limits", async () => {
+  const { createReviewer, describePart } = await import("@/lib/ai/generate/review");
+  const t = await generateListeningTest(fakeProvider());
+  const part = { lines: t.script.parts[0].lines, groups: t.sections[0].groups };
+  const text = describePart(1, part);
+  assert.match(text, /\[p1-02\] Tom: Hi, my name is Tom Baxter\./);
+  assert.match(text, /Q1 → answer: Baxter \(line p1-02\)/);
+  assert.ok(!text.includes("Part 1. You will hear"), "narrator lines are left out");
+
+  const replies = [
+    Object.assign(new Error("busy"), { code: "rate_limited" }),
+    { problems: [{ question: 3, severity: "minor", issue: "Could be livelier." }], verdict: "publish" },
+    { problems: [{ question: 4, severity: "must-fix", issue: "Both lake and reservoir fit." }], verdict: "rewrite" },
+  ];
+  const seen = [];
+  const reviewerModel = {
+    async generateStructured({ prompt }) {
+      seen.push(prompt);
+      const next = replies.shift();
+      if (next instanceof Error) throw next;
+      return next;
+    },
+  };
+  const review = createReviewer(reviewerModel, { log: () => {}, rateLimitWaitMs: 1 });
+  await review(1, part);
+  await assert.rejects(review(1, part), (e) => e instanceof GenerationProblem && /Q4: Both lake and reservoir fit/.test(e.message));
+  assert.equal(seen.length, 3);
 });

@@ -1,7 +1,7 @@
 const FAQ = [
   {
     q: "Is this really free?",
-    a: "Yes. Every test can be taken without an account, and Listening and Reading are marked instantly in your browser session at no cost. Writing and Speaking feedback uses a paid AI service, so the site operator may limit how many evaluations can be requested. You will always be told before anything is sent for evaluation.",
+    a: "Yes. Every test can be taken without an account, and Listening is marked instantly at no cost. Writing feedback uses an AI service with a limited free allowance, so the number of evaluations per hour is limited. You will always be told before anything is sent for evaluation.",
   },
   {
     q: "Are these official IELTS scores?",
@@ -9,23 +9,19 @@ const FAQ = [
   },
   {
     q: "How accurate are the band estimates?",
-    a: "Listening and Reading answers are marked against a fixed answer key, so your raw score is exact for this test. The conversion from raw score to band uses widely published indicative tables, and real tests vary slightly. Writing and Speaking bands are produced by an AI model applying the public band descriptors. They have not been validated against certified examiners, so treat them as a guide to your strengths and weaknesses, not a prediction.",
+    a: "Listening answers are marked against a fixed answer key, so your raw score is exact for this test. The conversion from raw score to band uses widely published indicative tables, and real tests vary slightly. Writing bands are produced by an AI model applying the public band descriptors. They have not been validated against certified examiners, so treat them as a guide to your strengths and weaknesses, not a prediction.",
   },
   {
-    q: "Why doesn't my Speaking report include a pronunciation score?",
-    a: "Pronunciation cannot be judged reliably from a text transcript. Unless the site has a dedicated audio pronunciation-assessment service configured, the report says pronunciation was not assessed instead of guessing, and it does not calculate an overall Speaking band from three criteria.",
-  },
-  {
-    q: "Where are my answers and recordings stored?",
-    a: "Answers and reports are stored only in your browser's local storage. Nothing is stored on our servers. Speaking recordings stay in the open browser tab and are uploaded to the transcription service only when you choose to submit them. Clearing your browser data, using private browsing or switching devices will lose your progress.",
+    q: "Where are my answers stored?",
+    a: "Answers and reports are stored only in your browser's local storage. Nothing is stored on our servers. Clearing your browser data, using private browsing or switching devices will lose your progress.",
   },
   {
     q: "Are the test materials copied from real exams?",
-    a: "No. All passages, recordings, questions and prompts were written for this site in the IELTS format. The listening audio is generated with an open-source speech synthesis model, so voices are less natural than in the real exam.",
+    a: "No. All recordings, questions and prompts were written for this site in the IELTS format. The listening audio is generated with an open-source speech synthesis model, so voices are less natural than in the real exam.",
   },
   {
-    q: "Will I get the same test every time?",
-    a: "No. There are several ready-made tests for each module, and Random new test picks one you have not taken in this browser. New AI test writes a completely new test for you each time, with its own passages, recordings, questions and prompts. AI-generated tests are checked automatically (every answer must appear in the passage or recording), but they are not reviewed by a person, and their Listening audio is read aloud by your browser's built-in voices.",
+    q: "Where do the daily Listening tests come from?",
+    a: "Two new Listening tests are published every day. Each is written by AI in the IELTS format, checked automatically (every answer must be in the recording, in order and within the word limit), reviewed by a second, independent AI model, and recorded with British and North American voices. A test is published only if it passes every check, and each one stays for a day before a newer test replaces it. They are not reviewed by a person and are not calibrated, so bands are estimates.",
   },
 ];
 

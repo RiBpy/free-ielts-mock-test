@@ -10,8 +10,8 @@ export async function POST(request) {
     return NextResponse.json({ error: "Request body must be JSON." }, { status: 400 });
   }
   const { module, testId, answers, token } = body ?? {};
-  if (module !== "listening" && module !== "reading") {
-    return NextResponse.json({ error: "Only Listening and Reading are marked by answer key." }, { status: 400 });
+  if (module !== "listening") {
+    return NextResponse.json({ error: "Only Listening is marked by answer key." }, { status: 400 });
   }
   const test = resolveTest(module, testId, token);
   if (!test) {
@@ -30,7 +30,6 @@ export async function POST(request) {
     transcript: test.script ?? null,
     audio: recorded ? Object.fromEntries(test.sections.map((s) => [s.id, s.audio.src])) : null,
     timings: recorded ? Object.fromEntries(test.sections.map((s) => [s.id, s.audio.lines])) : null,
-    passages: test.module === "reading" ? test.sections.map((s) => ({ id: s.id, title: s.title, passage: s.passage })) : null,
     conversionTable: test.conversionTable,
   });
 }

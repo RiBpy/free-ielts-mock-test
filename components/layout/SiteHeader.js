@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { ThemeToggle } from "./ThemeToggle";
 
-// The test site's own pages. News Today is an extra with its own floating button (components/news/NewsButton.js).
+// The test site's own pages.
 const NAV = [
   { href: "/mock-test", label: "Mock tests" },
   { href: "/scoring", label: "How scoring works" },

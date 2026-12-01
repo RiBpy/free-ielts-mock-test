@@ -10,12 +10,12 @@ const STEPS = [
   {
     Icon: ListChecks,
     title: "Objective marking where an answer is right or wrong",
-    text: "Listening and Reading are marked against a fixed answer key with defined accepted spellings and word limits. Each answer is explained with the sentence from the passage or the moment in the recording that proves it.",
+    text: "Listening is marked against a fixed answer key with defined accepted spellings and word limits. Each answer is explained, and the script shows the moment in the recording that proves it.",
   },
   {
     Icon: Scale,
-    title: "Criteria-based assessment for Writing and Speaking",
-    text: "An AI model is given the exact task, your complete response and the four public assessment criteria. It must award a band for each criterion and justify every band with evidence from what you actually wrote or said.",
+    title: "Criteria-based assessment for Writing",
+    text: "An AI model is given the exact task, your complete response and the four public assessment criteria. It must award a band for each criterion and justify every band with evidence from what you actually wrote.",
   },
   {
     Icon: ScanSearch,
@@ -25,7 +25,7 @@ const STEPS = [
   {
     Icon: ShieldCheck,
     title: "Limits are stated, not hidden",
-    text: "If a response is too short to assess, or a criterion such as pronunciation cannot be measured from the evidence available, the report says so instead of producing a number.",
+    text: "If a response is too short to assess, or a criterion cannot be judged from the evidence available, the report says so instead of producing a number.",
   },
 ];
 
@@ -40,8 +40,8 @@ export default function HomePage() {
               Prepare for IELTS. Know Your Real Band Score.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-8 text-ink-soft">
-              Practise all four modules, Listening, Reading, Writing and Speaking, for free, under exam conditions. Get strict,
-              criterion-by-criterion feedback that tells you what is holding your score back.
+              Practise IELTS Listening and Writing for free, under exam conditions, with two new Listening tests every day. Get strict,
+              criterion-by-criterion Writing feedback that tells you what is holding your score back.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/mock-test" size="lg">
@@ -59,9 +59,8 @@ export default function HomePage() {
             <p className="text-xs font-medium uppercase tracking-wide text-ink-muted">What you get after each test</p>
             <ul className="mt-4 space-y-3 text-sm">
               {[
-                ["Listening / Reading", "Raw score out of 40, estimated band, every answer explained with evidence"],
+                ["Listening", "Raw score out of 40, estimated band, every answer explained and marked in the script"],
                 ["Writing", "Four criterion bands per task, error table quoting your own sentences, revised example"],
-                ["Speaking", "Transcript, measured pauses and speaking rate, criterion bands with quoted evidence"],
               ].map(([k, v]) => (
                 <li key={k} className="rounded-md border border-line bg-surface px-4 py-3">
                   <p className="font-medium">{k}</p>
@@ -75,7 +74,7 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6" aria-labelledby="modules-heading">
         <h2 id="modules-heading" className="text-2xl font-semibold tracking-tight">
-          Four modules, each in the real exam format
+          Two modules, each in the real exam format
         </h2>
         <p className="mt-2 max-w-2xl text-ink-soft">
           Timers, question navigation and instructions follow the computer-delivered test. Answers are not revealed until you submit.

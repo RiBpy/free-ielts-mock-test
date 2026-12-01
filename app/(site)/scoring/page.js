@@ -43,21 +43,19 @@ export default function ScoringPage() {
 
       <div className="mt-10 space-y-10 leading-7">
         <section>
-          <h2 className="text-xl font-semibold">Listening and Reading</h2>
+          <h2 className="text-xl font-semibold">Listening</h2>
           <p className="mt-2 text-ink-soft">
             Answers are marked against a fixed answer key, on the server, after you submit. Each question is worth one mark. Spelling must be correct;
             capital letters do not matter. Where a question has more than one acceptable form (for example “14” and “14th”), each accepted form is listed
             in your report. Answers that exceed the word limit are marked wrong, as in the real test.
           </p>
           <p className="mt-2 text-ink-soft">
-            The raw score is then converted to a band using the tables below. They follow the indicative conversions that are widely published for
+            The raw score is then converted to a band using the table below. It follows the indicative conversion that is widely published for
             40-question tests. In the real exam, conversions are adjusted for each test version, so the same raw score can lead to a slightly different
             band. Our tests have not been statistically calibrated against live tests.
           </p>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
-            {Object.values(CONVERSION_TABLES).map((t) => (
-              <ConversionTable key={t.id} table={t} />
-            ))}
+            <ConversionTable table={CONVERSION_TABLES.listening} />
           </div>
         </section>
 
@@ -73,20 +71,6 @@ export default function ScoringPage() {
             <li>A task with no response scores 0. A task with fewer than 20 words is not assessed, and no overall band is calculated.</li>
             <li>Any quoted error that cannot be found word for word in your response is removed before you see the report.</li>
           </ul>
-        </section>
-
-        <section>
-          <h2 className="text-xl font-semibold">Speaking</h2>
-          <p className="mt-2 text-ink-soft">
-            Your recordings are transcribed by a speech-recognition service that also returns the time of every word. From those timings we measure your
-            speech rate and every pause of one second or longer. The transcripts and measurements are then assessed by an AI model on Fluency and
-            Coherence, Lexical Resource, and Grammatical Range and Accuracy.
-          </p>
-          <p className="mt-2 text-ink-soft">
-            Pronunciation is different. Word stress, rhythm, intonation and individual sounds are not visible in a transcript, so the AI is not allowed to
-            score Pronunciation from text. Unless the site operator connects an audio-based pronunciation-assessment service, Pronunciation is reported as
-            not assessed. Because it is one of four equally weighted criteria, no overall Speaking band is calculated in that case.
-          </p>
         </section>
 
         <section>

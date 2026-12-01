@@ -1,26 +1,22 @@
 import Link from "next/link";
-import { Headphones, BookOpen, PenLine, Mic, ArrowRight } from "lucide-react";
+import { Headphones, PenLine, ArrowRight } from "lucide-react";
 import { MODULES, MODULE_ORDER } from "@/lib/tests/test-data";
 
-export const MODULE_ICONS = { listening: Headphones, reading: BookOpen, writing: PenLine, speaking: Mic };
+export const MODULE_ICONS = { listening: Headphones, writing: PenLine };
 
 const MARKING = {
   listening: "Marked against an answer key",
-  reading: "Marked against an answer key",
   writing: "AI examiner feedback on 4 criteria",
-  speaking: "Transcribed, then assessed on 4 criteria",
 };
 
 const DURATION = {
-  listening: "≈ 20 min",
-  reading: "60 min",
+  listening: "≈ 20–30 min",
   writing: "60 min",
-  speaking: "11–14 min",
 };
 
 export function ModuleCards() {
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <ul className="grid gap-4 sm:grid-cols-2">
       {MODULE_ORDER.map((id) => {
         const m = MODULES[id];
         const Icon = MODULE_ICONS[id];

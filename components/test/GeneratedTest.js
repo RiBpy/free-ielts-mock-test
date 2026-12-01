@@ -4,23 +4,18 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { LoaderCircle, RotateCcw, Sparkles } from "lucide-react";
 import { IntroLayout } from "@/components/test/IntroLayout";
-import { ListeningRunner } from "@/components/listening/ListeningRunner";
-import { ReadingRunner } from "@/components/reading/ReadingRunner";
 import { WritingRunner } from "@/components/writing/WritingRunner";
-import { SpeakingRunner } from "@/components/speaking/SpeakingRunner";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
 import { useServiceStatus } from "@/lib/hooks/useServiceStatus";
 import { clearGenerated, loadGenerated, progressKey, removeKey, saveGenerated } from "@/lib/storage/local";
 
-const RUNNERS = { listening: ListeningRunner, reading: ReadingRunner, writing: WritingRunner, speaking: SpeakingRunner };
+// Only Writing is generated on demand (see lib/ai/generate/index.js).
+const RUNNERS = { writing: WritingRunner };
 const GENERATE_TIMEOUT_MS = 300000;
 
 const EXPECTED = {
-  listening: "four parts and 40 questions",
-  reading: "three passages and 40 questions",
   writing: "Academic and General Training versions of both tasks",
-  speaking: "all three parts of the interview",
 };
 
 /**
@@ -142,7 +137,7 @@ export function GeneratedTest({ module, moduleName }) {
 
       {state.phase === "unavailable" && (
         <Alert tone="warning" title="AI test generation is not available on this site at the moment">
-          <p>New tests are written by the same AI service that assesses Writing and Speaking, and it is not configured here.</p>
+          <p>New tests are written by the same AI service that assesses Writing, and it is not configured here.</p>
           <p className="mt-2">
             <Link href={`/mock-test#${module}`} className="font-medium underline">
               Choose a ready-made {moduleName} test
@@ -154,11 +149,8 @@ export function GeneratedTest({ module, moduleName }) {
       <section className="rounded-lg border border-line bg-surface p-5 text-sm leading-6 text-ink-soft">
         <h2 className="font-semibold text-ink">About AI-generated tests</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5">
-          <li>Every test is new: the passages, recordings, questions and prompts are written for you when you ask.</li>
-          <li>Answers are hidden in an encrypted form until you submit, and Listening and Reading are still marked against a fixed answer key.</li>
+          <li>Every test is new: the prompts are written for you when you ask.</li>
           <li>Generated tests are not reviewed by a person and are not calibrated, so occasional errors are possible and bands are rougher estimates.</li>
-          {module === "listening" && <li>The recording is read aloud by your browser&apos;s built-in voices, so it sounds less natural than the ready-made tests.</li>}
-          {module === "speaking" && <li>The examiner&apos;s questions are read aloud by your browser&apos;s built-in voices.</li>}
         </ul>
       </section>
     </IntroLayout>

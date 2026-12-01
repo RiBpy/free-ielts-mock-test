@@ -5,7 +5,7 @@ import { THEME_SCRIPT } from "@/lib/theme";
 export const metadata = {
   title: { default: `${SITE.name} – Free IELTS mock tests`, template: `%s · ${SITE.name}` },
   description:
-    "Practise IELTS Listening, Reading, Writing and Speaking for free. Answer-key marking for Listening and Reading and strict, criteria-based AI feedback for Writing and Speaking. Scores are estimates, not official results.",
+    "Practise IELTS Listening and Writing for free, with two new Listening tests every day. Answer-key marking for Listening and strict, criteria-based AI feedback for Writing. Scores are estimates, not official results.",
 };
 
 export const viewport = {

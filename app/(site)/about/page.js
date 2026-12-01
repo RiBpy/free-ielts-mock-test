@@ -7,20 +7,20 @@ export default function AboutPage() {
     <div className="mx-auto max-w-3xl px-4 py-12 leading-7 sm:px-6">
       <h1 className="text-3xl font-semibold tracking-tight">About {SITE.name}</h1>
       <p className="mt-4 text-ink-soft">
-        {SITE.name} is a free practice site for the IELTS exam. It lets anyone take full mock tests in all four modules under realistic conditions and get
+        {SITE.name} is a free practice site for the IELTS exam. It lets anyone take full Listening and Writing mock tests under realistic conditions and get
         strict, specific feedback without creating an account.
       </p>
       <h2 className="mt-10 text-xl font-semibold">Test materials</h2>
       <p className="mt-2 text-ink-soft">
-        All reading passages, listening scripts, questions and writing and speaking prompts were written for this site in the format of the IELTS test.
-        No official or copyrighted exam papers are used. Chart and table data in writing tasks is invented for practice. Listening recordings and examiner
-        questions are produced with Kokoro, an open-source speech-synthesis model released under the Apache 2.0 licence.
+        All listening scripts, questions and writing prompts were written for this site in the format of the IELTS test. No official or copyrighted
+        exam papers are used. Chart and table data in writing tasks is invented for practice. Listening recordings are produced with Kokoro, an
+        open-source speech-synthesis model released under the Apache 2.0 licence.
       </p>
       <p className="mt-2 text-ink-soft">
-        You can also ask for a brand-new AI-generated test in any module. It is written on demand by the same AI service that assesses Writing and
-        Speaking, checked automatically (for example, every answer must appear in the passage or recording) and read aloud by your browser&apos;s
-        built-in voices where audio is needed. Generated tests are not reviewed by a person, so they are a useful source of extra practice rather than a
-        replacement for the ready-made tests.
+        Two new Listening tests are published every day. Each is written by AI, checked automatically (every answer must be in the recording, in
+        order and within the word limit), reviewed by a second, independent AI model and recorded with Kokoro. A test is published only if it passes
+        every check, and stays for a day before a newer one replaces it. For Writing, you can ask for brand-new AI-written tasks at any time. Daily and
+        AI-written tests are not reviewed by a person, so they are extra practice alongside the ready-made tests.
       </p>
       <h2 className="mt-10 text-xl font-semibold">Feedback philosophy</h2>
       <p className="mt-2 text-ink-soft">

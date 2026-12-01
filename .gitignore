@@ -8,4 +8,4 @@ out/
 .DS_Store
 scripts/tts-models/
 scripts/.audio-build/
-public/news-audio/
+public/daily-audio/

@@ -6,7 +6,6 @@ import { speakText } from "@/lib/listening/browser-voices";
 import { BandCard } from "./BandCard";
 import { Tabs } from "@/components/ui/Tabs";
 import { buttonClasses } from "@/components/ui/Button";
-import { useNewsAudio } from "@/components/news/NewsAudioProvider";
 import { CONVERSION_TABLES } from "@/lib/scoring/ielts-bands";
 import { formatClock } from "@/lib/hooks/useNow";
 import { cn } from "@/lib/cn";
@@ -21,7 +20,6 @@ export function ObjectiveReport({ report }) {
   const audioRef = useRef(null);
   // Shown once a line of the recording has been played, so it can be paused.
   const [playerShown, setPlayerShown] = useState(false);
-  const news = useNewsAudio();
   const table = CONVERSION_TABLES[report.conversionTable];
   const isListening = report.module === "listening";
 
@@ -41,7 +39,6 @@ export function ObjectiveReport({ report }) {
     const part = report.audio?.[partId];
     const el = audioRef.current;
     if (!el || !part) return;
-    if (news?.playing) news.toggle(); // never two recordings at once
     if (!el.src.endsWith(part)) el.src = part;
     el.currentTime = Math.max(0, time - 1);
     el.play().catch(() => {});

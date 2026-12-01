@@ -9,7 +9,9 @@ import { Badge } from "@/components/ui/Badge";
 import { deleteReport } from "@/lib/storage/local";
 import { SITE } from "@/lib/site";
 
+// Reading and Speaking are no longer offered, but reports saved earlier still open.
 const MODULE_NAMES = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
+const CURRENT_MODULES = ["listening", "writing"];
 
 function downloadJSON(report) {
   const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
@@ -29,6 +31,9 @@ export function ReportShell({ report, children }) {
   const date = new Date(report.createdAt);
   // A generated test cannot be retaken: its content exists only in the report.
   const generated = report.generated || report.testId?.startsWith("gen-");
+  // Daily tests are replaced after a day, and Reading and Speaking are no longer offered.
+  const retakable = !generated && !report.testId?.startsWith("daily-") && CURRENT_MODULES.includes(report.module);
+  const otherTests = CURRENT_MODULES.includes(report.module) ? `/mock-test#${report.module}` : "/mock-test";
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
@@ -46,16 +51,16 @@ export function ReportShell({ report, children }) {
           </p>
         </div>
         <div className="no-print flex flex-wrap gap-2">
-          {generated ? (
+          {generated && report.module === "writing" ? (
             <ButtonLink href={`/test/${report.module}/ai?new=1`} variant="secondary" size="sm">
               <Sparkles className="size-4" aria-hidden /> New AI test
             </ButtonLink>
-          ) : (
+          ) : retakable ? (
             <ButtonLink href={`/test/${report.module}/${report.testId}`} variant="secondary" size="sm">
               <RotateCcw className="size-4" aria-hidden /> Retake
             </ButtonLink>
-          )}
-          <ButtonLink href={`/mock-test#${report.module}`} variant="secondary" size="sm">
+          ) : null}
+          <ButtonLink href={otherTests} variant="secondary" size="sm">
             <Shuffle className="size-4" aria-hidden /> Different test
           </ButtonLink>
           <Button variant="secondary" size="sm" onClick={() => window.print()}>

@@ -1,19 +1,23 @@
-# Writes one new AI Listening test every day and commits it, so the site
-# redeploys with it. Only the newest 3 daily tests are kept (lib/tests/daily.js).
+# Publishes two new Listening tests a day, one per run. Each run writes,
+# reviews and records the next test still missing for today
+# (scripts/daily-tests.mjs), then commits it so the site redeploys. A third,
+# later run fills any slot an earlier run could not, and otherwise does nothing.
 #
 # Repository settings needed (Settings → Secrets and variables → Actions):
-#   secrets:   GEMINI_API_KEY (or the key for your AI_PROVIDER)
-#   variables: AI_PROVIDER (optional, default gemini),
-#              DAILY_TESTS_AI_MODEL (optional; with Gemini the default is
-#              "gemini-3.5-flash,gemini-3.8-flash", see scripts/daily-tests.mjs)
+#   secrets:   GEMINI_API_KEY        writes the tests (free tier is enough)
+#              GROQ_API_KEY          reviews them (free tier is enough)
+#              BLOB_READ_WRITE_TOKEN stores the audio (Vercel Blob)
+#   variables: DAILY_TESTS_AI_MODEL  optional; default "gemini-3.5-flash,gemini-3.8-flash"
 name: Daily tests
 
 on:
   schedule:
-    # 14:30 in Bangladesh (UTC+6), just after Google's free daily quota resets
-    # at midnight Pacific time, so the job gets first use of the day's quota.
-    - cron: "30 8 * * *"
-  workflow_dispatch: # "Run workflow" button, to add today's test on demand
+    # Google's free quota resets at midnight Pacific time (08:00 UTC). Times are UTC;
+    # Bangladesh is UTC+6. GitHub may start scheduled runs a little late.
+    - cron: "15 8 * * *" # 14:15 in Bangladesh: test 1
+    - cron: "15 10 * * *" # 16:15: test 2
+    - cron: "15 13 * * *" # 19:15: fills a slot an earlier run missed
+  workflow_dispatch: # "Run workflow" button: adds the next missing test for today
 
 permissions:
   contents: write
@@ -25,8 +29,8 @@ concurrency:
 jobs:
   listening:
     runs-on: ubuntu-latest
-    # Usually 2-5 minutes; one retry after a failed attempt can add more.
-    timeout-minutes: 30
+    # Writing and review take 5-15 minutes; recording ~25 minutes of audio takes longer.
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v7
 
@@ -36,17 +40,29 @@ jobs:
           cache: npm
 
       - name: Install
-        run: npm ci
+        run: |
+          npm ci
+          npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
+        env:
+          # The voice model runs on the CPU. Without this, onnxruntime-node tries to
+          # download its GPU (CUDA) build on Linux, and that download fails.
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
 
-      - name: Write today's Listening test
+      - name: Cache the voice model
+        uses: actions/cache@v6
+        with:
+          path: scripts/tts-models
+          key: kokoro-82m-v1.0-onnx-q8
+
+      - name: Write, review and record the next test
         run: npm run daily-tests
         env:
-          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+          AI_PROVIDER: gemini
           AI_MODEL: ${{ vars.DAILY_TESTS_AI_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          AUDIO_STORE: blob
 
       - name: Publish
         run: |
@@ -54,10 +70,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add lib/tests/data/daily-listening.json
           if git diff --cached --quiet; then
-            echo "No changes to publish."
+            echo "Nothing new to publish."
             exit 0
           fi
           git commit -m "Daily Listening test: $(TZ=Asia/Dhaka date +%F)"
-          # News Today also pushes to this branch; pick up anything it pushed meanwhile.
           git pull --rebase
           git push
