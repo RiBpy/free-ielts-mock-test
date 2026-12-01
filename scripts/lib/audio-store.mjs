@@ -22,6 +22,20 @@ export function audioStore() {
   return store;
 }
 
+/**
+ * Make sure the store works before any AI quota is spent: with Blob, the token
+ * must belong to an existing store (a deleted store leaves a dead token).
+ */
+export async function checkAudioStore() {
+  if (audioStore() !== "blob") return;
+  const { list } = await import("@vercel/blob");
+  try {
+    await list({ limit: 1 });
+  } catch (err) {
+    throw new Error(`BLOB_READ_WRITE_TOKEN does not work (${err.message}). Create a Blob store with public access in Vercel and update the secret.`);
+  }
+}
+
 /** Save one MP3 under `name` (e.g. "listening/daily-listening-2026-12-01-1/part1.mp3"). Returns its URL. */
 export async function saveAudio(name, mp3) {
   const store = audioStore();

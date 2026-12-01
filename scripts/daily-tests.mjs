@@ -70,7 +70,7 @@ const opts = options(process.argv.slice(2));
 // Loaded before any AI call, so a missing TTS package or Blob token fails before quota is spent.
 const audio = opts.dryRun ? null : await import("./lib/listening-audio.mjs");
 const store = opts.dryRun ? null : await import("./lib/audio-store.mjs");
-store?.audioStore();
+await store?.checkAudioStore();
 const date = opts.date || dhakaDate();
 const started = Date.now();
 const elapsed = () => `${Math.round((Date.now() - started) / 1000)}s`;
