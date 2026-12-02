@@ -3,7 +3,7 @@
 A Next.js (App Router, JavaScript) site where anyone can take full IELTS-format Listening and Writing mock tests without an account, and get strict, evidence-based feedback.
 
 - **Listening** is marked deterministically against an answer key on the server, with explanations, the script with every answer marked, audio timestamps and an estimated band from a configurable conversion table.
-- **Two new Listening tests every day**, written by AI, checked automatically, reviewed by a second AI model and recorded with Kokoro. They are published only if every check passes (see [Daily Listening tests](#daily-listening-tests)). Three ready-made tests are always available too.
+- **Two new Listening tests every day**, written by AI, checked automatically, reviewed by a second AI model and recorded with Kokoro. They are published only if every check passes (see [Daily Listening tests](#daily-listening-tests)). The list shows today's and yesterday's tests; the three ready-made tests fill in only when there are fewer than four daily ones.
 - **Writing** is assessed by an AI model against the four public criteria, with criterion bands, quoted corrections, an improvement plan and an illustrative revision. "New AI test" writes brand-new Writing tasks on demand.
 - **Light and dark themes**, following the system setting by default, with a toggle in every header.
 
@@ -53,7 +53,7 @@ components/
   report/                 report views
 lib/
   tests/data/             test content (original material), listening scripts and timings, daily-listening.json
-  tests/daily.js          rules for the daily tests (slots, ids, replacing old tests)
+  tests/daily.js          rules for the daily tests (slots, ids, keeping the newest four)
   tests/validate.js       structural checks every Listening test must pass
   tests/public.js         strips answers before tests are sent to the browser
   tests/sealed.js         encrypts generated tests into tokens; tests/resolve.js finds a test for an API call
@@ -83,7 +83,7 @@ Two new Listening tests are published every day, one per run of `scripts/daily-t
 2. **Checks** every part automatically: every answer is stated in the script line it refers to, questions follow the script order, answers respect the word limit, option letters are valid.
 3. **Reviews** every part with a second, independent model (Groq's `gpt-oss-120b`, free tier), briefed like an exam board's item reviewer: one defensible answer per question, working distractors, nothing answerable without listening, natural and accurate script (`lib/ai/generate/review.js`). A rejected part is rewritten with the reviewer's objections, up to three times.
 4. **Records** the test with Kokoro: the narrator and most speakers have British voices, with one North American student in Part 3, as in the ready-made tests. The MP3s go to Vercel Blob.
-5. **Checks** the finished test once more (`lib/tests/validate.js`: numbering 1–40, answers, script references, audio timings) and only then **publishes** it to `lib/tests/data/daily-listening.json`, replacing the test from the day before in the same slot and deleting its audio. So there are never more than two daily tests (about 16 MB of audio) at a time.
+5. **Checks** the finished test once more (`lib/tests/validate.js`: numbering 1–40, answers, script references, audio timings) and only then **publishes** it to `lib/tests/data/daily-listening.json`, keeping only the four newest tests (today's and yesterday's) and deleting the audio of the one it pushes out. So there are never more than four daily tests (about 32 MB of audio) at a time.
 
 If anything fails, nothing is published and the previous test stays. The commit redeploys the site.
 

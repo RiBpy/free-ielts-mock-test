@@ -10,7 +10,7 @@ const RUNNERS = {
 };
 
 export function generateStaticParams() {
-  return Object.values(MODULES).flatMap((m) => m.tests.map((t) => ({ module: m.id, testId: t.id })));
+  return Object.values(MODULES).flatMap((m) => [...m.tests, ...(m.unlisted ?? [])].map((t) => ({ module: m.id, testId: t.id })));
 }
 
 export async function generateMetadata({ params }) {

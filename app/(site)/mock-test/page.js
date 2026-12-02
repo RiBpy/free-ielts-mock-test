@@ -7,6 +7,7 @@ import { Alert } from "@/components/ui/Alert";
 import { ProgressBadge } from "@/components/mock/ProgressBadge";
 import { ModuleActions } from "@/components/mock/ModuleActions";
 import { GENERATORS } from "@/lib/ai/generate";
+import { newestDay } from "@/lib/tests/daily";
 
 export const metadata = { title: "Choose a mock test" };
 
@@ -25,7 +26,7 @@ export default function MockTestPage() {
         rules, or <strong className="font-medium text-ink">practice mode</strong>, which relaxes them. You choose the mode on the next screen.
       </p>
       <p className="mt-2 max-w-2xl text-ink-soft">
-        Two new Listening tests are added every day, each replacing one from the day before. Pick a test, or press{" "}
+        Two new Listening tests are added every day; you can take today's and yesterday's. Pick a test, or press{" "}
         <strong className="font-medium text-ink">Random new test</strong> for one you have not taken yet. For Writing, <strong className="font-medium text-ink">New AI test</strong> writes
         brand-new tasks for you.
       </p>
@@ -38,6 +39,7 @@ export default function MockTestPage() {
         {MODULE_ORDER.map((id) => {
           const m = MODULES[id];
           const Icon = MODULE_ICONS[id];
+          const latest = newestDay(m.tests);
           return (
             <section key={id} id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-8">
               <div className="flex flex-wrap items-center justify-between gap-3">
@@ -50,7 +52,7 @@ export default function MockTestPage() {
                       {m.name}
                     </h2>
                     <p className="text-sm text-ink-muted">
-                      {m.format} · {m.tests.length} ready-made tests
+                      {m.format} · {m.tests.length} tests
                     </p>
                   </div>
                 </div>
@@ -63,10 +65,10 @@ export default function MockTestPage() {
                       <h3 className="font-semibold">{t.title}</h3>
                       <ProgressBadge module={id} testId={t.id} />
                     </div>
-                    {t.daily && (
+                    {t.daily && t.daily === latest && (
                       <div className="mt-2 flex flex-wrap gap-2">
                         <Badge tone="accent">
-                          <CalendarDays className="size-3.5" aria-hidden /> New today
+                          <CalendarDays className="size-3.5" aria-hidden /> Newest
                         </Badge>
                       </div>
                     )}

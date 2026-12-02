@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DAILY_SLOTS, addDailyTest, asDailyTest, audioUrls, dayNumber, missingSlot } from "@/lib/tests/daily";
+import { DAILY_SLOTS, KEPT_TESTS, addDailyTest, asDailyTest, audioUrls, dayNumber, missingSlot } from "@/lib/tests/daily";
 import { toPublicTest } from "@/lib/tests/public";
 import { listening1 } from "@/lib/tests/data/listening-1";
 
@@ -27,17 +27,22 @@ test("a daily test has a stable id, its slot, recorded audio and no generated fl
   assert.ok(!/"answer":\[/.test(JSON.stringify(pub)));
 });
 
-test("each slot keeps only its newest test, so there are never more than two", () => {
+test("only today's and yesterday's tests are kept, so there are never more than four", () => {
   let list = [];
   const removed = [];
   for (const [date, slot] of [["2026-12-01", 1], ["2026-12-01", 2], ["2026-12-02", 1], ["2026-12-02", 2], ["2026-12-03", 1]]) {
     const r = addDailyTest(list, daily(date, slot));
     list = r.tests;
     removed.push(...r.removed.map((t) => t.id));
-    assert.ok(list.length <= DAILY_SLOTS);
+    assert.ok(list.length <= KEPT_TESTS);
   }
-  assert.deepEqual(list.map((t) => t.id), ["daily-listening-2026-12-03-1", "daily-listening-2026-12-02-2"]);
-  assert.deepEqual(removed, ["daily-listening-2026-12-01-1", "daily-listening-2026-12-01-2", "daily-listening-2026-12-02-1"]);
+  assert.equal(KEPT_TESTS, 2 * DAILY_SLOTS);
+  assert.deepEqual(list.map((t) => t.id), ["daily-listening-2026-12-03-1", "daily-listening-2026-12-02-1", "daily-listening-2026-12-02-2", "daily-listening-2026-12-01-2"]);
+  assert.deepEqual(removed, ["daily-listening-2026-12-01-1"]);
+  // Writing a slot again replaces it instead of pushing another test out.
+  const again = addDailyTest(list, daily("2026-12-03", 1));
+  assert.equal(again.tests.length, 4);
+  assert.deepEqual(again.removed.map((t) => t.id), ["daily-listening-2026-12-03-1"]);
 });
 
 test("the next run fills the first empty slot of the day, then nothing", () => {
