@@ -293,3 +293,36 @@ test("the reviewer sees the script and answer key, rejects must-fix problems and
   await assert.rejects(review(1, part), (e) => e instanceof GenerationProblem && /Q4: Both lake and reservoir fit/.test(e.message));
   assert.equal(seen.length, 3);
 });
+
+test("one at a time, parts are written in order, and finished parts are kept for the next attempt", async () => {
+  const provider = fakeProvider();
+  let active = 0;
+  let most = 0;
+  const generate = provider.generateStructured;
+  provider.generateStructured = async (args) => {
+    most = Math.max(most, ++active);
+    await new Promise((r) => setTimeout(r, 5));
+    try {
+      return await generate(args);
+    } finally {
+      active--;
+    }
+  };
+  // Part 3 fails on the first attempt only.
+  let failed = false;
+  const review = async (partNo) => {
+    if (partNo === 3 && !failed) {
+      failed = true;
+      throw Object.assign(new Error("busy"), { code: "unavailable" });
+    }
+  };
+  const done = [];
+  await assert.rejects(generateListeningTest(provider, { review, tries: 1, oneAtATime: true, done }), (e) => e.code === "unavailable");
+  assert.equal(done.filter(Boolean).length, 2);
+  assert.equal(provider.calls.length, 3);
+  const t = await generateListeningTest(provider, { review, tries: 1, oneAtATime: true, done });
+  assert.equal(t.sections.length, 4);
+  assert.equal(provider.calls.length, 5, "only parts 3 and 4 were written again");
+  assert.equal(most, 1, "never more than one request at a time");
+  assert.deepEqual(provider.calls.map((p) => p.match(/Write Part (\d)/)[1]), ["1", "2", "3", "3", "4"]);
+});

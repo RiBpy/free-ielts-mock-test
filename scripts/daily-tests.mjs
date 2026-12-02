@@ -121,13 +121,20 @@ function patient(provider, tries = BUSY_TRIES) {
 async function write() {
   const review = createReviewer(reviewerProvider);
   const seed = dayNumber(date) * DAILY_SLOTS + (slot - 1);
+  // Parts already written and reviewed survive a failed attempt.
+  const done = [];
   for (let attempt = 1; ; attempt++) {
     try {
-      return await generateListeningTest(writer, { seed, review, tries: TRIES_PER_PART });
+      return await generateListeningTest(writer, { seed, review, tries: TRIES_PER_PART, oneAtATime: true, done });
     } catch (err) {
       const code = err?.code ?? "unexpected";
-      if (!TRANSIENT.has(code) || attempt === ATTEMPTS) throw err;
-      console.log(`  ${code}: ${err.message} Trying again in ${RETRY_WAIT_MS / 1000}s (attempt ${attempt + 1} of ${ATTEMPTS}, ${elapsed()})…`);
+      if (!TRANSIENT.has(code) || attempt === ATTEMPTS) {
+        console.error(`Failed after ${elapsed()} (${code}): ${err.message}`);
+        console.error(`  parts finished: ${done.filter(Boolean).length} of 4`);
+        if (err.cause) console.error(`  cause: ${err.cause.message ?? err.cause}`);
+        process.exit(1);
+      }
+      console.log(`  ${code}: ${err.message} Trying again in ${RETRY_WAIT_MS / 1000}s (attempt ${attempt + 1} of ${ATTEMPTS}, ${elapsed()}; ${done.filter(Boolean).length} of 4 parts kept)…`);
       await new Promise((r) => setTimeout(r, RETRY_WAIT_MS));
     }
   }
