@@ -1,9 +1,9 @@
 [
  {
-  "id": "daily-listening-2026-12-02-1",
+  "id": "daily-listening-2026-12-03-1",
   "module": "listening",
-  "title": "Daily Listening Test 1 · 2 December 2026",
-  "summary": "Enquiring about a second-hand car · Hotel Staff Induction Talk · History of Department Stores Project · The History of Chocolate",
+  "title": "Daily Listening Test 1 · 3 December 2026",
+  "summary": "Joining a Community Choir · Old Railway Station Heritage Tour · Presentation on Food Packaging Labels · History of the Telephone",
   "questionCount": 40,
   "durationMinutes": 21,
   "durationLabel": "About 19 minutes of audio, plus 2 minutes to review",
@@ -11,7 +11,7 @@
   "conversionTable": "listening",
   "reviewSeconds": 120,
   "script": {
-   "id": "daily-listening-2026-12-02-1",
+   "id": "daily-listening-2026-12-03-1",
    "parts": [
     {
      "id": "part1",
@@ -20,7 +20,7 @@
        "id": "p1-n1",
        "speaker": "Narrator",
        "gender": "female",
-       "text": "Part 1. You will hear a man calling a car owner about a second-hand car advertised online. First, you have some time to look at questions 1 to 6.",
+       "text": "Part 1. You will hear a woman calling a choir organiser to ask for information about joining a local choir. First, you have some time to look at questions 1 to 6.",
        "voice": "bf_alice"
       },
       {
@@ -38,115 +38,115 @@
       },
       {
        "id": "p1-01",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "Hello, Elena speaking.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Hello, Highbury Community Choir. Leo speaking.",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-02",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Oh, hello. I'm calling about the second-hand car you advertised online. Is it still available?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Oh, hello. My name is Ruth Thorley. I saw your flyer in the library and I'm interested in joining the choir.",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-03",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "Yes, it is. It's a silver hatchback.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "That's fantastic! I just need to take down a few details for our registration form. Could I get your surname first, please?",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-04",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Great. Could I get your full name first, just for my records?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Yes, it's Thorley. That's T-H-O-R-L-E-Y.",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-05",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "Certainly. My first name is Elena, and my surname is Thorley. That's T. H. O. R. L. E. Y.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Got it. And what contact phone number is best for you?",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-06",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Thanks, Mrs Thorley. And what model is the vehicle?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "You can reach me on my mobile. It's 07700 900342. Oh wait, sorry, that's my old one! My new number is 07700 900582.",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-07",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "It's a Premier model. Some people think it's the Deluxe edition, but it's definitely the Premier.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Thank you. And which voice part do you usually sing? Soprano, alto, tenor or bass?",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-08",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Right. How many miles has it done?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Well, in my old school choir I sang soprano, but nowadays my range is definitely lower, so I sing alto.",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-09",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "Let me check the logbook. Ah, it says forty-five thousand miles on the advert draft, but the actual odometer reading is forty-two thousand.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Great, we really need more altos at the moment. Now, where do you live? Just the street name is fine.",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-10",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Okay, that's fairly low mileage. What about the MOT test? Has it been done recently?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "I live on Station Road, at number 42.",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-11",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "Yes, it passed its annual inspection last month, so the current MOT expires in October.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Perfect. Regarding the annual membership fee, it's fifty-five pounds for full members, but if you qualify for a concession, it's forty-five pounds.",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-12",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Good to know. Are there any known issues with the car?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "I'm a full-time student, so I think I qualify for the discount.",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-13",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "The engine and brakes are fine, but the radio screen has a minor crack. Everything else works perfectly.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Yes, absolutely! So that will be forty-five pounds for the year.",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-14",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "That shouldn't be a problem. How much are you asking for it?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Elena",
+       "speaker": "Ruth",
        "gender": "female",
-       "text": "I originally listed it for three thousand five hundred pounds, but I've lowered the price to three thousand two hundred pounds for a quick sale.",
+       "text": "That sounds very reasonable. When would my first session be?",
        "voice": "bf_lily"
       },
       {
-       "id": "p1-16",
-       "speaker": "Femi",
+       "id": "p1-15",
+       "speaker": "Leo",
        "gender": "male",
-       "text": "That sounds very reasonable.",
-       "voice": "bm_lewis"
+       "text": "Our next term begins on the 12th of September. Oh, actually, let me double-check the calendar... Ah, we pushed it back by a week. It actually starts on the 19th of September.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "That works well for me.",
+       "voice": "bf_lily"
       },
       {
        "pause": 2
@@ -173,72 +173,65 @@
       },
       {
        "id": "p1-17",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "I'd like to come and see the car in person. Where are you located?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Could you tell me a bit about the rehearsals? Where are they held?",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-18",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "I live near the main square, just opposite the library.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "We used to meet in the local school hall, but now we rehearse in the church hall on Church Lane.",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-19",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Great, I know where that is. When would be a convenient day for you?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "And what time do rehearsals start?",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-20",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "I'm busy on Friday, so Saturday would be much better for me.",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "People usually arrive around 7.00 to socialise, but the actual singing starts promptly at 7.30.",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-21",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "That works for me. What time suits you?",
-       "voice": "bm_lewis"
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Okay, good to know. Do I need to buy music scores or bring anything special?",
+       "voice": "bf_lily"
       },
       {
        "id": "p1-22",
-       "speaker": "Elena",
-       "gender": "female",
-       "text": "Could you come around ten o'clock in the morning?",
-       "voice": "bf_lily"
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "We provide all the sheet music, but everyone needs to bring a folder to keep their papers tidy.",
+       "voice": "bm_fable"
       },
       {
        "id": "p1-23",
-       "speaker": "Femi",
-       "gender": "male",
-       "text": "Ten o'clock is fine. Is there somewhere I can park my own vehicle when I arrive?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Elena",
+       "speaker": "Ruth",
        "gender": "female",
-       "text": "Yes, you can park on the driveway behind my house.",
+       "text": "Right, I can bring one. And what about parking near the hall?",
        "voice": "bf_lily"
       },
       {
-       "id": "p1-25",
-       "speaker": "Femi",
+       "id": "p1-24",
+       "speaker": "Leo",
        "gender": "male",
-       "text": "Excellent. See you on Saturday then.",
-       "voice": "bm_lewis"
+       "text": "There's a street near the venue, but it's usually full. The best place to park is behind the supermarket, which is just a two-minute walk away.",
+       "voice": "bm_fable"
       },
       {
-       "id": "p1-26",
-       "speaker": "Elena",
+       "id": "p1-25",
+       "speaker": "Ruth",
        "gender": "female",
-       "text": "Thanks for calling, bye.",
+       "text": "That's really helpful. Thanks for all the information, Leo!",
        "voice": "bf_lily"
       },
       {
@@ -263,7 +256,7 @@
        "id": "p2-n1",
        "speaker": "Narrator",
        "gender": "female",
-       "text": "Part 2. You will hear a hotel manager named Victor welcoming new employees during an induction session. First, you have some time to look at questions 11 to 14.",
+       "text": "Part 2. You will hear a tour guide talking about the history and features of an old railway station. First, you have some time to look at questions 11 to 14.",
        "voice": "bf_alice"
       },
       {
@@ -281,31 +274,31 @@
       },
       {
        "id": "p2-01",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Good morning, everyone, and welcome to your first day at Oakridge Hotel. Before we start our tour of the building, I would like to cover some essential information. First, regarding staff parking: while the basement garage was previously reserved for employees, it is currently closed for structural repairs. Therefore, all staff members are requested to park in the outdoor north car park behind the main kitchen, rather than using the front driveway which is strictly for hotel guests.",
-       "voice": "bm_fable"
+       "text": "Welcome everyone to Oakfield Central Station. When construction began back in 1862, local merchants initially campaigned for a cattle market, while city councillors suggested building a hotel, but the regional board ultimately insisted on constructing a locomotive terminus to link the city with northern ports.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-02",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Now, turning to your uniform allowances, management originally planned to issue three complete sets of clothing to each employee upon arrival. However, due to recent supplier delays, we are only able to provide two sets today, though an extra set will be distributed next month once stock arrives.",
-       "voice": "bm_fable"
+       "text": "The original main building was designed by the architect Arthur Thorley, spelled T. H. O. R. L. E. Y., who was best known for his timber bridges, though here he was famously instructed to use red brick despite his personal preference for local granite.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-03",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "As for your daily work schedule, your shifts will be posted online every Thursday evening. Please note that while full-time staff work thirty-eight hours per week, all new recruits start on a standard contract of thirty-five hours per week, though you may occasionally be asked to work forty hours during peak holiday periods.",
-       "voice": "bm_fable"
+       "text": "In the early 1900s, the station underwent major expansion, adding six extra platforms and a glass roof. Surprisingly, traffic peaked during the 1920s when thousands of postal workers worked night shifts sorting airmail, rather than the expected surge in commuter passengers or freight transport.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-04",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Finally, regarding staff meals, the main employee cafeteria on the ground floor is undergoing redecoration this week. Until it reopens next Monday, everyone should collect their complimentary hot lunch from the temporary dining marquee set up in the garden area near the tennis courts.",
-       "voice": "bm_fable"
+       "text": "After train services ceased in 1985, the building fell into disrepair until five years ago when private developers converted the main concourse. It now houses a community arts centre, though initial plans aimed for an indoor shopping mall and a tech hub.",
+       "voice": "bm_lewis"
       },
       {
        "pause": 2
@@ -332,45 +325,45 @@
       },
       {
        "id": "p2-05",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Let me briefly walk you through some key facilities you'll see on our walk today. First, the Fitness Centre: staff are welcome to use the gym equipment, but please remember that it has recently been fully renovated with state-of-the-art machinery, so we ask everyone to keep it spotless.",
-       "voice": "bm_fable"
+       "text": "Now, let me guide you through the key areas you can visit today on our walking tour. First is the Ticket Office, where the restored counters display historical photographs of workers from the nineteenth century.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-06",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Next is the Swimming Pool. Employees are permitted to swim during off-peak times, but keep in mind that a keycard is required for entry at all times, even during staff access hours.",
-       "voice": "bm_fable"
+       "text": "Moving on to the Signal Box, visitors should note that access is strictly controlled, so it requires advance booking to enter.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-07",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Moving on to the Executive Lounge on the top floor. While guests use it for business meetings, staff may access the conference room inside it, but reservations must be booked twenty-four hours in advance through the front desk system.",
-       "voice": "bm_fable"
+       "text": "Next, the Waiting Room was completely renovated last year and has been turned into a café serving local pastries and drinks.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-08",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "As for the Luxury Spa, employee discounts were considered in the past, but currently it is closed to staff during peak guest hours between two and six in the afternoon to ensure guest privacy.",
-       "voice": "bm_fable"
+       "text": "Beyond that lies the Engine Shed, which now hosts regular educational workshops for schools and families.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-09",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Then we have the Main Laundry Room in the basement. Please take extra care around the heavy machinery here, as it is currently undergoing safety inspections by external engineers throughout this week.",
-       "voice": "bm_fable"
+       "text": "The Clock Tower is a magnificent structure, but unfortunately it is currently closed for safety repairs following recent storm damage.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p2-10",
-       "speaker": "Victor",
+       "speaker": "Owen",
        "gender": "male",
-       "text": "Finally, the Staff Resource Centre next to HR. This room contains computer terminals and study material, and training sessions are held here every Tuesday morning for professional development.",
-       "voice": "bm_fable"
+       "text": "Finally, the Goods Depot is famous for its interior, where you can still admire its original Victorian tiles along the walls.",
+       "voice": "bm_lewis"
       },
       {
        "pause": 2
@@ -394,7 +387,7 @@
        "id": "p3-n1",
        "speaker": "Narrator",
        "gender": "female",
-       "text": "Part 3. You will hear two university students, Amira and Daniel, discussing their joint presentation on the history of department stores. First, you have some time to look at questions 21 to 26.",
+       "text": "Part 3. You will hear two university students, Clara and Sam, discussing a group presentation on food packaging labels. First, you have some time to look at questions 21 to 26.",
        "voice": "bf_alice"
       },
       {
@@ -412,101 +405,108 @@
       },
       {
        "id": "p3-01",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Hi Daniel. Have you had time to look over our research notes for the department store history project?",
-       "voice": "af_sarah"
+       "text": "Hi Sam, we need to finalize the main focus of our linguistics presentation on food packaging. I noticed that many manufacturers highlight health benefits, but I wonder if consumers actually trust terms like 'all-natural'.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-02",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "Yes, Amira! I was surprised by how much department stores changed late Victorian city life. What should we focus on in our introduction?",
-       "voice": "bm_fable"
+       "text": "That's true. Should we look into how regulations govern those terms? Or maybe focus on visual fonts?",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-03",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Well, I thought about discussing the architecture first, but maybe we should focus on social impact. For example, how these stores gave women respectable public spaces to meet without chaperones.",
-       "voice": "af_sarah"
+       "text": "Well, font choices are interesting, but our tutor suggested we examine the persuasive impact on shoppers. I think evaluating how misleading terms influence buying choices is essential.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-04",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "That's a crucial point. And we should definitely highlight how they offered fixed prices on labelled goods, so customers didn't have to bargain anymore.",
-       "voice": "bm_fable"
+       "text": "I agree completely. Also, we definitely need to investigate how eco-friendly claims affect consumer perception, since green labels are everywhere now.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-05",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "I agree completely. Those two developments transformed shopping into a mainstream leisure activity.",
-       "voice": "af_sarah"
+       "text": "Great, so we'll focus on misleading health claims and environmental labelling. Now, let's look at the four research articles we gathered for our literature review.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-06",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "Great. Now, let's go through the four secondary sources we found for our literature review.",
-       "voice": "bm_fable"
+       "text": "Right, the first one is the study by Professor Thorley, T. H. O. R. L. E. Y. What did you think of his methodology?",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-07",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "First, the book by Professor Thorne-that's T. H. O. R. N. E. What did you think of his analysis of early marketing?",
-       "voice": "af_sarah"
+       "text": "I felt his survey sample was far too narrow to draw general conclusions from.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-08",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "It was brilliant, but I noticed a few stats in his table on nineteenth-century footfall were inaccurate. We should point out those statistical errors in our review.",
-       "voice": "bm_fable"
+       "text": "Yes, I agree, the sample size was too small, so it's not very reliable.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-09",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Right, I'll note that down. What about Dr. Vance's essay on luxury tearooms?",
-       "voice": "af_sarah"
+       "text": "What about the paper by Dr Mercer?",
+       "voice": "af_bella"
       },
       {
        "id": "p3-10",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "It was interesting, but I feel he left out the perspective of the working-class staff entirely. It suffers from a biased viewpoint, so we need to mention that limitation.",
-       "voice": "bm_fable"
+       "text": "Her analysis of regulatory loopholes was brilliant, but her statistical data needs updating since the legislation changed last year.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-11",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Good point. Then there's the journal article by Miller on window displays.",
-       "voice": "af_sarah"
+       "text": "True, the figures are out of date. Next is the report from the Consumer Behaviour Institute.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-12",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "That was full of industry jargon and dense terms. I found it very difficult to understand, so we should summarise it in simpler language for our audience.",
-       "voice": "bm_fable"
+       "text": "I found their breakdown of sensory vocabulary really clear. It explains complex concepts in a straightforward manner.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-13",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Agreed. Finally, the report by Harrison regarding employee welfare policies?",
-       "voice": "af_sarah"
+       "text": "I thought so too, very easy to understand. Finally, what about the journal article on organic branding?",
+       "voice": "af_bella"
       },
       {
        "id": "p3-14",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "Honestly, it just repeated basic background details we already knew. It contains irrelevant information that doesn't add much value to our study.",
-       "voice": "bm_fable"
+       "text": "It raised some good points, but it didn't really offer anything new compared to existing literature.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Clara",
+       "gender": "female",
+       "text": "Exactly, it just repeated familiar arguments without fresh insights.",
+       "voice": "af_bella"
       },
       {
        "pause": 2
@@ -532,88 +532,95 @@
        "pause": 1.5
       },
       {
-       "id": "p3-15",
-       "speaker": "Amira",
-       "gender": "female",
-       "text": "Now, moving on to the section about window dressing. I initially thought we should focus on Christmas displays, but then I realized lighting techniques were far more innovative.",
-       "voice": "af_sarah"
-      },
-      {
        "id": "p3-16",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "Actually, wasn't the main breakthrough the use of large sheet glass panels? That allowed stores to create huge, clear visual displays for passers-by.",
-       "voice": "bm_fable"
+       "text": "Now, let's talk about the structure of our talk. I thought we could start with the history of packaging regulations.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-17",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "You're completely right. Plate glass transformed store fronts more than lighting or seasonal themes did. Let's make that our main focus.",
-       "voice": "af_sarah"
+       "text": "Wouldn't that bore the audience? I think opening with real-world examples of confusing labels would grab their attention immediately.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-18",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "What about the section on staff live-in accommodation? At first, I thought workers loved it because it provided free housing, but the archives show strict curfews caused huge resentment.",
-       "voice": "bm_fable"
+       "text": "Actually, you're right. Starting with concrete examples will be much more engaging than historical background.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-19",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Yes, I read that too. Though management claimed it boosted morale, it actually led to high staff turnover because employees felt overly controlled.",
-       "voice": "af_sarah"
+       "text": "Great. Next, how should we divide the actual speaking time during the presentation?",
+       "voice": "af_bella"
       },
       {
        "id": "p3-20",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "So we agree it resulted in widespread discontent among the workforce.",
-       "voice": "bm_fable"
+       "text": "I was thinking I could present the entire theoretical framework, and you could present all the practical case studies.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-21",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Exactly. Now, for our case study, should we present Selfridges or Harrods?",
-       "voice": "af_sarah"
+       "text": "I'd prefer if we alternated between theory and practice throughout the presentation, so the audience gets a mix of both from each of us.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-22",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "Harrods has a longer history, but Selfridges revolutionized modern retail advertising and consumer experience in London.",
-       "voice": "bm_fable"
+       "text": "That makes sense. Taking turns section by section will keep the flow dynamic.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-23",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "That's true. Let's stick with Selfridges for the case study.",
-       "voice": "af_sarah"
+       "text": "What about visual aids? Should we print handouts with detailed charts?",
+       "voice": "af_bella"
       },
       {
        "id": "p3-24",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "Finally, how should we conclude our presentation? I suggested predicting future high street trends, but maybe reflecting on digital shopping is better.",
-       "voice": "bm_fable"
+       "text": "Handouts get lost easily. I think showing high-resolution images of actual product packaging on screen will be much more effective.",
+       "voice": "bm_lewis"
       },
       {
        "id": "p3-25",
-       "speaker": "Amira",
+       "speaker": "Clara",
        "gender": "female",
-       "text": "Actually, our tutor said we must end by summarising the lasting legacy of nineteenth-century retail models on current shopping habits.",
-       "voice": "af_sarah"
+       "text": "I agree. Highlighting key phrases directly on the slide images will be clearer than paper summaries.",
+       "voice": "af_bella"
       },
       {
        "id": "p3-26",
-       "speaker": "Daniel",
+       "speaker": "Sam",
        "gender": "male",
-       "text": "Ah, you're right. Following the tutor's guidelines on historical legacy is definitely the best option.",
-       "voice": "bm_fable"
+       "text": "Finally, when should we schedule our practice run with our tutor?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Clara",
+       "gender": "female",
+       "text": "She available on Thursday afternoon, but we won't have finished our slides by then. Friday morning would give us enough time to assemble everything.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Sam",
+       "gender": "male",
+       "text": "Let's book Friday morning then, so we're fully prepared.",
+       "voice": "bm_lewis"
       },
       {
        "pause": 2
@@ -637,7 +644,7 @@
        "id": "p4-n1",
        "speaker": "Narrator",
        "gender": "female",
-       "text": "Part 4. You will hear a lecture about the history of chocolate. First, you have some time to look at questions 31 to 40.",
+       "text": "Part 4. You will hear a lecture on the history of the telephone. First, you have some time to look at questions 31 to 40.",
        "voice": "bf_alice"
       },
       {
@@ -657,57 +664,57 @@
        "id": "p4-01",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "Good morning, everyone. In today's lecture, we will explore the fascinating history of chocolate. Long before it became a sweet treat sold in colourful wrappers, chocolate was deeply woven into ancient Mesoamerican societies. The earliest cultivated cocoa plants were grown by the Olmec civilisation, but it was the Maya who truly elevated its cultural role. Rather than eating chocolate as a solid, they consumed it as a beverage. Interestingly, although modern consumers prefer sweet drinks, the Maya favoured a liquid that was intensely bitter in taste, mixing ground cocoa beans with water, chili peppers, and cornmeal.",
-       "voice": "bf_lily"
+       "text": "Good morning, everyone. In today's lecture, we will examine the early history of the telephone and how voice transmission evolved in the nineteenth century. Before the electric telephone, rapid communication across vast distances relied almost entirely on the optical telegraph, which used visual signals like flags or mechanical arms. However, in the 1830s, the introduction of the electromagnetic telegraph revolutionized communication by transmitting coded pulses through copper wire. Although this allowed news to travel faster than ever before, users were restricted because messages had to be decoded into text rather than heard directly as speech.",
+       "voice": "bf_emma"
       },
       {
        "id": "p4-02",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "In Mayan culture, cocoa was not simply a dietary item; it had profound religious significance. During grand royal ceremonies, rulers drank cocoa to demonstrate their wealth and prestige. However, it was also used in everyday rituals. Archaeologists have discovered that chocolate was a vital element during a wedding ceremony, where the bride and groom exchanged cocoa beans to symbolise their union. While some scholars believed it was primarily offered as a sacrifice to the dead, historical records confirm its primary ceremonial use was in marriage rituals.",
-       "voice": "bf_lily"
+       "text": "By the mid-nineteenth century, inventors sought ways to transmit actual human sound rather than abstract pulses. In 1854, a French inventor named Charles Bourseul theorized that speech could be converted into electricity, but he never constructed a working device. A few years later, in Germany, Johann Philipp Reis designed an apparatus capable of sending sound over distance. Reis's device could successfully transmit music, such as melodies played on a violin, but it struggled with speech. Human words were often rendered completely garbled, making it impractical for general conversation.",
+       "voice": "bf_emma"
       },
       {
        "id": "p4-03",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "Following the Maya, the Aztec Empire adopted cocoa with equal enthusiasm. Because the dry Aztec climate could not easily support cocoa trees, they had to import beans through trade. As a result, cocoa beans became extremely valuable-so much so that they were used as currency. People could pay taxes or buy goods using beans. The Aztecs also valued chocolate for its health benefits. Aztec warriors were given cocoa beverages before battle because the drink was believed to build physical stamina, providing energy and endurance for long journeys.",
-       "voice": "bf_lily"
+       "text": "The breakthrough came in the 1870s in the United States, where Alexander Graham Bell and Elisha Gray independently developed transmitter designs. While Gray used a liquid transmitter incorporating an acid solution, Bell developed an electromagnetic method using a flexible diaphragm. Historical accounts often debate whether Gray or Bell arrived at the concept first, but it was Bell who ultimately secured the patent in 1876. Crucially, Bell realized that a continuous electric current was essential for preserving the delicate nuances of human speech.",
+       "voice": "bf_emma"
       },
       {
        "id": "p4-04",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "The arrival of European explorers in the sixteenth century marked a major turning point. The Spanish conquistador Hernán Cortés observed the Aztec court drinking cocoa and brought the precious beans back to Spain. Initially, Spanish nobility were hesitant to consume this strange, dark liquid. However, once cooks began adding sugar instead of native spices, its popularity soared. For nearly a century, Spain managed to keep the process of preparing chocolate a complete secret from the rest of Europe before knowledge of the drink finally spread.",
-       "voice": "bf_lily"
+       "text": "Following his patent victory, Bell conducted several public demonstrations to win over skeptical investors. Early critics dismissed the telephone as a mere novelty or a toy, believing that existing telegraph networks were already sufficient for business needs. However, during a famous demonstration at the Centennial Exposition in Philadelphia, visitors were amazed by the clarity of the voice coming through the receiver. This event attracted vital capital, leading directly to the establishment of the Bell Telephone Company in 1877.",
+       "voice": "bf_emma"
       },
       {
        "id": "p4-05",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "By the seventeenth century, chocolate had crossed borders into France, Italy, and England. In London, exclusive drinking establishments known as chocolate houses emerged. Unlike coffee houses, which attracted merchants and politicians, chocolate houses catered to members of the aristocracy who could afford the expensive drink. Nevertheless, critics of the era raised concerns about health. Some doctors claimed chocolate made people lazy, but the most widespread criticism in pamphlets of the time was that it caused fever in regular consumers.",
-       "voice": "bf_lily"
+       "text": "As adoption grew, technical challenges emerged regarding the infrastructure required to connect subscribers. Early telephone systems relied on direct lines between pairs of locations, which quickly proved unmanageable as cities expanded. The solution was the central exchange, where human operators manually connected caller lines using patch cords on a switchboard. Most early operators were young men, but they were soon replaced because managers found that women provided superior patience and customer service.",
+       "voice": "bf_emma"
       },
       {
        "id": "p4-06",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "The Industrial Revolution transformed chocolate from a luxury item into a mass-market commodity. In 1828, a Dutch chemist named Coenraad van Houten invented a mechanical press. This machine extracted fat from cocoa beans, leaving behind a fine powder. This extracted fat became known as cocoa butter. The creation of cocoa butter made mass production possible, as it allowed manufacturers to mix it back with cocoa powder and sugar to produce affordable solid chocolate.",
-       "voice": "bf_lily"
+       "text": "The physical infrastructure also required rapid innovation to survive harsh weather conditions. Early telephone wires were made of iron, which rusted easily and had high electrical resistance. Engineers experimented with overhead copper wires, but they frequently snapped during heavy storms. To solve this, insulated cables buried underground became necessary. The preferred insulating material of the period was rubber, but it degraded quickly when exposed to soil moisture, so engineers turned to gutta-percha, a durable natural resin derived from tropical trees.",
+       "voice": "bf_emma"
       },
       {
        "id": "p4-07",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "Shortly after van Houten's invention, British chocolate maker Joseph Fry discovered a way to combine cocoa powder, melted cocoa butter, and sugar to create the very first modern chocolate bar in 1847. Later in the nineteenth century, milk chocolate was invented in Switzerland. A pioneer named Daniel Peter teamed up with Henri Nestlé, who had developed condensed milk. Combining this smooth ingredient with cocoa created a creamy texture. To refine this process further, Rodolphe Lindt invented a machine called a conche, which improved the texture of the finished chocolate.",
-       "voice": "bf_lily"
+       "text": "Another major problem was signal decay over long distances. High frequency components of voice signals faded rapidly over long copper lines, rendering long-distance calls faint and unintelligible. In 1899, mathematician Michael Pupin invented the loading coil, a magnetic component inserted at precise intervals along the wire. These coils significantly reduced signal distortion and allowed clear conversation across thousands of miles without requiring complex electronic amplification.",
+       "voice": "bf_emma"
       },
       {
        "id": "p4-08",
        "speaker": "Lecturer",
        "gender": "female",
-       "text": "In the modern era, cocoa production expanded globally, particularly to West Africa, which now supplies the majority of the world's cocoa harvest. Today, researchers study the agricultural challenges facing cocoa farmers, such as plant diseases and severe drought. In particular, experts are focusing on protecting the soil in cocoa plantations to ensure sustainable yields. While light and temperature are important climate considerations, maintaining rich soil health has emerged as the most crucial factor for long-term cocoa farming success.",
-       "voice": "bf_lily"
+       "text": "automation also reshaped telecommunications at the turn of the century. In 1889, an undertaker named Almon Strowger invented the automatic telephone exchange. Strowger believed that local operators were deliberately redirecting incoming business calls to his competitors. His electromechanical switch allowed callers to dial numbers directly without human intervention. This innovation introduced the rotary dial, which remained the standard telephone interface worldwide for nearly a century.",
+       "voice": "bf_emma"
       },
       {
        "pause": 2
@@ -730,42 +737,41 @@
    {
     "id": "part1",
     "title": "Part 1",
-    "context": "A man phones a car seller to enquire about a second-hand vehicle advertised online.",
+    "context": "A woman called Ruth is phoning a choir organiser called Leo to inquire about joining.",
     "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-02-1/part1-TnUdrHSxHvgW6Ea6LnVjMGXSlg7enm.mp3",
-     "duration": 220.5,
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part1-zpgEPWBSoLR2r5xL4GvdureUmUBAoX.mp3",
+     "duration": 243.8,
      "lines": {
       "p1-n1": 0,
-      "p1-n2": 25.15,
-      "p1-01": 30.67,
-      "p1-02": 33.82,
-      "p1-03": 42,
-      "p1-04": 45.68,
-      "p1-05": 51.05,
-      "p1-06": 58.18,
-      "p1-07": 63.1,
-      "p1-08": 69.63,
-      "p1-09": 73.18,
-      "p1-10": 82.95,
-      "p1-11": 90.57,
-      "p1-12": 97.65,
-      "p1-13": 102.45,
-      "p1-14": 109.97,
-      "p1-15": 114.72,
-      "p1-16": 123.75,
-      "p1-n3": 128.7,
-      "p1-n4": 146.9,
-      "p1-17": 152.52,
-      "p1-18": 158.12,
-      "p1-19": 162.62,
-      "p1-20": 168.22,
-      "p1-21": 173.12,
-      "p1-22": 177.1,
-      "p1-23": 180.95,
-      "p1-24": 188.05,
-      "p1-25": 192.4,
-      "p1-26": 196.27,
-      "p1-n5": 200.65
+      "p1-n2": 25.88,
+      "p1-01": 31.4,
+      "p1-02": 36.2,
+      "p1-03": 43.98,
+      "p1-04": 52.45,
+      "p1-05": 56.43,
+      "p1-06": 61.05,
+      "p1-07": 77.22,
+      "p1-08": 83.67,
+      "p1-09": 91.52,
+      "p1-10": 98.47,
+      "p1-11": 102.8,
+      "p1-12": 112.52,
+      "p1-13": 117.75,
+      "p1-14": 123.12,
+      "p1-15": 127.92,
+      "p1-16": 138.95,
+      "p1-n3": 143.37,
+      "p1-n4": 161.62,
+      "p1-17": 167.25,
+      "p1-18": 171.85,
+      "p1-19": 178.5,
+      "p1-20": 182,
+      "p1-21": 191.37,
+      "p1-22": 197.35,
+      "p1-23": 204.22,
+      "p1-24": 208.82,
+      "p1-25": 217.92,
+      "p1-n5": 223.92
      }
     },
     "groups": [
@@ -781,14 +787,14 @@
        "number": true
       },
       "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Car Details",
+      "heading": "Highbury Community Choir Membership Form",
       "lines": [
-       "Seller's surname: {1}",
-       "Car model: {2}",
-       "Mileage: {3} miles",
-       "MOT expiry month: {4}",
-       "Damaged part: {5} screen",
-       "Current selling price: £ {6}"
+       "Surname: {1}",
+       "Phone number: {2}",
+       "Voice type: {3}",
+       "Street address: {4} Road",
+       "Annual fee: {5} pounds",
+       "Start date: {6} September"
       ],
       "questions": [
        {
@@ -796,50 +802,52 @@
         "answer": [
          "Thorley"
         ],
-        "ref": "p1-05",
-        "explanation": "Elena spells out her surname as T. H. O. R. L. E. Y."
+        "ref": "p1-04",
+        "explanation": "Ruth spells out her surname as T-H-O-R-L-E-Y."
        },
        {
         "number": 2,
         "answer": [
-         "Premier"
+         "07700 900582",
+         "07700900582"
         ],
-        "ref": "p1-07",
-        "explanation": "Elena mentions that people think it is Deluxe, but clarifies it is the Premier model."
+        "ref": "p1-06",
+        "explanation": "Ruth starts giving her old phone number (07700 900342) before correcting herself to give her current number."
        },
        {
         "number": 3,
         "answer": [
-         "42000"
+         "alto"
         ],
-        "ref": "p1-09",
-        "spokenDifferently": true,
-        "explanation": "The draft said forty-five thousand miles, but Elena confirms the actual reading is forty-two thousand miles."
+        "ref": "p1-08",
+        "explanation": "Ruth mentions she used to sing soprano, but currently sings alto."
        },
        {
         "number": 4,
         "answer": [
-         "October"
+         "Station"
         ],
-        "ref": "p1-11",
-        "explanation": "Elena states that the MOT passed last month and expires in October."
+        "ref": "p1-10",
+        "explanation": "Ruth states that she lives on Station Road."
        },
        {
         "number": 5,
         "answer": [
-         "radio"
+         "45",
+         "forty-five"
         ],
         "ref": "p1-13",
-        "explanation": "Elena confirms that the radio screen has a minor crack."
+        "explanation": "The standard fee is 55 pounds, but as a student, Ruth pays the concession fee of 45 pounds."
        },
        {
         "number": 6,
         "answer": [
-         "3200"
+         "19th",
+         "19",
+         "nineteenth"
         ],
         "ref": "p1-15",
-        "spokenDifferently": true,
-        "explanation": "The original price was three thousand five hundred pounds, but it has been reduced to three thousand two hundred pounds."
+        "explanation": "Leo initially says the term starts on the 12th of September, but corrects himself after checking the calendar to say the 19th."
        }
       ]
      },
@@ -855,48 +863,46 @@
        "number": true
       },
       "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Arranging a Viewing",
+      "heading": "Rehearsal and Performance Details",
       "lines": [
-       "Location: opposite the {7}",
-       "Day of viewing: {8}",
-       "Time of appointment: {9} a.m.",
-       "Parking spot: on the {10}"
+       "Rehearsal location: the {7} hall",
+       "Rehearsal start time: {8} pm",
+       "Item to bring: {9}",
+       "Recommended parking area: behind the {10}"
       ],
       "questions": [
        {
         "number": 7,
         "answer": [
-         "library"
+         "church"
         ],
         "ref": "p1-18",
-        "explanation": "Elena mentions she lives near the main square, directly opposite the library."
+        "explanation": "Leo explains they used to meet in the school hall, but now rehearse in the church hall."
        },
        {
         "number": 8,
         "answer": [
-         "Saturday"
+         "7.30",
+         "7:30"
         ],
         "ref": "p1-20",
-        "explanation": "Elena says Friday is busy, so Saturday is selected for the viewing."
+        "explanation": "Members arrive at 7.00, but the singing begins at 7.30."
        },
        {
         "number": 9,
         "answer": [
-         "10",
-         "10.00",
-         "10:00",
-         "ten"
+         "folder"
         ],
         "ref": "p1-22",
-        "explanation": "Elena suggests ten o'clock in the morning, which Femi agrees to."
+        "explanation": "Sheet music is provided, but members must bring a folder."
        },
        {
         "number": 10,
         "answer": [
-         "driveway"
+         "supermarket"
         ],
         "ref": "p1-24",
-        "explanation": "Elena tells Femi to park on the driveway behind her house."
+        "explanation": "Street parking is full, so Leo recommends parking behind the supermarket."
        }
       ]
      }
@@ -905,26 +911,26 @@
    {
     "id": "part2",
     "title": "Part 2",
-    "context": "A hotel manager is giving an orientation talk to newly hired staff members.",
+    "context": "A tour guide giving a presentation about the history and development of a historic railway station.",
     "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-02-1/part2-lAx0YLiEa5JOWAbCA2Tk3gJZZilMR9.mp3",
-     "duration": 247.06,
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part2-rnRBw8YRFHNE9Rgz0ct1vhoDMbpixQ.mp3",
+     "duration": 230.71,
      "lines": {
       "p2-n1": 0,
-      "p2-n2": 26.1,
-      "p2-01": 32.08,
-      "p2-02": 62.91,
-      "p2-03": 81.88,
-      "p2-04": 101.42,
-      "p2-n3": 121.69,
-      "p2-n4": 139.59,
-      "p2-05": 145.49,
-      "p2-06": 163.34,
-      "p2-07": 175.16,
-      "p2-08": 190.03,
-      "p2-09": 201.73,
-      "p2-10": 213.63,
-      "p2-n5": 227.28
+      "p2-n2": 25.78,
+      "p2-01": 31.78,
+      "p2-02": 55.47,
+      "p2-03": 80.26,
+      "p2-04": 103.36,
+      "p2-n3": 124.8,
+      "p2-n4": 142.63,
+      "p2-05": 148.53,
+      "p2-06": 162.75,
+      "p2-07": 172.1,
+      "p2-08": 181.78,
+      "p2-09": 189.68,
+      "p2-10": 199.7,
+      "p2-n5": 210.93
      }
     },
     "groups": [
@@ -937,95 +943,95 @@
       "questions": [
        {
         "number": 11,
-        "prompt": "Where should staff members currently park their vehicles?",
+        "prompt": "What was the station originally built to serve as?",
         "options": [
          {
           "key": "A",
-          "text": "In the basement garage"
+          "text": "A cattle market"
          },
          {
           "key": "B",
-          "text": "In the outdoor north car park"
+          "text": "A hotel facility"
          },
          {
           "key": "C",
-          "text": "On the front driveway"
+          "text": "A locomotive terminus"
          }
         ],
         "answer": [
-         "B"
+         "C"
         ],
         "ref": "p2-01",
-        "explanation": "Victor mentions that the basement garage is closed for repairs and the front driveway is strictly for guests, so staff must park in the outdoor north car park."
+        "explanation": "Owen states that the regional board insisted on constructing a locomotive terminus, rejecting suggestions for a cattle market or hotel."
        },
        {
         "number": 12,
-        "prompt": "How many sets of uniform will new staff receive today?",
+        "prompt": "What material was primary used for the original main building?",
         "options": [
          {
           "key": "A",
-          "text": "Two sets"
+          "text": "Granite"
          },
          {
           "key": "B",
-          "text": "Three sets"
+          "text": "Red brick"
          },
          {
           "key": "C",
-          "text": "Four sets"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-02",
-        "explanation": "Management planned to give three sets, but due to supplier delays, staff only receive two sets today, with an extra set coming next month."
-       },
-       {
-        "number": 13,
-        "prompt": "What is the weekly contracted work hours for new recruits?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Thirty-five hours"
-         },
-         {
-          "key": "B",
-          "text": "Thirty-eight hours"
-         },
-         {
-          "key": "C",
-          "text": "Forty hours"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Victor states that full-time staff work 38 hours and peak periods require 40 hours, but all new recruits start on a standard contract of 35 hours per week."
-       },
-       {
-        "number": 14,
-        "prompt": "Where are staff meals being served this week?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In the main employee cafeteria"
-         },
-         {
-          "key": "B",
-          "text": "In the temporary dining marquee"
-         },
-         {
-          "key": "C",
-          "text": "In the hotel restaurant"
+          "text": "Timber"
          }
         ],
         "answer": [
          "B"
         ],
+        "ref": "p2-02",
+        "explanation": "The architect was instructed to use red brick, despite his personal preference for granite and his fame with timber."
+       },
+       {
+        "number": 13,
+        "prompt": "During the 1920s, station activity was highest due to",
+        "options": [
+         {
+          "key": "A",
+          "text": "commuter travel."
+         },
+         {
+          "key": "B",
+          "text": "freight transport."
+         },
+         {
+          "key": "C",
+          "text": "mail sorting services."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "Traffic peaked due to thousands of postal workers sorting airmail, rather than passenger commuting or freight."
+       },
+       {
+        "number": 14,
+        "prompt": "What is the station concourse currently used for?",
+        "options": [
+         {
+          "key": "A",
+          "text": "An arts centre"
+         },
+         {
+          "key": "B",
+          "text": "A shopping mall"
+         },
+         {
+          "key": "C",
+          "text": "A technology hub"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
         "ref": "p2-04",
-        "explanation": "The main cafeteria is undergoing redecoration, so meals must be collected from the temporary dining marquee in the garden area."
+        "explanation": "The main concourse was converted into a community arts centre, whereas shopping mall and tech hub plans were abandoned."
        }
       ]
      },
@@ -1034,92 +1040,92 @@
       "kind": "matching",
       "inputType": "choice",
       "title": "Questions 15–20",
-      "instructions": "What is said about each of the following hotel facilities? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Features and Rules",
+      "instructions": "What is said about each of the following areas of the station site? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features",
       "options": [
        {
         "key": "A",
-        "text": "A keycard is required for entry at all times."
+        "text": "It is currently closed for safety repairs."
        },
        {
         "key": "B",
-        "text": "It is closed to staff during peak guest hours."
+        "text": "It features original Victorian tiles."
        },
        {
         "key": "C",
-        "text": "It is currently undergoing safety inspections."
+        "text": "It requires advance booking to enter."
        },
        {
         "key": "D",
-        "text": "Reservations must be booked twenty-four hours in advance."
+        "text": "It now hosts regular educational workshops."
        },
        {
         "key": "E",
-        "text": "Staff receive a special discount on all services."
+        "text": "It has been turned into a café."
        },
        {
         "key": "F",
-        "text": "It has recently been fully renovated."
+        "text": "It offers panoramic views of the city."
        },
        {
         "key": "G",
-        "text": "Training sessions are held here every Tuesday."
+        "text": "It displays historical photographs of workers."
        }
       ],
       "questions": [
        {
         "number": 15,
-        "prompt": "Fitness Centre",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-05",
-        "explanation": "Victor explicitly notes that the Fitness Centre has recently been fully renovated with new machinery."
-       },
-       {
-        "number": 16,
-        "prompt": "Swimming Pool",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-06",
-        "explanation": "Victor mentions that a keycard is required for entry at all times to get into the swimming pool."
-       },
-       {
-        "number": 17,
-        "prompt": "Executive Lounge",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-07",
-        "explanation": "Victor states that to use the room in the Executive Lounge, reservations must be booked twenty-four hours in advance."
-       },
-       {
-        "number": 18,
-        "prompt": "Luxury Spa",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-08",
-        "explanation": "Victor says the spa is closed to staff during peak guest hours from two to six in the afternoon."
-       },
-       {
-        "number": 19,
-        "prompt": "Main Laundry Room",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-09",
-        "explanation": "Victor explains that the main laundry room is currently undergoing safety inspections by external engineers."
-       },
-       {
-        "number": 20,
-        "prompt": "Staff Resource Centre",
+        "prompt": "Ticket Office",
         "answer": [
          "G"
         ],
+        "ref": "p2-05",
+        "explanation": "Owen mentions that the Ticket Office displays historical photographs of workers."
+       },
+       {
+        "number": 16,
+        "prompt": "Signal Box",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-06",
+        "explanation": "The Signal Box requires advance booking to enter due to strict access control."
+       },
+       {
+        "number": 17,
+        "prompt": "Waiting Room",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-07",
+        "explanation": "The Waiting Room has been turned into a café."
+       },
+       {
+        "number": 18,
+        "prompt": "Engine Shed",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-08",
+        "explanation": "The Engine Shed now hosts regular educational workshops."
+       },
+       {
+        "number": 19,
+        "prompt": "Clock Tower",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-09",
+        "explanation": "The Clock Tower is currently closed for safety repairs."
+       },
+       {
+        "number": 20,
+        "prompt": "Goods Depot",
+        "answer": [
+         "B"
+        ],
         "ref": "p2-10",
-        "explanation": "Victor states that training sessions are held here every Tuesday morning."
+        "explanation": "The Goods Depot features original Victorian tiles."
        }
       ]
      }
@@ -1128,42 +1134,44 @@
    {
     "id": "part3",
     "title": "Part 3",
-    "context": "Two university students, Amira and Daniel, discussing their history presentation on department stores.",
+    "context": "Two students, Clara and Sam, are discussing their upcoming group presentation on the language used in food packaging.",
     "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-02-1/part3-pGM601itO6rHs4fZ8PzhAqz5qx1imZ.mp3",
-     "duration": 313.38,
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part3-RpeIcJnu7fu5vR9L86uIaf8k1wpohF.mp3",
+     "duration": 322.12,
      "lines": {
       "p3-n1": 0,
-      "p3-n2": 28.38,
-      "p3-01": 34.6,
-      "p3-02": 42.13,
-      "p3-03": 51.7,
-      "p3-04": 65.33,
-      "p3-05": 74.75,
-      "p3-06": 82.48,
-      "p3-07": 89.03,
-      "p3-08": 97.97,
-      "p3-09": 108.12,
-      "p3-10": 114.65,
-      "p3-11": 125.22,
-      "p3-12": 131.42,
-      "p3-13": 141.42,
-      "p3-14": 148.25,
-      "p3-n3": 159.45,
-      "p3-n4": 177.9,
-      "p3-15": 184.07,
-      "p3-16": 196.57,
-      "p3-17": 205.97,
-      "p3-18": 215.77,
-      "p3-19": 227.27,
-      "p3-20": 238.1,
-      "p3-21": 243.7,
-      "p3-22": 250.15,
-      "p3-23": 259.17,
-      "p3-24": 264.17,
-      "p3-25": 274.17,
-      "p3-26": 284.57,
-      "p3-n5": 293.47
+      "p3-n2": 27.43,
+      "p3-01": 33.65,
+      "p3-02": 50.22,
+      "p3-03": 58.25,
+      "p3-04": 72.44,
+      "p3-05": 84.02,
+      "p3-06": 96.04,
+      "p3-07": 105.74,
+      "p3-08": 112.27,
+      "p3-09": 118.89,
+      "p3-10": 122.47,
+      "p3-11": 133.24,
+      "p3-12": 140.44,
+      "p3-13": 149.69,
+      "p3-14": 158.24,
+      "p3-15": 165.94,
+      "p3-n3": 173.32,
+      "p3-n4": 191.77,
+      "p3-16": 197.87,
+      "p3-17": 206.17,
+      "p3-18": 215.89,
+      "p3-19": 224.44,
+      "p3-20": 231.19,
+      "p3-21": 239.79,
+      "p3-22": 249.79,
+      "p3-23": 256.79,
+      "p3-24": 262.29,
+      "p3-25": 272.27,
+      "p3-26": 280.34,
+      "p3-27": 285.57,
+      "p3-28": 295.87,
+      "p3-n5": 302.17
      }
     },
     "groups": [
@@ -1173,7 +1181,7 @@
       "inputType": "choice",
       "title": "Questions 21–22",
       "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO key historical developments do the students agree to highlight in their introduction?",
+      "prompt": "Which TWO aspects of food packaging language do the students agree to focus on in their presentation?",
       "select": 2,
       "numbers": [
        21,
@@ -1182,31 +1190,31 @@
       "options": [
        {
         "key": "A",
-        "text": "The introduction of fixed prices on goods"
+        "text": "the legal regulations behind health claims"
        },
        {
         "key": "B",
-        "text": "The expansion of suburban delivery networks"
+        "text": "the effect of misleading terms on purchasing decisions"
        },
        {
         "key": "C",
-        "text": "The provision of respectable social spaces for women"
+        "text": "the psychological impact of font styles and colours"
        },
        {
         "key": "D",
-        "text": "The architectural innovation of glass display cabinets"
+        "text": "the influence of eco-friendly claims on consumers"
        },
        {
         "key": "E",
-        "text": "The adoption of electrical lighting indoors"
+        "text": "the difference between imported and domestic labels"
        }
       ],
       "answer": [
-       "A",
-       "C"
+       "B",
+       "D"
       ],
-      "ref": "p3-05",
-      "explanation": "In lines 3-5, Amira and Daniel agree to focus on how stores gave women respectable public spaces to meet (C) and offered fixed prices on labelled goods (A).",
+      "ref": "p3-04",
+      "explanation": "In line 3, Clara suggests evaluating how misleading terms influence buying choices, which Sam agrees with in line 4 ('I agree completely'). In line 4, Sam also says they need to investigate how eco-friendly claims affect consumer perception, which Clara confirms in line 5 ('Great, so we'll focus on misleading health claims and environmental labelling').",
       "questions": []
      },
      {
@@ -1214,66 +1222,66 @@
       "kind": "matching",
       "inputType": "choice",
       "title": "Questions 23–26",
-      "instructions": "What decision do the students make about each of the following sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Decisions",
+      "instructions": "What critique do the students make about each of the following research sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Critiques",
       "options": [
        {
         "key": "A",
-        "text": "Highlight its statistical errors"
+        "text": "The data is outdated."
        },
        {
         "key": "B",
-        "text": "Criticise its biased viewpoint"
+        "text": "The sample size is insufficient."
        },
        {
         "key": "C",
-        "text": "Rephrase its complex language"
+        "text": "The terminology is overly technical."
        },
        {
         "key": "D",
-        "text": "Omit it due to irrelevant information"
+        "text": "The explanations are easy to follow."
        },
        {
         "key": "E",
-        "text": "Verify its primary sources"
+        "text": "The conclusions lack originality."
        }
       ],
       "questions": [
        {
         "number": 23,
-        "prompt": "Thorne's book",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-08",
-        "explanation": "Daniel points out inaccurate stats in Thorne's book, so they decide to point out statistical errors (A)."
-       },
-       {
-        "number": 24,
-        "prompt": "Vance's essay",
+        "prompt": "Thorley's study",
         "answer": [
          "B"
         ],
+        "ref": "p3-08",
+        "explanation": "In line 7, Clara states the sample was far too narrow, and Sam confirms in line 8 that 'the sample size was too small'."
+       },
+       {
+        "number": 24,
+        "prompt": "Mercer's paper",
+        "answer": [
+         "A"
+        ],
         "ref": "p3-10",
-        "explanation": "Daniel notes that Vance left out the staff perspective and suffers from a biased viewpoint (B)."
+        "explanation": "In line 10, Clara agrees with Sam by stating 'the figures are out of date'."
        },
        {
         "number": 25,
-        "prompt": "Miller's article",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-12",
-        "explanation": "Miller's article is full of jargon, so they decide to summarise it in simpler language (Rephrase its complex language - C)."
-       },
-       {
-        "number": 26,
-        "prompt": "Harrison's report",
+        "prompt": "Consumer Behaviour Institute report",
         "answer": [
          "D"
         ],
-        "ref": "p3-14",
-        "explanation": "Harrison's report contains redundant background information, so they decide it doesn't add value and plan to leave it out / mark it as irrelevant information (D)."
+        "ref": "p3-13",
+        "explanation": "In line 12, Sam notes it explains concepts in a straightforward manner, and Clara confirms in line 13 that it is 'very easy to understand'."
+       },
+       {
+        "number": 26,
+        "prompt": "Organic branding journal article",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-15",
+        "explanation": "In line 15, Clara says 'it just repeated familiar arguments without fresh insights', matching the idea that the conclusions lack originality."
        }
       ]
      },
@@ -1286,95 +1294,95 @@
       "questions": [
        {
         "number": 27,
-        "prompt": "What do the students agree was the key innovation in department store window displays?",
+        "prompt": "How do the students decide to begin their presentation?",
         "options": [
          {
           "key": "A",
-          "text": "The introduction of thematic seasonal displays"
+          "text": "by outlining historical regulations"
          },
          {
           "key": "B",
-          "text": "The invention of large plate glass windows"
+          "text": "by showing examples of confusing packaging"
          },
          {
           "key": "C",
-          "text": "The application of electric spotlighting"
+          "text": "by presenting consumer survey statistics"
          }
         ],
         "answer": [
          "B"
         ],
-        "ref": "p3-17",
-        "explanation": "Although Amira suggests lighting and seasonal themes, she agrees with Daniel that plate glass (large sheet glass panels) was the primary breakthrough."
+        "ref": "p3-18",
+        "explanation": "Sam initially suggests historical regulations, but Clara suggests opening with real-world examples of confusing labels, which Sam agrees to in line 3 ('Starting with concrete examples will be much more engaging')."
        },
        {
         "number": 28,
-        "prompt": "What conclusion do the students reach about staff live-in accommodation?",
+        "prompt": "What structure do the students agree on for speaking?",
         "options": [
          {
           "key": "A",
-          "text": "It was popular because it reduced living costs."
+          "text": "Sam presents theory and Clara presents case studies."
          },
          {
           "key": "B",
-          "text": "It successfully improved employee loyalty."
+          "text": "They alternate between theory and practice together."
          },
          {
           "key": "C",
-          "text": "It caused significant dissatisfaction among workers."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-20",
-        "explanation": "Daniel concludes, and Amira agrees, that the strict rules and control resulted in widespread discontent (dissatisfaction) among the workforce."
-       },
-       {
-        "number": 29,
-        "prompt": "Why do the students choose Selfridges for their case study?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It pioneered modern retail marketing techniques."
-         },
-         {
-          "key": "B",
-          "text": "It was the earliest established department store."
-         },
-         {
-          "key": "C",
-          "text": "It had the largest physical floor space."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-22",
-        "explanation": "Daniel notes that Selfridges revolutionized modern retail advertising and consumer experience, which Amira agrees with."
-       },
-       {
-        "number": 30,
-        "prompt": "How do the students decide to conclude their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By forecasting future retail trends"
-         },
-         {
-          "key": "B",
-          "text": "By assessing the historical legacy on modern retail"
-         },
-         {
-          "key": "C",
-          "text": "By comparing physical stores with online shopping"
+          "text": "Clara presents the introduction and Sam gives the conclusion."
          }
         ],
         "answer": [
          "B"
         ],
-        "ref": "p3-26",
-        "explanation": "After discussing other options, they agree to follow the tutor's advice to end by summarising the lasting legacy of nineteenth-century retail models."
+        "ref": "p3-22",
+        "explanation": "Sam suggests dividing theory and practice entirely between them, but Clara suggests alternating between theory and practice throughout, which Sam agrees to in line 7."
+       },
+       {
+        "number": 29,
+        "prompt": "Which visual aids do the students decide to use?",
+        "options": [
+         {
+          "key": "A",
+          "text": "printed handouts with detailed charts"
+         },
+         {
+          "key": "B",
+          "text": "slide images of product packaging"
+         },
+         {
+          "key": "C",
+          "text": "short video clips of shoppers"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-25",
+        "explanation": "Sam rejects handouts and suggests showing high-resolution images of packaging on screen, which Clara agrees with in line 10."
+       },
+       {
+        "number": 30,
+        "prompt": "When do the students agree to meet their tutor for a practice run?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Thursday afternoon"
+         },
+         {
+          "key": "B",
+          "text": "Friday morning"
+         },
+         {
+          "key": "C",
+          "text": "Friday afternoon"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-28",
+        "explanation": "Clara mentions Thursday afternoon is too early, and proposes Friday morning instead, which Sam confirms in line 13 ('Let's book Friday morning then')."
        }
       ]
      }
@@ -1383,22 +1391,22 @@
    {
     "id": "part4",
     "title": "Part 4",
-    "context": "A university lecture about the history and cultural significance of chocolate.",
+    "context": "A university lecture on the history and early development of the telephone.",
     "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-02-1/part4-FoGdxvF4lUowrXkp0KuFmMhqbFoSdu.mp3",
-     "duration": 363.64,
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part4-ppLCyPjSOyzpX4NzHxtMLFjX0vIgAY.mp3",
+     "duration": 359.96,
      "lines": {
       "p4-n1": 0,
-      "p4-n2": 33.23,
-      "p4-01": 39.3,
-      "p4-02": 82.82,
-      "p4-03": 121.85,
-      "p4-04": 161.16,
-      "p4-05": 198.39,
-      "p4-06": 235.14,
-      "p4-07": 269.62,
-      "p4-08": 309.7,
-      "p4-n3": 348.86
+      "p4-n2": 33.5,
+      "p4-01": 39.58,
+      "p4-02": 84.66,
+      "p4-03": 126.06,
+      "p4-04": 163.82,
+      "p4-05": 199.76,
+      "p4-06": 234.04,
+      "p4-07": 273.37,
+      "p4-08": 308.46,
+      "p4-n3": 345.19
      }
     },
     "groups": [
@@ -1414,112 +1422,111 @@
        "number": false
       },
       "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Notes on the History of Chocolate",
+      "heading": "The Development of Telecommunications",
       "lines": [
-       "## Early Mesoamerican Use",
-       "Early Mayan cocoa drinks were described as being very {31} in flavour.",
-       "Cocoa beans played an important role in a Mayan {32} ritual.",
-       "## The Aztec Empire",
-       "The Aztecs used cocoa beans as a form of {33}.",
-       "Aztec soldiers drank cocoa to increase their physical {34}.",
-       "## Arrival in Europe",
-       "Spanish cooks added {35} to chocolate drinks to appeal to European tastes.",
-       "Spain kept the preparation of chocolate a {36} for nearly 100 years.",
-       "## 17th-Century Europe",
-       "Critics in seventeenth-century England claimed that drinking chocolate caused {37}.",
-       "## Industrialization",
-       "Coenraad van Houten invented a machine to extract {38} from cocoa beans.",
-       "The addition of condensed milk was key to creating a creamy {39} in milk chocolate.",
-       "## Modern Production",
-       "Modern agricultural research focuses on improving {40} health on cocoa farms."
+       "## Precursors to the Telephone",
+       "Early telegraphs sent coded signals along {31} wire.",
+       "The apparatus created by Reis could transmit {32} well, but failed with speech.",
+       "## The Invention of the Telephone",
+       "Bell realised that voice transmission required a continuous {33} current.",
+       "In 1876, Bell managed to obtain the {34} for his design.",
+       "## Public Reception and Growth",
+       "Initial critics viewed the new invention as a simple {35} rather than a serious business tool.",
+       "At telephone exchanges, female operators were chosen for their exceptional {36} and customer care.",
+       "## Infrastructure Developments",
+       "Underground cables were insulated using {37} to resist degradation.",
+       "The invention of the loading coil prevented signal {38} across vast distances.",
+       "## Automation of the System",
+       "Strowger designed an automatic system because he suspected operators favoured his {39}.",
+       "Strowger's system led to the widespread adoption of the rotary {40}."
       ],
       "questions": [
        {
         "number": 31,
         "answer": [
-         "bitter"
+         "copper"
         ],
         "ref": "p4-01",
-        "explanation": "The lecturer states that the Maya favoured a liquid that was intensely 'bitter' in taste, unlike modern sweet drinks."
+        "explanation": "The lecturer notes that the electromagnetic telegraph transmitted coded pulses through copper wire."
        },
        {
         "number": 32,
         "answer": [
-         "wedding"
+         "music"
         ],
         "ref": "p4-02",
-        "explanation": "The lecturer notes that chocolate was a vital element during a 'wedding' ceremony, though some scholars thought it was for funerals."
+        "explanation": "The lecturer states that Reis's device could successfully transmit music, whereas human speech came through garbled."
        },
        {
         "number": 33,
         "answer": [
-         "currency"
+         "electric"
         ],
         "ref": "p4-03",
-        "explanation": "The speaker mentions that because of their high value, cocoa beans were used as 'currency'."
+        "explanation": "The lecturer highlights Bell's realization that a continuous electric current was essential for preserving speech."
        },
        {
         "number": 34,
         "answer": [
-         "stamina"
+         "patent"
         ],
         "ref": "p4-03",
-        "explanation": "The lecture explains that warriors drank cocoa because it was believed to build physical 'stamina'."
+        "explanation": "The lecturer explains that Bell secured the patent in 1876."
        },
        {
         "number": 35,
         "answer": [
-         "sugar"
+         "toy"
         ],
         "ref": "p4-04",
-        "explanation": "The lecturer notes that popularity soared once cooks began adding 'sugar' instead of native spices."
+        "explanation": "The lecturer mentions that critics dismissed the telephone as a mere novelty or a toy."
        },
        {
         "number": 36,
         "answer": [
-         "secret"
+         "patience"
         ],
-        "ref": "p4-04",
-        "explanation": "The speaker explicitly states that Spain managed to keep the preparation process a complete 'secret' for nearly a century."
+        "ref": "p4-05",
+        "explanation": "The lecturer points out that women replaced male operators because they provided superior patience."
        },
        {
         "number": 37,
         "answer": [
-         "fever"
+         "gutta-percha"
         ],
-        "ref": "p4-05",
-        "explanation": "Although some claimed it made people lazy, the most widespread criticism was that it caused 'fever'."
+        "ref": "p4-06",
+        "explanation": "The lecturer states that engineers turned to gutta-percha as the preferred insulating material after rubber proved unsuitable."
        },
        {
         "number": 38,
         "answer": [
-         "fat"
+         "distortion"
         ],
-        "ref": "p4-06",
-        "explanation": "The lecturer states that the machine extracted 'fat' (which became known as cocoa butter) from cocoa beans."
+        "ref": "p4-07",
+        "explanation": "The lecturer notes that Michael Pupin's loading coils significantly reduced signal distortion."
        },
        {
         "number": 39,
         "answer": [
-         "texture"
+         "competitors"
         ],
-        "ref": "p4-07",
-        "explanation": "The speaker mentions that combining condensed milk with cocoa created a creamy 'texture'."
+        "ref": "p4-08",
+        "explanation": "The lecturer mentions Strowger believed operators were redirecting calls to his competitors."
        },
        {
         "number": 40,
         "answer": [
-         "soil"
+         "dial"
         ],
         "ref": "p4-08",
-        "explanation": "The lecturer highlights that maintaining rich 'soil' health has emerged as the most crucial factor."
+        "explanation": "The lecturer states that this innovation introduced the rotary dial, which became standard worldwide."
        }
       ]
      }
     ]
    }
   ],
-  "daily": "2026-12-02",
+  "daily": "2026-12-03",
   "slot": 1
  }
 ]
