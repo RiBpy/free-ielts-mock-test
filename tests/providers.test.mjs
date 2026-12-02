@@ -137,3 +137,26 @@ test("Ollama needs no key, and a usage limit is reported as rate limiting", asyn
     srv.close();
   }
 });
+
+test("the backup key is used when the first key is out of quota, busy or rejected", async () => {
+  const daily = { status: 429, body: { error: { details: [{ violations: [{ quotaId: "GenerateRequestsPerDayPerProjectPerModel-FreeTier" }] }, { retryDelay: "3600s" }] } } };
+  const srv = await fakeServer([daily, daily, { content: '{"band": 7, "note": "n"}' }, { content: '{"band": 6, "note": "n"}' }]);
+  try {
+    const p = createOpenAICompatibleProvider({ ...base, provider: "gemini", apiKey: "one", backupApiKey: "two", baseUrl: srv.url + "/quota", model: "a,b" });
+    assert.equal((await p.generateStructured({ system: "s", prompt: "p", schema: Schema })).band, 7);
+    assert.deepEqual(srv.requests.map((r) => `${r.auth} ${r.body.model}`), ["Bearer one a", "Bearer one b", "Bearer two a"]);
+    // Later requests go straight to the key that still has quota.
+    assert.equal((await p.generateStructured({ system: "s", prompt: "p", schema: Schema })).band, 6);
+    assert.equal(srv.requests.at(-1).auth, "Bearer two");
+  } finally {
+    srv.close();
+  }
+  const bad = await fakeServer([{ status: 401 }, { content: '{"band": 5, "note": "n"}' }]);
+  try {
+    const p = createOpenAICompatibleProvider({ ...base, provider: "gemini", apiKey: "wrong", backupApiKey: "right", baseUrl: bad.url, model: "a" });
+    assert.equal((await p.generateStructured({ system: "s", prompt: "p", schema: Schema })).band, 5);
+    assert.deepEqual(bad.requests.map((r) => r.auth), ["Bearer wrong", "Bearer right"]);
+  } finally {
+    bad.close();
+  }
+});

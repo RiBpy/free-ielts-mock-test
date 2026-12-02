@@ -30,7 +30,7 @@ All configuration is server-side environment variables. Keys are only read in `l
 | Writing assessment and Writing test generation | `AI_PROVIDER` (`anthropic` by default, or `gemini`, `groq`, `openrouter`, `ollama`, `openai-compatible`), that provider's key, optional `AI_MODEL`. See [Running it for free](#running-it-for-free). |
 | Generated-test tokens | `GENERATED_TEST_SECRET` (recommended in production; any long random string, the same on every instance) |
 | Abuse limits | `RATE_LIMIT_WRITING_PER_HOUR` (default 6), `RATE_LIMIT_GENERATE_PER_HOUR` (default 8). In-memory, per instance, best effort. |
-| Daily Listening tests (GitHub Actions only) | `GEMINI_API_KEY`, `GROQ_API_KEY`, `BLOB_READ_WRITE_TOKEN`; see [Daily Listening tests](#daily-listening-tests). |
+| Daily Listening tests (GitHub Actions only) | `GEMINI_API_KEY` (and optional `GEMINI_API_KEY_2`), `GROQ_API_KEY`, `BLOB_READ_WRITE_TOKEN`; see [Daily Listening tests](#daily-listening-tests). |
 
 Each key variable must appear **once** in `.env.local`. If a variable is listed twice, the last line wins, so a second empty `GEMINI_API_KEY=` line switches the key off.
 
@@ -92,6 +92,7 @@ If anything fails, nothing is published and the previous test stays. The commit 
 **Setup** (GitHub → Settings → Secrets and variables → Actions → Secrets):
 
 - `GEMINI_API_KEY` (Google AI Studio) writes the tests.
+- `GEMINI_API_KEY_2` (optional) is a second key, used when the first is out of quota, rate-limited, busy or rejected. Create it in a **different Google Cloud project** (AI Studio → Get API key → Create API key → new project): the free quota is per project, so a second key in the same project adds nothing. It also works in `.env.local` and on Vercel, for Writing marking.
 - `GROQ_API_KEY` (console.groq.com) reviews them.
 - `BLOB_READ_WRITE_TOKEN` (Vercel → Storage → a Blob store with **public** access) stores the audio.
 
