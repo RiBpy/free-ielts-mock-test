@@ -326,3 +326,31 @@ test("one at a time, parts are written in order, and finished parts are kept for
   assert.equal(most, 1, "never more than one request at a time");
   assert.deepEqual(provider.calls.map((p) => p.match(/Write Part (\d)/)[1]), ["1", "2", "3", "3", "4"]);
 });
+
+test("the writer chain moves to the next provider when one is out of quota, and stays there", async () => {
+  const { createWriterChain } = await import("@/lib/ai/generate/writer-chain");
+  const { EvaluationError } = await import("@/lib/ai/errors");
+  const calls = [];
+  const fake = (name, fail) => ({
+    name,
+    model: `${name}-1`,
+    async generateStructured() {
+      calls.push(name);
+      if (fail) throw new EvaluationError(fail, "x");
+      return { from: name };
+    },
+  });
+  const logs = [];
+  const chain = createWriterChain([fake("gemini", "quota_exhausted"), null, fake("mistral", "unavailable"), fake("groq")], { log: (m) => logs.push(m) });
+  assert.deepEqual(await chain.generateStructured({}), { from: "groq" });
+  assert.deepEqual(await chain.generateStructured({}), { from: "groq" });
+  assert.deepEqual(calls, ["gemini", "mistral", "groq", "groq"]);
+  assert.equal(chain.name, "groq");
+  assert.equal(logs.length, 2);
+  // Other errors (a bad reply) are left to the caller's own retries.
+  const strict = createWriterChain([fake("a", "malformed"), fake("b")]);
+  await assert.rejects(strict.generateStructured({}), (e) => e.code === "malformed");
+  // The last provider's error is passed on.
+  const none = createWriterChain([fake("a", "quota_exhausted"), fake("b", "rate_limited")]);
+  await assert.rejects(none.generateStructured({}), (e) => e.code === "rate_limited");
+});

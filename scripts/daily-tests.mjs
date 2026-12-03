@@ -20,21 +20,31 @@
  *   npm run daily-tests -- --date 2026-12-01
  *   npm run daily-tests -- --dry-run         write and review only: no audio, nothing published
  *
- * Environment: AI_PROVIDER and its key (the writer), GROQ_API_KEY (the
- * reviewer; or REVIEW_PROVIDER / REVIEW_MODEL), BLOB_READ_WRITE_TOKEN (audio).
- * With Gemini, the writer uses DAILY_GEMINI_MODELS unless AI_MODEL is set, so
- * the model visitors' Writing marking uses keeps its own free quota.
+ * Environment: the writers' keys, GROQ_API_KEY (the reviewer; or
+ * REVIEW_PROVIDER / REVIEW_MODEL), BLOB_READ_WRITE_TOKEN (audio).
+ *
+ * Writers: DAILY_WRITERS (default "gemini,mistral,groq") are tried in turn;
+ * when one runs out of free quota or stays busy, the next takes over and the
+ * parts already written are kept. Writers without a key are skipped. Models:
+ *   gemini   DAILY_GEMINI_MODEL (or AI_MODEL), default DAILY_GEMINI_MODELS, so the
+ *            model visitors' Writing marking uses keeps its own free quota;
+ *            GEMINI_API_KEY_2 is used when GEMINI_API_KEY is out of quota
+ *   mistral  DAILY_MISTRAL_MODEL, default mistral-large-latest (MISTRAL_API_KEY)
+ *   groq     DAILY_GROQ_MODEL, default DAILY_GROQ_MODELS: not the reviewer's model,
+ *            so the review stays independent (GROQ_API_KEY)
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { ROOT } from "./lib/paths.mjs";
 
 const DAILY_GEMINI_MODELS = "gemini-3.5-flash,gemini-3.8-flash";
-if ((process.env.AI_PROVIDER || "").toLowerCase() === "gemini" && !process.env.AI_MODEL) process.env.AI_MODEL = DAILY_GEMINI_MODELS;
+const DAILY_GROQ_MODELS = "llama-3.3-70b-versatile,qwen/qwen3-32b";
 // Nobody is waiting on this job, and a free model writing a long part can be slow.
 process.env.AI_TIMEOUT_MS = process.env.DAILY_AI_TIMEOUT_MS || String(6 * 60_000);
 
-const { getEvaluationProvider, getReviewProvider } = await import("@/lib/ai/provider");
+const { getReviewProvider } = await import("@/lib/ai/provider");
+const { createOpenAICompatibleProvider } = await import("@/lib/ai/providers/openai-compatible");
+const { createWriterChain } = await import("@/lib/ai/generate/writer-chain");
 const { generateListeningTest } = await import("@/lib/ai/generate/listening");
 const { createReviewer } = await import("@/lib/ai/generate/review");
 const { DAILY_SLOTS, addDailyTest, asDailyTest, audioUrls, dailyTestId, dayNumber, missingSlot } = await import("@/lib/tests/daily");
@@ -45,6 +55,8 @@ const TRIES_PER_PART = 3;
 const ATTEMPTS = 2;
 const RETRY_WAIT_MS = 60_000;
 const BUSY_TRIES = 6;
+// With another writer to switch to, give up on a busy one sooner.
+const BUSY_TRIES_IN_CHAIN = 3;
 const BUSY_WAIT_MS = 120_000;
 // A used-up daily quota (quota_exhausted) is not worth retrying: it only resets tomorrow.
 const TRANSIENT = new Set(["timeout", "unavailable", "rate_limited", "malformed", "truncated", "provider_error"]);
@@ -87,13 +99,34 @@ if (!opts.force && !opts.dryRun && saved.some((t) => t.id === id)) {
   process.exit(0);
 }
 
-const baseWriter = getEvaluationProvider();
-if (!baseWriter) throw new Error("No AI provider is configured. Set AI_PROVIDER and its API key (see README).");
-const writer = patient(baseWriter);
 const reviewerProvider = getReviewProvider();
 if (!reviewerProvider) throw new Error("No reviewer is configured. Set GROQ_API_KEY (or REVIEW_PROVIDER): tests are only published after an independent review.");
+
+const timeoutMs = Number(process.env.AI_TIMEOUT_MS);
+const WRITER_SETUP = {
+  gemini: { model: process.env.DAILY_GEMINI_MODEL || process.env.AI_MODEL || DAILY_GEMINI_MODELS },
+  mistral: { model: process.env.DAILY_MISTRAL_MODEL || "" },
+  // Groq's free plan limits tokens per minute and counts the reply's maximum
+  // length, so a smaller cap lets a part fit.
+  groq: { model: process.env.DAILY_GROQ_MODEL || DAILY_GROQ_MODELS, maxOutputTokens: 8000 },
+};
+const writerNames = (process.env.DAILY_WRITERS || "gemini,mistral,groq").split(",").map((w) => w.trim().toLowerCase()).filter(Boolean);
+const writers = writerNames
+  .map((name) => {
+    if (!WRITER_SETUP[name]) throw new Error(`DAILY_WRITERS: unknown writer "${name}" (use gemini, mistral or groq).`);
+    return createOpenAICompatibleProvider({ provider: name, timeoutMs, ...WRITER_SETUP[name] });
+  })
+  .filter(Boolean)
+  // The reviewer must not check its own work.
+  .filter((p) => !(p.name === reviewerProvider.name && p.model === reviewerProvider.model));
+if (!writers.length) throw new Error(`No writer has a key. Set at least one of: ${writerNames.map((n) => `${n.toUpperCase()}_API_KEY`).join(", ")}.`);
+const writer = createWriterChain(
+  writers.map((p, i) => patient(p, i < writers.length - 1 ? BUSY_TRIES_IN_CHAIN : BUSY_TRIES)),
+  { log: console.log },
+);
 console.log(`Daily Listening test ${slot} for ${date}`);
-console.log(`  writer: ${writer.name} (${process.env.AI_MODEL || writer.model}), reviewer: ${reviewerProvider.name} (${reviewerProvider.model})`);
+console.log(`  writers: ${writer.describe()}`);
+console.log(`  reviewer: ${reviewerProvider.name} (${reviewerProvider.model})`);
 
 /**
  * Free models are often briefly overloaded (503) or rate-limited per minute.
@@ -110,7 +143,7 @@ function patient(provider, tries = BUSY_TRIES) {
           return await provider.generateStructured(args);
         } catch (err) {
           if (!["unavailable", "timeout", "rate_limited"].includes(err?.code) || attempt === tries) throw err;
-          console.log(`  ${err.code}: waiting ${BUSY_WAIT_MS / 1000}s before trying again (${attempt} of ${tries - 1}, ${elapsed()})`);
+          console.log(`  ${provider.name} ${err.code}: waiting ${BUSY_WAIT_MS / 1000}s before trying again (${attempt} of ${tries - 1}, ${elapsed()})`);
           await new Promise((r) => setTimeout(r, BUSY_WAIT_MS));
         }
       }

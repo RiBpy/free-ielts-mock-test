@@ -7,9 +7,12 @@
 #   secrets:   GEMINI_API_KEY        writes the tests (free tier is enough)
 #              GEMINI_API_KEY_2      optional; a key from another Google project, used
 #                                    when the first is busy or out of quota
-#              GROQ_API_KEY          reviews them (free tier is enough)
+#              MISTRAL_API_KEY       optional; writes when Gemini is out of quota or busy
+#              GROQ_API_KEY          reviews them (free tier is enough); a different Groq
+#                                    model also writes when Gemini and Mistral can't
 #              BLOB_READ_WRITE_TOKEN stores the audio (Vercel Blob)
-#   variables: DAILY_TESTS_AI_MODEL  optional; default "gemini-3.5-flash,gemini-3.8-flash"
+#   variables: DAILY_TESTS_AI_MODEL  optional; Gemini models, default "gemini-3.5-flash,gemini-3.8-flash"
+#              DAILY_WRITERS         optional; default "gemini,mistral,groq"
 name: Daily tests
 
 on:
@@ -59,8 +62,9 @@ jobs:
       - name: Write, review and record the next test
         run: npm run daily-tests
         env:
-          AI_PROVIDER: gemini
-          AI_MODEL: ${{ vars.DAILY_TESTS_AI_MODEL }}
+          DAILY_GEMINI_MODEL: ${{ vars.DAILY_TESTS_AI_MODEL }}
+          DAILY_WRITERS: ${{ vars.DAILY_WRITERS }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
