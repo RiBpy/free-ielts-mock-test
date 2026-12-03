@@ -96,7 +96,7 @@ If anything fails, nothing is published and the previous test stays. The commit 
 - `GROQ_API_KEY` (console.groq.com) reviews them.
 - `MISTRAL_API_KEY` (optional, console.mistral.ai, free "Experiment" plan) writes when Gemini is out of quota or busy.
 
-**When a free quota runs out**, the next writer takes over and the parts already written are kept: Gemini (`GEMINI_API_KEY`, then `GEMINI_API_KEY_2`), then Mistral, then a Groq model that is not the reviewer's (`llama-3.3-70b-versatile`, so the review stays independent). Writers without a key are skipped. Change the order with the `DAILY_WRITERS` variable (e.g. `mistral,gemini,groq`).
+**When a free quota runs out**, the next writer takes over and the parts already written are kept: Gemini (`GEMINI_API_KEY`, then `GEMINI_API_KEY_2`), then Mistral, then a Groq model that is not the reviewer's (`gpt-oss-20b` or another still offered, so the review stays independent). Each run first asks Mistral and Groq which models they offer, so retired models and wrong keys are reported at the start of the log. Writers without a key are skipped. Change the order with the `DAILY_WRITERS` variable (e.g. `mistral,gemini,groq`).
 - `BLOB_READ_WRITE_TOKEN` (Vercel → Storage → a Blob store with **public** access) stores the audio.
 
 Then run the workflow once from the Actions tab ("Run workflow"); each run adds the next missing test for today.

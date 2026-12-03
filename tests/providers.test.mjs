@@ -160,3 +160,25 @@ test("the backup key is used when the first key is out of quota, busy or rejecte
     bad.close();
   }
 });
+
+test("listModels reports the models a key can use, or why the key was refused", async () => {
+  const { listModels, PRESETS } = await import("@/lib/ai/providers/openai-compatible");
+  const srv = http.createServer((req, res) => {
+    const ok = req.headers.authorization === "Bearer good";
+    res.writeHead(ok ? 200 : 401, { "Content-Type": "application/json" });
+    res.end(JSON.stringify(ok ? { data: [{ id: "models/a" }, { id: "b" }] } : { message: "Unauthorized" }));
+  });
+  await new Promise((r) => srv.listen(0, r));
+  const saved = PRESETS.mistral.baseUrl;
+  PRESETS.mistral.baseUrl = `http://127.0.0.1:${srv.address().port}/v1`;
+  try {
+    assert.deepEqual(await listModels("mistral", { apiKey: " good\n" }), { ok: true, models: ["a", "b"] });
+    const bad = await listModels("mistral", { apiKey: "bad" });
+    assert.equal(bad.ok, false);
+    assert.equal(bad.status, 401);
+    assert.equal((await listModels("mistral", { apiKey: "" })).ok, false);
+  } finally {
+    PRESETS.mistral.baseUrl = saved;
+    srv.close();
+  }
+});

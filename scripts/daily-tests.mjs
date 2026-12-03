@@ -38,12 +38,15 @@ import path from "node:path";
 import { ROOT } from "./lib/paths.mjs";
 
 const DAILY_GEMINI_MODELS = "gemini-3.5-flash,gemini-3.8-flash";
-const DAILY_GROQ_MODELS = "llama-3.3-70b-versatile,qwen/qwen3-32b";
+// Preferred models, best first. Each run asks the provider which of them it
+// still offers (free models are retired often) and uses those.
+const DAILY_MISTRAL_MODELS = "mistral-large-latest,mistral-medium-latest,mistral-small-latest";
+const DAILY_GROQ_MODELS = "openai/gpt-oss-20b,qwen/qwen3-32b,meta-llama/llama-4-maverick-17b-128e-instruct,meta-llama/llama-4-scout-17b-16e-instruct";
 // Nobody is waiting on this job, and a free model writing a long part can be slow.
 process.env.AI_TIMEOUT_MS = process.env.DAILY_AI_TIMEOUT_MS || String(6 * 60_000);
 
 const { getReviewProvider } = await import("@/lib/ai/provider");
-const { createOpenAICompatibleProvider } = await import("@/lib/ai/providers/openai-compatible");
+const { createOpenAICompatibleProvider, listModels } = await import("@/lib/ai/providers/openai-compatible");
 const { createWriterChain } = await import("@/lib/ai/generate/writer-chain");
 const { generateListeningTest } = await import("@/lib/ai/generate/listening");
 const { createReviewer } = await import("@/lib/ai/generate/review");
@@ -105,17 +108,39 @@ if (!reviewerProvider) throw new Error("No reviewer is configured. Set GROQ_API_
 const timeoutMs = Number(process.env.AI_TIMEOUT_MS);
 const WRITER_SETUP = {
   gemini: { model: process.env.DAILY_GEMINI_MODEL || process.env.AI_MODEL || DAILY_GEMINI_MODELS },
-  mistral: { model: process.env.DAILY_MISTRAL_MODEL || "" },
+  mistral: { model: process.env.DAILY_MISTRAL_MODEL || DAILY_MISTRAL_MODELS },
   // Groq's free plan limits tokens per minute and counts the reply's maximum
   // length, so a smaller cap lets a part fit.
   groq: { model: process.env.DAILY_GROQ_MODEL || DAILY_GROQ_MODELS, maxOutputTokens: 8000 },
 };
 const writerNames = (process.env.DAILY_WRITERS || "gemini,mistral,groq").split(",").map((w) => w.trim().toLowerCase()).filter(Boolean);
-const writers = writerNames
-  .map((name) => {
-    if (!WRITER_SETUP[name]) throw new Error(`DAILY_WRITERS: unknown writer "${name}" (use gemini, mistral or groq).`);
-    return createOpenAICompatibleProvider({ provider: name, timeoutMs, ...WRITER_SETUP[name] });
-  })
+/**
+ * Check a writer's key and keep only the models it can use, so a wrong key or
+ * a retired model shows up here, clearly, instead of failing mid-run.
+ * Gemini is not checked: its model names are known and its list needs no quota anyway.
+ */
+async function setUpWriter(name) {
+  if (!WRITER_SETUP[name]) throw new Error(`DAILY_WRITERS: unknown writer "${name}" (use gemini, mistral or groq).`);
+  const setup = { ...WRITER_SETUP[name] };
+  if (!createOpenAICompatibleProvider({ provider: name, timeoutMs, ...setup })) return null; // no key
+  if (name !== "gemini") {
+    const found = await listModels(name);
+    if (!found.ok) {
+      const why = found.status === 401 || found.status === 403 ? "the key was rejected; check the secret (and, for Mistral, that a plan is activated)" : found.message;
+      console.log(`  skipping ${name}: ${found.status ? `HTTP ${found.status}, ` : ""}${why}`);
+      return null;
+    }
+    const wanted = setup.model.split(",").map((m) => m.trim()).filter(Boolean);
+    const usable = wanted.filter((m) => found.models.includes(m) && !(name === reviewerProvider.name && m === reviewerProvider.model));
+    if (!usable.length) {
+      console.log(`  skipping ${name}: none of ${wanted.join(", ")} is offered now. Available: ${found.models.slice(0, 15).join(", ")}`);
+      return null;
+    }
+    setup.model = usable.join(",");
+  }
+  return createOpenAICompatibleProvider({ provider: name, timeoutMs, ...setup });
+}
+const writers = (await Promise.all(writerNames.map(setUpWriter)))
   .filter(Boolean)
   // The reviewer must not check its own work.
   .filter((p) => !(p.name === reviewerProvider.name && p.model === reviewerProvider.model));
