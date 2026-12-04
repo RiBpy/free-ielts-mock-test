@@ -1,5 +1,1600 @@
 [
  {
+  "id": "daily-listening-2026-12-05-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 5 December 2026",
+  "summary": "Conference Accommodation Booking · Changes to the City Bus Network · Field Trip on Coastal Erosion · The History of Tea in Britain",
+  "questionCount": 40,
+  "durationMinutes": 22,
+  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-05-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a conference delegate named Tom and an accommodation manager named Amira. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Good morning, Westbury University Accommodation Office. Amira speaking. How can I help you?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Hello, I'd like to book a room on campus for the upcoming international science conference next month.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Certainly. May I take your full name, please?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Yes, it's Tom Thorley.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Could you spell your surname for me?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Sure, it is T. H. O. R. L. E. Y.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Thank you, Mr Thorley. And what date will you be arriving?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "The main event begins on the fifteenth, so I initially thought about coming on the fourteenth of June. But actually, I've decided to arrive on the thirteenth of June to give myself extra time to settle in.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Right, the thirteenth of June. And how many nights will you be staying?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "I'll be checking out on the seventeenth, so that makes four nights in total.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Got it. We have two main student halls available: Oak House and Meadow Hall. Which one would you prefer?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "I was recommended Oak House by a colleague, but I hear Meadow Hall is closer to the auditorium. Let's go with Meadow Hall, please.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "No problem. Now, regarding room types, we have standard rooms with shared bathrooms and en-suite rooms.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "I definitely need an en-suite room, please.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "The rate for an en-suite room in Meadow Hall is sixty-five pounds per night. Oh, wait, that was last year's rate. It's now seventy-five pounds per night.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "That sounds fine. What time can I check in on the day of arrival?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Standard check-in is at three o'clock, but for conference guests, early check-in opens at two o'clock in the afternoon.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Two o'clock will be perfect.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Is there anything else you need included in your package?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Does the accommodation include breakfast?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Yes, breakfast is served in the central dining hall. Also, all delegates get complimentary access to the campus gym.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Oh, that's great! I like to exercise in the morning. Is there parking available near the hall?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Yes, but parking requires a permit. Alternatively, if you need to travel around campus, you can collect a free pass for the bus at reception.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "I'll be taking public transport, so a bus pass would be extremely useful.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "I'll make a note of that. We also provide free Wi-Fi in all rooms, and you'll find a small fridge in your room for drinks and snacks.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Wonderful. How should I settle the payment?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "You can pay cash on arrival, but to secure the room today, we require payment by card.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "That's fine, I can pay by card right now.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a transport coordinator called Luis explaining updates to the local bus services. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Good morning, everyone. Thanks for coming to this public information session about our revised bus routes. The main reason we are making these changes now is to improve service punctuality across the city network, as delays have become a major complaint. While we originally planned to reduce overall running costs, that was put on hold, and although attracting new commuters is a long-term goal, resolving delays is our immediate priority.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "First of all, let me update you on the payment system. Last year we introduced contactless card readers, which proved very popular. We did consider getting rid of cash fares entirely from next month, but following public feedback, cash will still be accepted by drivers. Instead, we are discontinuing the monthly printed travelcard, so regular passengers will need to switch to the mobile app or digital smartcards.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Regarding weekend services, we surveyed residents about what they needed most. Many suggested running buses earlier on Sunday mornings for airport staff, but vehicle availability makes that impossible for now. Others asked for frequent daytime shuttles to the retail park, but demand there is already well covered by existing routes. Therefore, we have decided to extend late-night weekend buses until two in the morning.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Finally, if you have any questions or feedback, please visit our new customer service hub. It used to be located at the central library, and some council leaflets incorrectly list the town hall, but it has actually been set up inside the main railway station concourse.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Now, let me walk you through the plans for specific routes. For Route 12, there were calls to divert it past the city centre, but instead, we are introducing brand new electric vehicles on this line to lower emissions.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Moving on to Route 45, this route has experienced severe overcrowding during morning and evening rush hours. To address this, we will be running more frequent services at peak times starting next week.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "As for Route 88, low passenger numbers mean it is no longer financially viable, so this route will be completely discontinued at the end of the month.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Route 102 has seen growing demand from healthcare workers and visitors, so its path will be extended to serve the regional hospital directly.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Next is Route 215. Commuters often complain about missing rail connections, so its schedule will be synchronized with train departures at the central station.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Finally, for Route 304, to encourage more residents to avoid congestion, buses on this route will bypass the city centre entirely using the ring road.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Chloe and Luis, discussing their upcoming field trip to study coastal erosion. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Hi Luis. Have you started preparing for our coastal erosion field trip next week?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Yes, Chloe, I have. I was looking at what equipment we should bring along for our fieldwork.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Right. Dr Jenkins suggested taking waterproof notebooks, but the department is providing those. I think we definitely need to pack specialized measuring tapes for assessing cliff slope angles accurately.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "I agree completely, standard ones won't be long enough. What about satellite GPS trackers? I know some groups used them last year.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "They were provided by the lab last year, but they're being repaired. However, we really ought to take portable digital scales to weigh sediment samples on site.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Good point, weighing them immediately prevents moisture loss from affecting the data. So measuring tapes and digital scales it is.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Great. Now, let's look at the four study sites along the bay and assign our main focus for each.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "First is North Cliff. I thought we could map vegetation cover there, but actually, the erosion rate of the rock face itself is critical because of recent rockfalls.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Yes, measuring the rate of rock face erosion at North Cliff should be our priority.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "What about Sandy Cove? It's famous for its sand dunes.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "True, but the local council recently built sea walls there. We should evaluate the effectiveness of those coastal defences.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Agreed, that will give us great comparative data. Then there's Pebble Beach.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "I was reading that the sediment size varies significantly along Pebble Beach due to wave action. We need to analyse sediment transport patterns there.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Definitely. Finally, what about Black Rock Estuary?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "The estuary has severe vegetation damage from human foot traffic, so tracking vegetation loss there makes the most sense.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Perfect, that covers all four locations.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Now, about our presentation after the trip. How should we structure the background research?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "I initially thought we should review historical weather records from the past century. But Dr Jenkins said to focus on recent storm events, so maybe we should stick strictly to data from the last five years.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Actually, focusing only on five years might miss long-term trends. Let's compare local council records with university research papers instead to get a broader perspective.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "You're right, comparing those two official sources will give a much more balanced background.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "What about the data collection method on day two?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "I suggested doing hourly measurements, but that might be exhausting. Should we split into two teams to cover different sites simultaneously?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "We considered that, but Dr Jenkins wants us all working together for safety. I think taking measurements at high tide and low tide only will be sufficient and manageable.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Yes, tide-based timing is much more practical for everyone.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "How do you feel about creating the final map of the bay?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "I was worried about using the advanced GIS software because I'm not very confident with it, but I suppose I can try.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Don't worry, I can handle the GIS software. Why don't you draw the initial hand-drawn sketch maps on site, and then we'll combine our work?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "That sounds like a great division of labor; I'm happy with that.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Finally, when should we submit our joint field report draft?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "The deadline on the syllabus is the fourteenth of November, but I heard we can request an extension until the twenty-first.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-31",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "We shouldn't push it that far because our exam preparation starts then. Let's aim to complete it by the tenth of November so we have time to review it.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-32",
+       "speaker": "Luis",
+       "gender": "male",
+       "text": "Agreed, finishing early on the tenth gives us plenty of breathing room.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture on the history of tea in Britain. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. In today's lecture, we will examine how tea transformed from an exotic luxury into a central part of British national identity. When tea was first brought to Britain in the mid-seventeenth century, it was not consumed by the general public. Instead, it was marketed almost exclusively as a medicine that could cure various ailments rather than a general beverage. Herbalists argued it aided digestion, while physicians suggested it could soothe nervous conditions. Early merchants capitalized on these health claims to charge astonishingly high prices, making tea accessible only to elite circles.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The key turning point for tea's popularity among the upper classes was royal patronage. In sixteen sixty-two, King Charles the Second married the Portuguese princess Catherine of Braganza. She brought a chest of tea as part of her dowry and regularly drank it at court. Her habit turned tea drinking into a stylish fashion that swept through aristocrats trying to copy her tastes. Soon, owning elaborate silverware and Asian porcelain for tea service became a primary symbol of high status.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Throughout the eighteenth century, however, heavy government taxation prevented tea from becoming affordable for ordinary working people. High import tariffs turned tea into a luxury, leading to a booming black market. Rather than buying legal tea, many people turned to smuggling as secret networks brought untaxed leaves onto coastal shores at night. Ships landed at quiet coves, and clandestine networks distributed the cargo inland, bypassing customs officials completely.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Because smuggled tea was still relatively expensive, corrupt suppliers began looking for ways to maximize their profits. This led to widespread adulteration, where authentic tea leaves were dried and mixed with cheap leaves from native trees like oak and ash. Some fraudulent traders even added hazardous chemical dyes, including toxic copper, to give low-grade leaves a fresh green appearance. This dishonest practice made cheap street tea unpredictable and frequently dangerous to consumer health.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The situation changed dramatically in seventeen eighty-four with the Commutation Act, passed by Prime Minister William Pitt. Tax on tea was drastically cut, dropping from a massive one hundred and nineteen percent down to just twelve and a half percent. This sudden price collapse effectively destroyed illegal trade overnight. With legal tea suddenly affordable, consumption surged, and tea quickly replaced traditional light ale as the daily beverage of choice for urban workers.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "During the nineteenth century, the establishment of commercial tea gardens created new public venues for socializing. Unlike traditional taverns or coffee houses, which catered almost entirely to men, tea gardens welcomed female guests as well. Respectable women could gather outdoors without harming their reputations, making tea gardens pivotal spaces for female social freedom. These peaceful venues often featured musical performances, walking paths, and ornate lanterns lit in the evenings.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "For the industrial workforce, tea became an vital fuel during long working shifts. Factory owners noticed that workers who drank hot sweetened tea remained far more alert than those consuming alcohol. The hot drink provided warmth in chilly textile mills, while added sugar offered quick physical energy. Consequently, factory managers actively promoted tea breaks during long workdays, embedding tea into the structured routine of modern employment.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Until the mid-nineteenth century, Britain relied almost entirely on China for its tea imports. Seeking a reliable source within its empire, the British East India Company established vast plantations in India, particularly in the northern region of Assam. Cultivating native local plant varieties on an industrial scale, Indian plantations revolutionized global supply. Indian tea produced a much stronger brew, which matched British consumer preferences for adding milk and sugar.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Finally, the way tea was packaged and sold evolved significantly towards the end of the Victorian era. One innovator in retail packaging was a merchant named Thomas Thorley, spelled T. H. O. R. L. E. Y. Thorley realized that loose tea sold from wooden chests was vulnerable to moisture and stale air. He pioneered selling pre-weighed tea in sealed tin boxes, guaranteeing freshness and protecting consumers from weight fraud. Sealed packaging quickly became standard practice across the tea industry.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A man calling a university accommodation office to book a room for a conference delegate.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-1/part1-q4PVZOzApSCqMtICI8xslTy3accbsR.mp3",
+     "duration": 250.93,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 27.33,
+      "p1-01": 32.85,
+      "p1-02": 40.1,
+      "p1-03": 47.13,
+      "p1-04": 51.08,
+      "p1-05": 54.05,
+      "p1-06": 57.3,
+      "p1-07": 61.13,
+      "p1-08": 65.9,
+      "p1-09": 78.43,
+      "p1-10": 83.6,
+      "p1-11": 88.98,
+      "p1-12": 96.48,
+      "p1-13": 105.12,
+      "p1-14": 112.82,
+      "p1-15": 116.82,
+      "p1-16": 127.15,
+      "p1-17": 132.05,
+      "p1-18": 139.85,
+      "p1-n3": 144.27,
+      "p1-n4": 162.52,
+      "p1-19": 168.15,
+      "p1-20": 172.62,
+      "p1-21": 176.37,
+      "p1-22": 185.02,
+      "p1-23": 191.52,
+      "p1-24": 201.1,
+      "p1-25": 206.5,
+      "p1-26": 215.35,
+      "p1-27": 218.82,
+      "p1-28": 225.65,
+      "p1-n5": 231.05
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Conference Accommodation Booking Form",
+      "lines": [
+       "Delegate Surname: {1}",
+       "Date of Arrival: {2} June",
+       "Hall of Residence: {3} Hall",
+       "Room Type: {4}",
+       "Room Rate per Night: £ {5}",
+       "Check-in Time: {6} p.m."
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Tom spells out his surname letter by letter as T-H-O-R-L-E-Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "13th",
+         "13",
+         "thirteenth"
+        ],
+        "ref": "p1-08",
+        "explanation": "Tom mentions the 14th first, but corrects himself to say he decided to arrive on the 13th of June."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "Meadow"
+        ],
+        "ref": "p1-12",
+        "explanation": "Although Oak House was recommended to Tom, he specifically chooses Meadow Hall because it is closer to the auditorium."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "en-suite",
+         "ensuite"
+        ],
+        "ref": "p1-14",
+        "explanation": "Tom states that he definitely needs an en-suite room."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "75",
+         "seventy-five"
+        ],
+        "ref": "p1-15",
+        "explanation": "Amira first mentions £65 as last year's rate, then corrects it to £75 per night."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "2",
+         "2.00",
+         "2:00",
+         "two"
+        ],
+        "ref": "p1-17",
+        "explanation": "Standard check-in is 3 o'clock, but Amira states early check-in for conference delegates is at 2 o'clock."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Additional Facilities and Details",
+      "lines": [
+       "Free access is provided to the campus {7}",
+       "Delegates can get a free pass for the local {8}",
+       "Each room is equipped with a small {9}",
+       "Advance payment must be made by {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "gym"
+        ],
+        "ref": "p1-21",
+        "explanation": "Amira states that delegates receive complimentary (free) access to the campus gym."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "bus"
+        ],
+        "ref": "p1-23",
+        "explanation": "Amira explains that guests can collect a free pass for the bus at reception."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "fridge"
+        ],
+        "ref": "p1-25",
+        "explanation": "Amira mentions that in addition to free Wi-Fi, there is a small fridge in each room."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "card"
+        ],
+        "ref": "p1-27",
+        "explanation": "Cash is accepted on arrival, but to secure the room in advance, payment by card is required."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a transport coordinator about upcoming changes to the local bus network.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-1/part2-Q8vB3dfRaPKEi6YDFDRiPsMFchTuqu.mp3",
+     "duration": 249.83,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.2,
+      "p2-01": 32.2,
+      "p2-02": 61.44,
+      "p2-03": 89.42,
+      "p2-04": 118.06,
+      "p2-n3": 136.9,
+      "p2-n4": 154.72,
+      "p2-05": 160.62,
+      "p2-06": 173.75,
+      "p2-07": 186.42,
+      "p2-08": 196.52,
+      "p2-09": 206.55,
+      "p2-10": 217.32,
+      "p2-n5": 230.05
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What is the primary aim of the current bus network revisions?",
+        "options": [
+         {
+          "key": "A",
+          "text": "To reduce overall operational costs"
+         },
+         {
+          "key": "B",
+          "text": "To improve the punctuality of services"
+         },
+         {
+          "key": "C",
+          "text": "To attract more daily commuters"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Luis states that the main reason for the changes is to improve service punctuality across the city network."
+       },
+       {
+        "number": 12,
+        "prompt": "Which payment method will be phased out next month?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Cash payments to drivers"
+         },
+         {
+          "key": "B",
+          "text": "Contactless card payments"
+         },
+         {
+          "key": "C",
+          "text": "Monthly printed travelcards"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-02",
+        "explanation": "Luis explains that cash will still be accepted, but they are discontinuing the monthly printed travelcard."
+       },
+       {
+        "number": 13,
+        "prompt": "What change will be introduced to weekend bus services?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Buses will operate until 2.00 am"
+         },
+         {
+          "key": "B",
+          "text": "Services will start earlier on Sundays"
+         },
+         {
+          "key": "C",
+          "text": "More frequent shuttles will run to the retail park"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-03",
+        "explanation": "Luis confirms that they have decided to extend late-night weekend buses until two in the morning."
+       },
+       {
+        "number": 14,
+        "prompt": "Where is the new customer service hub situated?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Inside the central library"
+         },
+         {
+          "key": "B",
+          "text": "Inside the town hall"
+         },
+         {
+          "key": "C",
+          "text": "Inside the main railway station"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-04",
+        "explanation": "Luis mentions that while it used to be at the library and leaflets misprint town hall, it has actually been set up inside the main railway station."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What change is planned for each of the following bus routes? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Planned changes",
+      "options": [
+       {
+        "key": "A",
+        "text": "Route will be completely discontinued"
+       },
+       {
+        "key": "B",
+        "text": "Frequency will be increased at peak hours"
+       },
+       {
+        "key": "C",
+        "text": "Route will be extended to serve a hospital"
+       },
+       {
+        "key": "D",
+        "text": "New electric vehicles will be introduced"
+       },
+       {
+        "key": "E",
+        "text": "Buses will bypass the city centre"
+       },
+       {
+        "key": "F",
+        "text": "Timetable will be synchronized with train departures"
+       },
+       {
+        "key": "G",
+        "text": "Ticket prices will be discounted temporarily"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Route 12",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-05",
+        "explanation": "Luis states that they are introducing brand new electric vehicles on Route 12."
+       },
+       {
+        "number": 16,
+        "prompt": "Route 45",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "Luis explains that they will be running more frequent services at peak times on Route 45."
+       },
+       {
+        "number": 17,
+        "prompt": "Route 88",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-07",
+        "explanation": "Luis says that Route 88 will be completely discontinued at the end of the month."
+       },
+       {
+        "number": 18,
+        "prompt": "Route 102",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-08",
+        "explanation": "Luis notes that Route 102 will be extended to serve the regional hospital directly."
+       },
+       {
+        "number": 19,
+        "prompt": "Route 215",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-09",
+        "explanation": "Luis mentions that the schedule for Route 215 will be synchronized with train departures."
+       },
+       {
+        "number": 20,
+        "prompt": "Route 304",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-10",
+        "explanation": "Luis confirms that buses on Route 304 will bypass the city centre entirely."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two geography students, Chloe and Luis, discuss their upcoming university field trip to study coastal erosion.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-1/part3-h2gKFSvixcgQIEZ6Fx57idnpyP5n5G.mp3",
+     "duration": 351.95,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.7,
+      "p3-01": 33.92,
+      "p3-02": 40.57,
+      "p3-03": 47.55,
+      "p3-04": 61.7,
+      "p3-05": 71.55,
+      "p3-06": 82.35,
+      "p3-07": 92.42,
+      "p3-08": 99.92,
+      "p3-09": 112.55,
+      "p3-10": 119.17,
+      "p3-11": 124.2,
+      "p3-12": 133.17,
+      "p3-13": 139.47,
+      "p3-14": 150.32,
+      "p3-15": 155.3,
+      "p3-16": 164.92,
+      "p3-n3": 170.77,
+      "p3-n4": 189.22,
+      "p3-17": 195.32,
+      "p3-18": 202.32,
+      "p3-19": 217.72,
+      "p3-20": 230.4,
+      "p3-21": 237.3,
+      "p3-22": 241.57,
+      "p3-23": 252.12,
+      "p3-24": 264.65,
+      "p3-25": 269.97,
+      "p3-26": 274.75,
+      "p3-27": 284.3,
+      "p3-28": 294.28,
+      "p3-29": 299.68,
+      "p3-30": 304.78,
+      "p3-31": 314.55,
+      "p3-32": 324.83,
+      "p3-n5": 332
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO pieces of equipment do the students agree to bring on the field trip?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "waterproof notebooks"
+       },
+       {
+        "key": "B",
+        "text": "measuring tapes"
+       },
+       {
+        "key": "C",
+        "text": "satellite GPS trackers"
+       },
+       {
+        "key": "D",
+        "text": "digital scales"
+       },
+       {
+        "key": "E",
+        "text": "camera tripod"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p3-06",
+      "explanation": "Chloe mentions needing specialized measuring tapes (line 3) and Luis agrees, then Chloe suggests portable digital scales (line 5) which Luis confirms in line 6 ('measuring tapes and digital scales it is'). Waterproof notebooks are provided by the department, and GPS trackers are unavailable.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What main focus do the students choose for each study site? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Focus Area",
+      "options": [
+       {
+        "key": "A",
+        "text": "evaluate the effectiveness of coastal defences"
+       },
+       {
+        "key": "B",
+        "text": "analyse sediment transport patterns"
+       },
+       {
+        "key": "C",
+        "text": "measure the rate of rock face erosion"
+       },
+       {
+        "key": "D",
+        "text": "track vegetation loss"
+       },
+       {
+        "key": "E",
+        "text": "record tourist impact levels"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "North Cliff",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-09",
+        "explanation": "Luis mentions rock face erosion and Chloe confirms in line 9 that measuring the rate of rock face erosion at North Cliff is their priority."
+       },
+       {
+        "number": 24,
+        "prompt": "Sandy Cove",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-11",
+        "explanation": "In line 11, Chloe states they should evaluate the effectiveness of coastal defences (sea walls) at Sandy Cove."
+       },
+       {
+        "number": 25,
+        "prompt": "Pebble Beach",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-13",
+        "explanation": "In line 13, Chloe says they need to analyse sediment transport patterns at Pebble Beach."
+       },
+       {
+        "number": 26,
+        "prompt": "Black Rock Estuary",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-15",
+        "explanation": "In line 15, Chloe explains that tracking vegetation loss at Black Rock Estuary makes the most sense."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "What do the students decide to use for their background research?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Historical weather records from the last century"
+         },
+         {
+          "key": "B",
+          "text": "Storm data strictly from the past five years"
+         },
+         {
+          "key": "C",
+          "text": "A comparison of council records and university papers"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-20",
+        "explanation": "Luis first suggested weather records and five-year storm data, but Chloe proposed comparing local council records with university research papers, which Luis agreed to in line 4."
+       },
+       {
+        "number": 28,
+        "prompt": "How will the students schedule their data collection on day two?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Take hourly measurements throughout the day"
+         },
+         {
+          "key": "B",
+          "text": "Record data specifically at high and low tides"
+         },
+         {
+          "key": "C",
+          "text": "Divide into two teams to work simultaneously"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-24",
+        "explanation": "Chloe suggested taking measurements at high tide and low tide only, which Luis agreed was practical in line 8."
+       },
+       {
+        "number": 29,
+        "prompt": "What role does Luis agree to take for making the final map?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Operating the GIS software"
+         },
+         {
+          "key": "B",
+          "text": "Creating the initial sketch maps on site"
+         },
+         {
+          "key": "C",
+          "text": "Combining the digital and manual data"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-28",
+        "explanation": "Chloe offered to handle the GIS software and asked Luis to draw the initial hand-drawn sketch maps, which Luis accepted in line 12."
+       },
+       {
+        "number": 30,
+        "prompt": "When do the students plan to complete their report draft?",
+        "options": [
+         {
+          "key": "A",
+          "text": "10th November"
+         },
+         {
+          "key": "B",
+          "text": "14th November"
+         },
+         {
+          "key": "C",
+          "text": "21st November"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-32",
+        "explanation": "Luis mentioned the syllabus deadline (14th) and extension (21st), but Chloe suggested completing it by the 10th of November, which Luis agreed to in line 16."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture on the history and social impact of tea consumption in Britain.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-1/part4-NzUV9Lmo7pjLGKL0EYCt7CDEbrxq0m.mp3",
+     "duration": 365.44,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 33.6,
+      "p4-01": 39.68,
+      "p4-02": 82.45,
+      "p4-03": 115.35,
+      "p4-04": 147.42,
+      "p4-05": 180.58,
+      "p4-06": 212.11,
+      "p4-07": 245.9,
+      "p4-08": 275.88,
+      "p4-09": 309.24,
+      "p4-n3": 350.67
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "History of Tea in Britain",
+      "lines": [
+       "## Early Reception",
+       "Initially promoted as a powerful {31} rather than a daily drink.",
+       "Tea drinking became a popular royal {32} after the marriage of Charles II.",
+       "## Eighteenth-Century Trade",
+       "High government taxes led to widespread {33} along coastal areas.",
+       "Cheaper tea suffered from illegal {34} with leaves from oak trees.",
+       "Toxic {35} was added to low-quality tea leaves to alter their colour.",
+       "## Nineteenth-Century Expansion",
+       "A major tax cut in 1784 caused tea to replace light {36} among urban workers.",
+       "Public tea gardens provided a respectable outdoor space for {37} visitors.",
+       "Factory managers supported tea breaks because sugar provided instant {38} for workers.",
+       "## Global Supply",
+       "Large-scale plantations were established by the British in {39} to lessen dependence on China.",
+       "Merchant Thomas Thorley introduced sealed {40} boxes to protect tea from moisture."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "medicine"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that tea was marketed almost exclusively as a medicine rather than a general beverage."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "fashion"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker mentions that Catherine of Braganza turned tea drinking into a stylish fashion among the aristocracy."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "smuggling"
+        ],
+        "ref": "p4-03",
+        "explanation": "High taxes led many people to turn to smuggling to bring untaxed leaves onto coastal shores."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "adulteration"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker specifically explains that corrupt suppliers engaged in widespread adulteration, mixing authentic tea leaves with leaves from oak trees."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "copper"
+        ],
+        "ref": "p4-04",
+        "explanation": "The text explains that fraudulent traders added hazardous chemical dyes, including toxic copper, to give low-grade leaves a fresh green look."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "ale"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer explains that when tea became affordable, it replaced traditional light ale as the daily beverage of choice."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "female"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker notes that tea gardens welcomed female guests as well, giving respectable women outdoor space to gather."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "energy"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer states that added sugar offered quick physical energy to workers during long shifts."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "India"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker explains that the British East India Company established vast plantations in India."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "tin"
+        ],
+        "ref": "p4-09",
+        "explanation": "The merchant Thomas Thorley pioneered selling pre-weighed tea in sealed tin boxes."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-05",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-04-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 4 December 2026",
