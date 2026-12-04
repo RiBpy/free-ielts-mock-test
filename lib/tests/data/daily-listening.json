@@ -1,5 +1,1544 @@
 [
  {
+  "id": "daily-listening-2026-12-04-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 4 December 2026",
+  "summary": "Home Energy Check Booking · Oakridge Food and Farming Fair · School Playground Design Project · Eel Migration",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-04-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a council officer and a resident arranging a home energy check. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Good morning, Green Housing Scheme, Kate speaking. How can I help you?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Hello. I would like to book a home energy assessment for my house, please.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Certainly. May I take your full name first?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Yes, it's Daniel Thorley.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Could you spell your surname for me, please?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Sure, it is T. H. O. R. L. E. Y.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Thank you, Mr Thorley. And what is your street address?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "It is 42 High Street. Oh wait, sorry, we moved last month! Our new address is 42 Crestway.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Got it, 42 Crestway. And what is your contact phone number?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "You can reach me on 07700 900341.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Great. Now, what type of property do you live in? Is it a flat or a house?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "It is a house. A terraced one, built in the 1980s.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Thank you. And how many bedrooms does the house have?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Well, there are three upstairs, plus a small loft room, so four altogether.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Okay, four bedrooms recorded. What is the main heating system used in your home?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "We used to have electric heaters, but we installed gas heating last year.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Understood. Gas heating is noted.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Now, let's fix a date for the visit. We have an opening on Tuesday the 12th, or Thursday the 14th of November.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Thursday the 14th works much better for me.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Excellent. Our assessor can arrive at nine in the morning or two in the afternoon.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Two o'clock in the afternoon is ideal.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Perfect. Before the assessor arrives, could you make sure to locate your recent fuel bill? That will help us analyze your usage.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Sure, I have the latest bill in my desk drawer.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Also, please ensure the assessor has clear access to the boiler during the inspection.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "No problem, I will move the boxes stored around it.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Thank you, Mr Thorley. See you on the 14th!",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear an organiser giving information about the Oakridge Food and Farming Fair. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Good morning everyone, and welcome to this briefing about the Oakridge Food and Farming Fair taking place this Saturday. While we previously hosted the event at the old showground, construction work there forced us to look for an alternative venue. We initially considered setting up in the town hall, but the indoor space was far too limited. Consequently, we have secured the grounds of Oakridge Manor, which offers ample outdoor area for all our stalls.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Now, regarding entry tickets, we have made some slight changes this year. Tickets bought at the gate on the day will cost twelve pounds for adults, which is a slight increase from last year's ten pounds. However, if visitors book online in advance, they will pay just eight pounds, so we strongly encourage everyone to use the website beforehand.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Parking can always be tricky, so please note the arrangements. The main field adjacent to the manor will be strictly reserved for stallholders and official vehicles. Visitors are requested to park in the north car park by the secondary school, from where a shuttle bus will run continuously throughout the day. Please advise people not to use the public park and ride near the station as that service will be closed for maintenance.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Finally, for the opening ceremony, we are thrilled to welcome our guest of honour. We had hoped the local mayor would kick off the proceedings, but she is away on official duties, and unfortunately our featured celebrity chef had to cancel at short notice due to illness. Luckily, famous agricultural author Jamal Vance has stepped in to officially open the fair at ten o'clock.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Let me walk you through the key areas across the fairgrounds this year. First, the Cookery Demonstration Theatre will host chef talks all day, and attendees can participate directly by taking part in the practical slicing and seasoning sessions.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Next is the Artisan Cheese Pavilion. This space has been completely fitted with wide ramps and broad aisles so that wheelchair users can move around without any obstacles.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Moving on to the Children's Petting Farm, this proved extremely popular last year. You'll find this section situated immediately inside the front admission turnstiles so families can visit as soon as they arrive.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Then we have the Organic Produce Market. Farmers will be displaying their finest seasonal fruits and vegetables, and visitors can pick up complimentary tasting portions to take home.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "The Craft Cider Tasting Corner is situated in the orchard area. Please remember that owing to licensing laws, entry here is strictly restricted to grown-ups aged eighteen and over.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Lastly, the Outdoor Livestock Arena will feature cattle displays and sheepdog trials. Because the seating and ring are entirely open to the elements, these events will only take place if it remains dry.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Amira and Ben, discussing their group project on the design of school playgrounds. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Hi Amira. We need to finalize our initial research proposal for the playground design project today. Shall we quickly review what background information we should focus on first?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Yes, Ben. I was thinking we could examine local council safety regulations or budget constraints, but those might be too dry for the introductory overview.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "I agree. But I definitely think we should highlight psychological studies showing how play areas impact childhood development, as well as gathering direct feedback from pupils themselves about what features they actually prefer.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "That makes total sense. Focusing on child development research and getting direct pupil feedback will give our project a strong foundation.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Great. Now let's decide how to evaluate the four case studies we collected from different primary schools.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "First, the Oakfield Primary site, where they built that elaborate wooden climbing frame. I found the layout plans really hard to follow, but it turned out the whole project went way over budget.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "That's right, so we can note that as a clear example of excessive expenditure.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "What about the St Jude's playground redesign? They introduced sensory gardens and quiet reading corners.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "It sounded promising, but the survey results showed that very few children actually used those quiet areas during break times. So it was quite unsuccessful in encouraging participation.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Okay, I'll mark that one down as having poor user engagement. Then there's the West Green School project, which used recycled tyres and timber.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Yes, that was brilliant because the maintenance team hardly had to do any repairs over three years, so it proved extremely durable.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Perfect, so we'll highlight its impressive structural longevity. Finally, the Highfield Academy playground, where parents helped assemble the sports court.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Everyone praised the low cost, but the actual layout made supervision really difficult for staff, leading to safety complaints.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Right, so we can use Highfield as an example of poor safety management.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Now, about the research methodology for our own survey. Should we conduct online questionnaires or face-to-face interviews?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "I initially thought online surveys would save time, but young children might struggle with online forms. Observing pupils during recess directly will give us much more accurate behavioural data.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "You're right. Direct observation during recess is definitely the most reliable option.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "What about the main zone in our proposed design model? I was thinking of putting a large climbing tower right in the centre.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "A climbing tower might dominate the space too much. How about a flexible multi-sports pitch instead? Actually, looking at the layout, a central natural play zone with grass mounds and logs would allow for more imaginative play.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "I agree completely, the natural play zone is much better suited to the central area.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "For the presentation slide software, should we use the standard university template?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "The standard template looks a bit outdated. I wanted to design custom graphics, but that might take too long. Let's use the interactive web presentation format our tutor recommended.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Good call, the interactive web presentation format will impress the assessors.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Lastly, when should we schedule our final practice run before the submission date?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "I thought Friday morning would work, but I have a seminar then. Thursday evening is free, but we might be tired. Let's meet on Saturday afternoon instead.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Saturday afternoon suits me perfectly.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture about the migration of eels. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are examining one of the most fascinating phenomena in marine biology: the ocean journey of freshwater eels. Although these creatures spend most of their adult lives in rivers, lakes, and streams across Europe and North America, their origins lie far out at sea. Historically, researchers struggled to locate their breeding grounds. For a long time, early naturalists assumed these fish reproduced in shallow bays along coastal areas. However, groundbreaking oceanographic expeditions in the early twentieth century revealed that European eels actually travel thousands of kilometres across the Atlantic to lay their eggs in the Sargasso Sea.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The life cycle begins when tiny larvae hatch deep in the ocean currents. Rather than swimming actively, these larvae rely entirely on ocean drifts to carry them toward continental landmasses. As they float eastward, their body structure transforms significantly. By the time they reach shallow coastal waters, they have turned into transparent creatures known as glass eels. While some observers mistakenly believe their skin is covered in scale patterns, it is actually completely smooth at this stage. This unique lack of pigmentation allows them to blend in seamlessly with sea water, helping them hide from predators while adjusting to less salty coastal environments.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "As glass eels migrate inland into rivers and freshwater streams, their appearance changes again. They gain dark pigmentation on their backs and sides, transforming into yellow eels. During this phase, which can last up to twenty years, they feed heavily to build up energy reserves. Their primary diet consists of small invertebrates, though larger individuals frequently hunt small fish. Interestingly, while early researchers suggested that aquatic plants might form part of their regular sustenance, detailed stomach analyses have proven that vegetation is never ingested intentionally, confirming that eels are strictly carnivorous feeders throughout their growth period.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Eventually, mature eels prepare for their final journey back to their oceanic birthplace. To endure this grueling multi-thousand-kilometre migration without feeding, their bodies undergo dramatic biological adjustments. Most notably, their digestive system completely shrinks and ceases function, while their eyes enlarge to adapt to deep ocean darkness. Furthermore, the skin thickens, and their fat reserves increase dramatically, providing the vital fuel needed to power their continuous swimming. Without this concentrated energy store, they would exhaust themselves long before reaching the Sargasso Sea to reproduce and eventually die.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Navigating across vast open ocean waters presents a major challenge for returning adult eels. Scientists have long debated how these fish maintain a consistent direction across featureless marine landscapes. Early theories focused heavily on ocean currents as the primary guide, but recent tracking studies indicate that eels actively swim against currents when necessary. Instead, experiments show that eels rely heavily on the Earth's magnetic field to orient themselves, using internal sensory organs to detect geomagnetic lines. Additionally, subtle chemical cues dissolved in sea water help them identify specific oceanic pathways.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To gather precise data on these open-ocean journeys, marine scientists rely on advanced tracking technologies. Satellite transmitters are attached to adult eels before they are released off continental shelves. These miniature devices continuously record data such as water temperature, swimming depth, and light intensity. Once the tags detach automatically after a set duration, they float to the surface and transmit their stored coordinates to orbiting satellites, allowing researchers to reconstruct exact migration routes and daily diving patterns in unprecedented detail.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Tagging data has revealed fascinating insights into eel behaviour during migration. Eels do not swim at a constant depth throughout the day. Instead, they exhibit clear vertical migration patterns. During daylight hours, they descend into cold, deep waters, often down to eight hundred metres, to avoid visual predators like sharks and marine mammals. At night, however, they ascend to warmer, shallow waters near the surface. Researchers believe this nocturnal rise allows them to maintain a warmer body temperature, which boosts their metabolic efficiency and aids locomotion.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Despite their remarkable adaptability, global eel populations have suffered dramatic declines over the past few decades. Human activities present significant obstacles along their freshwater pathways. Man-made structures such as dams and hydroelectric power stations frequently block migrating young glass eels heading upstream and kill mature adults returning to the sea. Pollution in inland waterways also impacts their health by contaminating their fat stores with toxic chemicals. Consequently, international conservation organizations now classify both European and American eels as critically endangered species requiring urgent international protection.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Restoration efforts are currently underway across Europe to help rebuild wild eel stocks. Conservation programs focus heavily on creating passages around artificial river barriers, such as specialized fish ladders and eel passes. Additionally, some regions enforce strict fishing quotas to limit commercial harvesting during peak migration seasons. Scientists are also experimenting with restocking programs, where young glass eels captured in estuaries are relocated to healthy inland habitats upstream, bypassing dangerous coastal industrial zones and improving their overall survival rates into adulthood.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Looking to the future, marine biologists hope to solve the remaining mysteries of eel reproduction. Because no adult eel has ever been observed spawning in the wild, researchers continue to plan deep-sea expeditions using autonomous underwater vehicles. Understanding the exact environmental conditions required for successful breeding is crucial. This knowledge could eventually enable scientists to establish sustainable captive breeding facilities, reducing pressure on wild populations while ensuring the long-term survival of these incredible marine wanderers.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A resident calls the local council to arrange an appointment for a home energy check.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-1/part1-LS39IFSRPHfLtdFk33Slla4v3sGe1Y.mp3",
+     "duration": 211.93,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 26.8,
+      "p1-01": 32.33,
+      "p1-02": 37.6,
+      "p1-03": 42.9,
+      "p1-04": 46.88,
+      "p1-05": 49.93,
+      "p1-06": 53.58,
+      "p1-07": 57.4,
+      "p1-08": 61.75,
+      "p1-09": 68.78,
+      "p1-10": 73.9,
+      "p1-11": 81.2,
+      "p1-12": 86.68,
+      "p1-13": 91.35,
+      "p1-14": 95.73,
+      "p1-15": 101.2,
+      "p1-16": 107.55,
+      "p1-17": 113.05,
+      "p1-n3": 118.07,
+      "p1-n4": 136.27,
+      "p1-18": 141.9,
+      "p1-19": 150,
+      "p1-20": 154.05,
+      "p1-21": 159.7,
+      "p1-22": 163.57,
+      "p1-23": 172.22,
+      "p1-24": 176.17,
+      "p1-25": 182.47,
+      "p1-26": 186.7,
+      "p1-n5": 192.07
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Home Energy Assessment Booking Form",
+      "lines": [
+       "Customer surname: {1}",
+       "Street address: 42 {2}",
+       "Contact number: {3}",
+       "Property type: {4} house",
+       "Number of bedrooms: {5}",
+       "Primary heating system: {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Daniel spells out his surname: T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "Crestway"
+        ],
+        "ref": "p1-08",
+        "explanation": "Daniel initially mentions 'High Street', but corrects himself to say their new address is 42 Crestway."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "07700 900341",
+         "07700900341"
+        ],
+        "ref": "p1-10",
+        "explanation": "Daniel provides his mobile phone number as 07700 900341."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "terraced"
+        ],
+        "ref": "p1-12",
+        "explanation": "Daniel states that the property is a terraced house."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "4",
+         "four"
+        ],
+        "ref": "p1-14",
+        "explanation": "Daniel mentions three bedrooms upstairs plus a loft room, making four bedrooms in total."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "gas"
+        ],
+        "ref": "p1-16",
+        "explanation": "Daniel notes that they used to have electric heaters, but now use gas heating."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Energy Check Details and Preparation",
+      "lines": [
+       "Date of assessment: 14th {7}",
+       "Time of appointment: 2.00 {8}",
+       "Document to prepare: recent fuel {9}",
+       "Ensure clear access to the {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "November"
+        ],
+        "ref": "p1-18",
+        "explanation": "Kate offers Tuesday the 12th or Thursday the 14th of November, and Daniel agrees to Thursday the 14th."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "pm",
+         "p.m.",
+         "afternoon"
+        ],
+        "ref": "p1-21",
+        "explanation": "Kate offers 9.00 am or 2.00 pm, and Daniel selects two o'clock in the afternoon."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "bill"
+        ],
+        "ref": "p1-22",
+        "explanation": "Kate asks Daniel to locate his recent fuel bill before the visit."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "boiler"
+        ],
+        "ref": "p1-24",
+        "explanation": "Kate requests that the assessor has clear access to the boiler."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by an organiser about the upcoming Oakridge Food and Farming Fair.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-1/part2-fmva7xUlyKNbrRUUyupzS4raBnGAe4.mp3",
+     "duration": 258.2,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 25.53,
+      "p2-01": 31.5,
+      "p2-02": 60.56,
+      "p2-03": 83.05,
+      "p2-04": 110.81,
+      "p2-n3": 136.45,
+      "p2-n4": 154.35,
+      "p2-05": 160.25,
+      "p2-06": 175.77,
+      "p2-07": 186.8,
+      "p2-08": 200.45,
+      "p2-09": 211.99,
+      "p2-10": 223.87,
+      "p2-n5": 238.42
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Where is this year's Oakridge Food and Farming Fair being held?",
+        "options": [
+         {
+          "key": "A",
+          "text": "at the old showground"
+         },
+         {
+          "key": "B",
+          "text": "in the town hall"
+         },
+         {
+          "key": "C",
+          "text": "in the grounds of Oakridge Manor"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "Nadia states that they previously used the old showground and considered the town hall, but have secured the grounds of Oakridge Manor."
+       },
+       {
+        "number": 12,
+        "prompt": "How much is an adult ticket if purchased online in advance?",
+        "options": [
+         {
+          "key": "A",
+          "text": "eight pounds"
+         },
+         {
+          "key": "B",
+          "text": "ten pounds"
+         },
+         {
+          "key": "C",
+          "text": "twelve pounds"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "Tickets cost twelve pounds on the day, last year they were ten pounds, but advance online tickets cost eight pounds."
+       },
+       {
+        "number": 13,
+        "prompt": "Where should general visitors park their vehicles?",
+        "options": [
+         {
+          "key": "A",
+          "text": "in the main field next to the manor"
+         },
+         {
+          "key": "B",
+          "text": "in the north car park by the school"
+         },
+         {
+          "key": "C",
+          "text": "at the public park and ride station"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "The main field is reserved for stallholders, and the park and ride is closed, so visitors must park in the north car park by the secondary school."
+       },
+       {
+        "number": 14,
+        "prompt": "Who will perform the official opening ceremony?",
+        "options": [
+         {
+          "key": "A",
+          "text": "the local mayor"
+         },
+         {
+          "key": "B",
+          "text": "a celebrity chef"
+         },
+         {
+          "key": "C",
+          "text": "a famous author"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-04",
+        "explanation": "The mayor is away and the chef cancelled, so author Jamal Vance will open the fair."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What feature or rule applies to each of the following areas at the fair? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features and Rules",
+      "options": [
+       {
+        "key": "A",
+        "text": "requires tickets to be purchased extra in advance"
+       },
+       {
+        "key": "B",
+        "text": "limited to adult visitors only"
+       },
+       {
+        "key": "C",
+        "text": "includes interactive hands-on activities"
+       },
+       {
+        "key": "D",
+        "text": "offers free takeaway samples"
+       },
+       {
+        "key": "E",
+        "text": "suitable only in good weather conditions"
+       },
+       {
+        "key": "F",
+        "text": "located near the main entrance gates"
+       },
+       {
+        "key": "G",
+        "text": "wheelchair accessible throughout"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Cookery Demonstration Theatre",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-05",
+        "explanation": "Nadia mentions attendees can participate directly in practical sessions, matching 'includes interactive hands-on activities'."
+       },
+       {
+        "number": 16,
+        "prompt": "Artisan Cheese Pavilion",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-06",
+        "explanation": "Nadia notes it is fitted with wide ramps and broad aisles for wheelchair users, matching 'wheelchair accessible throughout'."
+       },
+       {
+        "number": 17,
+        "prompt": "Children's Petting Farm",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-07",
+        "explanation": "Nadia explains it is located immediately inside the front admission turnstiles, matching 'located near the main entrance gates'."
+       },
+       {
+        "number": 18,
+        "prompt": "Organic Produce Market",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-08",
+        "explanation": "Nadia mentions complimentary tasting portions to take home, matching 'offers free takeaway samples'."
+       },
+       {
+        "number": 19,
+        "prompt": "Craft Cider Tasting Corner",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-09",
+        "explanation": "Nadia states entry is strictly restricted to grown-ups aged eighteen and over, matching 'limited to adult visitors only'."
+       },
+       {
+        "number": 20,
+        "prompt": "Outdoor Livestock Arena",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-10",
+        "explanation": "Nadia mentions events will only take place if it remains dry, matching 'suitable only in good weather conditions'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two students, Amira and Ben, are discussing their university project on school playground design.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-1/part3-q9MKSICrMN924g4dNs9i1uvKm00F1H.mp3",
+     "duration": 317.21,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.75,
+      "p3-01": 33.98,
+      "p3-02": 45.2,
+      "p3-03": 55.68,
+      "p3-04": 71.19,
+      "p3-05": 81.32,
+      "p3-06": 88.24,
+      "p3-07": 100.69,
+      "p3-08": 106.02,
+      "p3-09": 113.49,
+      "p3-10": 125.47,
+      "p3-11": 135.54,
+      "p3-12": 143.64,
+      "p3-13": 154.14,
+      "p3-14": 162.79,
+      "p3-n3": 169.67,
+      "p3-n4": 188.12,
+      "p3-15": 194.29,
+      "p3-16": 202.59,
+      "p3-17": 215.92,
+      "p3-18": 222.44,
+      "p3-19": 230.62,
+      "p3-20": 246.23,
+      "p3-21": 252.63,
+      "p3-22": 258.38,
+      "p3-23": 270.96,
+      "p3-24": 276.51,
+      "p3-25": 282.31,
+      "p3-26": 291.99,
+      "p3-n5": 297.31
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO aspects of background information do the students agree to include in their project introduction?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Local council safety regulations"
+       },
+       {
+        "key": "B",
+        "text": "Budget constraints"
+       },
+       {
+        "key": "C",
+        "text": "Impact on child development"
+       },
+       {
+        "key": "D",
+        "text": "Direct feedback from pupils"
+       },
+       {
+        "key": "E",
+        "text": "Maintenance history of existing equipment"
+       }
+      ],
+      "answer": [
+       "C",
+       "D"
+      ],
+      "ref": "p3-03",
+      "explanation": "Ben suggests highlighting psychological studies showing how play areas impact childhood development (C) and gathering direct feedback from pupils (D), which Amira agrees with in line 4.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What finding do the students note for each school playground case study? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Findings",
+      "options": [
+       {
+        "key": "A",
+        "text": "Excessive expenditure"
+       },
+       {
+        "key": "B",
+        "text": "Poor user engagement"
+       },
+       {
+        "key": "C",
+        "text": "Impressive structural longevity"
+       },
+       {
+        "key": "D",
+        "text": "Poor safety management"
+       },
+       {
+        "key": "E",
+        "text": "High environmental impact"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Oakfield Primary",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-06",
+        "explanation": "Amira mentions Oakfield went way over budget, which Ben summarizes as excessive expenditure (A)."
+       },
+       {
+        "number": 24,
+        "prompt": "St Jude's playground",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-08",
+        "explanation": "Ben explains that very few children used the quiet areas, making it unsuccessful in encouraging participation, which matches poor user engagement (B)."
+       },
+       {
+        "number": 25,
+        "prompt": "West Green School",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-11",
+        "explanation": "Amira notes that the project proved extremely durable, which matches impressive structural longevity (C)."
+       },
+       {
+        "number": 26,
+        "prompt": "Highfield Academy",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-13",
+        "explanation": "Ben explains that poor supervision led to safety complaints, which Amira categorizes as poor safety management (D)."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "Which data collection method do the students decide to use?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Online questionnaires"
+         },
+         {
+          "key": "B",
+          "text": "Direct observation during recess"
+         },
+         {
+          "key": "C",
+          "text": "Face-to-face interviews"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-16",
+        "explanation": "Amira suggests observing pupils during recess directly to get accurate behavioural data, and Ben agrees in line 3."
+       },
+       {
+        "number": 28,
+        "prompt": "What feature do the students choose for the central zone of their model?",
+        "options": [
+         {
+          "key": "A",
+          "text": "A climbing tower"
+         },
+         {
+          "key": "B",
+          "text": "A multi-sports pitch"
+         },
+         {
+          "key": "C",
+          "text": "A natural play zone"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-19",
+        "explanation": "Ben suggests a central natural play zone with grass mounds and logs, which Amira agrees is much better suited in line 6."
+       },
+       {
+        "number": 29,
+        "prompt": "What format do the students agree to use for their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The standard university template"
+         },
+         {
+          "key": "B",
+          "text": "Custom designed graphics"
+         },
+         {
+          "key": "C",
+          "text": "An interactive web presentation format"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-22",
+        "explanation": "Amira suggests using the interactive web presentation format recommended by their tutor, and Ben agrees in line 9."
+       },
+       {
+        "number": 30,
+        "prompt": "When will the students hold their final practice run?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Thursday evening"
+         },
+         {
+          "key": "B",
+          "text": "Friday morning"
+         },
+         {
+          "key": "C",
+          "text": "Saturday afternoon"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-25",
+        "explanation": "Ben considers Friday morning and Thursday evening before suggesting Saturday afternoon, which Amira agrees to in line 12."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the life cycle and migration patterns of eels.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-1/part4-6ZIZVhRLyh4fiWUMuUxRHq8Ry8V0Ho.mp3",
+     "duration": 490.55,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34.25,
+      "p4-01": 40.33,
+      "p4-02": 87.65,
+      "p4-03": 133,
+      "p4-04": 177.71,
+      "p4-05": 221.01,
+      "p4-06": 265.94,
+      "p4-07": 305.45,
+      "p4-08": 346.35,
+      "p4-09": 393.36,
+      "p4-10": 435.69,
+      "p4-n3": 475.78
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Research on Eel Migration",
+      "lines": [
+       "## Early Discoveries",
+       "Early naturalists originally thought eels spawned in shallow {31} areas.",
+       "## Physical Characteristics",
+       "The skin of young glass eels is entirely {32} rather than patterned with scales.",
+       "Stomach content studies show that yellow eels do not eat {33} as part of their diet.",
+       "Adult eels store large amounts of {34} to provide energy during their long swim.",
+       "## Navigation Mechanisms",
+       "Eels use the Earth's {35} field for navigation in open water.",
+       "## Tracking Methods",
+       "Data gathered from tags is sent directly to {36} when the devices float to the surface.",
+       "## Migration Behaviour",
+       "Deep dives during the day help eels escape from {37} in ocean waters.",
+       "## Threats to Eel Populations",
+       "The presence of river {38} prevents young eels from migrating upstream.",
+       "## Conservation Measures",
+       "Governments have introduced strict commercial fishing {39} to protect eel numbers.",
+       "Researchers aim to develop successful {40} breeding programs to protect wild stocks."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "bays"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer notes early naturalists assumed eels reproduced in shallow bays, before explaining that twentieth-century expeditions showed they spawn in the Sargasso Sea."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "smooth"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker explicitly mentions that while some think their skin has scale patterns, it is actually completely smooth."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "vegetation"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer explains that while early researchers thought aquatic plants were eaten, stomach analyses proved vegetation is never ingested intentionally."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "fat"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker states that skin thickens and fat reserves increase dramatically to provide fuel for their journey."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "magnetic"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer refutes the ocean currents theory and confirms that eels rely on the Earth's magnetic field to orient themselves."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "satellites"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker mentions that once tags detach and reach the surface, they transmit stored coordinates to orbiting satellites."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "predators"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer states that during daylight hours, eels descend to deep waters to avoid visual predators like sharks."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "dams"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer identifies man-made structures such as dams as major obstacles blocking young glass eels."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "quotas"
+        ],
+        "ref": "p4-09",
+        "explanation": "The lecturer notes that regions enforce strict fishing quotas to limit commercial harvesting during migration seasons."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "captive"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer explains that understanding breeding conditions could enable scientists to establish sustainable captive breeding facilities."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-04",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-03-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 3 December 2026",
