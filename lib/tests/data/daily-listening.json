@@ -1595,6 +1595,1574 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-05-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 5 December 2026",
+  "summary": "Reporting lost luggage at an airport · New City Cycle-Hire Scheme · Marketing Case Study: Artisan Chocolate Company · Avian Navigation",
+  "questionCount": 40,
+  "durationMinutes": 24,
+  "durationLabel": "About 22 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-05-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a conversation between an airport clerk and a passenger reporting lost luggage. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Good afternoon, welcome to Airport Baggage Services. How can I help you today?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "Hello. My bag didn't come out on the carousel after my flight.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "I'm sorry to hear that. Let me take down your details to log a lost baggage report. Could I have your surname, please?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "Yes, it's Thorley. That's T. H. O. R. L. E. Y.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Thank you, Ms Thorley. And your first name?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "It's Uma.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Great. What flight did you arrive on?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "I flew in from Vienna on flight BA 482.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Let me check... ah, was it flight BA 482? Wait, the code here says BA 485.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "Oh, sorry, 485 was my original booking, but it was rebooked to BA 482.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Right, BA 482. And what time did the plane land?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "We were scheduled to arrive at quarter to three, but we actually landed at quarter past three.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Okay, 3.15. Now, can you describe the bag?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "It's a medium-sized hard suitcase. It's bright blue, not black like most bags.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Does it have any distinguishing features, like a label or strap?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "Yes, it has a yellow strap wrapped around the middle.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Got it. Yellow strap. And could you tell me the brand of the suitcase?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "It's made by Crest.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Now, if we locate your bag, where should we deliver it?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "I'm staying at the Grand Hotel in the city centre until Friday.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "What is the street address there?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "It's 24 Harbour Street.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Is that H. A. R. B. O. U. R. Street?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "Yes, Harbour Street.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "And a contact telephone number?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "My mobile number is 07700 900341.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Is there anything particularly valuable inside the bag that we should note?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Uma",
+       "gender": "female",
+       "text": "My laptop is in my hand luggage, but there is an expensive jacket in the suitcase.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Tom",
+       "gender": "male",
+       "text": "Okay, I'll make a note of that. We will aim to deliver it within twenty-four hours.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a project coordinator named Ruth giving a talk about a new city cycle-hire scheme. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Welcome everyone. I am Ruth, and today I want to introduce the new municipal cycle-hire scheme. While many council members originally suggested calling it 'CitySpokes' and some local residents favoured 'VeloFlow', the committee finally selected 'Breezeway' as the official name.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Registration is open to everyone, but we have adjusted the payment structure. Tourists can pay per trip and long-term residents get a discount, but full-time students are exempt from paying any annual membership fee whatsoever.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "To unlock a bike at any docking station, you will need to use our dedicated smartphone application. We considered introducing smartcards or using contactless credit cards directly at the docks, but the app was chosen for maximum security and ease of trackability.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Regarding safety equipment, high-visibility jackets are optional, and built-in LED lighting is fitted on every frame. Helmets are available to rent from automated kiosks beside main hubs, although riders are encouraged to bring their own.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Now, let me walk you through some key cycle stations across the city. First, the Central Station hub has been expanded significantly and is equipped with extra docking spaces for heavy demand during peak commuting times.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Moving on to North Park dock, it is situated in a green zone and features solar-powered charging points for our new fleet of e-bikes.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Next is the Riverside station. Because of its location in the historic quarter, it is conveniently positioned near popular tourist attractions.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "At Market Square, we noticed cyclists frequently need maintenance help, so this dock offers repair facilities and free air pumps.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "The University Campus station handles high volumes of commuter traffic and is located next to a major bus terminal for easy transport connections.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Finally, the West End station has restricted access and is open exclusively to registered members during peak hours to ensure fair availability.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two business students, Sofia and Ben, discussing their presentation on a small artisan chocolate company. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "Hi Ben, thanks for meeting up. We really need to finalise our presentation on the Thorley Confectionery case study today.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Yes, that's T. H. O. R. L. E. Y. - I made sure I noted the spelling down correctly from the tutor's brief. Let's look at the company's early challenges first.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "Right. In their first year, they struggled with several things. I wondered whether we should focus on the difficulty they had getting bank loans or their distribution delays.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Actually, the case study says the banks were quite supportive, and their local courier was very dependable. But remember how hard it was for them to find cocoa beans of the right standard?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "That's true, sourcing high-grade raw ingredients was a major headache for them. And didn't they also have trouble finding staff who knew how to temper chocolate properly?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Exactly, recruiting skilled workers was nearly impossible in their rural area. Some people say their retail unit rent was too high, but the founder owned the property, so that wasn't an issue. Let's definitely highlight the raw material supplies and the shortage of qualified staff.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "Agreed. Now, we also need to decide what to do with the four background sources our tutor suggested we look at.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Okay. First, what about the founder's initial business plan from five years ago?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "It was fascinating to read, but the business evolved in a completely different direction, so I think it's largely irrelevant to our core argument.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "You're right, let's leave that one out completely. Next is the article in the trade magazine about sustainable packaging.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "I thought it made some good points, but a lot of the data was from three years ago and seemed outdated. We need to find some more recent figures to check if those trends are still valid.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Good call, we'll verify that information with current statistics before including it. Then there's the local newspaper feature about their factory expansion.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "That gave a wonderful summary of the owner's leadership philosophy. I think we should quote directly from that interview in our introduction.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Definitely, that will set the scene nicely. And finally, what about the online customer feedback analysis?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "It's seventy pages long! It would take too much time to explain all the charts in a ten-minute talk, so we should just provide a brief overview of the main findings.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Yes, summarising the key patterns will be much more effective than going through all the specifics.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Now, let's talk about the rebranding campaign they did two years ago. Why do you think they changed their logo and wrappers?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "Well, some commentators said they were trying to appeal to younger consumers, and others thought it was to comply with new food labelling regulations. But according to their marketing director, they wanted their brand to reflect their eco-friendly values.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Yes, they switched entirely to biodegradable materials and wanted the visual design to signal environmental responsibility. Next, what surprised you most about their promotional workshop series?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "I assumed very few people would attend because tickets were thirty pounds each, but it sold out immediately. What really amazed me, though, was that over half the attendees travelled from other regions rather than living locally.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "I noticed that too - attracting people from so far away was extraordinary for a small town firm. Now, regarding their partnership with the luxury hotel chain, how did that benefit them most?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "Initially I assumed it was about increasing their immediate revenue. However, the volume ordered was relatively modest, so the profit margin didn't change much.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Right, its true value was that it significantly elevated their brand prestige and gave them credibility with high-end retailers.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "I agree completely; the boost to their market reputation was far more valuable than the direct sales. Lastly, what advice would we give them for future expansion?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "They've discussed opening stores abroad, and also launching a line of hot chocolate drinks. But I think entering foreign markets is too risky right now, and their product range is already diverse enough.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Sofia",
+       "gender": "female",
+       "text": "I think so too. Instead, they should invest in improving the user experience and checkout speed on their online store, as e-commerce is where their domestic demand is growing fastest.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "You've convinced me. Upgrading their website's purchasing process should definitely be their main priority.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture on avian navigation. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. In today's session, we are examining one of the most remarkable phenomena in the natural world: avian migration, specifically how birds determine direction and position across vast distances. For a long time, observers assumed that older birds guided younger generations, but experimental evidence shows that even solitary juveniles can reach exact wintering sites without guidance. This inherited capacity suggests that navigation relies on multiple, redundant sensory mechanisms rather than a single organ. Over the course of this lecture, we will look at visual cues, atmospheric signals, and finally, biological compasses based on magnetism.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Let us begin with visual navigation using celestial markers. Diurnal migrants frequently orient themselves by the position of the sun. However, because the sun moves across the sky throughout the day, the bird cannot simply head towards it. Instead, the bird must calculate direction using an internal clock, which regulates its circadian rhythm. What allows this time-compensation is not conscious thought, but a precise biological mechanism linked to light exposure. Interestingly, while cloud cover can obscure the disc of the sun itself, birds are still capable of discerning polarized light patterns across the blue sky, which enables them to maintain an accurate bearing.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "At night, nocturnal migrants rely heavily on star patterns instead. Classical planetarium studies with songbirds demonstrated that young individuals do not inherit an innate map of specific constellations. Rather, before their first migration, they observe the night sky and learn the rotational centre around which the constellations seem to revolve. In the northern hemisphere, this central pivot is the North Star. If you raise chicks in a dome where artificial stars revolve around a different point, they adjust their migratory flight towards that modified hub. Therefore, experience during early development is vital for establishing this celestial reference point.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In addition to skyward cues, birds monitor terrestrial features as they approach their destination. Early naturalists believed birds tracked coastlines or rivers almost exclusively, but modern tracking shows these are secondary guides. Instead, physical topography provides a backdrop for recognising specific territories. Surprisingly, research has demonstrated that urban elements play a role; some pigeons frequently align their trajectories with a major highway rather than flying in a straight geometric line across open fields. This reliance on human infrastructure demonstrates the sheer adaptability of visual learning, although it tends to dominate only in familiar local areas.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Beyond sight, birds utilize chemical and atmospheric indicators. For decades, the hypothesis that birds possess an effective sense of smell was dismissed by ornithologists. We now know that olfaction is critical, especially for oceanic species like shearwaters and petrels. These seabirds construct what researchers term an olfactory map. Wind currents carry distinct volatile compounds from algae and landmasses over hundreds of miles. By sampling the air, birds construct regional gradients, enabling them to locate tiny nesting burrows on featureless islands in the middle of vast oceans where visual landmarks are completely absent.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Another atmospheric cue is sound, specifically infrasound, which consists of extremely low-frequency acoustic waves below twenty hertz. These waves can travel thousands of kilometres without substantial dissipation. Natural occurrences such as ocean breakers, mountain winds, and distant storms generate characteristic sonic signatures. While human ears cannot register these deep rumbles, the avian ear possesses specialized receptors capable of detecting them. By listening to this acoustic terrain, birds can avoid severe turbulence or anticipate changes in altitude long before physical barriers or hazardous weather fronts become visible.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Perhaps the most complex system is magnetoreception-the ability to perceive Earth's geomagnetic field. Current research focuses on two distinct mechanisms. The first is light-dependent and takes place within the eye, specifically inside the retina. Specialised light-absorbing molecules called cryptochromes undergo a chemical reaction when activated by blue photons, producing paired radical molecules that are sensitive to the alignment of magnetic lines. Consequently, birds may literally perceive magnetic field gradients as variations of brightness superimposed over their visual field, creating an integrated sensory impression.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The second magnetic mechanism involves microscopic mineral deposits. Researchers have identified small clusters containing magnetite, an iron oxide mineral, situated primarily inside the beak of homing pigeons and various migratory passerines. While early claims pointed to nerve endings in the inner ear, rigorous histological examinations refuted that hypothesis, confirming the upper bill as the true sensory site. These mineral particles physically shift in response to magnetic intensity, stimulating sensory nerves connected directly to the brain. This gives the bird what is essentially an internal magnetic intensity gauge, measuring latitude.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "However, these natural navigation systems face growing disruptions from human activity. Artificial illumination from metropolitan centres causes severe disorientation in species that navigate by stars. Migrating flocks are drawn into brightly lit cities, where they frequently collide with glass windows or circle structures until exhausted. Furthermore, anthropogenically generated radiofrequency fields and high-voltage transmission lines can interfere with sensitive radical-pair magnetoreceptors. This electromagnetic disturbance alters the bird's inclination reading, leading to significant deviations from historical migratory corridors and increasing mortality during seasonal passages.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To conclude, avian navigation is neither purely learned nor entirely mechanical; it is a dynamic mosaic of sensory systems. When atmospheric haze conceals the stars, a bird switches effortlessly to its magnetic senses; when winds distort scent plumes, landscape features offer backup guidance. By studying these overlapping faculties, scientists not only unravel the mysteries of animal behaviour but also uncover the subtle ecological consequences of human industrial expansion. In next week's lecture, we will examine how climate shifts are altering migration timing, but for now, please review the reading list on your student portal.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A passenger is reporting a missing bag at the airport customer service desk.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-2/part1-5nDkmGbDPnrlbQN49e6yiDh2BKGgel.mp3",
+     "duration": 227.6,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 25.35,
+      "p1-01": 30.88,
+      "p1-02": 37,
+      "p1-03": 42.03,
+      "p1-04": 49.93,
+      "p1-05": 54.83,
+      "p1-06": 59.22,
+      "p1-07": 61.47,
+      "p1-08": 65.22,
+      "p1-09": 70.37,
+      "p1-10": 78.55,
+      "p1-11": 86.65,
+      "p1-12": 92.05,
+      "p1-13": 98.5,
+      "p1-14": 103.9,
+      "p1-15": 110.07,
+      "p1-16": 115.22,
+      "p1-17": 119.52,
+      "p1-18": 124.87,
+      "p1-n3": 129.07,
+      "p1-n4": 147.32,
+      "p1-19": 152.95,
+      "p1-20": 157.52,
+      "p1-21": 162.72,
+      "p1-22": 166.17,
+      "p1-23": 169.52,
+      "p1-24": 173.77,
+      "p1-25": 176.57,
+      "p1-26": 180.15,
+      "p1-27": 187.95,
+      "p1-28": 193.67,
+      "p1-29": 200.22,
+      "p1-n5": 207.72
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Lost Baggage Report",
+      "lines": [
+       "Passenger's surname: {1}",
+       "Flight number: {2}",
+       "Arrival time: {3}",
+       "Colour of suitcase: {4}",
+       "Feature: {5} strap",
+       "Brand: {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Uma spells her surname letter by letter: T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "BA 482",
+         "BA482"
+        ],
+        "ref": "p1-10",
+        "explanation": "Uma clarifies that while her original booking was BA 485, her actual flight was BA 482."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "3.15",
+         "3:15"
+        ],
+        "ref": "p1-13",
+        "explanation": "The scheduled time was 2.45 (quarter to three), but the actual arrival time was quarter past three (3.15)."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "blue"
+        ],
+        "ref": "p1-14",
+        "explanation": "Uma mentions that the bag is bright blue, explicitly stating it is not black."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "yellow"
+        ],
+        "ref": "p1-16",
+        "explanation": "Uma specifies that the suitcase has a yellow strap around the middle."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "Crest"
+        ],
+        "ref": "p1-18",
+        "explanation": "Uma states that the brand of the suitcase is Crest."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Delivery and Contact Details",
+      "lines": [
+       "Delivery destination: {7} Hotel",
+       "Street name: {8} Street",
+       "Contact number: {9}",
+       "Valuable item in bag: {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "Grand"
+        ],
+        "ref": "p1-20",
+        "explanation": "Uma says she is staying at the Grand Hotel."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "Harbour"
+        ],
+        "ref": "p1-22",
+        "explanation": "The street name is spelled out and confirmed as Harbour Street."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "07700 900341",
+         "07700900341"
+        ],
+        "ref": "p1-26",
+        "explanation": "Uma provides her mobile phone number as 07700 900341."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "jacket"
+        ],
+        "ref": "p1-28",
+        "explanation": "Uma mentions her laptop is in her hand luggage, but an expensive jacket is inside the missing suitcase."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A project coordinator gives a presentation about a new city-wide cycle-hire scheme.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-2/part2-PpyanIJ0SftcFZg37MwTv20po5exgS.mp3",
+     "duration": 212.1,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.45,
+      "p2-01": 32.45,
+      "p2-02": 51.49,
+      "p2-03": 66.88,
+      "p2-04": 84.93,
+      "p2-n3": 103.07,
+      "p2-n4": 120.9,
+      "p2-05": 126.8,
+      "p2-06": 142.12,
+      "p2-07": 151.17,
+      "p2-08": 161.02,
+      "p2-09": 170.02,
+      "p2-10": 180.39,
+      "p2-n5": 192.32
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What is the official name of the new cycle-hire scheme?",
+        "options": [
+         {
+          "key": "A",
+          "text": "CitySpokes"
+         },
+         {
+          "key": "B",
+          "text": "VeloFlow"
+         },
+         {
+          "key": "C",
+          "text": "Breezeway"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "Ruth mentions that although 'CitySpokes' and 'VeloFlow' were suggested, the committee finally selected 'Breezeway'."
+       },
+       {
+        "number": 12,
+        "prompt": "Which group of people can register for free annual membership?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Full-time students"
+         },
+         {
+          "key": "B",
+          "text": "Long-term residents"
+         },
+         {
+          "key": "C",
+          "text": "Visiting tourists"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "Ruth states that full-time students are exempt from paying any annual membership fee."
+       },
+       {
+        "number": 13,
+        "prompt": "How do users unlock a bicycle at a docking station?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By tapping a smartcard"
+         },
+         {
+          "key": "B",
+          "text": "By using a mobile application"
+         },
+         {
+          "key": "C",
+          "text": "By inserting a credit card"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Ruth explains that users need to use a dedicated smartphone application to unlock a bike."
+       },
+       {
+        "number": 14,
+        "prompt": "What safety feature is provided directly on every bicycle?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Integrated LED lights"
+         },
+         {
+          "key": "B",
+          "text": "High-visibility jackets"
+         },
+         {
+          "key": "C",
+          "text": "Rental safety helmets"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-04",
+        "explanation": "Ruth mentions that built-in LED lighting is fitted on every frame."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What is the main feature of each of the following cycle stations? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "Located next to a major bus terminal"
+       },
+       {
+        "key": "B",
+        "text": "Offers repair facilities and free air pumps"
+       },
+       {
+        "key": "C",
+        "text": "Features solar-powered charging points"
+       },
+       {
+        "key": "D",
+        "text": "Open exclusively to registered members during peak hours"
+       },
+       {
+        "key": "E",
+        "text": "Provides sheltered seating for waiting users"
+       },
+       {
+        "key": "F",
+        "text": "Positioned near popular tourist attractions"
+       },
+       {
+        "key": "G",
+        "text": "Equipped with extra docking spaces for heavy demand"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Central Station",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-05",
+        "explanation": "Central Station has been expanded and is equipped with extra docking spaces for heavy demand."
+       },
+       {
+        "number": 16,
+        "prompt": "North Park",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-06",
+        "explanation": "North Park dock features solar-powered charging points for e-bikes."
+       },
+       {
+        "number": 17,
+        "prompt": "Riverside",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-07",
+        "explanation": "Riverside station is conveniently positioned near popular tourist attractions."
+       },
+       {
+        "number": 18,
+        "prompt": "Market Square",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "Market Square dock offers repair facilities and free air pumps."
+       },
+       {
+        "number": 19,
+        "prompt": "University Campus",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-09",
+        "explanation": "University Campus station is located next to a major bus terminal."
+       },
+       {
+        "number": 20,
+        "prompt": "West End",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-10",
+        "explanation": "West End station is open exclusively to registered members during peak hours."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two business students, Sofia and Ben, discussing their presentation on a small artisan chocolate company.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-2/part3-BPWZI57R9DsAPNsC3UgYIP6MWKdNl2.mp3",
+     "duration": 374.83,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.75,
+      "p3-01": 33.98,
+      "p3-02": 43.23,
+      "p3-03": 53.68,
+      "p3-04": 64.95,
+      "p3-05": 76.65,
+      "p3-06": 88.05,
+      "p3-07": 106.89,
+      "p3-08": 115.16,
+      "p3-09": 121.14,
+      "p3-10": 131.26,
+      "p3-11": 139.26,
+      "p3-12": 151.49,
+      "p3-13": 161.59,
+      "p3-14": 171.09,
+      "p3-15": 178.34,
+      "p3-16": 189.49,
+      "p3-n3": 197.59,
+      "p3-n4": 216.04,
+      "p3-17": 222.14,
+      "p3-18": 229.99,
+      "p3-19": 247.43,
+      "p3-20": 260.68,
+      "p3-21": 276.65,
+      "p3-22": 288.86,
+      "p3-23": 300.41,
+      "p3-24": 309.26,
+      "p3-25": 320.86,
+      "p3-26": 333.11,
+      "p3-27": 346.21,
+      "p3-n5": 354.88
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO initial problems of the company do the students agree to include in their presentation?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "securing finance from banks"
+       },
+       {
+        "key": "B",
+        "text": "locating premium raw ingredients"
+       },
+       {
+        "key": "C",
+        "text": "delays in product delivery"
+       },
+       {
+        "key": "D",
+        "text": "finding suitably trained staff"
+       },
+       {
+        "key": "E",
+        "text": "high commercial rental rates"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p3-06",
+      "explanation": "Ben confirms they will highlight the raw material supplies (locating premium raw ingredients) and the shortage of qualified staff (finding suitably trained staff), dismissing bank finance and rent.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What decision do the students make about each of the following sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Decisions",
+      "options": [
+       {
+        "key": "A",
+        "text": "omit it entirely"
+       },
+       {
+        "key": "B",
+        "text": "update its findings with newer data"
+       },
+       {
+        "key": "C",
+        "text": "include direct quotations from it"
+       },
+       {
+        "key": "D",
+        "text": "present only a summary of it"
+       },
+       {
+        "key": "E",
+        "text": "compare it with a rival brand"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "The original business plan",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-09",
+        "explanation": "Ben agrees with Sofia's view that the plan is irrelevant and says 'let's leave that one out completely', matching option A."
+       },
+       {
+        "number": 24,
+        "prompt": "The trade magazine article",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-11",
+        "explanation": "Ben says 'we'll verify that information with current statistics before including it', matching option B."
+       },
+       {
+        "number": 25,
+        "prompt": "The local newspaper feature",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-13",
+        "explanation": "Sofia suggests they 'quote directly from that interview in our introduction' and Ben agrees, matching option C."
+       },
+       {
+        "number": 26,
+        "prompt": "The online customer feedback analysis",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-15",
+        "explanation": "Sofia suggests they 'just provide a brief overview' and Ben agrees that 'summarising the key patterns' is best, matching option D."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "The students agree that the company rebranded primarily to",
+        "options": [
+         {
+          "key": "A",
+          "text": "target a younger demographic."
+         },
+         {
+          "key": "B",
+          "text": "demonstrate an environmental commitment."
+         },
+         {
+          "key": "C",
+          "text": "meet new government labelling standards."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-19",
+        "explanation": "Ben confirms that they wanted the visual design to signal environmental responsibility after Sofia notes the marketing director wanted the brand to reflect eco-friendly values."
+       },
+       {
+        "number": 28,
+        "prompt": "What surprised Sofia most about the chocolate workshops?",
+        "options": [
+         {
+          "key": "A",
+          "text": "the geographic distance participants travelled"
+         },
+         {
+          "key": "B",
+          "text": "the high price attendees were willing to pay"
+         },
+         {
+          "key": "C",
+          "text": "the rapid speed at which tickets sold out"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-20",
+        "explanation": "Sofia says 'What really amazed me, though, was that over half the attendees travelled from other regions rather than living locally.'"
+       },
+       {
+        "number": 29,
+        "prompt": "According to the students, the main advantage of the hotel partnership was",
+        "options": [
+         {
+          "key": "A",
+          "text": "a substantial rise in sales profit."
+         },
+         {
+          "key": "B",
+          "text": "an increase in consumer recognition and prestige."
+         },
+         {
+          "key": "C",
+          "text": "the ability to test new experimental flavours."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-24",
+        "explanation": "Sofia agrees that 'the boost to their market reputation was far more valuable than the direct sales' following Ben's point about elevating brand prestige."
+       },
+       {
+        "number": 30,
+        "prompt": "For the company's next step, both students recommend",
+        "options": [
+         {
+          "key": "A",
+          "text": "expanding into overseas markets."
+         },
+         {
+          "key": "B",
+          "text": "developing a wider variety of items."
+         },
+         {
+          "key": "C",
+          "text": "enhancing their digital ordering system."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-27",
+        "explanation": "Ben agrees with Sofia's proposal, concluding that upgrading their website's purchasing process should be their main priority."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about how birds navigate during migration.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-05-2/part4-gAhn0bYz9N2WcPKyDNq9xMKMOIEfMA.mp3",
+     "duration": 507.29,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34.1,
+      "p4-01": 40.18,
+      "p4-02": 86.98,
+      "p4-03": 131.95,
+      "p4-04": 176.11,
+      "p4-05": 221.76,
+      "p4-06": 266.01,
+      "p4-07": 309.79,
+      "p4-08": 353.7,
+      "p4-09": 399.2,
+      "p4-10": 446.91,
+      "p4-n3": 492.52
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "How Birds Navigate",
+      "lines": [
+       "## Celestial Cues",
+       "Must calculate solar direction by utilizing an internal {31} regulated by light exposure.",
+       "Chicks identify the nocturnal {32} around which stars appear to rotate.",
+       "## Landmarks and Environment",
+       "Pigeons in familiar regions may follow a {33} instead of flying straight.",
+       "Seabirds rely on {34} to build sensory maps across open ocean.",
+       "Birds use low-frequency sound to foresee variations in {35} and avoid severe weather.",
+       "## Magnetic Sensitivity",
+       "Blue light triggers reactions inside the {36} of the eye to reveal magnetic fields.",
+       "Mineral deposits sensitive to magnetic force are located in the {37} area.",
+       "## Human Impacts",
+       "Excessive night-time {38} attracts and disorients nocturnal travellers.",
+       "Radio frequencies produce an electromagnetic {39} that impairs navigation.",
+       "Wind may scatter olfactory cues, so birds turn to familiar {40} features as a backup."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "clock"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer explains that birds use an 'internal clock' to calculate direction relative to the moving sun, rejecting the idea of conscious calculation."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "centre",
+         "center"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker states that young birds learn the 'rotational centre around which the constellations seem to revolve', rather than inheriting an innate map of constellations."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "highway"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer notes that rather than flying straight across open fields, pigeons sometimes align with a major 'highway'."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "olfaction"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer explains that ornithologists once dismissed smell, but 'olfaction is critical' for oceanic species constructing sensory maps."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "altitude"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer notes that infrasound helps birds anticipate changes in 'altitude' before seeing barriers."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "retina"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer mentions cryptochromes undergoing chemical reactions 'specifically inside the retina'."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "beak"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer clarifies that while earlier claims pointed to the inner ear, magnetite clusters are situated inside the 'beak' (upper bill)."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "illumination"
+        ],
+        "ref": "p4-09",
+        "explanation": "The lecturer states that artificial 'illumination from metropolitan centres causes severe disorientation'."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "disturbance"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker mentions that human-generated frequencies cause 'electromagnetic disturbance' altering inclination readings."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "landscape"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer summarises that when winds distort scent plumes, 'landscape features offer backup guidance'."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-05",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-04-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 4 December 2026",
@@ -4684,1535 +6252,5 @@
   ],
   "daily": "2026-12-04",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-03-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 3 December 2026",
-  "summary": "Joining a Community Choir · Old Railway Station Heritage Tour · Presentation on Food Packaging Labels · History of the Telephone",
-  "questionCount": 40,
-  "durationMinutes": 21,
-  "durationLabel": "About 19 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-03-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a woman calling a choir organiser to ask for information about joining a local choir. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Hello, Highbury Community Choir. Leo speaking.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "Oh, hello. My name is Ruth Thorley. I saw your flyer in the library and I'm interested in joining the choir.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "That's fantastic! I just need to take down a few details for our registration form. Could I get your surname first, please?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "Yes, it's Thorley. That's T-H-O-R-L-E-Y.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Got it. And what contact phone number is best for you?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "You can reach me on my mobile. It's 07700 900342. Oh wait, sorry, that's my old one! My new number is 07700 900582.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Thank you. And which voice part do you usually sing? Soprano, alto, tenor or bass?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "Well, in my old school choir I sang soprano, but nowadays my range is definitely lower, so I sing alto.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Great, we really need more altos at the moment. Now, where do you live? Just the street name is fine.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "I live on Station Road, at number 42.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Perfect. Regarding the annual membership fee, it's fifty-five pounds for full members, but if you qualify for a concession, it's forty-five pounds.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "I'm a full-time student, so I think I qualify for the discount.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Yes, absolutely! So that will be forty-five pounds for the year.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "That sounds very reasonable. When would my first session be?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Our next term begins on the 12th of September. Oh, actually, let me double-check the calendar... Ah, we pushed it back by a week. It actually starts on the 19th of September.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "That works well for me.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "Could you tell me a bit about the rehearsals? Where are they held?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "We used to meet in the local school hall, but now we rehearse in the church hall on Church Lane.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "And what time do rehearsals start?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "People usually arrive around 7.00 to socialise, but the actual singing starts promptly at 7.30.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "Okay, good to know. Do I need to buy music scores or bring anything special?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "We provide all the sheet music, but everyone needs to bring a folder to keep their papers tidy.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "Right, I can bring one. And what about parking near the hall?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "There's a street near the venue, but it's usually full. The best place to park is behind the supermarket, which is just a two-minute walk away.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Ruth",
-       "gender": "female",
-       "text": "That's really helpful. Thanks for all the information, Leo!",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a tour guide talking about the history and features of an old railway station. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Welcome everyone to Oakfield Central Station. When construction began back in 1862, local merchants initially campaigned for a cattle market, while city councillors suggested building a hotel, but the regional board ultimately insisted on constructing a locomotive terminus to link the city with northern ports.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "The original main building was designed by the architect Arthur Thorley, spelled T. H. O. R. L. E. Y., who was best known for his timber bridges, though here he was famously instructed to use red brick despite his personal preference for local granite.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "In the early 1900s, the station underwent major expansion, adding six extra platforms and a glass roof. Surprisingly, traffic peaked during the 1920s when thousands of postal workers worked night shifts sorting airmail, rather than the expected surge in commuter passengers or freight transport.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "After train services ceased in 1985, the building fell into disrepair until five years ago when private developers converted the main concourse. It now houses a community arts centre, though initial plans aimed for an indoor shopping mall and a tech hub.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Now, let me guide you through the key areas you can visit today on our walking tour. First is the Ticket Office, where the restored counters display historical photographs of workers from the nineteenth century.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Moving on to the Signal Box, visitors should note that access is strictly controlled, so it requires advance booking to enter.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Next, the Waiting Room was completely renovated last year and has been turned into a café serving local pastries and drinks.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Beyond that lies the Engine Shed, which now hosts regular educational workshops for schools and families.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "The Clock Tower is a magnificent structure, but unfortunately it is currently closed for safety repairs following recent storm damage.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Finally, the Goods Depot is famous for its interior, where you can still admire its original Victorian tiles along the walls.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Clara and Sam, discussing a group presentation on food packaging labels. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "Hi Sam, we need to finalize the main focus of our linguistics presentation on food packaging. I noticed that many manufacturers highlight health benefits, but I wonder if consumers actually trust terms like 'all-natural'.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "That's true. Should we look into how regulations govern those terms? Or maybe focus on visual fonts?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "Well, font choices are interesting, but our tutor suggested we examine the persuasive impact on shoppers. I think evaluating how misleading terms influence buying choices is essential.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "I agree completely. Also, we definitely need to investigate how eco-friendly claims affect consumer perception, since green labels are everywhere now.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "Great, so we'll focus on misleading health claims and environmental labelling. Now, let's look at the four research articles we gathered for our literature review.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Right, the first one is the study by Professor Thorley, T. H. O. R. L. E. Y. What did you think of his methodology?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "I felt his survey sample was far too narrow to draw general conclusions from.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, I agree, the sample size was too small, so it's not very reliable.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "What about the paper by Dr Mercer?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Her analysis of regulatory loopholes was brilliant, but her statistical data needs updating since the legislation changed last year.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "True, the figures are out of date. Next is the report from the Consumer Behaviour Institute.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "I found their breakdown of sensory vocabulary really clear. It explains complex concepts in a straightforward manner.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "I thought so too, very easy to understand. Finally, what about the journal article on organic branding?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "It raised some good points, but it didn't really offer anything new compared to existing literature.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "Exactly, it just repeated familiar arguments without fresh insights.",
-       "voice": "af_bella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Now, let's talk about the structure of our talk. I thought we could start with the history of packaging regulations.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "Wouldn't that bore the audience? I think opening with real-world examples of confusing labels would grab their attention immediately.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Actually, you're right. Starting with concrete examples will be much more engaging than historical background.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "Great. Next, how should we divide the actual speaking time during the presentation?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "I was thinking I could present the entire theoretical framework, and you could present all the practical case studies.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "I'd prefer if we alternated between theory and practice throughout the presentation, so the audience gets a mix of both from each of us.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "That makes sense. Taking turns section by section will keep the flow dynamic.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "What about visual aids? Should we print handouts with detailed charts?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Handouts get lost easily. I think showing high-resolution images of actual product packaging on screen will be much more effective.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "I agree. Highlighting key phrases directly on the slide images will be clearer than paper summaries.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Finally, when should we schedule our practice run with our tutor?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Clara",
-       "gender": "female",
-       "text": "She available on Thursday afternoon, but we won't have finished our slides by then. Friday morning would give us enough time to assemble everything.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Let's book Friday morning then, so we're fully prepared.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture on the history of the telephone. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. In today's lecture, we will examine the early history of the telephone and how voice transmission evolved in the nineteenth century. Before the electric telephone, rapid communication across vast distances relied almost entirely on the optical telegraph, which used visual signals like flags or mechanical arms. However, in the 1830s, the introduction of the electromagnetic telegraph revolutionized communication by transmitting coded pulses through copper wire. Although this allowed news to travel faster than ever before, users were restricted because messages had to be decoded into text rather than heard directly as speech.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "By the mid-nineteenth century, inventors sought ways to transmit actual human sound rather than abstract pulses. In 1854, a French inventor named Charles Bourseul theorized that speech could be converted into electricity, but he never constructed a working device. A few years later, in Germany, Johann Philipp Reis designed an apparatus capable of sending sound over distance. Reis's device could successfully transmit music, such as melodies played on a violin, but it struggled with speech. Human words were often rendered completely garbled, making it impractical for general conversation.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The breakthrough came in the 1870s in the United States, where Alexander Graham Bell and Elisha Gray independently developed transmitter designs. While Gray used a liquid transmitter incorporating an acid solution, Bell developed an electromagnetic method using a flexible diaphragm. Historical accounts often debate whether Gray or Bell arrived at the concept first, but it was Bell who ultimately secured the patent in 1876. Crucially, Bell realized that a continuous electric current was essential for preserving the delicate nuances of human speech.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Following his patent victory, Bell conducted several public demonstrations to win over skeptical investors. Early critics dismissed the telephone as a mere novelty or a toy, believing that existing telegraph networks were already sufficient for business needs. However, during a famous demonstration at the Centennial Exposition in Philadelphia, visitors were amazed by the clarity of the voice coming through the receiver. This event attracted vital capital, leading directly to the establishment of the Bell Telephone Company in 1877.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "As adoption grew, technical challenges emerged regarding the infrastructure required to connect subscribers. Early telephone systems relied on direct lines between pairs of locations, which quickly proved unmanageable as cities expanded. The solution was the central exchange, where human operators manually connected caller lines using patch cords on a switchboard. Most early operators were young men, but they were soon replaced because managers found that women provided superior patience and customer service.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The physical infrastructure also required rapid innovation to survive harsh weather conditions. Early telephone wires were made of iron, which rusted easily and had high electrical resistance. Engineers experimented with overhead copper wires, but they frequently snapped during heavy storms. To solve this, insulated cables buried underground became necessary. The preferred insulating material of the period was rubber, but it degraded quickly when exposed to soil moisture, so engineers turned to gutta-percha, a durable natural resin derived from tropical trees.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another major problem was signal decay over long distances. High frequency components of voice signals faded rapidly over long copper lines, rendering long-distance calls faint and unintelligible. In 1899, mathematician Michael Pupin invented the loading coil, a magnetic component inserted at precise intervals along the wire. These coils significantly reduced signal distortion and allowed clear conversation across thousands of miles without requiring complex electronic amplification.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "automation also reshaped telecommunications at the turn of the century. In 1889, an undertaker named Almon Strowger invented the automatic telephone exchange. Strowger believed that local operators were deliberately redirecting incoming business calls to his competitors. His electromechanical switch allowed callers to dial numbers directly without human intervention. This innovation introduced the rotary dial, which remained the standard telephone interface worldwide for nearly a century.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A woman called Ruth is phoning a choir organiser called Leo to inquire about joining.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part1-zpgEPWBSoLR2r5xL4GvdureUmUBAoX.mp3",
-     "duration": 243.8,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 25.88,
-      "p1-01": 31.4,
-      "p1-02": 36.2,
-      "p1-03": 43.98,
-      "p1-04": 52.45,
-      "p1-05": 56.43,
-      "p1-06": 61.05,
-      "p1-07": 77.22,
-      "p1-08": 83.67,
-      "p1-09": 91.52,
-      "p1-10": 98.47,
-      "p1-11": 102.8,
-      "p1-12": 112.52,
-      "p1-13": 117.75,
-      "p1-14": 123.12,
-      "p1-15": 127.92,
-      "p1-16": 138.95,
-      "p1-n3": 143.37,
-      "p1-n4": 161.62,
-      "p1-17": 167.25,
-      "p1-18": 171.85,
-      "p1-19": 178.5,
-      "p1-20": 182,
-      "p1-21": 191.37,
-      "p1-22": 197.35,
-      "p1-23": 204.22,
-      "p1-24": 208.82,
-      "p1-25": 217.92,
-      "p1-n5": 223.92
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Highbury Community Choir Membership Form",
-      "lines": [
-       "Surname: {1}",
-       "Phone number: {2}",
-       "Voice type: {3}",
-       "Street address: {4} Road",
-       "Annual fee: {5} pounds",
-       "Start date: {6} September"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-04",
-        "explanation": "Ruth spells out her surname as T-H-O-R-L-E-Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "07700 900582",
-         "07700900582"
-        ],
-        "ref": "p1-06",
-        "explanation": "Ruth starts giving her old phone number (07700 900342) before correcting herself to give her current number."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "alto"
-        ],
-        "ref": "p1-08",
-        "explanation": "Ruth mentions she used to sing soprano, but currently sings alto."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "Station"
-        ],
-        "ref": "p1-10",
-        "explanation": "Ruth states that she lives on Station Road."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "45",
-         "forty-five"
-        ],
-        "ref": "p1-13",
-        "explanation": "The standard fee is 55 pounds, but as a student, Ruth pays the concession fee of 45 pounds."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "19th",
-         "19",
-         "nineteenth"
-        ],
-        "ref": "p1-15",
-        "explanation": "Leo initially says the term starts on the 12th of September, but corrects himself after checking the calendar to say the 19th."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Rehearsal and Performance Details",
-      "lines": [
-       "Rehearsal location: the {7} hall",
-       "Rehearsal start time: {8} pm",
-       "Item to bring: {9}",
-       "Recommended parking area: behind the {10}"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "church"
-        ],
-        "ref": "p1-18",
-        "explanation": "Leo explains they used to meet in the school hall, but now rehearse in the church hall."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "7.30",
-         "7:30"
-        ],
-        "ref": "p1-20",
-        "explanation": "Members arrive at 7.00, but the singing begins at 7.30."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "folder"
-        ],
-        "ref": "p1-22",
-        "explanation": "Sheet music is provided, but members must bring a folder."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "supermarket"
-        ],
-        "ref": "p1-24",
-        "explanation": "Street parking is full, so Leo recommends parking behind the supermarket."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A tour guide giving a presentation about the history and development of a historic railway station.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part2-rnRBw8YRFHNE9Rgz0ct1vhoDMbpixQ.mp3",
-     "duration": 230.71,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 25.78,
-      "p2-01": 31.78,
-      "p2-02": 55.47,
-      "p2-03": 80.26,
-      "p2-04": 103.36,
-      "p2-n3": 124.8,
-      "p2-n4": 142.63,
-      "p2-05": 148.53,
-      "p2-06": 162.75,
-      "p2-07": 172.1,
-      "p2-08": 181.78,
-      "p2-09": 189.68,
-      "p2-10": 199.7,
-      "p2-n5": 210.93
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What was the station originally built to serve as?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A cattle market"
-         },
-         {
-          "key": "B",
-          "text": "A hotel facility"
-         },
-         {
-          "key": "C",
-          "text": "A locomotive terminus"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-01",
-        "explanation": "Owen states that the regional board insisted on constructing a locomotive terminus, rejecting suggestions for a cattle market or hotel."
-       },
-       {
-        "number": 12,
-        "prompt": "What material was primary used for the original main building?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Granite"
-         },
-         {
-          "key": "B",
-          "text": "Red brick"
-         },
-         {
-          "key": "C",
-          "text": "Timber"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-02",
-        "explanation": "The architect was instructed to use red brick, despite his personal preference for granite and his fame with timber."
-       },
-       {
-        "number": 13,
-        "prompt": "During the 1920s, station activity was highest due to",
-        "options": [
-         {
-          "key": "A",
-          "text": "commuter travel."
-         },
-         {
-          "key": "B",
-          "text": "freight transport."
-         },
-         {
-          "key": "C",
-          "text": "mail sorting services."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-03",
-        "explanation": "Traffic peaked due to thousands of postal workers sorting airmail, rather than passenger commuting or freight."
-       },
-       {
-        "number": 14,
-        "prompt": "What is the station concourse currently used for?",
-        "options": [
-         {
-          "key": "A",
-          "text": "An arts centre"
-         },
-         {
-          "key": "B",
-          "text": "A shopping mall"
-         },
-         {
-          "key": "C",
-          "text": "A technology hub"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-04",
-        "explanation": "The main concourse was converted into a community arts centre, whereas shopping mall and tech hub plans were abandoned."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What is said about each of the following areas of the station site? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "It is currently closed for safety repairs."
-       },
-       {
-        "key": "B",
-        "text": "It features original Victorian tiles."
-       },
-       {
-        "key": "C",
-        "text": "It requires advance booking to enter."
-       },
-       {
-        "key": "D",
-        "text": "It now hosts regular educational workshops."
-       },
-       {
-        "key": "E",
-        "text": "It has been turned into a café."
-       },
-       {
-        "key": "F",
-        "text": "It offers panoramic views of the city."
-       },
-       {
-        "key": "G",
-        "text": "It displays historical photographs of workers."
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Ticket Office",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-05",
-        "explanation": "Owen mentions that the Ticket Office displays historical photographs of workers."
-       },
-       {
-        "number": 16,
-        "prompt": "Signal Box",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "The Signal Box requires advance booking to enter due to strict access control."
-       },
-       {
-        "number": 17,
-        "prompt": "Waiting Room",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-07",
-        "explanation": "The Waiting Room has been turned into a café."
-       },
-       {
-        "number": 18,
-        "prompt": "Engine Shed",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-08",
-        "explanation": "The Engine Shed now hosts regular educational workshops."
-       },
-       {
-        "number": 19,
-        "prompt": "Clock Tower",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-09",
-        "explanation": "The Clock Tower is currently closed for safety repairs."
-       },
-       {
-        "number": 20,
-        "prompt": "Goods Depot",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-10",
-        "explanation": "The Goods Depot features original Victorian tiles."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two students, Clara and Sam, are discussing their upcoming group presentation on the language used in food packaging.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part3-RpeIcJnu7fu5vR9L86uIaf8k1wpohF.mp3",
-     "duration": 322.12,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.43,
-      "p3-01": 33.65,
-      "p3-02": 50.22,
-      "p3-03": 58.25,
-      "p3-04": 72.44,
-      "p3-05": 84.02,
-      "p3-06": 96.04,
-      "p3-07": 105.74,
-      "p3-08": 112.27,
-      "p3-09": 118.89,
-      "p3-10": 122.47,
-      "p3-11": 133.24,
-      "p3-12": 140.44,
-      "p3-13": 149.69,
-      "p3-14": 158.24,
-      "p3-15": 165.94,
-      "p3-n3": 173.32,
-      "p3-n4": 191.77,
-      "p3-16": 197.87,
-      "p3-17": 206.17,
-      "p3-18": 215.89,
-      "p3-19": 224.44,
-      "p3-20": 231.19,
-      "p3-21": 239.79,
-      "p3-22": 249.79,
-      "p3-23": 256.79,
-      "p3-24": 262.29,
-      "p3-25": 272.27,
-      "p3-26": 280.34,
-      "p3-27": 285.57,
-      "p3-28": 295.87,
-      "p3-n5": 302.17
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO aspects of food packaging language do the students agree to focus on in their presentation?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "the legal regulations behind health claims"
-       },
-       {
-        "key": "B",
-        "text": "the effect of misleading terms on purchasing decisions"
-       },
-       {
-        "key": "C",
-        "text": "the psychological impact of font styles and colours"
-       },
-       {
-        "key": "D",
-        "text": "the influence of eco-friendly claims on consumers"
-       },
-       {
-        "key": "E",
-        "text": "the difference between imported and domestic labels"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p3-04",
-      "explanation": "In line 3, Clara suggests evaluating how misleading terms influence buying choices, which Sam agrees with in line 4 ('I agree completely'). In line 4, Sam also says they need to investigate how eco-friendly claims affect consumer perception, which Clara confirms in line 5 ('Great, so we'll focus on misleading health claims and environmental labelling').",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What critique do the students make about each of the following research sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Critiques",
-      "options": [
-       {
-        "key": "A",
-        "text": "The data is outdated."
-       },
-       {
-        "key": "B",
-        "text": "The sample size is insufficient."
-       },
-       {
-        "key": "C",
-        "text": "The terminology is overly technical."
-       },
-       {
-        "key": "D",
-        "text": "The explanations are easy to follow."
-       },
-       {
-        "key": "E",
-        "text": "The conclusions lack originality."
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Thorley's study",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-08",
-        "explanation": "In line 7, Clara states the sample was far too narrow, and Sam confirms in line 8 that 'the sample size was too small'."
-       },
-       {
-        "number": 24,
-        "prompt": "Mercer's paper",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-10",
-        "explanation": "In line 10, Clara agrees with Sam by stating 'the figures are out of date'."
-       },
-       {
-        "number": 25,
-        "prompt": "Consumer Behaviour Institute report",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-13",
-        "explanation": "In line 12, Sam notes it explains concepts in a straightforward manner, and Clara confirms in line 13 that it is 'very easy to understand'."
-       },
-       {
-        "number": 26,
-        "prompt": "Organic branding journal article",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-15",
-        "explanation": "In line 15, Clara says 'it just repeated familiar arguments without fresh insights', matching the idea that the conclusions lack originality."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "How do the students decide to begin their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "by outlining historical regulations"
-         },
-         {
-          "key": "B",
-          "text": "by showing examples of confusing packaging"
-         },
-         {
-          "key": "C",
-          "text": "by presenting consumer survey statistics"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-18",
-        "explanation": "Sam initially suggests historical regulations, but Clara suggests opening with real-world examples of confusing labels, which Sam agrees to in line 3 ('Starting with concrete examples will be much more engaging')."
-       },
-       {
-        "number": 28,
-        "prompt": "What structure do the students agree on for speaking?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Sam presents theory and Clara presents case studies."
-         },
-         {
-          "key": "B",
-          "text": "They alternate between theory and practice together."
-         },
-         {
-          "key": "C",
-          "text": "Clara presents the introduction and Sam gives the conclusion."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-22",
-        "explanation": "Sam suggests dividing theory and practice entirely between them, but Clara suggests alternating between theory and practice throughout, which Sam agrees to in line 7."
-       },
-       {
-        "number": 29,
-        "prompt": "Which visual aids do the students decide to use?",
-        "options": [
-         {
-          "key": "A",
-          "text": "printed handouts with detailed charts"
-         },
-         {
-          "key": "B",
-          "text": "slide images of product packaging"
-         },
-         {
-          "key": "C",
-          "text": "short video clips of shoppers"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-25",
-        "explanation": "Sam rejects handouts and suggests showing high-resolution images of packaging on screen, which Clara agrees with in line 10."
-       },
-       {
-        "number": 30,
-        "prompt": "When do the students agree to meet their tutor for a practice run?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Thursday afternoon"
-         },
-         {
-          "key": "B",
-          "text": "Friday morning"
-         },
-         {
-          "key": "C",
-          "text": "Friday afternoon"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-28",
-        "explanation": "Clara mentions Thursday afternoon is too early, and proposes Friday morning instead, which Sam confirms in line 13 ('Let's book Friday morning then')."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture on the history and early development of the telephone.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-03-1/part4-ppLCyPjSOyzpX4NzHxtMLFjX0vIgAY.mp3",
-     "duration": 359.96,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 33.5,
-      "p4-01": 39.58,
-      "p4-02": 84.66,
-      "p4-03": 126.06,
-      "p4-04": 163.82,
-      "p4-05": 199.76,
-      "p4-06": 234.04,
-      "p4-07": 273.37,
-      "p4-08": 308.46,
-      "p4-n3": 345.19
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "The Development of Telecommunications",
-      "lines": [
-       "## Precursors to the Telephone",
-       "Early telegraphs sent coded signals along {31} wire.",
-       "The apparatus created by Reis could transmit {32} well, but failed with speech.",
-       "## The Invention of the Telephone",
-       "Bell realised that voice transmission required a continuous {33} current.",
-       "In 1876, Bell managed to obtain the {34} for his design.",
-       "## Public Reception and Growth",
-       "Initial critics viewed the new invention as a simple {35} rather than a serious business tool.",
-       "At telephone exchanges, female operators were chosen for their exceptional {36} and customer care.",
-       "## Infrastructure Developments",
-       "Underground cables were insulated using {37} to resist degradation.",
-       "The invention of the loading coil prevented signal {38} across vast distances.",
-       "## Automation of the System",
-       "Strowger designed an automatic system because he suspected operators favoured his {39}.",
-       "Strowger's system led to the widespread adoption of the rotary {40}."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "copper"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that the electromagnetic telegraph transmitted coded pulses through copper wire."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "music"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer states that Reis's device could successfully transmit music, whereas human speech came through garbled."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "electric"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer highlights Bell's realization that a continuous electric current was essential for preserving speech."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "patent"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer explains that Bell secured the patent in 1876."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "toy"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer mentions that critics dismissed the telephone as a mere novelty or a toy."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "patience"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer points out that women replaced male operators because they provided superior patience."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "gutta-percha"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer states that engineers turned to gutta-percha as the preferred insulating material after rubber proved unsuitable."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "distortion"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer notes that Michael Pupin's loading coils significantly reduced signal distortion."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "competitors"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer mentions Strowger believed operators were redirecting calls to his competitors."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "dial"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer states that this innovation introduced the rotary dial, which became standard worldwide."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-03",
-  "slot": 1
  }
 ]
