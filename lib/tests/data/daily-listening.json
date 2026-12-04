@@ -1539,6 +1539,1558 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-04-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 4 December 2026",
+  "summary": "Adult Swimming Lessons Enquiry · Mountain Hut Network Guide · Presentation on the History of Public Parks · History and Development of Concrete",
+  "questionCount": 40,
+  "durationMinutes": 21,
+  "durationLabel": "About 19 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-04-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a woman phoning a sports centre to ask about adult swimming lessons. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Good morning, Westway Sports Centre. How can I help you today?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Hello, I'd like to ask about adult swimming lessons, please. I want to enrol for the next term.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Certainly. Can I take your full name first?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Yes, it's Olivia Thorley.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Could you spell your surname for me, please?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "It's T. H. O. R. L. E. Y.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Thank you, Miss Thorley. And what level are you looking for? We have beginners, intermediate and advanced.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Well, I can swim a bit, but I want to improve my stroke technique, so intermediate would be best.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Great, intermediate it is. Now, regarding start dates, we have a course starting on the 10th of May, but that one is full. The next available session starts on the 17th of May.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "That date suits me fine, please put me down for that.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Perfect. Now, the classes run at two different times on Wednesday evenings. The earlier slot at 6.30 is fully booked, so you would be in the 7.15 class.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Quarter past seven is great for me after work.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Excellent. Can I take a contact phone number?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Yes, my mobile is 07700 900452.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Let me check that... 07700 900452. Got it. And how would you like to pay the course fee of sixty-five pounds? You can pay by card or bank transfer.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "I'll pay by card now over the phone, please.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "That's all booked for you. Before your first session, there are just a few quick details to remember.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Sure, what do I need to bring?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "You must wear a proper swimsuit, and everyone in the adult sessions is required to wear a cap in the pool.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Okay, I'll make sure to bring one. Do I need goggles?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Goggles are optional, but the head covering is mandatory for hygiene.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Right. Where should I park when I arrive?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "There's a small car park at the front, but that's reserved for staff. Swimmers should use the basement car park underneath the building.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Understood. And which room do we meet in?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Go straight through reception to locker area B. Don't go to locker area A, as that's for the gym users.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Great. Is there anything else?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Receptionist",
+       "gender": "male",
+       "text": "Yes, if you ever need to cancel a class, please make sure you give us a minimum of 24 hours notice so we can offer a refund.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "That sounds very reasonable. Thank you for your help!",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a mountain warden named Grace speaking to a group of hikers about using the local network of alpine huts. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Good morning, everyone, and welcome to the valley visitor centre. Before you head out on the trails today, I want to clarify a few things regarding reservations for our high-altitude huts. While many visitors assume they must phone the valley main office, that line is actually for emergencies only, and although a few private booking sites claim to process reservations, they are not official and often charge unnecessary fees. The only valid way to reserve your bunk is online through our regional alpine portal.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Now, regarding meal options at the huts, breakfast and evening stews are provided, but lunch is treated differently. We used to supply packed lunches, but that resulted in far too much plastic waste on the trails. Consequently, hikers must carry their own midday food, though hot soups can be purchased at the main ridge station if you stop there.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Safety is paramount, especially when weather conditions turn quickly in the afternoon. While carrying a compass is advisable, we now insist that every walking party carries a fully charged power bank for mobile devices so that emergency services can be reached at any time. GPS watches are handy, of course, but not compulsory.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Finally, please note that overnight fees must be settled appropriately. Cash was phased out last year, so wardens can no longer accept physical notes or coins. Instead, all payments must be completed by contactless card upon arrival at each hut.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Let me give you a quick overview of the individual huts along the main circuit. First up is Eagle Crag Hut. It sits at a low elevation near the tree line, making it extremely popular for families traveling with young children who want a gentle day out.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Continuing up the trail, you will reach Stone Creek Hut. Please be aware that engineers are carrying out essential repairs on the timber frame, so it is currently closed for structural renovations until next month.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Further along the eastern ridge lies Pine Valley Hut. This shelter was built back in the nineteenth century and effectively acts as a museum, as it is famous for its historical artifacts displayed throughout the common room.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "If you push higher up toward high pass, you will encounter Summit Crest Hut. Because of its narrow ridge location, space is extremely tight and it has limited sleeping capacity for visitors, accommodating just eight people per night.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Next is Windmill Gap Hut, positioned near the pass. Although it gets quite cold up there, guests stay comfortable because it features solar-powered heating facilities installed just last summer.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Grace",
+       "gender": "female",
+       "text": "Finally, the farthest shelter on the circuit is Frost Hollow Hut. Reaching this remote cabin involves navigating steep ice fields, so it requires advanced climbing gear to reach safely.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two students, named Leo and Isla, talking about preparing a presentation on the history of public parks. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Hi Isla, we really need to finalize the outline for our presentation on urban public parks next week.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "I agree, Leo. I've been thinking about what main objectives we should focus on for the audience.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Well, showing how parks improved public health in the nineteenth century is essential. But is that our main aim?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "I think we should highlight how green spaces transformed city layouts. urban planning was completely altered by park design.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "That's true. And we also need to emphasize the shift from private royal estates to spaces accessible to everyone.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Definitely. So our core focus will be demonstrating social inclusivity and explaining the impact on urban layout.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Great, those two points give us a solid structure. Now, let's look at the historical sources we selected.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "What about the 1840 Parliamentary Report on public walks?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "I read through it carefully, but it contains a lot of outdated terminology that might confuse people. I think we should skip it.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Fair enough, we will omit that one. How about the newspaper archives from Birkenhead Park?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "They give fantastic eyewitness accounts of how local residents reacted when it opened. Let's quote those directly.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Good idea. Next are the landscape drawings by Joseph Paxton.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "They show great detail, but the originals are very faint. We should edit them digitally to make them clearer on screen.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "clear contrast will help. And finally, the Victorian diary entry about municipal park funding?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "It's interesting, but we don't have time to cover financial details, so we ought to summarize its contents briefly.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Now, let's discuss how we should start the introduction section of our talk.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "I was thinking we could play a short audio clip of soundscapes from modern parks, but maybe that's too distracting. Showing statistics on park visitors might be better.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Actually, I think starting with a historical quote about early green spaces would grab everyone's attention immediately.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "You're right, a compelling quotation will establish the theme much better than numbers or audio clips.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Great. What about the section on botanical collections in nineteenth-century glasshouses?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "I initially thought that was central to public education, but after reading more, it seems glasshouses were primarily built to display exotic plant species brought from abroad.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "I thought they were mainly for prestige and competition between cities? But yes, the records show showcasing foreign flora was the primary motivation.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Exactly. For the case study on Central Park in New York, what key aspect should we emphasize?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Most people talk about its vast size or the engineering challenges, but what makes it unique is how its drainage systems integrated with natural water bodies.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "I agree, focusing on those innovative drainage techniques will give our case study a fresh perspective.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "Finally, how should we conclude the talk? Should we suggest future research topics?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "I was tempted to end with a summary of key points, but asking a provocative question about the future of urban parks will leave a lasting impression.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Isla",
+       "gender": "female",
+       "text": "That's a brilliant idea. A question will encourage audience discussion during the question-and-answer session.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture on the history and modern development of concrete. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are going to look at modern construction materials, focusing on concrete. Although many people think of modern urban environments when they consider concrete, its roots lie deep in antiquity. Early civilizations experimented with various natural binders to construct durable edifices. While mortar made from mud was widespread, it lacked moisture resistance. The real innovation came when builders discovered that burning gypsum or limestone yielded a setting agent. The Egyptians, for example, successfully utilized gypsum to generate plaster when assembling the famous pyramids.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "It was the Romans, however, who truly revolutionized structural engineering by formulating a hydraulic cement. Unlike basic quicklime, their mixture hardened even under water. They achieved this remarkable property by combining volcanic ash with lime. Historians initially suspected that ocean salts were the essential ingredient, but detailed geological analysis proved that volcanic ash was the key component. This mortar allowed them to construct massive, lasting projects such as harbours, aqueducts, and iconic structures like the Pantheon in Rome.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Following the collapse of the Roman Empire, the sophisticated knowledge of hydraulic concrete was largely lost throughout Europe. During the Middle Ages, builders reverted to using simple lime mortar. Consequently, medieval structures relied heavily on heavy timber or carved stone for stability rather than poured composite materials. It was not until the eighteenth century that researchers began investigating forgotten ancient engineering secrets. Civil engineers systematically evaluated various minerals to identify which ingredients conferred true water-resistant properties.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "A major breakthrough occurred in 1756 when an English engineer named John Smeaton investigated binders while designing a lighthouse. Although many scholars assumed that pure, bright white limestone produced the most durable mortar, Smeaton discovered that limestone containing a high proportion of clay was far superior. This discovery paved the way for modern hydraulic cements. Later, in 1824, Joseph Aspdin patented Portland cement, which produced a synthetic material resembling natural quarry stone found on the Isle of Portland.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Despite its immense compressive strength, unreinforced concrete has a major vulnerability: it is prone to cracking when subjected to tension. In the mid-nineteenth century, a French gardener named Joseph Monier sought a way to create durable pots for his plants. He experimented with embedding iron mesh into the concrete. While iron was initially chosen, engineers soon realized that steel provided much better thermal compatibility with concrete, as both expand and contract at virtually identical rates when temperatures fluctuate.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Reinforced concrete allowed architects to build daring modern structures throughout the twentieth century. Bridges, skyscrapers, and dams relied on this versatile material. However, traditional concrete production has a significant environmental footprint. The manufacturing of Portland cement alone is responsible for approximately eight percent of worldwide carbon dioxide emissions. The heating of limestone in industrial kilns requires vast amounts of energy, prompting urgent scientific research into sustainable alternatives and low-carbon industrial formulas.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To address these ecological concerns, scientists are exploring innovative binders derived from industrial by-products. For instance, replacing a portion of cement with pulverized fly ash-a residue from coal power plants-significantly lowers overall carbon emissions. Another promising alternative is slag, which is derived from iron production. Researchers initially tested quarry dust as a main substitute, but slag proved much more effective at enhancing structural density and resisting chemical degradation over time.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Looking toward the future, one of the most exciting developments is self-healing concrete. Concrete structures inevitably develop micro-cracks over time, allowing water and corrosive agents to enter. Scientists have developed a bio-concrete that incorporates microscopic bacteria alongside nutritional elements. When water seeps into a newly formed crack, the dormant bacteria wake up and digest the nutrients. This metabolic process produces limestone, which automatically fills up the fissure and restores the material's integrity.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman called Olivia is enquiring about adult swimming lessons at a local sports centre.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part1-zKt6cp6563tSjlrFLE4Zd62EkXKCYC.mp3",
+     "duration": 244.45,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 24.7,
+      "p1-01": 30.23,
+      "p1-02": 35.38,
+      "p1-03": 42.23,
+      "p1-04": 46.3,
+      "p1-05": 49.5,
+      "p1-06": 53.25,
+      "p1-07": 56.8,
+      "p1-08": 63.83,
+      "p1-09": 70.73,
+      "p1-10": 82.18,
+      "p1-11": 86.57,
+      "p1-12": 98.02,
+      "p1-13": 102.3,
+      "p1-14": 106.85,
+      "p1-15": 114.37,
+      "p1-16": 127.42,
+      "p1-n3": 132.92,
+      "p1-n4": 151.12,
+      "p1-17": 156.75,
+      "p1-18": 163.22,
+      "p1-19": 166.27,
+      "p1-20": 173.82,
+      "p1-21": 178.35,
+      "p1-22": 183.75,
+      "p1-23": 187.27,
+      "p1-24": 195.6,
+      "p1-25": 199.3,
+      "p1-26": 206.9,
+      "p1-27": 210.12,
+      "p1-28": 218.95,
+      "p1-n5": 224.6
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Adult Swimming Course Registration",
+      "lines": [
+       "Surname: {1}",
+       "Course level: {2}",
+       "Start date: {3} May",
+       "Class time: {4} pm",
+       "Contact number: {5}",
+       "Payment method: {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Olivia spells out her surname letter by letter: T-H-O-R-L-E-Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "intermediate"
+        ],
+        "ref": "p1-08",
+        "explanation": "Olivia mentions she can swim a bit and wants to improve her technique, deciding that intermediate is best."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "17th",
+         "17"
+        ],
+        "ref": "p1-09",
+        "explanation": "The receptionist notes the 10th of May course is full, so the available start date is the 17th of May."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "7.15",
+         "7:15"
+        ],
+        "ref": "p1-11",
+        "explanation": "The receptionist explains that the 6.30 class is booked, leaving the 7.15 class available."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "07700 900452",
+         "07700900452"
+        ],
+        "ref": "p1-14",
+        "explanation": "Olivia provides her mobile phone number directly."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "card"
+        ],
+        "ref": "p1-16",
+        "explanation": "Although bank transfer is mentioned as an option, Olivia chooses to pay by card."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Important Course Information",
+      "lines": [
+       "Must wear a swimming {7} in the pool.",
+       "Parking available in the {8} car park.",
+       "Meet near locker area {9} before the lesson.",
+       "Must give at least {10} hours notice for cancellations."
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "cap"
+        ],
+        "ref": "p1-19",
+        "explanation": "The receptionist states that everyone is required to wear a cap, whereas goggles are mentioned as optional."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "basement"
+        ],
+        "ref": "p1-23",
+        "explanation": "The front car park is for staff, so swimmers must park in the basement car park."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "B"
+        ],
+        "ref": "p1-25",
+        "explanation": "Locker area A is for gym users, so swimmers should go to locker area B."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "24",
+         "twenty-four"
+        ],
+        "ref": "p1-27",
+        "explanation": "The receptionist states that a minimum of 24 hours notice is required for cancellations."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a mountain warden giving advice to hikers visiting a network of alpine huts.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part2-k9ARpC9Q8bT3ikP3uDilvAntSx5BFk.mp3",
+     "duration": 260.49,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 27.58,
+      "p2-01": 33.55,
+      "p2-02": 66.48,
+      "p2-03": 88.92,
+      "p2-04": 111.34,
+      "p2-n3": 130.43,
+      "p2-n4": 148.33,
+      "p2-05": 154.23,
+      "p2-06": 170.99,
+      "p2-07": 184.22,
+      "p2-08": 198.74,
+      "p2-09": 214.71,
+      "p2-10": 226.86,
+      "p2-n5": 240.71
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "How should hikers book a place in the mountain huts?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By calling the visitor centre"
+         },
+         {
+          "key": "B",
+          "text": "Through an official website"
+         },
+         {
+          "key": "C",
+          "text": "Via third-party booking agents"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Grace explains that calling is for emergencies and private sites charge unnecessary fees, leaving the regional alpine online portal as the only valid method."
+       },
+       {
+        "number": 12,
+        "prompt": "What is the policy regarding daytime food for hikers?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Packed lunches are supplied by the huts."
+         },
+         {
+          "key": "B",
+          "text": "Hikers need to bring their own lunch."
+         },
+         {
+          "key": "C",
+          "text": "Meals can only be bought at the ridge station."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Grace mentions that packed lunches were discontinued due to waste, so hikers must carry their own midday food."
+       },
+       {
+        "number": 13,
+        "prompt": "Which safety item is mandatory for all hiking groups?",
+        "options": [
+         {
+          "key": "A",
+          "text": "A traditional compass"
+         },
+         {
+          "key": "B",
+          "text": "A wearable GPS device"
+         },
+         {
+          "key": "C",
+          "text": "A portable phone charger"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "Grace states that carrying a fully charged power bank for mobile devices is now insisted upon for every walking party."
+       },
+       {
+        "number": 14,
+        "prompt": "How can hikers pay for their stay at the huts?",
+        "options": [
+         {
+          "key": "A",
+          "text": "With cash paid directly to the warden"
+         },
+         {
+          "key": "B",
+          "text": "By using a contactless card on arrival"
+         },
+         {
+          "key": "C",
+          "text": "Through prepaid vouchers bought in advance"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Grace notes that cash was phased out and payments must be completed by contactless card upon arrival."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What characteristic is highlighted for each of the following mountain huts? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Characteristics",
+      "options": [
+       {
+        "key": "A",
+        "text": "It offers breathtaking views of the glacier."
+       },
+       {
+        "key": "B",
+        "text": "It is currently closed for structural renovations."
+       },
+       {
+        "key": "C",
+        "text": "It is suitable for families with young children."
+       },
+       {
+        "key": "D",
+        "text": "It requires advanced climbing gear to reach."
+       },
+       {
+        "key": "E",
+        "text": "It features solar-powered heating facilities."
+       },
+       {
+        "key": "F",
+        "text": "It is famous for its historical artifacts."
+       },
+       {
+        "key": "G",
+        "text": "It has limited sleeping capacity for visitors."
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Eagle Crag Hut",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-05",
+        "explanation": "Grace mentions it is popular for families traveling with young children."
+       },
+       {
+        "number": 16,
+        "prompt": "Stone Creek Hut",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "Grace explains that it is currently closed for structural renovations due to essential repairs."
+       },
+       {
+        "number": 17,
+        "prompt": "Pine Valley Hut",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-07",
+        "explanation": "Grace highlights that it acts as a museum and is famous for its historical artifacts."
+       },
+       {
+        "number": 18,
+        "prompt": "Summit Crest Hut",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-08",
+        "explanation": "Grace states that space is tight and it has limited sleeping capacity for visitors."
+       },
+       {
+        "number": 19,
+        "prompt": "Windmill Gap Hut",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-09",
+        "explanation": "Grace points out that it features solar-powered heating facilities."
+       },
+       {
+        "number": 20,
+        "prompt": "Frost Hollow Hut",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-10",
+        "explanation": "Grace notes that crossing steep ice fields means it requires advanced climbing gear to reach."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Leo and Isla, discussing their joint presentation on the history of public parks.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part3-t0QycALj7X2Nf6MDcyFQeFAG3o0CvP.mp3",
+     "duration": 296.93,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.55,
+      "p3-01": 33.78,
+      "p3-02": 41.05,
+      "p3-03": 47.85,
+      "p3-04": 54.98,
+      "p3-05": 63.63,
+      "p3-06": 71.38,
+      "p3-07": 79.88,
+      "p3-08": 87.25,
+      "p3-09": 92.6,
+      "p3-10": 101,
+      "p3-11": 107.7,
+      "p3-12": 115.5,
+      "p3-13": 120.7,
+      "p3-14": 128.47,
+      "p3-15": 135.72,
+      "p3-n3": 144.62,
+      "p3-n4": 163.07,
+      "p3-16": 169.25,
+      "p3-17": 174.85,
+      "p3-18": 185.22,
+      "p3-19": 193.85,
+      "p3-20": 200.57,
+      "p3-21": 206.97,
+      "p3-22": 218.12,
+      "p3-23": 228.5,
+      "p3-24": 235.25,
+      "p3-25": 246.25,
+      "p3-26": 253,
+      "p3-27": 258.88,
+      "p3-28": 268.08,
+      "p3-n5": 277.03
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO main objectives do the students agree to focus on in their presentation?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "to examine the architectural styles of park pavilions"
+       },
+       {
+        "key": "B",
+        "text": "to highlight the impact of park design on urban planning"
+       },
+       {
+        "key": "C",
+        "text": "to analyze the financial benefits of public parks"
+       },
+       {
+        "key": "D",
+        "text": "to explain the improvement in nineteenth-century public health"
+       },
+       {
+        "key": "E",
+        "text": "to demonstrate how public parks promoted social inclusivity"
+       }
+      ],
+      "answer": [
+       "B",
+       "E"
+      ],
+      "ref": "p3-06",
+      "explanation": "In line 6, Isla and Leo explicitly confirm that their core focus will be demonstrating social inclusivity (E) and explaining the impact on urban layout / planning (B).",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What decision do the students make about each of the following sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Decisions",
+      "options": [
+       {
+        "key": "A",
+        "text": "include visual enhancements for clarity"
+       },
+       {
+        "key": "B",
+        "text": "exclude it completely from the presentation"
+       },
+       {
+        "key": "C",
+        "text": "present a brief summary of the key points"
+       },
+       {
+        "key": "D",
+        "text": "quote primary testimony directly"
+       },
+       {
+        "key": "E",
+        "text": "compare it with modern municipal policies"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "1840 Parliamentary Report",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-09",
+        "explanation": "Leo suggests skipping it due to outdated terminology, and Isla agrees to omit it completely (B)."
+       },
+       {
+        "number": 24,
+        "prompt": "Birkenhead Park newspaper archives",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-11",
+        "explanation": "Leo mentions they give eyewitness accounts and suggests quoting them directly (D)."
+       },
+       {
+        "number": 25,
+        "prompt": "Landscape drawings by Joseph Paxton",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-13",
+        "explanation": "Leo says the originals are faint and suggests editing them digitally to make them clearer on screen, which Isla agrees with (A)."
+       },
+       {
+        "number": 26,
+        "prompt": "Victorian diary entry",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-15",
+        "explanation": "Leo suggests summarizing its contents briefly due to lack of time to cover financial details (C)."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "How do the students decide to open their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "by playing an audio recording of park sounds"
+         },
+         {
+          "key": "B",
+          "text": "by presenting recent statistical data"
+         },
+         {
+          "key": "C",
+          "text": "by sharing a historical quotation"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-19",
+        "explanation": "Although audio clips and statistics are mentioned first, Leo agrees with Isla that a compelling quotation (C) is the best way to open."
+       },
+       {
+        "number": 28,
+        "prompt": "What main purpose of Victorian glasshouses do the students agree on?",
+        "options": [
+         {
+          "key": "A",
+          "text": "exhibiting exotic species from overseas"
+         },
+         {
+          "key": "B",
+          "text": "providing educational lectures to the public"
+         },
+         {
+          "key": "C",
+          "text": "demonstrating civic prestige over rival towns"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-22",
+        "explanation": "Leo and Isla acknowledge other ideas, but line 7 confirms that displaying/showcasing foreign flora/exotic plant species brought from abroad (A) was the primary motivation."
+       },
+       {
+        "number": 29,
+        "prompt": "Which aspect of Central Park will be the main focus of their case study?",
+        "options": [
+         {
+          "key": "A",
+          "text": "its immense physical dimensions"
+         },
+         {
+          "key": "B",
+          "text": "its innovative drainage systems"
+         },
+         {
+          "key": "C",
+          "text": "the engineering obstacles during construction"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-25",
+        "explanation": "Isla mentions size and engineering obstacles as common topics, but both agree to focus on innovative drainage techniques (B)."
+       },
+       {
+        "number": 30,
+        "prompt": "How do the students plan to end their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "by posing a thought-provoking question"
+         },
+         {
+          "key": "B",
+          "text": "by providing a summary of main findings"
+         },
+         {
+          "key": "C",
+          "text": "by listing potential areas for future research"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-28",
+        "explanation": "Leo considers a summary, but both agree that asking a provocative question about the future of urban parks (A) is the best conclusion."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture on the historical development of concrete and modern innovations.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part4-Sfj7vAeHyliMwO0o1fPzf9LrZmDHtN.mp3",
+     "duration": 364.82,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34.55,
+      "p4-01": 40.63,
+      "p4-02": 83.82,
+      "p4-03": 122.3,
+      "p4-04": 162.5,
+      "p4-05": 199.99,
+      "p4-06": 235.77,
+      "p4-07": 275.38,
+      "p4-08": 311.19,
+      "p4-n3": 350.05
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "The Development of Concrete",
+      "lines": [
+       "## Early History",
+       "Early Egyptians used {31} to make plaster for building pyramids.",
+       "Romans created waterproof concrete by adding volcanic {32} to lime.",
+       "During the Middle Ages, structures relied more on {33} and stone.",
+       "## Industrial Developments",
+       "Smeaton found that adding {34} to limestone improved mortar durability.",
+       "Monier added mesh to concrete to overcome its weak response to {35}.",
+       "Modern reinforced concrete uses {36} because its thermal expansion matches concrete.",
+       "## Environmental Impact",
+       "Cement production contributes significantly to global carbon {37} emissions.",
+       "Kiln heating requires high amounts of {38} during manufacture.",
+       "## Modern Innovations",
+       "Using industrial by-products like blast furnace {39} improves concrete density.",
+       "Self-healing concrete relies on {40} to seal cracks automatically."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "gypsum"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer mentions mud mortar first, but confirms that Egyptians utilized gypsum for plaster."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "ash"
+        ],
+        "ref": "p4-02",
+        "explanation": "Historians initially suspected ocean salts, but the key component added to lime was volcanic ash."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "timber"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker notes that medieval builders relied on heavy timber or carved stone instead of concrete."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "clay"
+        ],
+        "ref": "p4-04",
+        "explanation": "Many scholars thought pure white limestone was best, but Smeaton discovered limestone containing clay was superior."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "tension"
+        ],
+        "ref": "p4-05",
+        "explanation": "The text notes that concrete has high compressive strength but suffers when subjected to tension."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "steel"
+        ],
+        "ref": "p4-05",
+        "explanation": "Monier initially used iron, but engineers realized steel was better suited due to thermal matching."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "dioxide"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer specifies that cement manufacturing is responsible for carbon dioxide emissions."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "energy"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecture highlights that heating limestone in industrial kilns requires vast amounts of energy."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "slag"
+        ],
+        "ref": "p4-07",
+        "explanation": "Quarry dust was tested first, but slag from iron production proved to be the effective substitute."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "bacteria"
+        ],
+        "ref": "p4-08",
+        "explanation": "Bio-concrete incorporates microscopic bacteria that produce limestone to seal cracks."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-04",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-03-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 3 December 2026",
