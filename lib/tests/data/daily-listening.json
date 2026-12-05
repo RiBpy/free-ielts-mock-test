@@ -1564,6 +1564,1549 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-06-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 6 December 2026",
+  "summary": "Booking a Holiday Cottage · Beach Clean-up Volunteer Briefing · Reducing Plastic Packaging in Supermarkets · History of the Canal Network",
+  "questionCount": 40,
+  "durationMinutes": 22,
+  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-06-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer, Nadia, and a holiday agency receptionist named Yusuf about booking a holiday cottage. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Good morning, Coastal Cottages holiday agency. Yusuf speaking. How can I help you today?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Hello, I would like to book a holiday cottage by the sea for a week next month.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Certainly. May I take your full name first, please?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Yes, it is Nadia Thorley.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Could you spell your surname for me, please?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Of course. It is T. H. O. R. L. E. Y.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Thank you, Ms Thorley. And when would you like the booking to start?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "We originally hoped for the tenth of July, but my husband cannot get time off then, so we decided on the seventeenth of July instead.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Right, starting the seventeenth of July for seven nights. Which cottage were you interested in?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "We liked the look of Seagull Cottage online.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Ah, Seagull Cottage is fully booked that week, I'm afraid. But Pebble Cottage is available, which is right next to it.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Oh, Pebble Cottage sounds lovely, let's book that one then.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Great. How many people will be staying?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "There will be four adults and two children. Oh, wait, my sister cannot make it now, so there will just be three adults and two children.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Got it, three adults and two children. Now, regarding the total price for the week, it comes to four hundred and eighty pounds. How would you like to pay the deposit?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "How much is the deposit?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "It is eighty pounds to confirm the booking.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "That is fine, I can pay eighty pounds by card today.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Excellent. Now, just a few extra details about the property. There is private parking for two cars, and wifi is included.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Is there a garden for the kids?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Yes, there is a large garden, and it has a barbecue that guests are free to use.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "That sounds perfect for sunny evenings. What about collecting the keys?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "You can collect the keys from the bakery near the harbour. It is just down the street from the cottage.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Okay, the bakery. What time is check-in?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Check-in is normally at three o'clock, but cleaning finishes earlier at Pebble Cottage, so you can pick up the keys at two o'clock.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Two o'clock is great. And who should I contact if we have an emergency during our stay?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "You can call the caretaker, Hiroshi, on the mobile number listed in your booking pack.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Nadia",
+       "gender": "female",
+       "text": "Wonderful. Thank you so much for your help, Yusuf.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a volunteer coordinator briefing helpers before a beach clean-up. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Welcome everyone to our annual seaside restoration day. Before we hand out equipment, I want to clarify why we shifted our focus to Sandy Cove this season. While North Beach has historically suffered from heavy litter, local council teams recently took over its daily maintenance, and South Bay is currently closed for harbor development. That left Sandy Cove, where recent storms washed up an unprecedented amount of debris that urgently needs our attention.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Now, regarding logistics: we originally scheduled the safety talk for eight o'clock, but several travel delays meant people couldn't arrive on time. We considered starting at nine thirty, but to ensure we finish before high tide, we have officially settled on nine o'clock sharp for the briefing.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "For your safety, please ensure you wear sturdy outdoor footwear today. Although we had suggested rubber boots earlier, the terrain is quite slippery, and while lightweight trainers are comfortable, they don't offer enough ankle support on the rocky shores.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Finally, when sorting collected rubbish, please place sharp metal items directly into the yellow bins. Glass bottles should go into the red containers, while standard plastic waste belongs in the blue sacks.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Let me walk you through the designated zones along the shoreline. First, Section One near the promenade is where families usually gather, but today it is reserved as our primary medical station in case of minor injuries.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Moving along, Section Two covers the northern sand dunes. Please note that this zone is completely off-limits to volunteers today because rare sea birds are currently nesting there.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Section Three is the tidal mudflat area. Volunteers working here must keep an eye on the water level, as this zone experiences sudden, dangerous water surges throughout the morning.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Next is Section Four, situated right by the old stone pier. Because larger driftwood and abandoned fishing gear wash up here, we've designated it as the drop-off point for bulky waste.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Section Five encompasses the high cliff path. It is extremely steep and hazardous, so anyone clearing litter in this area must strictly use protective safety ropes.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Finally, Section Six lies near the southern tide pools. Studies show this area has an unusually high density of tiny synthetic fragments mixed into the sediment.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Ben and Kate, talking about their project on plastic packaging in supermarkets. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Hi Kate, we should finalize the main aims for our project on supermarket plastic packaging. I was thinking we could focus on measuring consumer satisfaction with loose produce.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Well, that's interesting, but I think evaluating supplier costs would give us a much stronger focus, though it might be tricky to get accurate financial data. What about analyzing government policies instead?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "That's a bit too broad for our word count. Why don't we agree to assess how different supermarket chains display loose goods?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Yes, comparing visual presentation across retailers would be very practical. And we also definitely ought to investigate alternative biodegradable materials for wrapping fresh food.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "I completely agree. Those two points give us a really clear focus. Now, what about the sources we need to review?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "First, the report by the Environmental Action Group. Have you had a chance to read it?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "I did. Honestly, I found the methodology quite flawed because their sample size was tiny, so I think we should leave that out completely.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Fair enough, let's reject that one. Next is the Retail Industry Survey from last year.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "It has some useful statistics on customer preferences, but we need to check if the underlying data is up to date before using it.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Good point, we'll verify the facts first. What about the journal article on edible coatings?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "It was brilliant. The scientific evidence is really solid, so we ought to summarize its main findings in our literature review.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Agreed, that'll be very valuable. Finally, the local council report on waste management?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "I thought it was irrelevant at first, but actually it contains key figures on household recycling rates that directly support our introduction.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Great, so we'll incorporate those statistics directly.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Now, let's talk about the survey we're designing for supermarket shoppers. How many responses should we aim for?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "I initially thought fifty would be manageable, but our tutor recommended a hundred. However, considering our tight deadline, seventy-five seems like the most realistic target.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "That makes sense. Let's set our goal at seventy-five then.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Where should we conduct the interviews? I was thinking right inside the entrance of the store.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "The manager said we can't stand inside because it blocks the doorway. We could ask people at the car park, but people are usually rushing. Standing near the bus stop outside the main doors would give us a steady stream of relaxed respondents.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "You're right, the bus stop location is definitely best.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "What about the structure of our presentation? I thought we could start with the historical background of plastic usage.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Wouldn't it be more engaging to kick off with our case study of a zero-waste store? We can move the theoretical background to the second section.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "Actually, starting with the case study will immediately grab the audience's attention. Let's do that.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Finally, who is going to design the slides? I don't mind taking charge of that.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Kate",
+       "gender": "female",
+       "text": "I was going to offer, but since you're much better at graphic design software, that would be fantastic. I'll focus on compiling the final reference list instead.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Ben",
+       "gender": "male",
+       "text": "Perfect, that works out really well for both of us.",
+       "voice": "am_michael"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the history of the canal network. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are going to look at the history of the canal network and how it transformed freight transport during the eighteenth century. Prior to the construction of canals, heavy goods were primarily transported by coastal ships or over land using horse-drawn wagons. However, roads at the time were famously poorly maintained and often unpaved. This meant that carriage was exceptionally slow and restricted by weather. The primary motivation for constructing artificial waterways was to transport bulk minerals, particularly coal, which was desperately needed to power the burgeoning factories of the Industrial Revolution.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The era of modern canals began in Britain with the opening of the Bridgewater Canal in seventeen sixty-one. It was designed by the self-taught engineer James Brindley to transport coal from mines at Worsley directly to the city of Manchester. Initially, some investors suggested building a turnpike road instead, but water transport proved far superior. The impact was immediate and dramatic: the cost of coal in Manchester fell by fifty percent almost overnight. This remarkable commercial success demonstrated the economic potential of canals, triggering a period of intense investment and rapid construction known across the country as canal mania.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Building these waterways presented huge engineering challenges. Engineers had to overcome varied terrain without the aid of modern machinery. To cross valleys without losing elevation, engineers built impressive masonry structures known as aqueducts rather than constructing expensive series of locks. To keep the water level constant along long stretches, workers had to line the canal bed with a waterproof layer. While clay might seem the obvious choice today, engineers actually used a traditional compound called puddle, which was made by mixing soil with water and compacting it using cattle.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The physical labor was carried out by thousands of manual workers known as navigators, or navvies for short. These men moved millions of tonnes of earth armed only with picks, shovels and wooden wheelbarrows. Their work was incredibly hazardous, with frequent accidents caused by collapsing earthworks and blasting explosions. Although many people assume gunpowder was the main cause of fatalities, contemporary hospital records reveal that diseases, particularly cholera, were actually responsible for the vast majority of deaths among the workforce living in temporary camps.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Once completed, canals fundamentally altered the domestic economy. They enabled the reliable movement of raw materials to industrial centers and finished goods to ports for export. Furthermore, the agricultural sector benefited immensely; farmers could now easily transport lime to treat their soil and send delicate agricultural produce to urban markets without damage. Beyond heavy industry and farming, canals encouraged trade in everyday household items. Pottery and glassware, which previously suffered high rates of breakage when moved over bumpy roads, could now be shipped safely across long distances.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Life for the canal boat families was tough and distinctive. As competition from other transport modes increased, boat owners reduced wages, forcing carriers to give up their homes on land and live permanently on the narrowboats. Space was extremely confined, so families decorated their cabins with colorful painted folk art. They developed a unique design style featuring flowers and castles, which became symbolic of canal culture. Although urban outsiders often dismissed these decorations as simple folk craft, the boaters took immense pride in maintaining their traditional aesthetic.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The golden age of canals was relatively short-lived. By the eighteen thirties, a new technology emerged that would severely threaten the canal network: the railway. Trains could move passengers and freight at speeds unimagined on the slow-moving waterways. Unlike road transport, which had never presented serious competition, rail networks expanded rapidly and undercut canal freight rates. Many canal companies tried to survive by lowering tariffs, but they simply could not match the velocity or capacity of steam locomotives, leading to a long decline in commercial canal traffic.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "By the mid-twentieth century, commercial traffic on most narrow canals had virtually ceased, leaving hundreds of miles of waterways neglected and silted up. However, in recent decades, canals have experienced a remarkable revival. Rather than serving heavy industry, the modern canal network plays a vital role in leisure and tourism. Today, restored towpaths are widely used by cyclists and walkers, while the canals themselves host thousands of holidaymakers on narrowboats, transforming these historic industrial arteries into cherished ecological corridors and recreational spaces.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A customer calls a holiday agency to book a seaside cottage.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-2/part1-katwBUtvXaDvUqA5k3R1SUi7bgsW5K.mp3",
+     "duration": 242.23,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 29.08,
+      "p1-01": 34.6,
+      "p1-02": 41.75,
+      "p1-03": 47.55,
+      "p1-04": 52.08,
+      "p1-05": 55.45,
+      "p1-06": 59.2,
+      "p1-07": 63.3,
+      "p1-08": 68.78,
+      "p1-09": 78.05,
+      "p1-10": 84.78,
+      "p1-11": 88.8,
+      "p1-12": 97.02,
+      "p1-13": 101.82,
+      "p1-14": 105.52,
+      "p1-15": 114.25,
+      "p1-16": 124.77,
+      "p1-17": 127.85,
+      "p1-18": 131.92,
+      "p1-n3": 138.1,
+      "p1-n4": 156.35,
+      "p1-19": 161.97,
+      "p1-20": 170.82,
+      "p1-21": 174.17,
+      "p1-22": 180.07,
+      "p1-23": 185.4,
+      "p1-24": 192.02,
+      "p1-25": 195.85,
+      "p1-26": 204.25,
+      "p1-27": 210.57,
+      "p1-28": 216.87,
+      "p1-n5": 222.35
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Seaside Cottage Booking Form",
+      "lines": [
+       "Customer surname: {1}",
+       "Arrival date: {2} July",
+       "Name of cottage: {3} Cottage",
+       "Number of adults: {4}",
+       "Deposit amount: £ {5}",
+       "Payment method: {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Nadia spells her surname out as T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "17th",
+         "17",
+         "seventeenth"
+        ],
+        "ref": "p1-08",
+        "explanation": "Nadia mentions they originally wanted the 10th of July, but changed it to the 17th because of her husband's work schedule."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "Pebble"
+        ],
+        "ref": "p1-12",
+        "explanation": "Seagull Cottage is fully booked, so Nadia decides to book Pebble Cottage instead."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "3",
+         "three"
+        ],
+        "ref": "p1-14",
+        "explanation": "Nadia initially says four adults, but corrects herself to three adults because her sister cannot attend."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "80",
+         "eighty"
+        ],
+        "ref": "p1-17",
+        "explanation": "Yusuf states the deposit is eighty pounds, whereas four hundred and eighty pounds is the total price."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "card"
+        ],
+        "ref": "p1-18",
+        "explanation": "Nadia agrees to pay the deposit by card today."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Additional Information and Key Collection",
+      "lines": [
+       "Cottage includes a {7} in the garden",
+       "Collect keys from the local {8}",
+       "Key collection time: {9} pm",
+       "Emergency contact (caretaker): {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "barbecue"
+        ],
+        "ref": "p1-21",
+        "explanation": "Yusuf explains that the large garden includes a barbecue for guests to use."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "bakery"
+        ],
+        "ref": "p1-23",
+        "explanation": "Yusuf says the keys can be collected from the bakery near the harbour."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "2",
+         "two",
+         "2.00",
+         "2:00"
+        ],
+        "ref": "p1-19",
+        "explanation": "Although check-in is normally at three o'clock, guests can pick up the keys early at two o'clock."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "Hiroshi"
+        ],
+        "ref": "p1-27",
+        "explanation": "Yusuf tells Nadia to call the caretaker, Hiroshi, in case of an emergency."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A coordinator gives a briefing to volunteers before an annual coastal clean-up event.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-2/part2-lWlxOPtx2PCJFzhH2WuivGnIlxQIMR.mp3",
+     "duration": 231.75,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 25.18,
+      "p2-01": 31.18,
+      "p2-02": 62.06,
+      "p2-03": 81.3,
+      "p2-04": 97.2,
+      "p2-n3": 112.23,
+      "p2-n4": 130.05,
+      "p2-05": 135.95,
+      "p2-06": 151.32,
+      "p2-07": 163.3,
+      "p2-08": 175.67,
+      "p2-09": 187.87,
+      "p2-10": 199.07,
+      "p2-n5": 211.97
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Why was Sandy Cove chosen for this year's clean-up?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Local council teams requested help there."
+         },
+         {
+          "key": "B",
+          "text": "Recent storm weather caused severe debris accumulation."
+         },
+         {
+          "key": "C",
+          "text": "South Bay was fully restored earlier than planned."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Priya explains that recent storms washed up an unprecedented amount of debris at Sandy Cove that urgently needs attention."
+       },
+       {
+        "number": 12,
+        "prompt": "What time will the safety briefing begin?",
+        "options": [
+         {
+          "key": "A",
+          "text": "eight o'clock"
+         },
+         {
+          "key": "B",
+          "text": "nine o'clock"
+         },
+         {
+          "key": "C",
+          "text": "nine thirty"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Priya confirms that they have officially settled on nine o'clock sharp for the briefing."
+       },
+       {
+        "number": 13,
+        "prompt": "What type of footwear is recommended for volunteers today?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Rubber boots"
+         },
+         {
+          "key": "B",
+          "text": "Lightweight trainers"
+         },
+         {
+          "key": "C",
+          "text": "Sturdy outdoor footwear"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "Priya instructs volunteers to wear sturdy outdoor footwear because the terrain is slippery and trainers lack support."
+       },
+       {
+        "number": 14,
+        "prompt": "Which items should be collected in the yellow bins?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Glass bottles"
+         },
+         {
+          "key": "B",
+          "text": "Sharp metal items"
+         },
+         {
+          "key": "C",
+          "text": "Standard plastic waste"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Priya states that sharp metal items must be placed directly into the yellow bins."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What is the main feature of each of the following areas along the coast? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "Suitable for young children and families"
+       },
+       {
+        "key": "B",
+        "text": "Restricted access due to nesting wildlife"
+       },
+       {
+        "key": "C",
+        "text": "High concentration of microplastics"
+       },
+       {
+        "key": "D",
+        "text": "Requires specialized climbing equipment"
+       },
+       {
+        "key": "E",
+        "text": "Location of the main first aid point"
+       },
+       {
+        "key": "F",
+        "text": "Frequent strong tide warnings"
+       },
+       {
+        "key": "G",
+        "text": "Storage zone for collected heavy items"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Section One",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-05",
+        "explanation": "Priya notes that Section One is reserved as the primary medical station (first aid point)."
+       },
+       {
+        "number": 16,
+        "prompt": "Section Two",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "Priya explains that Section Two is off-limits because rare sea birds are nesting there."
+       },
+       {
+        "number": 17,
+        "prompt": "Section Three",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-07",
+        "explanation": "Priya mentions that Section Three experiences sudden, dangerous water surges (frequent strong tide warnings)."
+       },
+       {
+        "number": 18,
+        "prompt": "Section Four",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-08",
+        "explanation": "Priya states Section Four is designated as the drop-off point for bulky waste (storage zone for collected heavy items)."
+       },
+       {
+        "number": 19,
+        "prompt": "Section Five",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-09",
+        "explanation": "Priya notes that workers on the steep cliff path must strictly use protective safety ropes (specialized climbing equipment)."
+       },
+       {
+        "number": 20,
+        "prompt": "Section Six",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-10",
+        "explanation": "Priya highlights that Section Six has an unusually high density of tiny synthetic fragments (microplastics)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two students called Ben and Kate are discussing their research project on reducing plastic packaging in supermarkets.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-2/part3-iu7wqof1x9TCXJu4R4gtrpvTBfj5N7.mp3",
+     "duration": 314.42,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.65,
+      "p3-01": 33.88,
+      "p3-02": 47.63,
+      "p3-03": 61.3,
+      "p3-04": 70.5,
+      "p3-05": 82.95,
+      "p3-06": 92.4,
+      "p3-07": 98.72,
+      "p3-08": 109.6,
+      "p3-09": 116.3,
+      "p3-10": 126.55,
+      "p3-11": 133.42,
+      "p3-12": 143.57,
+      "p3-13": 150.45,
+      "p3-14": 161.42,
+      "p3-n3": 167.25,
+      "p3-n4": 185.7,
+      "p3-15": 191.8,
+      "p3-16": 199.42,
+      "p3-17": 212.85,
+      "p3-18": 217.57,
+      "p3-19": 224.5,
+      "p3-20": 240.41,
+      "p3-21": 245.54,
+      "p3-22": 253.44,
+      "p3-23": 263.94,
+      "p3-24": 271.19,
+      "p3-25": 277.76,
+      "p3-26": 288.46,
+      "p3-n5": 294.46
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO aims do the students agree to focus on for their project?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "measuring consumer satisfaction levels"
+       },
+       {
+        "key": "B",
+        "text": "evaluating supplier costs"
+       },
+       {
+        "key": "C",
+        "text": "examining government regulations"
+       },
+       {
+        "key": "D",
+        "text": "comparing loose produce displays across retailers"
+       },
+       {
+        "key": "E",
+        "text": "investigating alternative biodegradable packaging"
+       }
+      ],
+      "answer": [
+       "D",
+       "E"
+      ],
+      "ref": "p3-04",
+      "explanation": "Kate agrees with Ben's suggestion to assess visual presentation of loose goods across retailers (D) and adds that they should investigate alternative biodegradable materials (E), which Ben fully supports.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What decision do the students make about each of the following research sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Decisions",
+      "options": [
+       {
+        "key": "A",
+        "text": "verify the accuracy of the data"
+       },
+       {
+        "key": "B",
+        "text": "include its core findings in the literature review"
+       },
+       {
+        "key": "C",
+        "text": "exclude it from their project"
+       },
+       {
+        "key": "D",
+        "text": "use its statistical data in the background section"
+       },
+       {
+        "key": "E",
+        "text": "contact the author for further details"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Environmental Action Group report",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-07",
+        "explanation": "Ben points out that the methodology was flawed due to a tiny sample size, so they decide to reject it and leave it out completely."
+       },
+       {
+        "number": 24,
+        "prompt": "Retail Industry Survey",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-09",
+        "explanation": "Ben suggests they need to check if the underlying data is up to date before using it, which Kate agrees to as verifying the facts first."
+       },
+       {
+        "number": 25,
+        "prompt": "Journal article on edible coatings",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-11",
+        "explanation": "Ben states the research is solid and they ought to summarize its main findings in their literature review, which Kate agrees with."
+       },
+       {
+        "number": 26,
+        "prompt": "Local council report",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-13",
+        "explanation": "Ben notes that it contains key figures on household recycling rates that directly support their introduction, so Kate agrees to incorporate those statistics."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "How many survey responses do the students decide to aim for?",
+        "options": [
+         {
+          "key": "A",
+          "text": "fifty"
+         },
+         {
+          "key": "B",
+          "text": "seventy-five"
+         },
+         {
+          "key": "C",
+          "text": "one hundred"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-16",
+        "explanation": "Ben considers 50 and mentions the tutor suggested 100, but concludes that 75 is the most realistic target given their deadline, which Kate accepts."
+       },
+       {
+        "number": 28,
+        "prompt": "Where do the students decide to carry out their customer interviews?",
+        "options": [
+         {
+          "key": "A",
+          "text": "inside the store entrance"
+         },
+         {
+          "key": "B",
+          "text": "in the customer car park"
+         },
+         {
+          "key": "C",
+          "text": "near the nearby bus stop"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-19",
+        "explanation": "Kate explains that inside is forbidden and the car park is inconvenient, concluding that standing near the bus stop outside the main doors is best."
+       },
+       {
+        "number": 29,
+        "prompt": "How will the students open their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "with a case study of a eco-friendly shop"
+         },
+         {
+          "key": "B",
+          "text": "with a history of plastic packaging"
+         },
+         {
+          "key": "C",
+          "text": "with an overview of theoretical background"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-23",
+        "explanation": "Ben suggests kicking off with a case study of a zero-waste store, and Kate agrees that it will grab the audience's attention."
+       },
+       {
+        "number": 30,
+        "prompt": "What task will Ben take responsibility for?",
+        "options": [
+         {
+          "key": "A",
+          "text": "compiling the reference list"
+         },
+         {
+          "key": "B",
+          "text": "creating the presentation slides"
+         },
+         {
+          "key": "C",
+          "text": "formatting the survey questionnaire"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-25",
+        "explanation": "Ben offers to take charge of designing the slides, and Kate agrees because of his skills with graphic design software."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture about the development and impact of the canal network during the Industrial Revolution.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-2/part4-cljvUyD3aA5OSVF63DipCDP66c4al5.mp3",
+     "duration": 382.97,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 33.88,
+      "p4-01": 39.95,
+      "p4-02": 82.65,
+      "p4-03": 127.68,
+      "p4-04": 168.16,
+      "p4-05": 205.47,
+      "p4-06": 247.18,
+      "p4-07": 286.88,
+      "p4-08": 327.21,
+      "p4-n3": 368.2
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "The History of the Canal Network",
+      "lines": [
+       "## Early Background",
+       "High cost and poor quality of road transport led to reliance on waterways. {31} was the main commodity driving early canal construction.",
+       "## The First Canals",
+       "The Bridgewater Canal opened in 1761 to serve the city of {32}",
+       "The canal reduced the price of fuel by half, leading to a period called canal {33}",
+       "## Engineering Techniques",
+       "Engineers built {34} to cross valleys instead of locks.",
+       "Canal beds were lined with a waterproof material called {35}",
+       "## Labor and Workforce",
+       "Navvies suffered high mortality rates primarily due to {36} rather than workplace accidents.",
+       "## Economic Impact",
+       "Fragile goods such as {37} could be transported with minimal breakage.",
+       "## Canal Culture",
+       "Boaters painted cabins with traditional motifs including flowers and {38}",
+       "## Decline of Canals",
+       "The growth of the {39} industry caused a major decline in canal freight.",
+       "## Modern Revival",
+       "Modern canals are now predominantly used for {40} and recreation."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "Coal"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that the primary motivation for constructing artificial waterways was to transport coal to power factories."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "Manchester"
+        ],
+        "ref": "p4-02",
+        "explanation": "The canal was built to transport coal directly to the city of Manchester."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "mania"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker mentions that the success triggered rapid construction known as canal mania."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "aqueducts"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer explains that engineers built masonry structures known as aqueducts to cross valleys."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "puddle"
+        ],
+        "ref": "p4-03",
+        "explanation": "Although clay seems like the obvious choice, engineers used a traditional compound called puddle."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "diseases"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker explains that although many assume gunpowder accidents caused most deaths, records show diseases were responsible for the vast majority."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "Pottery"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer mentions that pottery and glassware could now be shipped safely without suffering breakage."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "castles"
+        ],
+        "ref": "p4-06",
+        "explanation": "The text states that boat families developed a unique design style featuring flowers and castles."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "railway"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer notes that the railway emerged in the 1830s and severely threatened the canal network."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "leisure"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer states that the modern canal network plays a vital role in leisure and tourism."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-06",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-05-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 5 December 2026",
@@ -4724,1558 +6267,6 @@
    }
   ],
   "daily": "2026-12-05",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-04-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 4 December 2026",
-  "summary": "Adult Swimming Lessons Enquiry · Mountain Hut Network Guide · Presentation on the History of Public Parks · History and Development of Concrete",
-  "questionCount": 40,
-  "durationMinutes": 21,
-  "durationLabel": "About 19 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-04-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a woman phoning a sports centre to ask about adult swimming lessons. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Good morning, Westway Sports Centre. How can I help you today?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Hello, I'd like to ask about adult swimming lessons, please. I want to enrol for the next term.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Certainly. Can I take your full name first?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Yes, it's Olivia Thorley.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Could you spell your surname for me, please?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "It's T. H. O. R. L. E. Y.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Thank you, Miss Thorley. And what level are you looking for? We have beginners, intermediate and advanced.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Well, I can swim a bit, but I want to improve my stroke technique, so intermediate would be best.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Great, intermediate it is. Now, regarding start dates, we have a course starting on the 10th of May, but that one is full. The next available session starts on the 17th of May.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "That date suits me fine, please put me down for that.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Perfect. Now, the classes run at two different times on Wednesday evenings. The earlier slot at 6.30 is fully booked, so you would be in the 7.15 class.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Quarter past seven is great for me after work.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Excellent. Can I take a contact phone number?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Yes, my mobile is 07700 900452.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Let me check that... 07700 900452. Got it. And how would you like to pay the course fee of sixty-five pounds? You can pay by card or bank transfer.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I'll pay by card now over the phone, please.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "That's all booked for you. Before your first session, there are just a few quick details to remember.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Sure, what do I need to bring?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "You must wear a proper swimsuit, and everyone in the adult sessions is required to wear a cap in the pool.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Okay, I'll make sure to bring one. Do I need goggles?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Goggles are optional, but the head covering is mandatory for hygiene.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Right. Where should I park when I arrive?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "There's a small car park at the front, but that's reserved for staff. Swimmers should use the basement car park underneath the building.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Understood. And which room do we meet in?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Go straight through reception to locker area B. Don't go to locker area A, as that's for the gym users.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Great. Is there anything else?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Receptionist",
-       "gender": "male",
-       "text": "Yes, if you ever need to cancel a class, please make sure you give us a minimum of 24 hours notice so we can offer a refund.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "That sounds very reasonable. Thank you for your help!",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a mountain warden named Grace speaking to a group of hikers about using the local network of alpine huts. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Good morning, everyone, and welcome to the valley visitor centre. Before you head out on the trails today, I want to clarify a few things regarding reservations for our high-altitude huts. While many visitors assume they must phone the valley main office, that line is actually for emergencies only, and although a few private booking sites claim to process reservations, they are not official and often charge unnecessary fees. The only valid way to reserve your bunk is online through our regional alpine portal.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Now, regarding meal options at the huts, breakfast and evening stews are provided, but lunch is treated differently. We used to supply packed lunches, but that resulted in far too much plastic waste on the trails. Consequently, hikers must carry their own midday food, though hot soups can be purchased at the main ridge station if you stop there.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Safety is paramount, especially when weather conditions turn quickly in the afternoon. While carrying a compass is advisable, we now insist that every walking party carries a fully charged power bank for mobile devices so that emergency services can be reached at any time. GPS watches are handy, of course, but not compulsory.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Finally, please note that overnight fees must be settled appropriately. Cash was phased out last year, so wardens can no longer accept physical notes or coins. Instead, all payments must be completed by contactless card upon arrival at each hut.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Let me give you a quick overview of the individual huts along the main circuit. First up is Eagle Crag Hut. It sits at a low elevation near the tree line, making it extremely popular for families traveling with young children who want a gentle day out.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Continuing up the trail, you will reach Stone Creek Hut. Please be aware that engineers are carrying out essential repairs on the timber frame, so it is currently closed for structural renovations until next month.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Further along the eastern ridge lies Pine Valley Hut. This shelter was built back in the nineteenth century and effectively acts as a museum, as it is famous for its historical artifacts displayed throughout the common room.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "If you push higher up toward high pass, you will encounter Summit Crest Hut. Because of its narrow ridge location, space is extremely tight and it has limited sleeping capacity for visitors, accommodating just eight people per night.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Next is Windmill Gap Hut, positioned near the pass. Although it gets quite cold up there, guests stay comfortable because it features solar-powered heating facilities installed just last summer.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Finally, the farthest shelter on the circuit is Frost Hollow Hut. Reaching this remote cabin involves navigating steep ice fields, so it requires advanced climbing gear to reach safely.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students, named Leo and Isla, talking about preparing a presentation on the history of public parks. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Hi Isla, we really need to finalize the outline for our presentation on urban public parks next week.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "I agree, Leo. I've been thinking about what main objectives we should focus on for the audience.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Well, showing how parks improved public health in the nineteenth century is essential. But is that our main aim?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "I think we should highlight how green spaces transformed city layouts. urban planning was completely altered by park design.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "That's true. And we also need to emphasize the shift from private royal estates to spaces accessible to everyone.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Definitely. So our core focus will be demonstrating social inclusivity and explaining the impact on urban layout.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Great, those two points give us a solid structure. Now, let's look at the historical sources we selected.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "What about the 1840 Parliamentary Report on public walks?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I read through it carefully, but it contains a lot of outdated terminology that might confuse people. I think we should skip it.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Fair enough, we will omit that one. How about the newspaper archives from Birkenhead Park?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "They give fantastic eyewitness accounts of how local residents reacted when it opened. Let's quote those directly.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Good idea. Next are the landscape drawings by Joseph Paxton.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "They show great detail, but the originals are very faint. We should edit them digitally to make them clearer on screen.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "clear contrast will help. And finally, the Victorian diary entry about municipal park funding?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "It's interesting, but we don't have time to cover financial details, so we ought to summarize its contents briefly.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Now, let's discuss how we should start the introduction section of our talk.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I was thinking we could play a short audio clip of soundscapes from modern parks, but maybe that's too distracting. Showing statistics on park visitors might be better.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Actually, I think starting with a historical quote about early green spaces would grab everyone's attention immediately.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "You're right, a compelling quotation will establish the theme much better than numbers or audio clips.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Great. What about the section on botanical collections in nineteenth-century glasshouses?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I initially thought that was central to public education, but after reading more, it seems glasshouses were primarily built to display exotic plant species brought from abroad.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "I thought they were mainly for prestige and competition between cities? But yes, the records show showcasing foreign flora was the primary motivation.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Exactly. For the case study on Central Park in New York, what key aspect should we emphasize?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Most people talk about its vast size or the engineering challenges, but what makes it unique is how its drainage systems integrated with natural water bodies.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I agree, focusing on those innovative drainage techniques will give our case study a fresh perspective.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Finally, how should we conclude the talk? Should we suggest future research topics?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I was tempted to end with a summary of key points, but asking a provocative question about the future of urban parks will leave a lasting impression.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "That's a brilliant idea. A question will encourage audience discussion during the question-and-answer session.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture on the history and modern development of concrete. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are going to look at modern construction materials, focusing on concrete. Although many people think of modern urban environments when they consider concrete, its roots lie deep in antiquity. Early civilizations experimented with various natural binders to construct durable edifices. While mortar made from mud was widespread, it lacked moisture resistance. The real innovation came when builders discovered that burning gypsum or limestone yielded a setting agent. The Egyptians, for example, successfully utilized gypsum to generate plaster when assembling the famous pyramids.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "It was the Romans, however, who truly revolutionized structural engineering by formulating a hydraulic cement. Unlike basic quicklime, their mixture hardened even under water. They achieved this remarkable property by combining volcanic ash with lime. Historians initially suspected that ocean salts were the essential ingredient, but detailed geological analysis proved that volcanic ash was the key component. This mortar allowed them to construct massive, lasting projects such as harbours, aqueducts, and iconic structures like the Pantheon in Rome.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Following the collapse of the Roman Empire, the sophisticated knowledge of hydraulic concrete was largely lost throughout Europe. During the Middle Ages, builders reverted to using simple lime mortar. Consequently, medieval structures relied heavily on heavy timber or carved stone for stability rather than poured composite materials. It was not until the eighteenth century that researchers began investigating forgotten ancient engineering secrets. Civil engineers systematically evaluated various minerals to identify which ingredients conferred true water-resistant properties.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "A major breakthrough occurred in 1756 when an English engineer named John Smeaton investigated binders while designing a lighthouse. Although many scholars assumed that pure, bright white limestone produced the most durable mortar, Smeaton discovered that limestone containing a high proportion of clay was far superior. This discovery paved the way for modern hydraulic cements. Later, in 1824, Joseph Aspdin patented Portland cement, which produced a synthetic material resembling natural quarry stone found on the Isle of Portland.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Despite its immense compressive strength, unreinforced concrete has a major vulnerability: it is prone to cracking when subjected to tension. In the mid-nineteenth century, a French gardener named Joseph Monier sought a way to create durable pots for his plants. He experimented with embedding iron mesh into the concrete. While iron was initially chosen, engineers soon realized that steel provided much better thermal compatibility with concrete, as both expand and contract at virtually identical rates when temperatures fluctuate.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Reinforced concrete allowed architects to build daring modern structures throughout the twentieth century. Bridges, skyscrapers, and dams relied on this versatile material. However, traditional concrete production has a significant environmental footprint. The manufacturing of Portland cement alone is responsible for approximately eight percent of worldwide carbon dioxide emissions. The heating of limestone in industrial kilns requires vast amounts of energy, prompting urgent scientific research into sustainable alternatives and low-carbon industrial formulas.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "To address these ecological concerns, scientists are exploring innovative binders derived from industrial by-products. For instance, replacing a portion of cement with pulverized fly ash-a residue from coal power plants-significantly lowers overall carbon emissions. Another promising alternative is slag, which is derived from iron production. Researchers initially tested quarry dust as a main substitute, but slag proved much more effective at enhancing structural density and resisting chemical degradation over time.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Looking toward the future, one of the most exciting developments is self-healing concrete. Concrete structures inevitably develop micro-cracks over time, allowing water and corrosive agents to enter. Scientists have developed a bio-concrete that incorporates microscopic bacteria alongside nutritional elements. When water seeps into a newly formed crack, the dormant bacteria wake up and digest the nutrients. This metabolic process produces limestone, which automatically fills up the fissure and restores the material's integrity.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A woman called Olivia is enquiring about adult swimming lessons at a local sports centre.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part1-zKt6cp6563tSjlrFLE4Zd62EkXKCYC.mp3",
-     "duration": 244.45,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 24.7,
-      "p1-01": 30.23,
-      "p1-02": 35.38,
-      "p1-03": 42.23,
-      "p1-04": 46.3,
-      "p1-05": 49.5,
-      "p1-06": 53.25,
-      "p1-07": 56.8,
-      "p1-08": 63.83,
-      "p1-09": 70.73,
-      "p1-10": 82.18,
-      "p1-11": 86.57,
-      "p1-12": 98.02,
-      "p1-13": 102.3,
-      "p1-14": 106.85,
-      "p1-15": 114.37,
-      "p1-16": 127.42,
-      "p1-n3": 132.92,
-      "p1-n4": 151.12,
-      "p1-17": 156.75,
-      "p1-18": 163.22,
-      "p1-19": 166.27,
-      "p1-20": 173.82,
-      "p1-21": 178.35,
-      "p1-22": 183.75,
-      "p1-23": 187.27,
-      "p1-24": 195.6,
-      "p1-25": 199.3,
-      "p1-26": 206.9,
-      "p1-27": 210.12,
-      "p1-28": 218.95,
-      "p1-n5": 224.6
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Adult Swimming Course Registration",
-      "lines": [
-       "Surname: {1}",
-       "Course level: {2}",
-       "Start date: {3} May",
-       "Class time: {4} pm",
-       "Contact number: {5}",
-       "Payment method: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-04",
-        "explanation": "Olivia spells out her surname letter by letter: T-H-O-R-L-E-Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "intermediate"
-        ],
-        "ref": "p1-08",
-        "explanation": "Olivia mentions she can swim a bit and wants to improve her technique, deciding that intermediate is best."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "17th",
-         "17"
-        ],
-        "ref": "p1-09",
-        "explanation": "The receptionist notes the 10th of May course is full, so the available start date is the 17th of May."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "7.15",
-         "7:15"
-        ],
-        "ref": "p1-11",
-        "explanation": "The receptionist explains that the 6.30 class is booked, leaving the 7.15 class available."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "07700 900452",
-         "07700900452"
-        ],
-        "ref": "p1-14",
-        "explanation": "Olivia provides her mobile phone number directly."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "card"
-        ],
-        "ref": "p1-16",
-        "explanation": "Although bank transfer is mentioned as an option, Olivia chooses to pay by card."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Important Course Information",
-      "lines": [
-       "Must wear a swimming {7} in the pool.",
-       "Parking available in the {8} car park.",
-       "Meet near locker area {9} before the lesson.",
-       "Must give at least {10} hours notice for cancellations."
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "cap"
-        ],
-        "ref": "p1-19",
-        "explanation": "The receptionist states that everyone is required to wear a cap, whereas goggles are mentioned as optional."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "basement"
-        ],
-        "ref": "p1-23",
-        "explanation": "The front car park is for staff, so swimmers must park in the basement car park."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "B"
-        ],
-        "ref": "p1-25",
-        "explanation": "Locker area A is for gym users, so swimmers should go to locker area B."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "24",
-         "twenty-four"
-        ],
-        "ref": "p1-27",
-        "explanation": "The receptionist states that a minimum of 24 hours notice is required for cancellations."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a mountain warden giving advice to hikers visiting a network of alpine huts.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part2-k9ARpC9Q8bT3ikP3uDilvAntSx5BFk.mp3",
-     "duration": 260.49,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 27.58,
-      "p2-01": 33.55,
-      "p2-02": 66.48,
-      "p2-03": 88.92,
-      "p2-04": 111.34,
-      "p2-n3": 130.43,
-      "p2-n4": 148.33,
-      "p2-05": 154.23,
-      "p2-06": 170.99,
-      "p2-07": 184.22,
-      "p2-08": 198.74,
-      "p2-09": 214.71,
-      "p2-10": 226.86,
-      "p2-n5": 240.71
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "How should hikers book a place in the mountain huts?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By calling the visitor centre"
-         },
-         {
-          "key": "B",
-          "text": "Through an official website"
-         },
-         {
-          "key": "C",
-          "text": "Via third-party booking agents"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Grace explains that calling is for emergencies and private sites charge unnecessary fees, leaving the regional alpine online portal as the only valid method."
-       },
-       {
-        "number": 12,
-        "prompt": "What is the policy regarding daytime food for hikers?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Packed lunches are supplied by the huts."
-         },
-         {
-          "key": "B",
-          "text": "Hikers need to bring their own lunch."
-         },
-         {
-          "key": "C",
-          "text": "Meals can only be bought at the ridge station."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-02",
-        "explanation": "Grace mentions that packed lunches were discontinued due to waste, so hikers must carry their own midday food."
-       },
-       {
-        "number": 13,
-        "prompt": "Which safety item is mandatory for all hiking groups?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A traditional compass"
-         },
-         {
-          "key": "B",
-          "text": "A wearable GPS device"
-         },
-         {
-          "key": "C",
-          "text": "A portable phone charger"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-03",
-        "explanation": "Grace states that carrying a fully charged power bank for mobile devices is now insisted upon for every walking party."
-       },
-       {
-        "number": 14,
-        "prompt": "How can hikers pay for their stay at the huts?",
-        "options": [
-         {
-          "key": "A",
-          "text": "With cash paid directly to the warden"
-         },
-         {
-          "key": "B",
-          "text": "By using a contactless card on arrival"
-         },
-         {
-          "key": "C",
-          "text": "Through prepaid vouchers bought in advance"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-04",
-        "explanation": "Grace notes that cash was phased out and payments must be completed by contactless card upon arrival."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What characteristic is highlighted for each of the following mountain huts? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Characteristics",
-      "options": [
-       {
-        "key": "A",
-        "text": "It offers breathtaking views of the glacier."
-       },
-       {
-        "key": "B",
-        "text": "It is currently closed for structural renovations."
-       },
-       {
-        "key": "C",
-        "text": "It is suitable for families with young children."
-       },
-       {
-        "key": "D",
-        "text": "It requires advanced climbing gear to reach."
-       },
-       {
-        "key": "E",
-        "text": "It features solar-powered heating facilities."
-       },
-       {
-        "key": "F",
-        "text": "It is famous for its historical artifacts."
-       },
-       {
-        "key": "G",
-        "text": "It has limited sleeping capacity for visitors."
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Eagle Crag Hut",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Grace mentions it is popular for families traveling with young children."
-       },
-       {
-        "number": 16,
-        "prompt": "Stone Creek Hut",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-06",
-        "explanation": "Grace explains that it is currently closed for structural renovations due to essential repairs."
-       },
-       {
-        "number": 17,
-        "prompt": "Pine Valley Hut",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-07",
-        "explanation": "Grace highlights that it acts as a museum and is famous for its historical artifacts."
-       },
-       {
-        "number": 18,
-        "prompt": "Summit Crest Hut",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-08",
-        "explanation": "Grace states that space is tight and it has limited sleeping capacity for visitors."
-       },
-       {
-        "number": 19,
-        "prompt": "Windmill Gap Hut",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-09",
-        "explanation": "Grace points out that it features solar-powered heating facilities."
-       },
-       {
-        "number": 20,
-        "prompt": "Frost Hollow Hut",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-10",
-        "explanation": "Grace notes that crossing steep ice fields means it requires advanced climbing gear to reach."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Leo and Isla, discussing their joint presentation on the history of public parks.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part3-t0QycALj7X2Nf6MDcyFQeFAG3o0CvP.mp3",
-     "duration": 296.93,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.55,
-      "p3-01": 33.78,
-      "p3-02": 41.05,
-      "p3-03": 47.85,
-      "p3-04": 54.98,
-      "p3-05": 63.63,
-      "p3-06": 71.38,
-      "p3-07": 79.88,
-      "p3-08": 87.25,
-      "p3-09": 92.6,
-      "p3-10": 101,
-      "p3-11": 107.7,
-      "p3-12": 115.5,
-      "p3-13": 120.7,
-      "p3-14": 128.47,
-      "p3-15": 135.72,
-      "p3-n3": 144.62,
-      "p3-n4": 163.07,
-      "p3-16": 169.25,
-      "p3-17": 174.85,
-      "p3-18": 185.22,
-      "p3-19": 193.85,
-      "p3-20": 200.57,
-      "p3-21": 206.97,
-      "p3-22": 218.12,
-      "p3-23": 228.5,
-      "p3-24": 235.25,
-      "p3-25": 246.25,
-      "p3-26": 253,
-      "p3-27": 258.88,
-      "p3-28": 268.08,
-      "p3-n5": 277.03
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO main objectives do the students agree to focus on in their presentation?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "to examine the architectural styles of park pavilions"
-       },
-       {
-        "key": "B",
-        "text": "to highlight the impact of park design on urban planning"
-       },
-       {
-        "key": "C",
-        "text": "to analyze the financial benefits of public parks"
-       },
-       {
-        "key": "D",
-        "text": "to explain the improvement in nineteenth-century public health"
-       },
-       {
-        "key": "E",
-        "text": "to demonstrate how public parks promoted social inclusivity"
-       }
-      ],
-      "answer": [
-       "B",
-       "E"
-      ],
-      "ref": "p3-06",
-      "explanation": "In line 6, Isla and Leo explicitly confirm that their core focus will be demonstrating social inclusivity (E) and explaining the impact on urban layout / planning (B).",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What decision do the students make about each of the following sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Decisions",
-      "options": [
-       {
-        "key": "A",
-        "text": "include visual enhancements for clarity"
-       },
-       {
-        "key": "B",
-        "text": "exclude it completely from the presentation"
-       },
-       {
-        "key": "C",
-        "text": "present a brief summary of the key points"
-       },
-       {
-        "key": "D",
-        "text": "quote primary testimony directly"
-       },
-       {
-        "key": "E",
-        "text": "compare it with modern municipal policies"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "1840 Parliamentary Report",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-09",
-        "explanation": "Leo suggests skipping it due to outdated terminology, and Isla agrees to omit it completely (B)."
-       },
-       {
-        "number": 24,
-        "prompt": "Birkenhead Park newspaper archives",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-11",
-        "explanation": "Leo mentions they give eyewitness accounts and suggests quoting them directly (D)."
-       },
-       {
-        "number": 25,
-        "prompt": "Landscape drawings by Joseph Paxton",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-13",
-        "explanation": "Leo says the originals are faint and suggests editing them digitally to make them clearer on screen, which Isla agrees with (A)."
-       },
-       {
-        "number": 26,
-        "prompt": "Victorian diary entry",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-15",
-        "explanation": "Leo suggests summarizing its contents briefly due to lack of time to cover financial details (C)."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "How do the students decide to open their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "by playing an audio recording of park sounds"
-         },
-         {
-          "key": "B",
-          "text": "by presenting recent statistical data"
-         },
-         {
-          "key": "C",
-          "text": "by sharing a historical quotation"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-19",
-        "explanation": "Although audio clips and statistics are mentioned first, Leo agrees with Isla that a compelling quotation (C) is the best way to open."
-       },
-       {
-        "number": 28,
-        "prompt": "What main purpose of Victorian glasshouses do the students agree on?",
-        "options": [
-         {
-          "key": "A",
-          "text": "exhibiting exotic species from overseas"
-         },
-         {
-          "key": "B",
-          "text": "providing educational lectures to the public"
-         },
-         {
-          "key": "C",
-          "text": "demonstrating civic prestige over rival towns"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-22",
-        "explanation": "Leo and Isla acknowledge other ideas, but line 7 confirms that displaying/showcasing foreign flora/exotic plant species brought from abroad (A) was the primary motivation."
-       },
-       {
-        "number": 29,
-        "prompt": "Which aspect of Central Park will be the main focus of their case study?",
-        "options": [
-         {
-          "key": "A",
-          "text": "its immense physical dimensions"
-         },
-         {
-          "key": "B",
-          "text": "its innovative drainage systems"
-         },
-         {
-          "key": "C",
-          "text": "the engineering obstacles during construction"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-25",
-        "explanation": "Isla mentions size and engineering obstacles as common topics, but both agree to focus on innovative drainage techniques (B)."
-       },
-       {
-        "number": 30,
-        "prompt": "How do the students plan to end their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "by posing a thought-provoking question"
-         },
-         {
-          "key": "B",
-          "text": "by providing a summary of main findings"
-         },
-         {
-          "key": "C",
-          "text": "by listing potential areas for future research"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-28",
-        "explanation": "Leo considers a summary, but both agree that asking a provocative question about the future of urban parks (A) is the best conclusion."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture on the historical development of concrete and modern innovations.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-04-2/part4-Sfj7vAeHyliMwO0o1fPzf9LrZmDHtN.mp3",
-     "duration": 364.82,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 34.55,
-      "p4-01": 40.63,
-      "p4-02": 83.82,
-      "p4-03": 122.3,
-      "p4-04": 162.5,
-      "p4-05": 199.99,
-      "p4-06": 235.77,
-      "p4-07": 275.38,
-      "p4-08": 311.19,
-      "p4-n3": 350.05
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "The Development of Concrete",
-      "lines": [
-       "## Early History",
-       "Early Egyptians used {31} to make plaster for building pyramids.",
-       "Romans created waterproof concrete by adding volcanic {32} to lime.",
-       "During the Middle Ages, structures relied more on {33} and stone.",
-       "## Industrial Developments",
-       "Smeaton found that adding {34} to limestone improved mortar durability.",
-       "Monier added mesh to concrete to overcome its weak response to {35}.",
-       "Modern reinforced concrete uses {36} because its thermal expansion matches concrete.",
-       "## Environmental Impact",
-       "Cement production contributes significantly to global carbon {37} emissions.",
-       "Kiln heating requires high amounts of {38} during manufacture.",
-       "## Modern Innovations",
-       "Using industrial by-products like blast furnace {39} improves concrete density.",
-       "Self-healing concrete relies on {40} to seal cracks automatically."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "gypsum"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer mentions mud mortar first, but confirms that Egyptians utilized gypsum for plaster."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "ash"
-        ],
-        "ref": "p4-02",
-        "explanation": "Historians initially suspected ocean salts, but the key component added to lime was volcanic ash."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "timber"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker notes that medieval builders relied on heavy timber or carved stone instead of concrete."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "clay"
-        ],
-        "ref": "p4-04",
-        "explanation": "Many scholars thought pure white limestone was best, but Smeaton discovered limestone containing clay was superior."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "tension"
-        ],
-        "ref": "p4-05",
-        "explanation": "The text notes that concrete has high compressive strength but suffers when subjected to tension."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "steel"
-        ],
-        "ref": "p4-05",
-        "explanation": "Monier initially used iron, but engineers realized steel was better suited due to thermal matching."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "dioxide"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer specifies that cement manufacturing is responsible for carbon dioxide emissions."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "energy"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecture highlights that heating limestone in industrial kilns requires vast amounts of energy."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "slag"
-        ],
-        "ref": "p4-07",
-        "explanation": "Quarry dust was tested first, but slag from iron production proved to be the effective substitute."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "bacteria"
-        ],
-        "ref": "p4-08",
-        "explanation": "Bio-concrete incorporates microscopic bacteria that produce limestone to seal cracks."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-04",
   "slot": 2
  }
 ]
