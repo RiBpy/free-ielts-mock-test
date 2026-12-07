@@ -1,5 +1,1500 @@
 [
  {
+  "id": "daily-listening-2026-12-08-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 8 December 2026",
+  "summary": "Arranging Dog-Walking and Pet-Sitting · Welcome to Bramblewood Campsite · Plant Growth Experiment under Coloured Light · Origins of the Ancient Olympic Games",
+  "questionCount": 40,
+  "durationMinutes": 20,
+  "durationLabel": "About 18 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-08-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer, Chloe, and a pet-sitting manager, Leo. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Good morning, Paw Care Services, Leo speaking. How can I help you today?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Hello Leo. I would like to arrange dog walking for my pet while I am at work.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Certainly. Can I take your surname first, please?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Yes, it is Thorley. That is T. H. O. R. L. E. Y.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Thank you, Ms Thorley. And what is your dog's name?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "He is called Buster.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Great. What breed is Buster?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "He is a spaniel.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Lovely. Now, what date would you like the service to start?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Well, I go back to work on the twelfth of May, but I need the walker to begin on the fourteenth of May.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Got it. The fourteenth of May. And what time of day would you like the walker to visit?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "I initially thought ten o'clock would be best, but eleven o'clock works much better for his routine.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Eleven o'clock it is. How long should each walk be? We offer half-hour or forty-five minute options.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "A forty-five minute walk would be ideal for him, please.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Perfect. Where should our walker collect the key from?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "You can pick up the spare key from the garage. I used to leave it with a neighbour, but the garage is much easier.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "That is all noted. Is there anything specific regarding Buster's food or treats?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Yes, please leave him a biscuit after the walk. He shouldn't have meat snacks as they upset his stomach.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Understood, one biscuit after walking. Does he have any medical conditions or allergies?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "He has a slight issue with his skin, but no medication is needed at the moment.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Okay. And who should we contact in an emergency if you are unavailable?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "You can contact my sister, Uma. Her phone number is 07700 900341.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Thank you. Finally, our daily rate for the 45-minute walk is eighteen pounds.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Eighteen pounds sounds very reasonable. Thank you for your help!",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear the manager of Bramblewood Campsite giving a talk to new holidaymakers. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Good morning everyone and welcome to Bramblewood Campsite. My name is Yusuf, and I would like to give you a quick briefing on our site features before you head off to your pitches. First of all, regarding check-out on your final day, please note that while we used to require campers to leave by eleven o'clock, we have extended this to midday so you have plenty of time to pack up without rushing.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "If you need wifi access during your stay, you can get the code from reception. It is completely free near the main cafe area, although if you require connection inside your individual tent or caravan, there is a small daily fee of three pounds, so please keep that in mind.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "For campfire enthusiasts, please remember that open campfires are strictly forbidden anywhere on the grass pitches due to safety regulations. However, you are welcome to hire designated fire pits from the shop, which can be placed on the gravel areas next to each pitch.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Finally, regarding local transport, although there is a train station about two miles away, the public bus stop is right outside our main gates, providing direct service to the nearby market town every half hour.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Now, let me run through some of our specific site facilities and what you need to know about them. First, our washroom block is accessible at any time of the day or night using your site keycard, so you never have to worry about restricted opening hours.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Next up is the games room. We used to charge a small deposit for table tennis bats and pool cues, but now all equipment is provided without any cost to our guests.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "If you are bringing young family members, head over to the outdoor playground. Please note that this area is meant solely for kids under twelve years old to ensure their safety.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Moving on to the kayak shed, which you will find right beside the lake. If you want to take a boat out on the water, you must make a reservation in advance at the reception desk.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Unfortunately, the heated swimming pool is out of action at the moment while contractors complete essential maintenance work, so it will remain shut for the entire duration of this week.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Lastly, our central farm shop has seen huge demand recently. To accommodate more local produce and craft items, we have enlarged the retail floor to double its original size.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Zara and Owen, discussing an experiment on plant growth under coloured light. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "Hi Owen. We really need to finalize the plan for our plant growth project before tomorrow's seminar.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "I know, Zara. I've been thinking about what we need to focus on during our initial setup.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "Well, we definitely have to ensure all seedlings receive identical amounts of water each day, otherwise moisture levels will skew the growth results.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "That's vital. And I think we should also measure the stem thickness alongside height, but actually, standardizing the soil mixture across every pot is even more critical for consistency.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "I agree completely. Having uniform soil will eliminate nutrients as a variable.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Great, so water volume and soil composition are our two main controls.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "Now, let's go through the four light spectrum filters we're testing and decide how to set them up.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "First, the red light filter. Should we place that closest to the window?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "Actually, since red light promotes flowering, we should fit it with a shade cover so ambient light doesn't alter the intensity.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Good point. What about the blue light filter?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "Blue light affects leaf expansion, so I think we should replace it every week because the plastic film degrades quickly under heat.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Right, weekly replacement for blue. Next is the green light filter.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "Since plants reflect most green light, growth might be slow, so we need to record data twice daily for that group to catch minor changes.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Makes sense. And finally, the yellow light filter?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "For yellow light, let's keep it elevated above the standard height to prevent heat buildup underneath.",
+       "voice": "af_heart"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Now, regarding the duration of the experiment, I initially thought two weeks would be enough, but three weeks might give clearer leaf counts. What do you think?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "Three weeks is better, but our supervisor suggested four weeks to observe full stem development, so let's stick with four weeks.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Four weeks it is then. What about the type of seeds?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "I suggested radishes because they germinate fast, but Dr. Miller recommended mustard seeds for clearer vascular growth, so we ought to use those instead.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "That's fine by me. Where should we store the potted plants during the trial?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "I thought the shelf near the lab door was fine, but it gets drafty. The bench by the window has direct sun, which ruins the artificial light control. So the dark cupboard in room B ten is definitely best.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Agreed. Finally, how should we present our findings in the final report?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Zara",
+       "gender": "female",
+       "text": "A standard bar chart seemed best to me at first, but a detailed line graph will show daily growth curves much more effectively.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Yes, a line graph will clearly highlight the rate of change over time.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the history and origins of the ancient Olympic Games. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are exploring the origins of the ancient Olympic Games, which were held in Olympia, Greece. While modern sports events focus heavily on global competition and entertainment, the ancient festival had a deeply religious purpose. Rather than honoring legendary rulers or political achievements, the entire gathering was dedicated to Zeus, the supreme deity of Greek mythology. Archaeological evidence indicates that early visitors travelled from across the region not merely to watch athletic contests, but primarily to perform rituals and present offerings at his sacred shrine.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Historical records suggest that the official recorded history of the Games began in the year 776 BC. However, historians generally agree that informal athletic competitions were taking place at the site long before that date. According to popular myth, the legendary hero Heracles founded the Games to commemorate his successful tasks. Yet, surviving texts reveal that a local king named Iphitos was instrumental in establishing the formal tradition. To secure peace among warring states, he consulted the famous Oracle at Delphi, who advised him to turn athletic competition into a regular sacred tradition.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "A crucial element that allowed the Games to thrive was the sacred truce, known in ancient Greek as ekecheiria. During this period, all conflicts between participating city-states were suspended. This truce ensured that spectators and athletes could travel safely through hostile territories without fear of attack. Interestingly, the primary objective of this agreement was not to promote permanent peace across the Mediterranean, but to guarantee safety for those undertaking the long journey to Olympia. The truce was announced months in advance by heralds who traveled to every corner of the Greek world.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In the earliest iterations of the festival, the event lasted just one day. As more contests were introduced, the schedule expanded significantly. By the fifth century BC, the festival took place over a period of five days, combining athletic contests, religious processions, and elaborate feasts. The main athletic events took place inside the stadium, which was surrounded by natural embankments where up to forty thousand spectators sat. Interestingly, there were no stone seats for ordinary people; only official judges and distinguished guests sat on carved chairs.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The very first athletic event ever held at Olympia was a short footrace called the stadion. The distance was approximately one hundred and ninety-two metres, which corresponded to the length of the running track. For many years, this sprint was the sole event on the programme, and the winner of this race had the unique honour of giving their name to the entire four-year Olympiad period. Later, longer running races were introduced, including one where competitors wore heavy armour, testing endurance rather than pure speed.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Over time, other popular events were added, such as combat sports and equestrian races. The pentathlon was introduced to find the most versatile athlete, combining five distinct disciplines. These included the long jump, javelin, discus, running, and wrestling. The discus was made of solid bronze or stone, and throwers relied heavily on rhythm and technique rather than simple physical strength. Victory in the pentathlon brought immense prestige, as these athletes were admired for possessing perfect physical proportions and graceful athleticism.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Participation in the ancient Games was strictly regulated. Athletes had to be freeborn male citizens of Greek origin. Slaves and non-Greeks were completely excluded from competing. Additionally, married women were forbidden from attending the Games as spectators under pain of severe punishment, though unmarried maidens were permitted in the audience. However, women could technically win an Olympic event as owners of horses in chariot races, as the victory crown went to the owner of the horses rather than the driver.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Unlike modern Olympic victors who receive gold medals or financial rewards, ancient champions received no direct monetary payment from the organizers. Instead, the ultimate reward presented at the closing ceremony was a crown made of leaves taken from a sacred olive tree growing near the temple. While this prize possessed little intrinsic value, returning champions were showered with valuable gifts, lifelong free meals, and tax exemptions by their home cities, which viewed their victory as a sign of divine favour.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman is phoning a local pet-sitting agency to arrange dog-walking services.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-08-1/part1-qZ11lW4q1LFMYByFl8YW0vM9UiKaBS.mp3",
+     "duration": 213.6,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 25.73,
+      "p1-01": 31.25,
+      "p1-02": 37.05,
+      "p1-03": 43.2,
+      "p1-04": 47.63,
+      "p1-05": 52.75,
+      "p1-06": 57.65,
+      "p1-07": 60.38,
+      "p1-08": 63.78,
+      "p1-09": 66.4,
+      "p1-10": 71.28,
+      "p1-11": 78.28,
+      "p1-12": 84.33,
+      "p1-13": 91.23,
+      "p1-14": 98.6,
+      "p1-15": 103.23,
+      "p1-16": 107.55,
+      "p1-n3": 116.5,
+      "p1-n4": 134.7,
+      "p1-17": 140.32,
+      "p1-18": 146.5,
+      "p1-19": 153.35,
+      "p1-20": 159.97,
+      "p1-21": 165.82,
+      "p1-22": 171.32,
+      "p1-23": 180.85,
+      "p1-24": 187.15,
+      "p1-n5": 193.75
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Pet-Sitting Service Booking Form",
+      "lines": [
+       "Customer surname: {1}",
+       "Breed of dog: {2}",
+       "Start date: {3}",
+       "Preferred time of walk: {4} a.m.",
+       "Duration of walk: {5} minutes",
+       "Key location: {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Chloe spells out her surname as T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "spaniel"
+        ],
+        "ref": "p1-08",
+        "explanation": "Chloe specifies that Buster is a spaniel."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "14th May",
+         "14 May",
+         "May 14",
+         "May 14th"
+        ],
+        "ref": "p1-10",
+        "spokenDifferently": true,
+        "explanation": "Chloe mentions going back to work on the 12th of May, but explicitly states she needs the walker to begin on the 14th of May."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "11",
+         "11.00",
+         "11:00",
+         "eleven"
+        ],
+        "ref": "p1-12",
+        "explanation": "Chloe first considered 10 o'clock, but decides that 11 o'clock is much better."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "45",
+         "forty-five"
+        ],
+        "ref": "p1-14",
+        "explanation": "Chloe selects a 45-minute walk over the half-hour option."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "garage"
+        ],
+        "ref": "p1-16",
+        "explanation": "Chloe notes that she used to leave the key with a neighbour, but the walker should now collect it from the garage."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Additional Care Details",
+      "lines": [
+       "Give the dog a {7} following the walk.",
+       "Health issue: sensitive {8}",
+       "Emergency contact name: {9}",
+       "Daily cost: £ {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "biscuit"
+        ],
+        "ref": "p1-18",
+        "explanation": "Chloe asks for him to be given a biscuit after the walk, ruling out meat snacks."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "skin"
+        ],
+        "ref": "p1-20",
+        "explanation": "Chloe explains that Buster has a slight issue with his skin."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "Uma"
+        ],
+        "ref": "p1-22",
+        "explanation": "Chloe provides her sister Uma's name as the emergency contact."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "18",
+         "eighteen"
+        ],
+        "ref": "p1-23",
+        "explanation": "Leo states that the daily rate for the 45-minute walk is eighteen pounds."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a manager explaining the facilities and weekly activities at Bramblewood Campsite.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-08-1/part2-xzarGckQjviEfVcEap9MQzyyH3LeOL.mp3",
+     "duration": 244.15,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 25.35,
+      "p2-01": 31.33,
+      "p2-02": 58.92,
+      "p2-03": 79.11,
+      "p2-04": 99.38,
+      "p2-n3": 116.8,
+      "p2-n4": 134.7,
+      "p2-05": 140.6,
+      "p2-06": 158.35,
+      "p2-07": 170.85,
+      "p2-08": 183.73,
+      "p2-09": 196,
+      "p2-10": 208.98,
+      "p2-n5": 224.38
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What time must campers vacate their pitches on the day of departure?",
+        "options": [
+         {
+          "key": "A",
+          "text": "10:00 am"
+         },
+         {
+          "key": "B",
+          "text": "11:00 am"
+         },
+         {
+          "key": "C",
+          "text": "12:00 pm"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "Yusuf states that while check-out used to be at eleven o'clock, it has been extended to midday (12:00 pm)."
+       },
+       {
+        "number": 12,
+        "prompt": "The campsite wifi is free of charge",
+        "options": [
+         {
+          "key": "A",
+          "text": "throughout the whole site."
+         },
+         {
+          "key": "B",
+          "text": "in the cafe zone only."
+         },
+         {
+          "key": "C",
+          "text": "inside private tents."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Yusuf mentions wifi is free near the main cafe area, but costs three pounds per day inside individual tents."
+       },
+       {
+        "number": 13,
+        "prompt": "Campers who wish to have a fire must",
+        "options": [
+         {
+          "key": "A",
+          "text": "light open fires on the grass."
+         },
+         {
+          "key": "B",
+          "text": "use rent-able fire pits on gravel."
+         },
+         {
+          "key": "C",
+          "text": "bring their own wooden fuel."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Open fires on grass pitches are strictly forbidden, but campers can hire fire pits to place on gravel areas."
+       },
+       {
+        "number": 14,
+        "prompt": "The most convenient public transport link right outside the campsite is",
+        "options": [
+         {
+          "key": "A",
+          "text": "the train station."
+         },
+         {
+          "key": "B",
+          "text": "the local bus stop."
+         },
+         {
+          "key": "C",
+          "text": "the taxi rank."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Yusuf explains that the public bus stop is right outside the main gates."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What information does the speaker give about each of the following campsite facilities? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Facilities",
+      "options": [
+       {
+        "key": "A",
+        "text": "It is closed for renovations this week."
+       },
+       {
+        "key": "B",
+        "text": "It requires advance booking at reception."
+       },
+       {
+        "key": "C",
+        "text": "It is reserved exclusively for children."
+       },
+       {
+        "key": "D",
+        "text": "It operates twenty-four hours a day."
+       },
+       {
+        "key": "E",
+        "text": "It provides equipment free of charge."
+       },
+       {
+        "key": "F",
+        "text": "It is located next to the lake."
+       },
+       {
+        "key": "G",
+        "text": "It has recently been expanded."
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Washroom block",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-05",
+        "explanation": "The washroom block is accessible at any time of day or night (24 hours a day)."
+       },
+       {
+        "number": 16,
+        "prompt": "Games room",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-06",
+        "explanation": "Equipment is provided without any cost (free of charge)."
+       },
+       {
+        "number": 17,
+        "prompt": "Outdoor playground",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-07",
+        "explanation": "The playground is meant solely for kids under twelve years old (reserved exclusively for children)."
+       },
+       {
+        "number": 18,
+        "prompt": "Kayak shed",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "To take out a boat, guests must make a reservation in advance at reception."
+       },
+       {
+        "number": 19,
+        "prompt": "Swimming pool",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-09",
+        "explanation": "The pool is shut for maintenance/renovations for the entire week."
+       },
+       {
+        "number": 20,
+        "prompt": "Farm shop",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-10",
+        "explanation": "The shop retail floor has been enlarged to double its size (recently expanded)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two biology students, Zara and Owen, are discussing their upcoming project on plant growth under different coloured lights.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-08-1/part3-WjODGTaooOcJR52r5daqDb9AJZoKc3.mp3",
+     "duration": 270.43,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.38,
+      "p3-01": 33.6,
+      "p3-02": 41.35,
+      "p3-03": 48.45,
+      "p3-04": 58.68,
+      "p3-05": 72.45,
+      "p3-06": 79.05,
+      "p3-07": 85.28,
+      "p3-08": 92.12,
+      "p3-09": 97.75,
+      "p3-10": 106.4,
+      "p3-11": 110.37,
+      "p3-12": 119.32,
+      "p3-13": 125.42,
+      "p3-14": 134.95,
+      "p3-15": 139.65,
+      "p3-n3": 148.1,
+      "p3-n4": 166.55,
+      "p3-16": 172.72,
+      "p3-17": 183.4,
+      "p3-18": 192.3,
+      "p3-19": 196.82,
+      "p3-20": 207.92,
+      "p3-21": 213.6,
+      "p3-22": 227.85,
+      "p3-23": 233.85,
+      "p3-24": 242.87,
+      "p3-n5": 250.52
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO experimental controls do the students agree are most essential to maintain consistency?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Using identical water amounts for every seedling"
+       },
+       {
+        "key": "B",
+        "text": "Measuring leaf temperature daily"
+       },
+       {
+        "key": "C",
+        "text": "Keeping room temperature constant"
+       },
+       {
+        "key": "D",
+        "text": "Standardizing the soil mixture in each pot"
+       },
+       {
+        "key": "E",
+        "text": "Rotating the position of the pots daily"
+       }
+      ],
+      "answer": [
+       "A",
+       "D"
+      ],
+      "ref": "p3-04",
+      "explanation": "Zara highlights using identical water amounts for each seedling (A), and Owen emphasizes standardizing the soil mixture across every pot (D), which Zara agrees with.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What decision do the students make about each of the following light filters? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Decisions",
+      "options": [
+       {
+        "key": "A",
+        "text": "Replace the filter material regularly"
+       },
+       {
+        "key": "B",
+        "text": "Record measurements more frequently"
+       },
+       {
+        "key": "C",
+        "text": "Adjust the physical height above pots"
+       },
+       {
+        "key": "D",
+        "text": "Attach a shade cover to control intensity"
+       },
+       {
+        "key": "E",
+        "text": "Combine it with natural sunlight"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Red light filter",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-08",
+        "explanation": "Zara states that they should fit the red light filter with a shade cover to prevent ambient light from altering intensity."
+       },
+       {
+        "number": 24,
+        "prompt": "Blue light filter",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-10",
+        "explanation": "Zara recommends replacing the blue filter every week because the plastic film degrades under heat."
+       },
+       {
+        "number": 25,
+        "prompt": "Green light filter",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-13",
+        "explanation": "Zara suggests recording data twice daily for the green light group to observe subtle growth changes."
+       },
+       {
+        "number": 26,
+        "prompt": "Yellow light filter",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-15",
+        "explanation": "Zara mentions keeping the yellow light filter elevated above standard height to avoid heat buildup."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "How long do the students decide to run their experiment?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Two weeks"
+         },
+         {
+          "key": "B",
+          "text": "Three weeks"
+         },
+         {
+          "key": "C",
+          "text": "Four weeks"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-17",
+        "explanation": "Although two and three weeks are mentioned, Zara notes that their supervisor recommended four weeks, which Owen agrees to."
+       },
+       {
+        "number": 28,
+        "prompt": "Which plant seed have the students chosen to use?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Radish seeds"
+         },
+         {
+          "key": "B",
+          "text": "Mustard seeds"
+         },
+         {
+          "key": "C",
+          "text": "Bean seeds"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-19",
+        "explanation": "Zara mentions that Dr. Miller recommended mustard seeds instead of radish seeds, and Owen agrees to use mustard seeds."
+       },
+       {
+        "number": 29,
+        "prompt": "Where will the experiment take place?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Near the laboratory door"
+         },
+         {
+          "key": "B",
+          "text": "On the window bench"
+         },
+         {
+          "key": "C",
+          "text": "Inside a dark cupboard"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-21",
+        "explanation": "Zara rejects the door shelf (drafty) and window bench (direct sun), concluding that the dark cupboard in room B10 is best."
+       },
+       {
+        "number": 30,
+        "prompt": "How do the students plan to present their results?",
+        "options": [
+         {
+          "key": "A",
+          "text": "A bar chart"
+         },
+         {
+          "key": "B",
+          "text": "A line graph"
+         },
+         {
+          "key": "C",
+          "text": "A data table"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-23",
+        "explanation": "Zara changes her mind from a bar chart to a line graph because it shows daily growth curves effectively, which Owen confirms."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture about the history and origins of the ancient Olympic Games in Greece.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-08-1/part4-ldlfu5gZsL5JETjyhraHEagH5fDCOy.mp3",
+     "duration": 363.46,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.4,
+      "p4-01": 41.48,
+      "p4-02": 83.08,
+      "p4-03": 126.79,
+      "p4-04": 166.54,
+      "p4-05": 205.22,
+      "p4-06": 239.53,
+      "p4-07": 276.94,
+      "p4-08": 312.39,
+      "p4-n3": 348.68
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "The Ancient Olympic Games",
+      "lines": [
+       "## Religious Origins",
+       "The ancient Games were fundamentally a religious festival held to honour {31} rather than political leaders.",
+       "The formal arrangement of the Games was advised by the Oracle at {32}.",
+       "## Organization and Truce",
+       "A sacred truce was established mainly to provide {33} for visitors traveling to Olympia.",
+       "Heralds were sent out several {34} before the festival to announce the truce.",
+       "By the 5th century BC, the Games had expanded to last for {35} days.",
+       "## Athletic Events",
+       "The earliest competition was a short race known as the {36}.",
+       "Athletes in the discus throw focused on rhythm and {37} instead of raw power.",
+       "## Rules and Participation",
+       "Women who were {38} were barred from watching the competitions.",
+       "Women could only achieve victory if they were the {39} of horses in chariot events.",
+       "## Prizes and Rewards",
+       "Victors were presented with a crown crafted from the leaves of an {40} tree."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "Zeus"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that the festival was dedicated to Zeus rather than honoring political rulers."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "Delphi"
+        ],
+        "ref": "p4-02",
+        "explanation": "The text explains that King Iphitos consulted the famous Oracle at Delphi to formalize the Games."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "safety"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer mentions that the main goal of the truce was to guarantee safety for travellers, not to create permanent peace."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "months"
+        ],
+        "ref": "p4-03",
+        "explanation": "The script notes that the truce was announced months in advance by travelling heralds."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "five",
+         "5"
+        ],
+        "ref": "p4-04",
+        "explanation": "The festival initially lasted one day, but expanded to five days by the fifth century BC."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "stadion"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer notes that the very first event held was a short footrace called the stadion."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "technique"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer states that discus throwers relied on rhythm and technique rather than simple physical strength."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "married"
+        ],
+        "ref": "p4-07",
+        "explanation": "The text explains that married women were forbidden from attending, though unmarried maidens could watch."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "owners"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer mentions women could win as owners of horses, as the victory went to the owner rather than the driver."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "olive"
+        ],
+        "ref": "p4-08",
+        "explanation": "The prize was a crown made of leaves from a sacred olive tree, whereas modern athletes receive gold medals."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-08",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-07-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 7 December 2026",
@@ -3117,1570 +4612,6 @@
   ],
   "daily": "2026-12-07",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-06-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 6 December 2026",
-  "summary": "Joining a Car-sharing Scheme · Restored Windmill and Village Tour · Survey of Students' Sleep Habits · The Science of Earthquakes",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-06-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a man calling the coordinator of a community car-sharing scheme. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Good morning, Westbridge Car-share Scheme. Femi speaking. How can I help you?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Hello, I would like to register as a driver for the car-sharing project.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Great! I just need to take down some details for the registration form. Could I have your full name, please?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Yes, it is Leo Thorley.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Could you spell your surname for me?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Certainly, it is T. H. O. R. L. E. Y.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Thank you, Leo. And what is your current address?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I live at 45 Station Road. Oh wait, we moved last month to 18 Station Road, so please use that one.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Got it, number 18. And which suburb or area of the town is that in?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "It is in Highfield.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Right. Now, what type of vehicle do you drive?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "It is a hatchback, a silver one.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Lovely. And how many passenger seats are available for commuters in your vehicle?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Well, there are five seats altogether in the car including mine, so there are four available for passengers.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Excellent. What time do you usually leave home in the morning?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I used to set off at quarter to eight, but now I leave at eight o'clock every morning.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Eight o'clock noted. Finally, where is your final destination?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I drive straight to the harbour every weekday.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Now, let me tell you a bit about how the scheme works and the benefits.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Sounds good. Do passengers pay cash to the driver?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "No, we manage payments digitally. Drivers receive a monthly bonus from the council instead of collecting direct fares.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Oh, that is convenient. Is there a reserved parking place at work?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Yes, car-share participants receive a free permit that allows them to park in dedicated bays near the city center.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "That will save me a lot of money. Are there any conditions about driving standard?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "All registered drivers must have a clean safety record for at least two years.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I have had no accidents or violations for five years, so that is fine. Is there an orientation session?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Femi",
-       "gender": "female",
-       "text": "Yes, we run an online workshop every Tuesday evening for new members.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a guide giving a talk about a restored historic windmill and the surrounding heritage site. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Welcome everyone to the Highfield Windmill site. Before we begin our tour, I should mention that while construction of the mill originally commenced in 1740, severe weather delayed progress, so it was actually completed in 1745, though local records incorrectly state 1750 as the year it opened.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "In the nineteenth century, the site was owned by several prominent figures. It was initially bought by a rich merchant and later handed to a local farmer, but it achieved its modern fame when a famous artist painted it, bringing nationwide attention to the village.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "When the restoration committee took over the site three years ago, they considered turning the main granary into a souvenir shop or a education center. However, to generate steady funding for maintenance, they decided to set up a cafe there instead.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "For visitors wanting to see the sails turning, please note our current schedule. We used to operate them on Saturdays and tried Thursdays briefly last year, but now we run the sails exclusively on Sundays.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Now let me give you a quick rundown of the main facilities across the grounds. First, the Ground Floor Room inside the mill house has flat level flooring throughout, making it fully suitable for wheelchair access.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "If you head up to the Milling Deck on the second level, you will find all the original wooden machinery preserved exactly as it was two centuries ago.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "The Bakehouse next to the main building hosts regular practical sessions where visitors can learn traditional flour grinding and breadmaking, so it offers interactive hands-on workshops.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Moving outdoors to the Mill Pond area, we are currently carrying out structural repairs on the wooden embankment, so this section is closed to the public for safety work.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Further down the path is the Miller's Cottage. Inside the front parlor, we have arranged a gallery containing a collection of historic photos showing village life over the past century.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Finally, the Visitor Center Auditorium screens a short film every half hour. Places are limited for each screening, so entry requires booking in advance at the reception desk.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Helen and Tom, discussing their research project on students' sleep habits. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "Hi Tom. We need to finalize the structure of our sleep habits survey before meeting our tutor tomorrow.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Right. We've got plenty of general data, but what main goals should we focus on in our analysis?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "Well, I thought about looking into caffeine intake, but everyone does that. Instead, I think we should definitely examine how late-night screen time affects sleep quality.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "That's a very current issue. I agree. What about examining bedroom temperature? Or maybe noise levels?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "Noise levels are tricky to measure objectively. But assessing the impact of irregular study schedules on bedtime consistency would be really valuable.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Yes, that directly relates to university life. Let's make those two our primary research aims.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "Great. Now, let's go through the different sections of our questionnaire and decide how to refine them.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "First, section one on daytime fatigue levels. Should we keep the rating scale?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "It's a bit vague at the moment. We really ought to add clearer example descriptions so participants know what each number means.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Good point. Section two covers bedtime routines. What should we do there?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "That part is far too long. I think we should remove several questions to keep respondents engaged.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Agreed. Now, section three asks about weekend sleep patterns. Is that fine as it is?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "Actually, I checked the formatting, and it looks great, so no changes are needed for that part.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Perfect. Finally, section four is about dietary habits before sleep.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "We need to reorder the items logically so respondents aren't confused by jumping between snacks and heavy meals.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "That makes sense.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Moving on to how we administer the survey. Initially, I thought doing face-to-face interviews in the library would give us richer data.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "Interviewing people takes too long, though. Online forms let us reach a much wider sample size across faculties.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "You're right, securing a large number of participants is crucial for our statistical analysis, so let's stick with an online form.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "What about the deadline for responses? Should we leave it open for three weeks?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "I was thinking two weeks, but considering people have mid-term exams coming up, giving them three full weeks will ensure better response rates.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "That's sensible. Let's set the deadline for three weeks from today.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Now, about incentivising students to complete it. I suggested entering everyone into a prize draw for a tablet computer.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "A tablet is out of our budget. I thought book tokens might work, but voucher codes for the campus coffee shop would appeal to almost everyone and fit our funds.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Coffee vouchers sound perfect! Let's go with that.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "Lastly, who will take charge of analyzing the data once we collect it?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "I don't mind running the software for statistical analysis, but maybe we should split the task evenly.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Helen",
-       "gender": "female",
-       "text": "I think it's better if you handle the data analysis since you're more confident with the software, and I'll draft the final written report.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "That sounds like a fair division of labor. Let's do that.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear an earth sciences lecturer giving a presentation on the geological mechanisms behind earthquakes. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are exploring the geological forces that drive earthquakes. The Earth's outermost shell is not a single unbroken crust, but is instead fragmented into vast tectonic slabs known as plates. These plates constantly shift atop a semi-fluid layer called the mantle. As they drift, their edges frequently grind against one another. Rather than sliding smoothly, the immense friction causes the rock to catch, which stores tremendous elastic strain over centuries. When the stress eventually exceeds the strength of the rock, it snaps, releasing pent-up energy in the form of shockwaves.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The point deep within the subsurface where this primary rupture initiates is technically called the hypocentre, though many textbooks still refer to it as the focus. Directly above this spot on the surface lies the epicentre, which often experiences severe shaking. As the crust splits, the stored mechanical tension radiates outward as seismic energy. This displacement travels through the Earth's interior and along its surface. The speed of these waves varies depending on the density and composition of the surrounding rock, moving faster through dense granite than through soft sediments.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Seismologists categorize these vibrations into body waves and surface waves. Body waves travel through the interior of our planet and are subdivided into two main kinds. The first to reach monitoring instruments are primary waves, or P-waves. These are compressional waves that alternately push and pull the ground in their path. P-waves are capable of travelling through solid materials, but unlike secondary waves, they can also easily pass through liquids. Secondary waves, or S-waves, arrive next and cause particles to oscillate perpendicularly to the direction of wave travel.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Although body waves yield critical data regarding the Earth's deep interior, it is surface waves that generally inflict the most substantial structural damage. These arrive later because they move along the surface at a much lower velocity. One particular category, known as Rayleigh waves, produces an elliptical motion that ripples the ground much like water on an ocean. Another variety, Love waves, shifts the ground horizontally from side to side. Together, these complex ground movements compromise foundation integrity, frequently causing tall buildings and infrastructure to collapse during intense seismic events.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "To measure earthquakes, scientists initially relied on the Mercalli scale, which evaluated shaking based on observed physical impact and destruction. However, modern geophysics requires objective quantitative instruments. Charles Richter invented a logarithmic scale based on wave amplitude, but today, researchers globally prefer the moment magnitude scale. Instead of calculating peak amplitude alone, this method determines the total energy released by examining the fault geometry. Crucially, calculating moment magnitude requires assessing the overall rigidity of the rock, the fault slip distance, and the total area of the rupture plane.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Understanding the direct consequences of ground movement is essential for urban planners and structural engineers. The primary hazard is ground motion, but secondary hazards can be equally catastrophic. In coastal regions or beneath the sea floor, undersea ruptures can displace vast volumes of water, generating a tsunami. While many people believe a collapsing roof is the leading threat during shaking, widespread fire ignited by severed gas mains often poses the most destructive urban risk in the immediate aftermath of a major tremor.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another alarming phenomenon in areas built upon saturated, loose sediment is liquefaction. When intense shaking strikes water-logged soil, the pressure of the pore water increases dramatically. This force separates individual grains of earth, causing the ground to lose its strength and behave like a liquid. Consequently, heavy structures such as bridges, apartment blocks, and storage tanks may tilt or sink directly into the soil. Historical evidence from waterfront ports demonstrates that unconsolidated mud and fill amplify seismic waves significantly compared to solid bedrock.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "This brings us to the elusive goal of earthquake prediction. Despite decades of intense field research, scientists cannot reliably forecast the exact day or hour an event will strike. Early optimism focused on monitoring radon gas emissions from deep wells, but these signals proved inconsistent. Researchers also investigated changes in local electrical conductivity and groundwater levels, yet none provided dependable warnings. Today, seismic analysis concentrates instead on forecasting probabilities over decades, examining fault history and measuring crustal strain accumulation using high-precision satellite equipment.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Because precise prediction remains out of reach, modern mitigation strategies focus heavily on architectural engineering. Building design must absorb and dissipate seismic motion rather than merely resisting it with rigid materials. One popular approach involves installing a flexible buffer known as base isolation beneath building foundations. These mechanisms decouple the superstructure from ground vibrations, acting very much like a cushion during sudden horizontal shifts. Modern engineering also employs tuned mass dampers-giant pendulums suspended inside skyscrapers-to counterbalance swaying induced by high-frequency shockwaves.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man phones the coordinator of a local car-sharing scheme to enquire about joining.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-1/part1-2vDfQqmBayB7c22amMrgCW3lmKluTs.mp3",
-     "duration": 230.7,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 24.5,
-      "p1-01": 30.03,
-      "p1-02": 35.95,
-      "p1-03": 41.95,
-      "p1-04": 49.38,
-      "p1-05": 52.65,
-      "p1-06": 55.9,
-      "p1-07": 60.48,
-      "p1-08": 64.55,
-      "p1-09": 73.83,
-      "p1-10": 79.7,
-      "p1-11": 82.65,
-      "p1-12": 86.6,
-      "p1-13": 90.35,
-      "p1-14": 96.05,
-      "p1-15": 104.07,
-      "p1-16": 108.6,
-      "p1-17": 115.32,
-      "p1-18": 120.9,
-      "p1-n3": 126.35,
-      "p1-n4": 144.55,
-      "p1-19": 150.17,
-      "p1-20": 155.2,
-      "p1-21": 159.92,
-      "p1-22": 168.85,
-      "p1-23": 174.65,
-      "p1-24": 182.85,
-      "p1-25": 189.6,
-      "p1-26": 195.4,
-      "p1-27": 203.92,
-      "p1-n5": 210.85
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Car-sharing Scheme Application Form",
-      "lines": [
-       "Surname: {1}",
-       "House number: {2} Station Road",
-       "Area: {3}",
-       "Passenger capacity: {4} seats",
-       "Morning departure time: {5} am",
-       "Destination: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-04",
-        "explanation": "Leo spells his surname out clearly as T-H-O-R-L-E-Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "18",
-         "eighteen"
-        ],
-        "ref": "p1-08",
-        "explanation": "Leo first mentions 45, but corrects himself to say he moved to number 18 last month."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "Highfield"
-        ],
-        "ref": "p1-10",
-        "explanation": "Leo states that his area is Highfield."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "4",
-         "four"
-        ],
-        "ref": "p1-14",
-        "explanation": "Leo explains there are 5 seats total including his, leaving 4 available for passengers."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "8",
-         "8.00",
-         "8:00",
-         "eight"
-        ],
-        "ref": "p1-16",
-        "explanation": "Leo mentions he used to leave at 7.45 (quarter to eight), but now departs at 8.00 (eight o'clock)."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "harbour",
-         "harbor"
-        ],
-        "ref": "p1-18",
-        "explanation": "Leo states that he drives straight to the harbour every weekday."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Scheme Rules and Benefits",
-      "lines": [
-       "Drivers receive a monthly {7} from the local council.",
-       "Members get a free parking {8} for city centre bays.",
-       "Drivers must maintain a good {9} record.",
-       "New members must complete a brief {10} before starting."
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "bonus"
-        ],
-        "ref": "p1-21",
-        "explanation": "Femi explains that drivers get a monthly bonus rather than collecting direct cash or fares."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "permit"
-        ],
-        "ref": "p1-23",
-        "explanation": "Femi mentions that participants receive a free permit for parking."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "safety"
-        ],
-        "ref": "p1-25",
-        "explanation": "Femi states that drivers need to have a clean safety record."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "workshop"
-        ],
-        "ref": "p1-27",
-        "explanation": "Femi states that new members take part in an online workshop."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a local heritage guide about a restored 18th-century windmill and its surrounding grounds.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-1/part2-HP1RlLsKO8R1qEAoZDCINDuzE6CI6V.mp3",
-     "duration": 217.64,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.3,
-      "p2-01": 32.28,
-      "p2-02": 54.1,
-      "p2-03": 71.36,
-      "p2-04": 88.11,
-      "p2-n3": 102.89,
-      "p2-n4": 120.79,
-      "p2-05": 126.69,
-      "p2-06": 139.98,
-      "p2-07": 149.68,
-      "p2-08": 161.66,
-      "p2-09": 172.46,
-      "p2-10": 184.36,
-      "p2-n5": 197.86
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "When was the Highfield Windmill fully constructed?",
-        "options": [
-         {
-          "key": "A",
-          "text": "1740"
-         },
-         {
-          "key": "B",
-          "text": "1745"
-         },
-         {
-          "key": "C",
-          "text": "1750"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Olivia states that construction started in 1740 and records say 1750, but it was actually completed in 1745."
-       },
-       {
-        "number": 12,
-        "prompt": "What made the windmill famous in the nineteenth century?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Its connection to a wealthy merchant"
-         },
-         {
-          "key": "B",
-          "text": "Its ownership by a prominent farmer"
-         },
-         {
-          "key": "C",
-          "text": "Its depiction by a renowned artist"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Although a merchant and farmer were owners, it achieved fame when a famous artist painted it."
-       },
-       {
-        "number": 13,
-        "prompt": "What is the old granary building used for today?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A souvenir shop"
-         },
-         {
-          "key": "B",
-          "text": "A cafe"
-         },
-         {
-          "key": "C",
-          "text": "An education center"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-03",
-        "explanation": "The committee considered a shop or education center, but decided to set up a cafe to raise funds."
-       },
-       {
-        "number": 14,
-        "prompt": "On which day can visitors currently watch the sails in operation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Thursday"
-         },
-         {
-          "key": "B",
-          "text": "Saturday"
-         },
-         {
-          "key": "C",
-          "text": "Sunday"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-04",
-        "explanation": "They used to run on Saturdays and tried Thursdays, but currently run exclusively on Sundays."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What is the main feature or rule for each of the following areas of the site? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Features and Rules",
-      "options": [
-       {
-        "key": "A",
-        "text": "- Requires booking in advance"
-       },
-       {
-        "key": "B",
-        "text": "- Closed to the public for safety work"
-       },
-       {
-        "key": "C",
-        "text": "- Free admission for children"
-       },
-       {
-        "key": "D",
-        "text": "- Contains original machinery"
-       },
-       {
-        "key": "E",
-        "text": "- Offers hands-on workshops"
-       },
-       {
-        "key": "F",
-        "text": "- Suitable for wheelchair access"
-       },
-       {
-        "key": "G",
-        "text": "- Includes a display of historic photos"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Ground Floor Room",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-05",
-        "explanation": "Olivia mentions that the Ground Floor Room is fully suitable for wheelchair access."
-       },
-       {
-        "number": 16,
-        "prompt": "Milling Deck",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-06",
-        "explanation": "The Milling Deck contains all the original wooden machinery."
-       },
-       {
-        "number": 17,
-        "prompt": "Bakehouse",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-07",
-        "explanation": "The Bakehouse offers interactive hands-on workshops for flour grinding and breadmaking."
-       },
-       {
-        "number": 18,
-        "prompt": "Mill Pond",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-08",
-        "explanation": "The Mill Pond area is currently closed to the public for safety work due to structural repairs."
-       },
-       {
-        "number": 19,
-        "prompt": "Miller's Cottage",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-09",
-        "explanation": "The Miller's Cottage includes a gallery displaying a collection of historic photos."
-       },
-       {
-        "number": 20,
-        "prompt": "Visitor Center Auditorium",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-10",
-        "explanation": "Screenings at the Visitor Center Auditorium require booking in advance at reception."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Helen and Tom, are discussing their research project on students' sleep habits.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-1/part3-H7SWe98w6AFc7NJ3x4q0SCiqTHslOc.mp3",
-     "duration": 299.68,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.28,
-      "p3-01": 33.5,
-      "p3-02": 41.55,
-      "p3-03": 48.4,
-      "p3-04": 60.38,
-      "p3-05": 67.88,
-      "p3-06": 79.18,
-      "p3-07": 86.48,
-      "p3-08": 94.2,
-      "p3-09": 100.52,
-      "p3-10": 109.47,
-      "p3-11": 115.32,
-      "p3-12": 122.95,
-      "p3-13": 129.77,
-      "p3-14": 136.8,
-      "p3-15": 142.77,
-      "p3-16": 151.87,
-      "p3-n3": 155.9,
-      "p3-n4": 174.35,
-      "p3-17": 180.52,
-      "p3-18": 189.35,
-      "p3-19": 198.22,
-      "p3-20": 207.07,
-      "p3-21": 212.85,
-      "p3-22": 222.07,
-      "p3-23": 227.35,
-      "p3-24": 235.95,
-      "p3-25": 246.97,
-      "p3-26": 251.65,
-      "p3-27": 257.37,
-      "p3-28": 264.52,
-      "p3-29": 273.65,
-      "p3-n5": 279.77
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO aspects of sleep habits do the students agree to focus on in their survey?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "The effect of late-night screen time"
-       },
-       {
-        "key": "B",
-        "text": "The influence of daily caffeine intake"
-       },
-       {
-        "key": "C",
-        "text": "The impact of irregular study schedules"
-       },
-       {
-        "key": "D",
-        "text": "The role of room temperature"
-       },
-       {
-        "key": "E",
-        "text": "The influence of ambient noise levels"
-       }
-      ],
-      "answer": [
-       "A",
-       "C"
-      ],
-      "ref": "p3-06",
-      "explanation": "In line 3, Helen suggests examining late-night screen time and Tom agrees in line 4. In line 5, Helen suggests assessing irregular study schedules, and in line 6 Tom agrees and confirms those two will be their primary research aims.",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What decision do the students make about each section of the questionnaire? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Decisions",
-      "options": [
-       {
-        "key": "A",
-        "text": "Add clearer example descriptions"
-       },
-       {
-        "key": "B",
-        "text": "Remove several questions"
-       },
-       {
-        "key": "C",
-        "text": "Keep it without changes"
-       },
-       {
-        "key": "D",
-        "text": "Reorder the items logically"
-       },
-       {
-        "key": "E",
-        "text": "Combine it with another section"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Section 1: Daytime fatigue levels",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-09",
-        "explanation": "Helen states they ought to add clearer example descriptions to section one."
-       },
-       {
-        "number": 24,
-        "prompt": "Section 2: Bedtime routines",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-11",
-        "explanation": "Helen suggests removing several questions from section two, and Tom agrees."
-       },
-       {
-        "number": 25,
-        "prompt": "Section 3: Weekend sleep patterns",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-13",
-        "explanation": "Helen notes that no changes are needed for section three."
-       },
-       {
-        "number": 26,
-        "prompt": "Section 4: Dietary habits before sleep",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-15",
-        "explanation": "Helen says they need to reorder the items logically in section four."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "Why do the students decide to use an online survey rather than face-to-face interviews?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It allows them to gather detailed qualitative responses."
-         },
-         {
-          "key": "B",
-          "text": "It enables them to reach a larger number of respondents."
-         },
-         {
-          "key": "C",
-          "text": "It takes less time for participants to complete."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-19",
-        "explanation": "Helen mentions reaching a wider sample size online, and Tom confirms in line 3 that securing a large number of participants is crucial, agreeing to use an online form."
-       },
-       {
-        "number": 28,
-        "prompt": "How long will the survey remain open for responses?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Two weeks"
-         },
-         {
-          "key": "B",
-          "text": "Three weeks"
-         },
-         {
-          "key": "C",
-          "text": "Four weeks"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-22",
-        "explanation": "Although Tom initially suggests two weeks, he changes his mind to three weeks due to mid-term exams, and Helen agrees in line 6 to set the deadline for three weeks."
-       },
-       {
-        "number": 29,
-        "prompt": "What incentive do the students agree to offer participants?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A prize draw for a tablet"
-         },
-         {
-          "key": "B",
-          "text": "Tokens for a local bookstore"
-         },
-         {
-          "key": "C",
-          "text": "Coffee shop vouchers"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-25",
-        "explanation": "Tom proposed a tablet and Helen thought of book tokens, but Helen proposed coffee shop vouchers, which Tom agrees to in line 9."
-       },
-       {
-        "number": 30,
-        "prompt": "How will the students divide the work after collecting the data?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Tom will carry out the data analysis alone."
-         },
-         {
-          "key": "B",
-          "text": "Both students will analyze the data together."
-         },
-         {
-          "key": "C",
-          "text": "Helen will perform the statistical calculations."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-28",
-        "explanation": "Helen suggests that Tom handles the data analysis while she drafts the report, and Tom agrees in line 13."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about the causes, measurement, and effects of earthquakes.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-06-1/part4-dJWC6qsPDItUltTCrBWhOsFBBT5FQT.mp3",
-     "duration": 434.91,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 37.38,
-      "p4-01": 43.45,
-      "p4-02": 86.17,
-      "p4-03": 125.2,
-      "p4-04": 165.25,
-      "p4-05": 207.13,
-      "p4-06": 251.26,
-      "p4-07": 288.34,
-      "p4-08": 329.55,
-      "p4-09": 373.41,
-      "p4-n3": 420.14
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Earthquake Science and Mechanics",
-      "lines": [
-       "## Tectonic Movement",
-       "Tectonic plates move above the semi-fluid {31} layer.",
-       "Friction between plates accumulates elastic {32} until rocks break.",
-       "The origin point of the rupture within the Earth is known as the {33}.",
-       "## Seismic Waves",
-       "Primary waves (P-waves) can move through both solid rock and {34}.",
-       "Surface waves travel at a lower {35} than body waves.",
-       "## Measurement and Hazards",
-       "Moment magnitude calculations evaluate the {36} of the rock alongside rupture area and fault slip.",
-       "Urban areas frequently face the threat of {37} caused by ruptured gas pipelines.",
-       "Liquefaction occurs when shaking causes water-saturated ground to act like a {38}.",
-       "## Forecasting and Protection",
-       "Early forecasting efforts monitored emissions of {39} gas, but the results were unreliable.",
-       "Base isolation systems under foundations function like a {40} to reduce shaking."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "mantle"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer explains that tectonic plates 'constantly shift atop a semi-fluid layer called the mantle'."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "strain"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that friction causes rock to catch, which 'stores tremendous elastic strain over centuries'."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "hypocentre",
-         "hypocenter"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer notes that the point deep within the subsurface where the rupture initiates is 'technically called the hypocentre' (the focus is mentioned as an older term, and epicentre is on the surface)."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "liquids",
-         "liquid"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker mentions that P-waves can travel through solid materials and also 'easily pass through liquids'."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "velocity"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer says surface waves arrive later because they 'move along the surface at a much lower velocity'."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "rigidity"
-        ],
-        "ref": "p4-05",
-        "explanation": "The speaker points out that calculating moment magnitude requires assessing the 'overall rigidity of the rock'."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "fire"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer states that 'widespread fire ignited by severed gas mains often poses the most destructive urban risk'."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "liquid"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer explains that during liquefaction, the ground loses its strength and begins to 'behave like a liquid'."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "radon"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer highlights that early research focused on 'monitoring radon gas emissions', though these proved inconsistent."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "cushion"
-        ],
-        "ref": "p4-09",
-        "explanation": "The speaker describes base isolation units as decoupling the structure from ground vibrations, 'acting very much like a cushion'."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-06",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-06-2",
