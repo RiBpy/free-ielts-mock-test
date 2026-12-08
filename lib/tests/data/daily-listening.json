@@ -1593,6 +1593,1534 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-09-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 9 December 2026",
+  "summary": "Summer Camp Leader Application · Student Welcome Week Information · Music and Consumer Behaviour Project · The Uses of Seaweed",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-09-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a phone conversation between a job applicant and a summer camp coordinator enquiring about a summer leader position. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Good morning, Oakridge Activity Camps. Sarah speaking. How can I help you?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "Hello, Sarah. I am calling to enquire about the summer camp leader position advertised online.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Great! I can take your details now. Could I start with your full name?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "Yes, it is Jamal Thorley.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Could you spell your surname for me, please?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "Sure, it is T. H. O. R. L. E. Y.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Thank you, Jamal. And what is your contact phone number?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "My mobile is 07700 900345, though actually I prefer to be called on my landline: 07700 900582.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Got that. Now, which location are you interested in working at? We have camps in Chester and Bristol.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "I was looking at Chester initially, but Bristol is much closer to where I live, so I'd like to apply for Bristol.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Perfect. And when would you be available to start? The main session begins on the twelfth of July, but staff orientation starts on the seventh of July.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "I can definitely be there for orientation on the seventh of July.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Excellent. Do you have any prior experience working with children?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "Yes, I worked as a swimming coach last summer, and before that I did some tutoring.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "That's very relevant. And do you hold any first aid qualifications?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "Yes, I hold a current certificate in CPR.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Let me give you a few details about the job. Leaders are expected to wear a specific uniform during work hours. We provide the polo shirts, but you must bring your own shorts.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "That's fine. What about the working hours?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "The standard daily shift starts at eight in the morning and ends at four in the afternoon.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "Sounds good. Is lunch provided?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "Yes, lunch is provided in the canteen free of charge, but staff must bring their own snacks for morning break.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Jamal",
+       "gender": "male",
+       "text": "Okay. When will interviews be held?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Sarah",
+       "gender": "female",
+       "text": "We are conducting all interviews on Friday.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a campus officer introducing the student Welcome Week schedule. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Hello everyone, my name is Olivia and I am delighted to welcome you all to our university campus for Welcome Week. Initially, we planned to hold our main information session in the Great Hall, but due to refurbishments, it was moved to the Student Union Auditorium, though today we are meeting right here in the Sports Centre annex.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "To receive your official student identity card, you will need to bring a valid photographic ID, such as a passport or driving licence. While your acceptance letter was necessary during online enrollment and your accommodation contract proves your address, neither of those is accepted at the desk.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Registration for all outdoor adventure workshops opens officially on Tuesday morning. We had thought about starting registration on Monday, but staff training delayed it, and please note that Friday is when registration closes completely.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "For the evening welcome party, the campus shuttle buses will run every fifteen minutes until midnight. Buses ran every ten minutes last year and every twenty minutes on regular weekends, but we settled on a fifteen-minute frequency for this event.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Now, let me give you a quick rundown of some key campus facilities you will be using during your time here. First of all, the Main Library has just updated its opening schedule so that it operates twenty-four hours a day throughout the term.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Next up is the Campus Health Centre. If you need to drop in for a check-up or medical query, please remember that it requires prior online booking through the student portal before arriving.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "As for the Career Advice Office, you used to find them in West Hall, but you should note that it has recently changed its physical location to the new Technology Building.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "The IT Support Hub in the learning centre is very popular. You will be glad to hear that it is staffed entirely by student volunteers who are happy to assist with software setup.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "If you are looking for a place to relax, the International Student Lounge is open to everyone. As a special perk, it provides free hot beverages all day long.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Olivia",
+       "gender": "female",
+       "text": "Finally, regarding the Campus Gym, please be aware that it is currently closed for safety checks until Thursday afternoon.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two marketing students, Ruth and Yusuf, discussing their research project on the influence of background music on supermarket shoppers. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Hi Yusuf, thanks for meeting up. We really need to finalise the focus of our retail study on background music before seeing our tutor on Friday.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Yes, absolutely Ruth. We've got plenty of research material, but we need to narrow down the specific variables we want to examine in the supermarket trials.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Right. We initially thought about tracking whether shoppers bought more expensive items depending on musical style, or if the overall expenditure went up. But Dr Davies warned that total spend can be skewed by store promotions.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "That's true. And looking at brand awareness or customer mood through exit surveys is tricky because people just want to leave quickly. Instead, we should concentrate on the pace at which people walk through the aisles, because we can time that accurately.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "I completely agree, walking speed is straightforward to measure with video footage. And along with that, counting the number of items shoppers pick up and examine would give us solid quantitative data. Let's make those our two focal points.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Perfect, walking speed and product inspections it is. Now, what about the background literature we have to include in the introductory review?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Well, we have four major published papers to consider. The first one is the classical music experiment by Milliman from nineteen eighty-two.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "That's a classic paper, but do you think the methodologies are still relevant today? Supermarkets have transformed completely since the nineteen eighties.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "I see your point, but it laid the groundwork for everything that followed. I really think we should keep it because it provides necessary historical context for our project.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "All right, you've convinced me, we will retain that one. What about North and Hargreaves' study on French and German wine sales?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Everyone cites that study, but when I looked closely at their dataset, the sample size was remarkably small-only a few dozen shoppers over two weekends.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Yes, I noticed that too. We should definitely include it, but our role should be to point out the weakness in its data collection.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Agreed. Then there's the recent paper by Andersson and his team on auditory tempo in department stores.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "I found that one quite hard to digest. The statistical models they used for tracking dwell time are quite convoluted and took me hours to decipher.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Exactly. Let's make sure we explain their analytical technique clearly in our own words, otherwise readers will find it impossible to follow.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Good idea. And lastly, what about the report by Garlin and Owen?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "They reviewed almost one hundred separate investigations, but honestly, their overall conclusion that music has minimal impact doesn't match current commercial reality at all.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "I know. It completely overlooks newer findings from modern retail psychology, so let's challenge their primary conclusion in our discussion.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Now, let's talk about the practical details of our observational study at the local branch of Martindale's.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "The store manager originally offered us the Friday evening shift, thinking it would be bustling, but Friday evenings tend to attract rushed commuters who don't browse normally. And Monday mornings are too quiet. I think Wednesday afternoon between two and five would give us a much more representative cross-section of customers.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "You're right. Wednesday mid-afternoon gives a balanced mix of shoppers with sufficient time on their hands. We'll go with that.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "What about the music tempo? The store's usual playlist sits at around one hundred beats per minute. Should we push it up to one hundred and forty beats per minute for the fast condition, or stick closer to one hundred and twenty?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "One hundred and forty beats might cause people to feel panicked or irritated, which could alter their natural habits. If we use sixty beats per minute for the slow condition, setting the fast tempo at one hundred and twenty beats per minute creates a clean twofold difference without distressing anyone.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "That makes complete sense-let's stick to sixty and one hundred and twenty beats per minute.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "For data logging, were you thinking of using the paper checklists from the tutorial, or recording voice notes into our phones?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Paper clipboards look too official and might make customers self-conscious, while speaking into phones would look suspicious to store security. I think downloading that time-tracking application onto a tablet is best, as we can blend in easily and input observations discreetly.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "I agree, a tablet app looks just like someone checking an online shopping list. Finally, how should we handle the ethics submission?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Well, some students put posters up at the store entrance to notify shoppers, but that warns participants in advance and destroys spontaneous behaviour. On the other hand, filming without letting the university committee review the consent waiver first is a risk.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Dr Davies said as long as our cameras only capture public aisles and obscure facial features completely before analysis, the university ethics board will grant an automatic exemption. So ensuring strict digital anonymisation is our key ethical duty.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Yusuf",
+       "gender": "male",
+       "text": "Great, then we'll state clearly in our proposal that all faces will be blurred during post-processing.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecturer giving a presentation on the uses of seaweed. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. In today's session on marine agriculture, we are going to examine the versatile applications of seaweed, particularly its value as a food source and as a natural fertiliser. Historically, people often viewed seaweed simply as coastal debris or washed-up rubbish, but ancient coastal communities recognised its remarkable value. Archaeological excavations in southern Chile, for instance, have revealed remnants of chewed marine algae dating back over fourteen thousand years. Rather than merely using it to wrap raw food or preserve it, prehistoric inhabitants collected it primarily as medicine to treat respiratory problems and wounds.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "When we turn to culinary uses, especially in East Asia, seaweed has formed a core part of the traditional diet for millennia. While many people assume it was consumed simply to survive periods of famine, records show that in ancient Japan, nori was actually accepted as a form of tax by the imperial court, demonstrating how prized it was. From a dietary standpoint, marine algae provide an extraordinary concentration of essential micronutrients. People frequently associate high calcium with dairy products, but certain brown seaweeds contain vastly superior amounts, along with iron and potassium, while being exceptionally rich in iodine, which is indispensable for regulating our metabolic rate and thyroid function.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In contemporary food science, seaweed extracts are everywhere, even if consumers do not realise it. Compounds like alginate and carrageenan are extracted to modify texture in packaged foods. You might expect them to function primarily as natural sweeteners or colourings, but their chief role in processed foods like sauces, ice cream, and yoghurt is acting as a thickener to create a stable consistency. Furthermore, food researchers have recently shown that incorporating dried kelp flakes into savoury meals allows manufacturers to reduce salt without sacrificing that distinctive savoury depth known as umami.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Now let us shift our focus to the agricultural sphere, where seaweed has a similarly long history. For centuries, farmers residing on exposed coastal islands in Scotland and Ireland gathered kelp to enrich poor land. They initially scattered fresh seaweed directly over fields, but heavy rainfall often washed away the valuable components before plants could absorb them. Eventually, farmers developed the technique of spreading it to dry on stones before mixing it into the soil, discovering that it remarkably improved the moisture retention of sandy earth and prevented erosion caused by relentless winds.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Today, agriculturalists use refined liquid extracts derived from cold-water kelp, which serve as biostimulants rather than standard chemical inputs. While synthetic feeds directly supply nitrogen and phosphate, seaweed extracts operate differently. They stimulate root development, which allows young crops to access groundwater more effectively during dry spells. In extensive greenhouse trials, researchers found that sprayed crops were not merely larger; they also exhibited heightened resistance to frost, allowing delicate vegetable varieties to survive unexpected temperature drops early in the spring.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Another intriguing agricultural benefit lies in crop protection against biological threats. Instead of acting as an artificial pesticide that poisons insects upon contact, compounds found in seaweed activate the natural immune defences of the crop itself. Studies conducted on tomato and potato crops demonstrated that regular foliar spraying significantly diminished vulnerability to fungus, which typically devastates yields in humid climates. Consequently, this natural treatment reduces the necessity for copper-based synthetic fungicides, offering an eco-friendly alternative for commercial horticulture.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Beyond terrestrial fields, researchers are also exploring livestock nutrition. Adding small quantities of specific red seaweeds, notably Asparagopsis, to the diet of cattle has yielded astonishing findings. Earlier experiments focused entirely on whether it would increase milk yields or accelerate animal growth, but the real breakthrough was environmental. Scientists observed a reduction of up to eighty percent in methane emissions from ruminants, because compounds in the algae inhibit the specific gut enzymes responsible for gas production during digestion.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Finally, we must consider how we harvest and cultivate seaweed sustainably to meet rising global demand. Wild harvesting can easily disrupt delicate shore ecosystems, which is why commercial farming has expanded rapidly. Unlike land-based agriculture, cultivating seaweed requires no fresh water, arable land, or synthetic chemical fertilisers. The spores are typically settled onto long ropes suspended in open seawater. However, the industry still faces hurdles; storms can sever cultivation lines, and elevated ocean temperatures are introducing new bacterial diseases that can wipe out an entire seasonal crop.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A phone conversation between a job applicant and a summer camp coordinator.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-09-2/part1-mKMpzYNRtsoxB4BdTacBRM75px51dX.mp3",
+     "duration": 227.68,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 27.68,
+      "p1-01": 33.2,
+      "p1-02": 39.38,
+      "p1-03": 47.5,
+      "p1-04": 52.9,
+      "p1-05": 56.45,
+      "p1-06": 60.13,
+      "p1-07": 64.95,
+      "p1-08": 69.58,
+      "p1-09": 86.6,
+      "p1-10": 93.92,
+      "p1-11": 102.32,
+      "p1-12": 112.57,
+      "p1-13": 118.37,
+      "p1-14": 123.2,
+      "p1-15": 129.77,
+      "p1-16": 135.27,
+      "p1-n3": 141.4,
+      "p1-n4": 159.6,
+      "p1-17": 165.22,
+      "p1-18": 176.85,
+      "p1-19": 180.7,
+      "p1-20": 187.05,
+      "p1-21": 190.9,
+      "p1-22": 198.62,
+      "p1-23": 202.45,
+      "p1-n5": 207.82
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Summer Camp Leader Application Form",
+      "lines": [
+       "Applicant's surname: {1}",
+       "Contact number: {2}",
+       "Preferred location: {3}",
+       "Start date: {4} July",
+       "Previous experience: {5} coach",
+       "Qualification: {6} certificate"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Jamal spells out his surname letter by letter as T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "07700 900582"
+        ],
+        "ref": "p1-08",
+        "explanation": "Jamal mentions his mobile first (07700 900345) but specifies that he prefers to be called on his landline, 07700 900582."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "Bristol"
+        ],
+        "ref": "p1-10",
+        "explanation": "Jamal considers Chester initially, but chooses Bristol because it is closer to where he lives."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "7th",
+         "7",
+         "seventh"
+        ],
+        "ref": "p1-12",
+        "explanation": "Sarah notes that the main camp starts on July 12th, but staff orientation is on the 7th of July, which Jamal confirms he can attend."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "swimming"
+        ],
+        "ref": "p1-14",
+        "explanation": "Jamal mentions tutoring as well, but his role as a coach was specifically for swimming."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "CPR"
+        ],
+        "ref": "p1-16",
+        "explanation": "Jamal states that he holds a current certificate in CPR."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Job Details and Requirements",
+      "lines": [
+       "Staff must supply their own {7}.",
+       "Daily shift ends at {8} p.m.",
+       "Staff must bring their own {9} for breaks.",
+       "Interviews will take place on {10}."
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "shorts"
+        ],
+        "ref": "p1-17",
+        "explanation": "Sarah explains that polo shirts are provided by the camp, but staff need to bring their own shorts."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "4",
+         "four"
+        ],
+        "ref": "p1-19",
+        "explanation": "Sarah states the shift starts at 8 a.m. and finishes at four in the afternoon."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "snacks"
+        ],
+        "ref": "p1-21",
+        "explanation": "Sarah mentions that lunch is free, but staff need to supply their own snacks."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "Friday"
+        ],
+        "ref": "p1-23",
+        "explanation": "Sarah confirms that all interviews are scheduled for Friday."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A university campus officer talking to new students about the upcoming Welcome Week activities.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-09-2/part2-AvIfXXOwexpaoUO51GaBKTzpl0vV6J.mp3",
+     "duration": 219.75,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 24.95,
+      "p2-01": 30.92,
+      "p2-02": 52.02,
+      "p2-03": 71.77,
+      "p2-04": 87.86,
+      "p2-n3": 105.78,
+      "p2-n4": 123.68,
+      "p2-05": 129.58,
+      "p2-06": 145.2,
+      "p2-07": 157,
+      "p2-08": 167.65,
+      "p2-09": 179.35,
+      "p2-10": 190.02,
+      "p2-n5": 199.97
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Where is the welcome talk taking place today?",
+        "options": [
+         {
+          "key": "A",
+          "text": "In the Great Hall"
+         },
+         {
+          "key": "B",
+          "text": "In the Student Union Auditorium"
+         },
+         {
+          "key": "C",
+          "text": "In the Sports Centre annex"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "Olivia states that although it was planned for the Great Hall and previously moved to the Student Union Auditorium, today they are meeting in the Sports Centre annex."
+       },
+       {
+        "number": 12,
+        "prompt": "What must students present to collect their identity card?",
+        "options": [
+         {
+          "key": "A",
+          "text": "A photo identification document"
+         },
+         {
+          "key": "B",
+          "text": "An official acceptance letter"
+         },
+         {
+          "key": "C",
+          "text": "An accommodation contract"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "Olivia specifies that students must bring a valid photographic ID, whereas acceptance letters and accommodation contracts are not accepted at the desk."
+       },
+       {
+        "number": 13,
+        "prompt": "When does registration for outdoor adventure workshops begin?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Monday"
+         },
+         {
+          "key": "B",
+          "text": "Tuesday"
+         },
+         {
+          "key": "C",
+          "text": "Friday"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Olivia mentions that registration opens officially on Tuesday morning, despite earlier plans for Monday, and that Friday is when it closes."
+       },
+       {
+        "number": 14,
+        "prompt": "How frequently will the campus shuttle bus run during the welcome party?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Every 10 minutes"
+         },
+         {
+          "key": "B",
+          "text": "Every 15 minutes"
+         },
+         {
+          "key": "C",
+          "text": "Every 20 minutes"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Olivia confirms that buses will run every fifteen minutes for the event, contrasting this with last year's ten minutes and regular weekend schedules of twenty minutes."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What information does the speaker give about each of the following campus facilities? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "It requires prior online booking."
+       },
+       {
+        "key": "B",
+        "text": "It is currently closed for safety checks."
+       },
+       {
+        "key": "C",
+        "text": "It offers discounted rates for freshers."
+       },
+       {
+        "key": "D",
+        "text": "It is staffed entirely by student volunteers."
+       },
+       {
+        "key": "E",
+        "text": "It provides free hot beverages."
+       },
+       {
+        "key": "F",
+        "text": "It has recently changed its physical location."
+       },
+       {
+        "key": "G",
+        "text": "It operates twenty-four hours a day."
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Main Library",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-05",
+        "explanation": "Olivia explains that the Main Library operates twenty-four hours a day."
+       },
+       {
+        "number": 16,
+        "prompt": "Campus Health Centre",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-06",
+        "explanation": "Olivia mentions that visiting the Health Centre requires prior online booking."
+       },
+       {
+        "number": 17,
+        "prompt": "Career Advice Office",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-07",
+        "explanation": "Olivia notes that the office has recently changed its physical location to the Technology Building."
+       },
+       {
+        "number": 18,
+        "prompt": "IT Support Hub",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-08",
+        "explanation": "Olivia says the IT Support Hub is staffed entirely by student volunteers."
+       },
+       {
+        "number": 19,
+        "prompt": "International Student Lounge",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-09",
+        "explanation": "Olivia states that the lounge provides free hot beverages."
+       },
+       {
+        "number": 20,
+        "prompt": "Campus Gym",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-10",
+        "explanation": "Olivia announces that the gym is currently closed for safety checks until Thursday."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two students discussing a university research project on how background music influences retail shoppers.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-09-2/part3-QTGaulo98LFIh4HpUgiPqKe1yz21p1.mp3",
+     "duration": 440.03,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 29.68,
+      "p3-01": 35.9,
+      "p3-02": 46.7,
+      "p3-03": 56.93,
+      "p3-04": 75.26,
+      "p3-05": 92.08,
+      "p3-06": 109.82,
+      "p3-07": 119.22,
+      "p3-08": 129.62,
+      "p3-09": 138.89,
+      "p3-10": 150.54,
+      "p3-11": 158.64,
+      "p3-12": 169.8,
+      "p3-13": 177.87,
+      "p3-14": 186.17,
+      "p3-15": 196.17,
+      "p3-16": 206.54,
+      "p3-17": 211.57,
+      "p3-18": 224.07,
+      "p3-n3": 234.74,
+      "p3-n4": 253.19,
+      "p3-19": 259.37,
+      "p3-20": 267.65,
+      "p3-21": 288.44,
+      "p3-22": 297.24,
+      "p3-23": 312.28,
+      "p3-24": 332.8,
+      "p3-25": 338.75,
+      "p3-26": 347.55,
+      "p3-27": 365.74,
+      "p3-28": 375.34,
+      "p3-29": 392.46,
+      "p3-30": 411.88,
+      "p3-n5": 420.13
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO variables do the students agree to focus on in their investigation?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "total money spent"
+       },
+       {
+        "key": "B",
+        "text": "walking speed of shoppers"
+       },
+       {
+        "key": "C",
+        "text": "customer emotional response"
+       },
+       {
+        "key": "D",
+        "text": "number of items handled"
+       },
+       {
+        "key": "E",
+        "text": "purchase of premium brands"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p3-05",
+      "explanation": "Ruth agrees with Yusuf's suggestion to measure 'walking speed' (B) and proposes counting 'the number of items shoppers pick up and examine' (handled, D), which Yusuf confirms as their two focal points.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What do the students decide to do regarding each of the following research studies? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Decisions",
+      "options": [
+       {
+        "key": "A",
+        "text": "highlight a flaw in the methodology"
+       },
+       {
+        "key": "B",
+        "text": "simplify the complex analysis used"
+       },
+       {
+        "key": "C",
+        "text": "question the validity of the main finding"
+       },
+       {
+        "key": "D",
+        "text": "include it to provide background information"
+       },
+       {
+        "key": "E",
+        "text": "omit it due to outdated equipment"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Milliman (1982)",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-09",
+        "explanation": "Ruth argues that they should keep the paper because 'it provides necessary historical context for our project', which matches option D."
+       },
+       {
+        "number": 24,
+        "prompt": "North and Hargreaves",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-12",
+        "explanation": "Yusuf states that their role should be to 'point out the weakness in its data collection' (a flaw in methodology) because the sample size was too small, matching option A."
+       },
+       {
+        "number": 25,
+        "prompt": "Andersson et al.",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-15",
+        "explanation": "Ruth suggests they 'explain their analytical technique clearly in our own words' because the statistical models were complex and convoluted, matching option B."
+       },
+       {
+        "number": 26,
+        "prompt": "Garlin and Owen",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-17",
+        "explanation": "Yusuf agrees with Ruth to 'challenge their primary conclusion in our discussion' because it overlooks modern findings, matching option C."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "Ruth and Yusuf agree that their observations should take place on",
+        "options": [
+         {
+          "key": "A",
+          "text": "a Monday morning."
+         },
+         {
+          "key": "B",
+          "text": "a Wednesday afternoon."
+         },
+         {
+          "key": "C",
+          "text": "a Friday evening."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-21",
+        "explanation": "After rejecting Friday evening and Monday morning, Yusuf suggests Wednesday afternoon, and Ruth responds: 'You're right. Wednesday mid-afternoon gives a balanced mix... We'll go with that.'"
+       },
+       {
+        "number": 28,
+        "prompt": "What tempo do they choose for the fast music condition?",
+        "options": [
+         {
+          "key": "A",
+          "text": "100 beats per minute"
+         },
+         {
+          "key": "B",
+          "text": "120 beats per minute"
+         },
+         {
+          "key": "C",
+          "text": "140 beats per minute"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-24",
+        "explanation": "Ruth argues against 140 bpm and suggests 120 beats per minute to give a clean twofold difference from 60 bpm, and Yusuf confirms: 'let's stick to sixty and one hundred and twenty beats per minute.'"
+       },
+       {
+        "number": 29,
+        "prompt": "Which method will they use to record customer behaviour?",
+        "options": [
+         {
+          "key": "A",
+          "text": "printed paper forms"
+         },
+         {
+          "key": "B",
+          "text": "audio memos on smartphones"
+         },
+         {
+          "key": "C",
+          "text": "a digital app on a tablet"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-26",
+        "explanation": "Yusuf rejects paper clipboards and voice notes, recommending 'downloading that time-tracking application onto a tablet', which Ruth agrees is best."
+       },
+       {
+        "number": 30,
+        "prompt": "What is their main ethical consideration for the project?",
+        "options": [
+         {
+          "key": "A",
+          "text": "displaying informative notices at the entrance"
+         },
+         {
+          "key": "B",
+          "text": "masking the identities of participants on video"
+         },
+         {
+          "key": "C",
+          "text": "obtaining written consent from individual shoppers"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-28",
+        "explanation": "Ruth states that 'ensuring strict digital anonymisation is our key ethical duty' by obscuring facial features completely, and Yusuf agrees that all faces will be blurred."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the history and modern applications of seaweed as food and fertiliser.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-09-2/part4-Nlo5Jx9fzuqKzuUmW832SIF9jhKBcR.mp3",
+     "duration": 393.9,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.53,
+      "p4-01": 41.6,
+      "p4-02": 85.93,
+      "p4-03": 133.31,
+      "p4-04": 174.15,
+      "p4-05": 212.88,
+      "p4-06": 253.37,
+      "p4-07": 295.3,
+      "p4-08": 333.17,
+      "p4-n3": 379.12
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Seaweed: Uses and Cultivation",
+      "lines": [
+       "## Historical and Culinary Uses",
+       "Prehistoric communities in Chile initially used seaweed as {31} for illnesses and injuries.",
+       "In ancient Japan, seaweed was valuable enough to be paid as a {32} to the rulers.",
+       "Nutritional benefit: contains vital minerals and a high level of {33} for thyroid health.",
+       "## Modern Food Applications",
+       "Processed foods: widely used as a {34} in items such as yoghurt and sauces.",
+       "Seaweed can help manufacturers decrease the amount of {35} in savoury products.",
+       "## Agricultural Fertiliser",
+       "Traditional farmers: kelp helped retain {36} in sandy ground.",
+       "Commercial extracts help protect delicate crops against damage from {37} in early spring.",
+       "## Livestock and Crop Protection",
+       "Natural sprays make crops less susceptible to attack by {38} in damp conditions.",
+       "Feeding red seaweed to cattle produces a sharp decline in {39} gas emissions.",
+       "## Cultivation and Challenges",
+       "Cultivation challenge: warmer water encourages outbreaks of {40} among seaweed crops."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "medicine"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker notes that instead of using it to wrap or preserve food, prehistoric inhabitants gathered it as 'medicine'."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "tax"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer explains that nori was accepted as a form of 'tax' by the imperial court."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "iodine"
+        ],
+        "ref": "p4-02",
+        "explanation": "The brown seaweeds are described as being 'exceptionally rich in iodine', which regulates thyroid function."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "thickener"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker mentions people might expect it to be a sweetener or colouring, but its chief role is as a 'thickener'."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "salt"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer states that kelp flakes enable manufacturers to reduce 'salt' without losing flavour."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "moisture"
+        ],
+        "ref": "p4-04",
+        "explanation": "Drying kelp and mixing it into soil improved the 'moisture' retention of sandy earth."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "frost"
+        ],
+        "ref": "p4-05",
+        "explanation": "Sprayed crops showed heightened resistance to 'frost' when temperatures dropped."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "fungus"
+        ],
+        "ref": "p4-06",
+        "explanation": "Spraying diminished vulnerability to 'fungus', reducing reliance on synthetic fungicides."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "methane"
+        ],
+        "ref": "p4-07",
+        "explanation": "Scientists observed a substantial reduction in 'methane' emissions from cattle."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "diseases"
+        ],
+        "ref": "p4-08",
+        "explanation": "Higher ocean temperatures introduce new bacterial 'diseases' that destroy crops."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-09",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-08-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 8 December 2026",
@@ -4667,1576 +6195,6 @@
    }
   ],
   "daily": "2026-12-08",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-07-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 7 December 2026",
-  "summary": "Cookery Course Enrolment · Oakridge Working Farm Open Day · Seminar Paper on the History of Printing · The Decline of Urban Honey Bees",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-07-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between a receptionist and a man inquiring about enrolling in a cookery course. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Good morning, Northbridge Cookery School. My name is Priya, how can I help you?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Hello Priya, I'd like to book a place on one of your evening cooking courses, please.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Certainly! First, I just need to take a few details to complete your enrolment form. May I have your full name?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Yes, it's Owen Thorley.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Could you spell your surname for me, please?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Sure, it's T. H. O. R. L. E. Y.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Thank you. And which course were you interested in joining?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "I was looking at the Italian cuisine module, but I see it's full. So I'd like to sign up for the Seafood option instead.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Great choice. That course starts next month on the fourteenth of October. We also have a group starting on the twentieth, but that's a weekend session.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "The fourteenth suits me perfectly.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Excellent. Now, regarding the fee, the full payment is one hundred and eighty pounds, but if you pay in advance, it's reduced to one hundred and fifty-five pounds.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Oh, wonderful. I'll pay in advance today, so one hundred and fifty-five pounds it is.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Got it. And could you tell me where you live, just for our registration database?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "I live on College Road, near the library.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Is that C. O. L. L. E. G. E. Road?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Yes, that's right.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Perfect. Finally, how would you like to receive your confirmation letter and syllabus?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Could you send it by post? I prefer having a paper copy rather than an email.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "No problem at all, I've noted down post.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Now, just a few quick notes about what to bring on your first day.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Sure. Do I need to bring my own knives or apron?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "We provide all kitchen utensils, but we do ask every student to wear an apron for safety and hygiene.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Okay, I'll make sure to bring an apron.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Also, please remember to wear sturdy footwear. Open shoes or sandals aren't permitted in the kitchen, so leather shoes are best.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Understood. Is parking available at the school?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "We have a small car park, but it gets busy. However, there is a dedicated area for bikes right next to the main entrance.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "That's good, I plan to cycle anyway.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Oh, and if you have any questions before the start date, you can contact the head instructor, Daniel.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-29",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Great, thanks for all your help, Priya!",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a farm manager named Hannah talking to visitors at an open day on Oakridge Working Farm. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Welcome to Oakridge Working Farm! My name is Hannah, and we are delighted to have you all here today for our annual open day. Before we begin our guided walk, I would like to clarify our opening hours. In previous years we welcomed visitors at eight in the morning, and while our agricultural staff originally suggested nine o'clock for this season, we actually settled on half past nine so the animals have time to feed.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Now, regarding safety around the livestock, please pay close attention. While many visitors assume our guard dogs require the most caution, they are fully trained and very calm, as are the dairy cows. The animal handlers have advised us that the mother goats are currently protecting their newborn kids, so you must keep your distance from their enclosure.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "If you are planning to join our afternoon cheese-making demonstration, please note the booking details. Last month we allowed people to register at the main desk on arrival, and we considered setting up an online portal, but due to high demand, places must now be reserved in advance by phone.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Finally, I must mention a brief change to our scheduled talks today. Our expert resident botanist, Luis, was supposed to speak about organic crops, but he is away at a conference. Instead, our senior shepherd, Victor, will be sharing his knowledge about sheep breeding, while our fruit grower, Wen, will lead the afternoon orchard tour as planned.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Let me give you a quick overview of the different areas on the farm map. First, if you head over to the Old Barn, you will find a wonderful collection of antique threshing machines and historical farming tools that have been restored by local volunteers.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Next up is the Poultry Yard. This area is always a favorite for families, as our staff lead supervised feeding sessions for children twice a day.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Moving on to the Dairy Shed, this is where our team processes fresh milk each morning. Right next to the viewing gallery, we have set up a counter where you can try samples of our homemade butter and cheeses.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Just past the dairy is the Meadow Orchard. With its wide grassy patches under the apple trees, it has been set aside as a quiet area designated for picnics away from the main farm traffic.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "If you wander over to the Farmhouse Cafe near the main entrance, you can take a seat and enjoy hot drinks and fresh pastries baked on site every morning.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Finally, the Vegetable Garden is located near the glasshouses. Our horticultural team will be stationed there all day to give personalized planting advice to home gardeners.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Nadia and Ben, discussing their seminar presentation on the history of printing. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Hi Ben, we really need to finalize the outline for our seminar paper on the history of printing.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "I agree, Nadia. What should we focus on in our introductory section?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Well, some students talk about the economic profits of early printers, but I think emphasizing the rapid spread of literacy would make a much stronger impression.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "That's very true. And while changes in religious texts are often highlighted, I feel demonstrating how news distribution was transformed is equally crucial.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Yes, let's definitely include those two key themes. Now, what about the specific historical sources we agreed to review?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "First, the Diamond Sutra. I found some translated excerpts, but do you think we can understand it properly?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Actually, the terminology in those translations is quite confusing, so it will be difficult to analyze.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Right, let's note that down. What about Gutenberg's 42-Line Bible?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "We know a lot about it, but everyone uses it in their talk. It's just too predictable.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Good point, it lacks originality. What about William Caxton's early printed pamphlets?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "I checked the university archives, and unfortunately, access to those documents is restricted to postgraduate researchers.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Ah, so we can't inspect those. Finally, what about the Venice print shop records from the sixteenth century?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Those contain detailed data on paper costs and sales, which will provide convincing evidence for our argument.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Perfect, that will really strengthen our paper.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Now, moving on to the main section. What should we say about moveable metal type in Europe?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "I initially thought it was invented entirely independently, but recent research suggests technical knowledge actually travelled along trade routes from Asia.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Ah, so it was influenced by existing techniques from elsewhere rather than being a totally isolated European invention. I agree.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Next, let's discuss why paper replaced parchment so quickly in print shops.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Was it because paper was smoother for ink? Or because parchment became scarce?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Actually, the main factor was that paper could be manufactured in vast quantities at a fraction of the cost.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "That makes sense. What about the role of early print shop apprentices?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Most historians emphasize their long working hours, but I read that their mobility between different European cities was what really helped spread technical skills.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "I used to think they were just manual laborers, but you're right; their movement across regions was vital for knowledge transfer.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Finally, how should we conclude our seminar presentation?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "We could summarize the main points again, or suggest areas for future research.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "I think inviting questions from the audience to start an open debate would be far more engaging for everyone.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "That's a great idea, let's end with an interactive discussion.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about the decline of honey bees in urban environments. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are looking at the recent findings regarding honey bee populations in urban centers. Historically, cities were considered safe havens for bees due to diverse garden flora and a reduced presence of rural pesticides. However, recent ecological studies indicate that urban hives are currently experiencing severe stress. Rather than blooming, many urban colonies are suffering from sudden population drops. Researchers initially suspected that ambient temperature increases in built-up areas were the main driver, but extensive data now confirms that the primary environmental trigger is pollution, which drastically reduces the forage quality available to worker bees.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "When we examine nutritional access in detail, the picture becomes clearer. Urban greenery often appears abundant, yet it lacks the variety that bees need for a balanced diet. Urban planning frequently prioritises decorative flowering plants that produce very little pollen. While many urban gardeners focus on providing ample nectar, it is actually the shortage of protein from diverse floral pollen that weakens bee immune systems. Without adequate protein, young bees fail to develop properly, making whole colonies fragile and susceptible to ambient stress.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In addition to nutritional deficits, urban bees face constant chemical threats. While industrial smoke was once thought to be the chief culprit, modern air analysis shows that vehicle exhaust gases pose a much greater danger. Chemical compounds in these emissions react with flower scents, breaking down the aromatic molecules before they can drift through the air. As a consequence, honey bees struggle to locate blossom sources, spending far too much energy flying aimlessly through urban corridors.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another major factor is the structural design of modern cities. Concrete structures and tall glass towers alter local air currents, creating turbulent wind pathways. More significantly, the vast expanses of asphalt absorb huge amounts of heat during the day and radiate it back at night. This heat creates artificial microclimates that disrupt the internal temperature regulation of hives, forcing bees to spend crucial time cooling the hive rather than gathering food.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Diseases also spread rapidly in high-density urban apiaries. While parasites like the Varroa mite receive considerable media attention, laboratory tests reveal that a fungal pathogen is currently causing the most widespread damage to urban colonies. Specifically, the microscopic parasite known as Nosema attacks the digestive systems of adult bees. This fungus spreads quickly between closely spaced hives, leading to severe dysentery and colony collapse.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The problem is exacerbated by the rise of urban beekeeping as a popular hobby. Well-meaning residents often install too many hives on rooftops and in small allotments. This causes extreme competition for limited floral resources. Interestingly, honey bees do not just compete among themselves; they aggressively outcompete local wild species. Ecologists are particularly concerned that solitary wild insects, such as bumblebees and solitary bees, are being forced out of urban parks altogether.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Furthermore, urban hive management practices are often inadequate. Amateur beekeepers frequently neglect routine health checks, allowing infections to circulate unnoticed across city suburbs. Early studies blamed poor hive insulation for winter losses, but recent surveys show that improper feeding during late autumn is the main management error. Leaving insufficient natural honey stores forces bees to rely on artificial sugar syrup, which lacks essential micro-nutrients.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "So, what solutions can urban planners and residents implement? Firstly, city councils are encouraged to establish connected green corridors rather than isolated parks. Planting native wildflowers along roadsides and building roofs provides continuous foraging routes. It is vital to select species that produce rich pollen throughout all seasons, especially during late summer when urban blooms typically diminish.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Secondly, regulating the density of managed hives is essential. Some European cities have started implementing licensing schemes to limit the number of hives per square kilometre. This prevents over-saturation and ensures that both honey bees and wild pollinators have sufficient access to forage. Educating hobbyists on correct hive maintenance and parasite management must also be made a priority by local councils.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Finally, architecture and urban design can play a supportive role. Incorporating green walls and shaded garden spaces into new building projects helps mitigate the extreme heat island effect. By reducing surface temperatures and providing sheltered micro-habitats, we can create a far more sustainable urban ecosystem where honey bees and other vital pollinators can truly thrive.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man called Owen calls a cookery school receptionist, Priya, to enrol in a culinary course.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-07-2/part1-TK1cgLcqCBKxiXiTQlQicAaKdTaQiv.mp3",
-     "duration": 243.05,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 27.13,
-      "p1-01": 32.65,
-      "p1-02": 38.42,
-      "p1-03": 44.43,
-      "p1-04": 52.15,
-      "p1-05": 55.48,
-      "p1-06": 59.2,
-      "p1-07": 63.28,
-      "p1-08": 67.72,
-      "p1-09": 75.55,
-      "p1-10": 85.32,
-      "p1-11": 89.12,
-      "p1-12": 99.8,
-      "p1-13": 106.47,
-      "p1-14": 112.37,
-      "p1-15": 116.57,
-      "p1-16": 120.7,
-      "p1-17": 123.22,
-      "p1-18": 129.22,
-      "p1-19": 135.27,
-      "p1-n3": 140.85,
-      "p1-n4": 159.1,
-      "p1-20": 164.72,
-      "p1-21": 169.57,
-      "p1-22": 174.05,
-      "p1-23": 181.7,
-      "p1-24": 185.57,
-      "p1-25": 194.57,
-      "p1-26": 198.92,
-      "p1-27": 207.1,
-      "p1-28": 211.05,
-      "p1-29": 218.02,
-      "p1-n5": 223.17
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Cookery School Enrolment Form",
-      "lines": [
-       "Surname: {1}",
-       "Course chosen: {2}",
-       "Start date: {3} October",
-       "Advance course fee: £ {4}",
-       "Street name: {5} Road",
-       "Preferred delivery method: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-04",
-        "explanation": "Owen spells out his surname as T-H-O-R-L-E-Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "Seafood"
-        ],
-        "ref": "p1-08",
-        "explanation": "Owen mentions Italian cuisine first, but says it is full, so he chooses Seafood."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "14th",
-         "14",
-         "fourteenth"
-        ],
-        "ref": "p1-10",
-        "explanation": "Priya mentions the 14th and the 20th of October; Owen confirms the 14th suits him best."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "155"
-        ],
-        "ref": "p1-12",
-        "spokenDifferently": true,
-        "explanation": "The full fee is £180, but the advance discount fee is £155, which Owen decides to pay."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "College"
-        ],
-        "ref": "p1-14",
-        "explanation": "Owen states his street name as College Road."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "post"
-        ],
-        "ref": "p1-18",
-        "explanation": "Owen requests to receive the details by post rather than email."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Course Requirements and Details",
-      "lines": [
-       "Students must bring their own {7} to every class.",
-       "Footwear must be made of {8}.",
-       "Parking space is provided near the entrance for {9}.",
-       "Head instructor's name: {10}"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "apron"
-        ],
-        "ref": "p1-23",
-        "explanation": "Priya explains that kitchen utensils are provided, but students must bring an apron."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "leather"
-        ],
-        "ref": "p1-24",
-        "explanation": "Priya specifies that open shoes are not allowed and recommends leather shoes."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "bikes",
-         "bicycles"
-        ],
-        "ref": "p1-26",
-        "explanation": "Priya mentions the car park gets full, but there is space for bikes next to the entrance."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "Daniel"
-        ],
-        "ref": "p1-28",
-        "explanation": "Priya says the head instructor is named Daniel."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a farm manager to visitors during a working farm open day.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-07-2/part2-FuRvCVSFFR50keopJmtNbPSU4Vc4uO.mp3",
-     "duration": 247.26,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.65,
-      "p2-01": 32.65,
-      "p2-02": 61.41,
-      "p2-03": 84.3,
-      "p2-04": 104.22,
-      "p2-n3": 128.24,
-      "p2-n4": 146.06,
-      "p2-05": 151.96,
-      "p2-06": 168.26,
-      "p2-07": 178.3,
-      "p2-08": 191.15,
-      "p2-09": 204.08,
-      "p2-10": 214.23,
-      "p2-n5": 227.48
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What time does the farm open to visitors this season?",
-        "options": [
-         {
-          "key": "A",
-          "text": "8.00 am"
-         },
-         {
-          "key": "B",
-          "text": "9.00 am"
-         },
-         {
-          "key": "C",
-          "text": "9.30 am"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-01",
-        "explanation": "Hannah states that although they used to open at eight and staff suggested nine, they actually settled on half past nine."
-       },
-       {
-        "number": 12,
-        "prompt": "Which animals require visitors to take extra care today?",
-        "options": [
-         {
-          "key": "A",
-          "text": "the guard dogs"
-         },
-         {
-          "key": "B",
-          "text": "the dairy cows"
-         },
-         {
-          "key": "C",
-          "text": "the mother goats"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Hannah mentions the guard dogs and dairy cows are very calm, but visitors must keep their distance from the mother goats because they are protecting their kids."
-       },
-       {
-        "number": 13,
-        "prompt": "How should visitors book the cheese-making demonstration?",
-        "options": [
-         {
-          "key": "A",
-          "text": "by phone"
-         },
-         {
-          "key": "B",
-          "text": "at the main desk"
-         },
-         {
-          "key": "C",
-          "text": "via the website"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Hannah explains that while they used to take bookings at the main desk and considered an online portal, places must now be reserved in advance by phone."
-       },
-       {
-        "number": 14,
-        "prompt": "Who will be giving the talk on sheep breeding today?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Luis"
-         },
-         {
-          "key": "B",
-          "text": "Victor"
-         },
-         {
-          "key": "C",
-          "text": "Wen"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-04",
-        "explanation": "Luis is away at a conference, so Victor (the senior shepherd) will speak about sheep breeding, while Wen leads the orchard tour."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What activity or feature is available at each of the following farm locations? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Activities and Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "A display of historical farming tools"
-       },
-       {
-        "key": "B",
-        "text": "Opportunities to sample homemade products"
-       },
-       {
-        "key": "C",
-        "text": "Supervised feeding sessions for children"
-       },
-       {
-        "key": "D",
-        "text": "A quiet area designated for picnics"
-       },
-       {
-        "key": "E",
-        "text": "Hot drinks and fresh pastries"
-       },
-       {
-        "key": "F",
-        "text": "Planting advice from farm staff"
-       },
-       {
-        "key": "G",
-        "text": "A chance to watch live machinery repairs"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "The Old Barn",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-05",
-        "explanation": "The speaker mentions a collection of antique threshing machines and historical farming tools in the Old Barn."
-       },
-       {
-        "number": 16,
-        "prompt": "The Poultry Yard",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "The speaker explains that staff lead supervised feeding sessions for children in the Poultry Yard."
-       },
-       {
-        "number": 17,
-        "prompt": "The Dairy Shed",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-07",
-        "explanation": "Visitors can try samples of homemade butter and cheeses at the Dairy Shed counter."
-       },
-       {
-        "number": 18,
-        "prompt": "The Meadow Orchard",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-08",
-        "explanation": "The Meadow Orchard has been set aside as a quiet area designated for picnics."
-       },
-       {
-        "number": 19,
-        "prompt": "The Farmhouse Cafe",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-09",
-        "explanation": "At the Farmhouse Cafe, visitors can enjoy hot drinks and fresh pastries."
-       },
-       {
-        "number": 20,
-        "prompt": "The Vegetable Garden",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-10",
-        "explanation": "The horticultural team at the Vegetable Garden will be available to give planting advice."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Nadia and Ben, are discussing their upcoming seminar presentation on the history of printing.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-07-2/part3-4XQwJI0M6adkf1vzFjBrLf5F3SNol6.mp3",
-     "duration": 293.27,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.9,
-      "p3-01": 34.13,
-      "p3-02": 41.43,
-      "p3-03": 47.45,
-      "p3-04": 58.4,
-      "p3-05": 70.43,
-      "p3-06": 79.35,
-      "p3-07": 87.87,
-      "p3-08": 95.4,
-      "p3-09": 101.75,
-      "p3-10": 108.07,
-      "p3-11": 115.4,
-      "p3-12": 124.42,
-      "p3-13": 133.07,
-      "p3-14": 141.15,
-      "p3-n3": 146.77,
-      "p3-n4": 165.22,
-      "p3-15": 171.32,
-      "p3-16": 178.55,
-      "p3-17": 189.8,
-      "p3-18": 200.1,
-      "p3-19": 205.97,
-      "p3-20": 212.37,
-      "p3-21": 220.42,
-      "p3-22": 226.25,
-      "p3-23": 237.85,
-      "p3-24": 247.1,
-      "p3-25": 251.57,
-      "p3-26": 258.25,
-      "p3-27": 266.25,
-      "p3-n5": 273.32
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO aspects of the impact of early printing do the students agree to emphasize in their introduction?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "The growth of economic profits for printers"
-       },
-       {
-        "key": "B",
-        "text": "The rapid spread of literacy"
-       },
-       {
-        "key": "C",
-        "text": "The changes in religious texts"
-       },
-       {
-        "key": "D",
-        "text": "The transformation of news distribution"
-       },
-       {
-        "key": "E",
-        "text": "The development of art illustration"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p3-04",
-      "explanation": "Nadia suggests emphasizing 'the rapid spread of literacy' (B) and Ben agrees, adding that 'demonstrating how news distribution was transformed' (D) is equally crucial, which Nadia accepts.",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What decision do the students make about each of the following historical sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Decisions",
-      "options": [
-       {
-        "key": "A",
-        "text": "It is too predictable to include."
-       },
-       {
-        "key": "B",
-        "text": "It will provide convincing evidence."
-       },
-       {
-        "key": "C",
-        "text": "It is difficult to analyze."
-       },
-       {
-        "key": "D",
-        "text": "It is unavailable for study."
-       },
-       {
-        "key": "E",
-        "text": "It needs further translation."
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Diamond Sutra",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-07",
-        "explanation": "Nadia states that the terminology in translations is quite confusing, making it 'difficult to analyze'."
-       },
-       {
-        "number": 24,
-        "prompt": "Gutenberg's 42-Line Bible",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-10",
-        "explanation": "Ben agrees with Nadia that everyone uses it, stating 'it lacks originality', which matches 'too predictable'."
-       },
-       {
-        "number": 25,
-        "prompt": "William Caxton's pamphlets",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-12",
-        "explanation": "Nadia notes access is restricted to postgraduates, meaning it is unavailable for them to study."
-       },
-       {
-        "number": 26,
-        "prompt": "Venice print shop records",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-13",
-        "explanation": "Nadia mentions these records will 'provide convincing evidence for our argument'."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What do the students agree about the development of moveable metal type in Europe?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It was entirely independent of external ideas."
-         },
-         {
-          "key": "B",
-          "text": "It was influenced by techniques from other regions."
-         },
-         {
-          "key": "C",
-          "text": "It developed much slower than previously thought."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-17",
-        "explanation": "Ben agrees that technical knowledge travelled along trade routes from Asia, meaning it was influenced by existing techniques from elsewhere."
-       },
-       {
-        "number": 28,
-        "prompt": "Why do the students state paper replaced parchment in early printing?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Paper was far cheaper to produce in large amounts."
-         },
-         {
-          "key": "B",
-          "text": "Parchment was unsuitable for modern printing inks."
-         },
-         {
-          "key": "C",
-          "text": "Animal hides for parchment were in short supply."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-20",
-        "explanation": "Nadia explains that paper could be manufactured in vast quantities at a fraction of the cost."
-       },
-       {
-        "number": 29,
-        "prompt": "What main contribution of print shop apprentices do the students highlight?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Their ability to work long hours under pressure"
-         },
-         {
-          "key": "B",
-          "text": "Their role in developing new printing machinery"
-         },
-         {
-          "key": "C",
-          "text": "Their movement between cities to share expertise"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-23",
-        "explanation": "Ben agrees with Nadia that the apprentices' movement across regions and mobility between cities helped spread technical skills."
-       },
-       {
-        "number": 30,
-        "prompt": "How do the students decide to end their seminar presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By giving a brief summary of their findings"
-         },
-         {
-          "key": "B",
-          "text": "By encouraging a discussion with the audience"
-         },
-         {
-          "key": "C",
-          "text": "By suggesting topics for future academic study"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-27",
-        "explanation": "Nadia proposes inviting questions to start an open debate, and Ben agrees to end with an interactive discussion."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture about the reasons for the decline of honey bees in urban environments.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-07-2/part4-rKWYTn7bhVhw9HYhT6z73AQhKRTzfj.mp3",
-     "duration": 396.11,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 34.95,
-      "p4-01": 41.03,
-      "p4-02": 89.55,
-      "p4-03": 128.26,
-      "p4-04": 161.99,
-      "p4-05": 194.45,
-      "p4-06": 226.16,
-      "p4-07": 261.27,
-      "p4-08": 294.35,
-      "p4-09": 323.09,
-      "p4-10": 352.65,
-      "p4-n3": 381.34
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Urban Honey Bee Decline",
-      "lines": [
-       "## Environmental Factors",
-       "Research shows that the main environmental driver of decline is urban {31} rather than temperature.",
-       "Diets are often deficient in {32} which is essential for immune health.",
-       "## Chemical Threats",
-       "Emissions from vehicle {33} destroy floral scents, confusing bees.",
-       "## Urban Infrastructure",
-       "Heat radiated from extensive {34} surfaces disrupts hive temperature regulation.",
-       "## Disease and Pathogens",
-       "The most damaging disease in city hives is caused by a type of {35}.",
-       "## Competition and Management",
-       "High hive density places pressure on local {36} insects.",
-       "A major cause of winter mortality is unsuitable winter {37} by hobbyists.",
-       "## Solutions and Recommendations",
-       "Cities should plant more {38} wildflowers along transport routes.",
-       "Authorities are advised to introduce {39} schemes to restrict hive density.",
-       "Building designs should incorporate shaded spaces and green {40} to reduce heat."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "pollution"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that while temperature was suspected, data confirms pollution is the primary environmental trigger."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "protein"
-        ],
-        "ref": "p4-02",
-        "explanation": "Nectar is mentioned as being ample, but the lack of protein from pollen weakens immune systems."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "exhaust"
-        ],
-        "ref": "p4-03",
-        "explanation": "Industrial smoke was considered, but vehicle exhaust is confirmed as destroying scent molecules."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "asphalt"
-        ],
-        "ref": "p4-04",
-        "explanation": "Concrete structures create wind, but heat radiated from asphalt specifically disrupts hive regulation."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "fungus"
-        ],
-        "ref": "p4-05",
-        "explanation": "While mites are mentioned and Nosema is named as the parasite, the sentence requires the general disease category 'fungus' ('a fungal pathogen... This fungus spreads quickly')."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "solitary"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer mentions wild insects, but specifically highlights 'solitary' wild insects being forced out."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "feeding"
-        ],
-        "ref": "p4-07",
-        "explanation": "Poor insulation was blamed initially, but improper feeding in autumn is confirmed as the main management error."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "native"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer specifies planting 'native' wildflowers along roadsides."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "licensing"
-        ],
-        "ref": "p4-09",
-        "explanation": "European cities use licensing schemes to limit hive numbers per square kilometre."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "walls"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer recommends incorporating green walls into new projects to mitigate heat."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-07",
   "slot": 2
  }
 ]
