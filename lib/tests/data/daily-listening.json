@@ -1,5 +1,1560 @@
 [
  {
+  "id": "daily-listening-2026-12-12-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 12 December 2026",
+  "summary": "Music Festival Ticket Booking · Redevelopment of Bramley Park · Presentation on the History of the Postal Service · Deforestation and Global Rainfall",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-12-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a man named Ravi and a ticket booking agent called Amira about buying tickets for a music festival. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Good morning, Greenfield Music Festival ticket office. Amira speaking. How can I help you?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Hello, I would like to book tickets for the festival this summer, plus a campsite space for my group.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Certainly! I just need to take a few details first. May I have your full name, please?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Yes, it is Ravi Thorley.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Could you spell your surname for me, please?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Sure, it is T. H. O. R. L. E. Y.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Thank you. And which date would you like to arrive? The festival runs from the twelfth to the fourteenth of July.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "We originally thought about coming on the twelfth, but two friends cannot make it until Saturday morning, so we will arrive on the thirteenth of July.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Right, the thirteenth of July. And how many adult tickets do you need in total?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Well, there were five of us planning to go, but one had to cancel. So there will be four of us.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Got it. Four adult tickets. Now, regarding the campsite, we have two areas available: Meadow View and Riverside.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "We would prefer Riverside, please. My sister stayed there last year and recommended it.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Great choice. Now, what type of camping equipment are you bringing? A caravan, a campervan, or tents?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "We were going to hire a campervan, but in the end we decided to just take a tent.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Okay, one tent space booked. Finally, could I have your contact mobile number?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Yes, it is zero seven seven double zero, nine zero zero, six eight four.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "That is all booked for you. Now, let me give you a few details about facilities and guidelines on site.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "That would be very helpful, thank you.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "First of all, gates open at eight in the morning, but ticket wristbands can be collected from the office starting at nine o'clock.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Okay, nine o'clock. Is parking included with the campsite ticket?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Yes, but parking is strictly located near the entrance, not beside the tents. Vehicles must park in the field next to the gate.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Understood. Are we allowed to bring cooking equipment?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "Camp stoves are allowed, but open fires are strictly prohibited for safety reasons. Gas cookers are fine as long as they are raised off the ground.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Good to know. And what about drinks?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Amira",
+       "gender": "female",
+       "text": "You can bring your own soft drinks and food into the camping area, but remember that glass containers are not permitted anywhere on the site. Please use plastic bottles or cans.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Ravi",
+       "gender": "male",
+       "text": "Perfect. Thanks for all your help!",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a parks officer presenting proposed changes to Bramley Park to a group of local residents. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Good evening everyone, my name is Ruth and I am pleased to welcome you to this presentation on the upcoming redevelopment of Bramley Park. Although some residents initially suggested that work would begin in March, and others hoped for an autumn start in October, I can confirm that construction work will officially commence in May.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "The main focus of this new project is to modernise the existing sports area, which has fallen into disrepair. While some committee members wanted us to construct a brand new cafe, and others proposed an open-air amphitheatre for summer concerts, our priority budget will go entirely towards updating the sports facilities.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "We have also conducted a survey regarding vehicular access and parking near the park gates. Many visitors complained about high parking charges, while others asked for more disabled parking spaces; however, the most frequent request was to restrict car access along the main driveway altogether to keep pedestrians safe.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Finally, we are looking for volunteers to help with our community gardening days. You can sign up via our online portal or by speaking to a park warden, but the quickest way to guarantee your place is to call the local council office directly.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Now, let me talk you through specific features of the park map. First of all, the children's playground will undergo significant layout changes; rather than staying where it is, it will be moved to a new location near the eastern entrance.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Next, the ornamental rose garden has grown very popular over the years, so we have decided that it will be expanded in size to accommodate more flower beds and pathways.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "As for the old wooden pavilion, engineers inspected the timber frame last month and deemed it unsafe. Unfortunately, it cannot be salvaged, so it will be completely removed.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "The tennis courts are currently uneven and slippery after rain, so maintenance teams will ensure that the entire court area will be resurfaced.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Many dog walkers have asked about the central footpath leading around the lake; to make evening walks safer, it will have new lighting installed along its entire length.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Ruth",
+       "gender": "female",
+       "text": "Lastly, the community hall at the edge of the park has only been used for general public drop-ins until now, but under the new management plan, it will be available for private bookings for events and meetings.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two students, named Chloe and Hiroshi, talking about a presentation they are preparing on the history of the postal service. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Hi Hiroshi, thanks for meeting up. We need to finalize the outline for our history presentation on the global postal service.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "Hi Chloe. Yes, I was thinking about what we want the audience to gain from our intro. Should we focus on how cheap modern post is, or how fast letters travel now?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Well, modern efficiency is obvious. What really fascinates people is how postal networks laid the foundation for international trade routes.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "That's true! It really spurred global commerce. And also how sending letters helped connect isolated rural communities to cities long ago.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Exactly. Connecting remote settlements and expanding trade routes are definitely the two key social impacts we should emphasize first.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "Great. Now, let's go through the four historical eras we're researching and decide how to present each section.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "First, the Persian Royal Road postal system. I initially thought we could show some map slides, but the historical evidence is actually quite disputed.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "Right, so we should highlight the debate among historians regarding its actual efficiency.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Agreed. What about the Roman Cursus Publicus?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "Well, it was strictly for state officials, not ordinary citizens. I think we should emphasize its restricted access.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "That makes sense. Next is the medieval Thurn und Taxis system in Europe.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "That family essentially created the first private, standardized courier network across borders, which made it highly profitable.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "So we'll focus on its commercial success as a private business model.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "Finally, the nineteenth-century Uniform Penny Post in Britain.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "It completely revolutionized communication because prepayment by stamps made sending mail affordable for everyone, leading to a huge surge in literacy.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "So we'll point out its profound effect on society and literacy rates.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Now, about the visual aids. I thought we could display pictures of antique postage stamps.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "Stamps are nice, but wouldn't diagrams of historical post routes keep the audience more engaged?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Actually, showing physical artifacts like early leather mailbags and brass horn signals would really grab their attention.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "You're right, authentic historical items will definitely be the most engaging visual choice.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "What about dividing the speaking roles? I don't mind taking the first half.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "I was thinking we could switch back and forth after every slide, but that might feel disjointed. Let's just alternate main sections so we both get equal talking time.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Perfect, splitting the main topics equally will sound much smoother.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "For the conclusion, should we predict how digital communication will replace physical mail entirely?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "I used to think physical mail was dying, but parcel delivery has actually exploded because of online shopping.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "That's true! So instead of predicting its downfall, we should summarize how postal services adapt to modern consumer habits.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Chloe",
+       "gender": "female",
+       "text": "Agreed. And finally, Dr Thorley-spelt T. H. O. R. L. E. Y.-said we must leave five minutes for questions at the end.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Hiroshi",
+       "gender": "male",
+       "text": "Right, so we must strictly keep our actual speech under fifteen minutes so we don't run over time.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture by an environmental science professor about the effects of deforestation on rainfall. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are exploring the critical link between deforestation and hydrological cycles, specifically focusing on rainfall patterns. Historically, researchers assumed that forests merely responded to climatic conditions like temperature. However, groundbreaking work by Dr Amira Thorne has demonstrated that trees actively drive climate patterns by releasing massive volumes of moisture into the atmosphere. Through transpiration, vast woodland zones create immense aerial currents of vapour. When vast areas of forest are cleared, this natural process is severely disrupted, altering precipitation levels not just locally, but thousands of miles away.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Let us first examine the atmospheric mechanism behind forest-generated rainfall. As trees draw water from the soil, they release it through their leaves as vapour. This vapour cools as it rises, forming dense cloud systems over the forest canopy. Scientists often refer to these atmospheric water pathways as sky rivers, though the more formal scientific term is moisture rivers. These invisible aerial currents transport fresh water across continents, sustaining agricultural regions far beyond the forest borders. Removing large tracts of trees effectively dries up these supply channels, leading to widespread environmental consequences.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Another crucial aspect of cloud formation involves microscopic particles released by vegetation. Forests discharge airborne organic compounds, such as terpenes, which interact with atmospheric gases. While many people think dust is the main driver of cloud condensation over tropical areas, it is actually pollen that acts as the primary seed for cloud droplets in these humid environments. Without these organic particles, water vapour cannot easily condense into precipitation. Consequently, deforestation reduces not only the amount of water vapour in the sky but also the microscopic triggers necessary to turn that vapour into rain.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "When deforestation occurs, the local impacts on climate are immediate and profound. Initially, scholars predicted that cleared land would suffer primarily from extreme heat. While temperatures do indeed rise, the primary local consequence of tree removal is severe drought. Without the cooling canopy and constant transpiration, soil moisture evaporates rapidly, leaving the earth parched. Over time, the land loses its ability to absorb any light rainfall that does occur, exacerbating the degradation of the local ecosystem and preventing natural regeneration.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Furthermore, the removal of vegetation fundamentally alters the surface characteristics of the land. Dark forest canopies absorb sunlight, whereas cleared land often reflects it. This change in reflectivity disrupts local air circulation. Air above deforested zones becomes less buoyant, which reduces the upward motion needed to form rain clouds. Instead of soft, regular showers that nourish the land, deforested regions often experience sporadic storms. These short, violent downpours cause significant soil erosion rather than replenishing groundwater reserves.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The effects of deforestation are not confined to the regions where trees are cut down; they extend globally through teleconnections. For instance, the destruction of the Amazon basin disrupts precipitation patterns across North America. Agricultural heartlands thousands of kilometres away experience unexpected rainfall shifts. Researchers have traced reduced yield in wheat crops directly to tropical tree clearance, although early models incorrectly blamed maize shortages on this phenomenon. This demonstrates how interconnected global weather systems truly are.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "A similar dynamic is observable in the Congo basin in Africa. Deforestation in this central belt directly alters weather systems over the Indian Ocean. Reduced atmospheric moisture from the African forest weakens the monsoons that coastal nations rely upon for agriculture. Although initial studies pointed to alterations in coastal fog, subsequent atmospheric modeling confirmed that seasonal monsoons suffer the most drastic reduction. Millions of farmers who depend on predictable seasonal rains for their livelihoods are thus put at serious risk.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To address these cascading global threats, international initiatives are moving beyond simple forest preservation toward active restoration. While planting commercial pine or eucalyptus plantations was once popular, ecologists now emphasize native species. Re-establishing diverse native forests restores the complex canopy structures required to drive transpiration and cloud formation effectively. Furthermore, protected corridor networks allow moisture currents to flow continuously across broad geographical landscapes.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Local communities play an indispensable role in these restoration efforts. Top-down government mandates often fail without community engagement and stewardship. Successful initiatives train local residents in sustainable agroforestry, combining tree cover with food production. By providing economic security alongside ecological benefits, these projects ensure long-term maintenance of replanted areas. When local populations value standing trees as vital water generators, forest conservation becomes sustainable and self-reinforcing.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In conclusion, viewing forests simply as timber resources or carbon sinks is dangerously inadequate. They are vital engines of the global hydrological cycle. Protecting remaining primary forests and restoring degraded lands is essential for securing global freshwater resources. Without decisive policy changes and widespread reforestry efforts, disruption to global rainfall will destabilize food security worldwide. Thank you for your attention, and I look forward to taking your questions during the seminar session.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A man named Ravi is telephoning a music festival booking agent, Amira, to buy tickets and arrange camping accommodation.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-1/part1-W071Ihwwg7XPUL4S41IgfUNw1nZO9E.mp3",
+     "duration": 252.8,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 28.8,
+      "p1-01": 34.33,
+      "p1-02": 41.05,
+      "p1-03": 48.3,
+      "p1-04": 54.53,
+      "p1-05": 57.93,
+      "p1-06": 61.58,
+      "p1-07": 66.05,
+      "p1-08": 73.27,
+      "p1-09": 84.42,
+      "p1-10": 90.35,
+      "p1-11": 97.3,
+      "p1-12": 105.4,
+      "p1-13": 112.42,
+      "p1-14": 119.3,
+      "p1-15": 125.97,
+      "p1-16": 132.15,
+      "p1-n3": 140.62,
+      "p1-n4": 158.82,
+      "p1-17": 164.45,
+      "p1-18": 171.65,
+      "p1-19": 175.17,
+      "p1-20": 183.77,
+      "p1-21": 189.72,
+      "p1-22": 198.25,
+      "p1-23": 202.72,
+      "p1-24": 212.77,
+      "p1-25": 216.42,
+      "p1-26": 228.15,
+      "p1-n5": 232.95
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Greenfield Music Festival Booking Form",
+      "lines": [
+       "Surname: {1}",
+       "Arrival date: {2} July",
+       "Number of tickets: {3}",
+       "Campsite area: {4}",
+       "Equipment type: {5}",
+       "Contact number: {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Ravi spells out his surname letter by letter as T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "13th",
+         "13",
+         "thirteenth"
+        ],
+        "ref": "p1-08",
+        "explanation": "Ravi mentions the 12th first as an initial plan, but confirms they will arrive on the 13th because two friends are delayed."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "4",
+         "four"
+        ],
+        "ref": "p1-10",
+        "explanation": "Ravi explains that five people originally planned to go, but one cancelled, leaving four tickets needed."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "Riverside"
+        ],
+        "ref": "p1-12",
+        "explanation": "Amira lists Meadow View and Riverside; Ravi chooses Riverside on his sister's recommendation."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "tent"
+        ],
+        "ref": "p1-14",
+        "explanation": "Ravi states they considered hiring a campervan, but decided to bring a tent."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "07700900684"
+        ],
+        "ref": "p1-16",
+        "spokenDifferently": true,
+        "explanation": "Ravi gives his mobile telephone number as 07700900684."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Festival Information and Rules",
+      "lines": [
+       "Wristband collection starts at {7} a.m.",
+       "Vehicles must park in the designated field near the {8}.",
+       "Campers are not allowed to light open {9}.",
+       "Containers made of {10} are banned on site."
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "9",
+         "nine",
+         "9.00",
+         "9:00"
+        ],
+        "ref": "p1-19",
+        "explanation": "Amira mentions gates open at 8 a.m. as a distractor, but clarifies that wristbands can be collected from 9 o'clock."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "gate"
+        ],
+        "ref": "p1-21",
+        "explanation": "Amira states that vehicles must be parked in the field next to the gate."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "fires"
+        ],
+        "ref": "p1-23",
+        "explanation": "Amira explains that camp stoves are permitted, but open fires are strictly prohibited."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "glass"
+        ],
+        "ref": "p1-25",
+        "explanation": "Amira warns that glass containers are not allowed anywhere on site, so plastic or cans must be used."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A parks officer is giving a presentation to local residents about planned improvements to Bramley Park.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-1/part2-gGBp06fadrqzUmqpRzKMUYCDmvD54L.mp3",
+     "duration": 233.1,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.68,
+      "p2-01": 32.65,
+      "p2-02": 54.37,
+      "p2-03": 76.19,
+      "p2-04": 98.01,
+      "p2-n3": 115.76,
+      "p2-n4": 133.66,
+      "p2-05": 139.56,
+      "p2-06": 155.4,
+      "p2-07": 166.6,
+      "p2-08": 178.18,
+      "p2-09": 187.6,
+      "p2-10": 198.37,
+      "p2-n5": 213.32
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "When will the construction work on Bramley Park begin?",
+        "options": [
+         {
+          "key": "A",
+          "text": "March"
+         },
+         {
+          "key": "B",
+          "text": "May"
+         },
+         {
+          "key": "C",
+          "text": "October"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Ruth states that although March and October were suggested, construction will officially commence in May."
+       },
+       {
+        "number": 12,
+        "prompt": "What is the primary focus of the new redevelopment project?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Building a new cafe"
+         },
+         {
+          "key": "B",
+          "text": "Constructing an outdoor theatre"
+         },
+         {
+          "key": "C",
+          "text": "Upgrading the sports area"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-02",
+        "explanation": "While a cafe and amphitheatre were suggested, Ruth confirms that the priority budget goes entirely towards updating the sports facilities."
+       },
+       {
+        "number": 13,
+        "prompt": "What was the most common issue raised by visitors regarding car access?",
+        "options": [
+         {
+          "key": "A",
+          "text": "High parking fees"
+         },
+         {
+          "key": "B",
+          "text": "Lack of spaces for disabled drivers"
+         },
+         {
+          "key": "C",
+          "text": "Vehicular traffic on the main driveway"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "Ruth notes that while parking fees and disabled spaces were mentioned, the most frequent request was to restrict car access along the main driveway."
+       },
+       {
+        "number": 14,
+        "prompt": "What is recommended as the fastest way to register as a volunteer?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Phoning the local council office"
+         },
+         {
+          "key": "B",
+          "text": "Signing up on the online portal"
+         },
+         {
+          "key": "C",
+          "text": "Speaking to a park warden"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-04",
+        "explanation": "Ruth mentions the portal and park wardens, but explicitly says the quickest way to guarantee a place is to call the local council office directly."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What change is planned for each of the following park features? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Planned Changes",
+      "options": [
+       {
+        "key": "A",
+        "text": "It will be completely removed."
+       },
+       {
+        "key": "B",
+        "text": "It will be moved to a new location."
+       },
+       {
+        "key": "C",
+        "text": "It will be expanded in size."
+       },
+       {
+        "key": "D",
+        "text": "It will be closed during winter."
+       },
+       {
+        "key": "E",
+        "text": "It will be resurfaced."
+       },
+       {
+        "key": "F",
+        "text": "It will have new lighting installed."
+       },
+       {
+        "key": "G",
+        "text": "It will be available for private bookings."
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Children's playground",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-05",
+        "explanation": "The speaker mentions that the playground will be moved to a new location near the eastern entrance."
+       },
+       {
+        "number": 16,
+        "prompt": "Rose garden",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-06",
+        "explanation": "The rose garden will be expanded in size to fit more flower beds."
+       },
+       {
+        "number": 17,
+        "prompt": "Wooden pavilion",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-07",
+        "explanation": "The unsafe pavilion cannot be saved and will be completely removed."
+       },
+       {
+        "number": 18,
+        "prompt": "Tennis courts",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-08",
+        "explanation": "The maintenance team will ensure the tennis court area will be resurfaced."
+       },
+       {
+        "number": 19,
+        "prompt": "Central footpath",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-09",
+        "explanation": "The footpath will have new lighting installed along its length."
+       },
+       {
+        "number": 20,
+        "prompt": "Community hall",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-10",
+        "explanation": "The hall will be available for private bookings for meetings and events."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two undergraduate students, Chloe and Hiroshi, are discussing their upcoming presentation on the history of the postal service.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-1/part3-TdOjIibnoGX9otNR7ljVNHjzayio9Q.mp3",
+     "duration": 316.52,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.53,
+      "p3-01": 34.75,
+      "p3-02": 44.3,
+      "p3-03": 56.85,
+      "p3-04": 67.32,
+      "p3-05": 78.25,
+      "p3-06": 88.07,
+      "p3-07": 97.02,
+      "p3-08": 107.82,
+      "p3-09": 115.1,
+      "p3-10": 119.27,
+      "p3-11": 128.25,
+      "p3-12": 134.45,
+      "p3-13": 144.35,
+      "p3-14": 149.6,
+      "p3-15": 155.2,
+      "p3-16": 166.22,
+      "p3-n3": 173.77,
+      "p3-n4": 192.22,
+      "p3-17": 198.4,
+      "p3-18": 205,
+      "p3-19": 212.87,
+      "p3-20": 221.6,
+      "p3-21": 229.4,
+      "p3-22": 234.55,
+      "p3-23": 246.85,
+      "p3-24": 251.95,
+      "p3-25": 260.07,
+      "p3-26": 268.3,
+      "p3-27": 277.95,
+      "p3-28": 287.85,
+      "p3-n5": 296.63
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO benefits of early postal networks do the students agree to highlight in their introduction?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Expansion of international trade routes"
+       },
+       {
+        "key": "B",
+        "text": "Reduction in transportation costs"
+       },
+       {
+        "key": "C",
+        "text": "Connection of isolated rural communities"
+       },
+       {
+        "key": "D",
+        "text": "Increase in government security"
+       },
+       {
+        "key": "E",
+        "text": "Development of faster road infrastructure"
+       }
+      ],
+      "answer": [
+       "A",
+       "C"
+      ],
+      "ref": "p3-05",
+      "explanation": "Chloe explicitly confirms that connecting remote settlements (C) and expanding trade routes (A) are the two key impacts they agree to emphasize.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What aspect do the students decide to focus on for each historical postal system? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Aspects",
+      "options": [
+       {
+        "key": "A",
+        "text": "Its influence on public literacy and society"
+       },
+       {
+        "key": "B",
+        "text": "Its role as a profitable enterprise"
+       },
+       {
+        "key": "C",
+        "text": "Its limited availability to the general public"
+       },
+       {
+        "key": "D",
+        "text": "Its technological innovations in transport"
+       },
+       {
+        "key": "E",
+        "text": "The conflicting opinions among modern researchers"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Persian Royal Road",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-08",
+        "explanation": "Hiroshi notes that they should highlight the debate among historians regarding its actual efficiency, matching E."
+       },
+       {
+        "number": 24,
+        "prompt": "Roman Cursus Publicus",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-10",
+        "explanation": "Hiroshi mentions it was strictly for state officials and suggests emphasizing its restricted access, matching C."
+       },
+       {
+        "number": 25,
+        "prompt": "Thurn und Taxis system",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-13",
+        "explanation": "Chloe summarizes that they will focus on its commercial success as a private business model, matching B."
+       },
+       {
+        "number": 26,
+        "prompt": "Uniform Penny Post",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-16",
+        "explanation": "Hiroshi concludes that they will point out its profound effect on society and literacy rates, matching A."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "What do the students decide to use as their primary visual aid?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Illustrations of postage stamps"
+         },
+         {
+          "key": "B",
+          "text": "Maps of delivery routes"
+         },
+         {
+          "key": "C",
+          "text": "Photos of original postal equipment"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-20",
+        "explanation": "Hiroshi agrees with Chloe that authentic historical items (leather mailbags and brass horn signals) will be the most engaging visual choice."
+       },
+       {
+        "number": 28,
+        "prompt": "How do the students agree to structure their presentation delivery?",
+        "options": [
+         {
+          "key": "A",
+          "text": "One student presents the whole first half."
+         },
+         {
+          "key": "B",
+          "text": "They change speakers after every individual slide."
+         },
+         {
+          "key": "C",
+          "text": "They share the speaking time by alternating main sections."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-22",
+        "explanation": "Hiroshi suggests alternating main sections so they get equal talking time, which Chloe agrees sounds much smoother."
+       },
+       {
+        "number": 29,
+        "prompt": "What main point will the students make in their conclusion?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Traditional post will soon be completely obsolete."
+         },
+         {
+          "key": "B",
+          "text": "Postal networks are evolving to meet contemporary demands."
+         },
+         {
+          "key": "C",
+          "text": "E-commerce is causing a decline in overall postal revenues."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-26",
+        "explanation": "Hiroshi suggests summarizing how postal services adapt to modern consumer habits, which Chloe agrees with."
+       },
+       {
+        "number": 30,
+        "prompt": "What constraint did their tutor give them regarding timing?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The spoken presentation must not exceed fifteen minutes."
+         },
+         {
+          "key": "B",
+          "text": "The question session should last ten minutes."
+         },
+         {
+          "key": "C",
+          "text": "The total presentation slot is twenty-five minutes."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-28",
+        "explanation": "Because Dr Thorley specified leaving five minutes for questions, Hiroshi states they must strictly keep their actual speech under fifteen minutes."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture by an environmental science professor on how deforestation impacts global rainfall patterns.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-1/part4-xoCXThjr4SHwpHefrmRYeKNQXWypjG.mp3",
+     "duration": 467.77,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 37.25,
+      "p4-01": 43.33,
+      "p4-02": 91.05,
+      "p4-03": 135.8,
+      "p4-04": 180.8,
+      "p4-05": 220.36,
+      "p4-06": 260.84,
+      "p4-07": 299.39,
+      "p4-08": 338.72,
+      "p4-09": 375.78,
+      "p4-10": 414.36,
+      "p4-n3": 452.99
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Deforestation and Rainfall",
+      "lines": [
+       "## Atmospheric Mechanisms",
+       "Trees release vapour into the air through {31}.",
+       "Atmospheric pathways of water vapour are scientifically termed moisture {32}.",
+       "Microscopic particles of {33} help clouds condense over tropical forests.",
+       "## Local Impacts",
+       "The primary local outcome of clearing trees is severe {34}.",
+       "Deforested areas tend to experience sporadic {35} rather than gentle rain.",
+       "## Global Teleconnections",
+       "Amazonian deforestation leads to reduced yields of {36} crops in distant regions.",
+       "Deforestation in the Congo basin weakens seasonal {37} over the Indian Ocean.",
+       "## Solutions and Restoration",
+       "Restoration projects focus on planting {38} species rather than commercial plantations.",
+       "Restoration requires strong support and stewardship from {39} communities.",
+       "Disruptions to rainfall patterns will ultimately threaten global food {40}."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "transpiration"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer explains that trees drive climate patterns through transpiration by releasing moisture into the atmosphere."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "rivers"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer notes that while people call them sky rivers, the scientific term is moisture rivers."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "pollen"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer states that although many think dust is key, pollen acts as the primary seed for cloud droplets in tropical forests."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "drought"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer mentions that scholars predicted extreme heat, but the primary local consequence of tree removal is severe drought."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "storms"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer explains that instead of soft showers, deforested regions experience sporadic storms."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "wheat"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker notes early models blamed maize shortages, but researchers traced reduced yield in wheat crops to tropical tree clearance."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "monsoons"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer explains that initial studies pointed to coastal fog, but modeling confirmed seasonal monsoons suffer the most drastic reduction."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "native"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer states that while commercial pine or eucalyptus were popular, ecologists now emphasize native species."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "local"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker contrasts top-down government mandates with the indispensable role played by local communities."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "security"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer concludes that failure to address rainfall disruption will destabilize food security worldwide."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-12",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-11-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 11 December 2026",
@@ -3164,1546 +4719,6 @@
   ],
   "daily": "2026-12-11",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-10-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 10 December 2026",
-  "summary": "Booking a Wildlife Boat Trip · Walking Trail through the Glenwood Mining Heritage Area · Dissertation Plan on the Decline of High Streets · History of Street Lighting",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-10-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between a customer and a receptionist at a wildlife tour company. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "Good morning, Coastal Wildlife Tours. How can I help you today?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Hello, I'd like to book a boat trip to see the local wildlife, please. My name is Noah Thorpe.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "Certainly, Noah. Could I get your surname spelling, please?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Yes, it's Thorpe. T-H-O-R-P-E.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "Thank you. And which date were you thinking of?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "We were hoping to go on the eighteenth of July, but we can only make the nineteenth.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "That's fine, we have spaces available on the nineteenth of July.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Great. What time does the morning trip depart?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "We used to leave at ten o'clock, but the summer schedule departure is now ten thirty.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Ten thirty sounds perfect. How much is it per adult?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "The full price is thirty-five pounds, but if you book online it's thirty. Since you're calling, I can apply the discount, so it will be thirty pounds each.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Excellent. Where exactly does the boat depart from?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "It leaves from North Pier, not the central marina.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Got it, North Pier. And is there parking nearby?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "Yes, there's a dedicated car park right next to the pier, and parking is free for all tour passengers.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "That's very convenient.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "Just a few tips for your trip. It can get quite chilly out on the water, so bring a warm jacket.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Okay, jacket noted. What about footwear?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "Sensible shoes are best. High heels aren't allowed, and sandals can be slippery, so bring boots or trainers.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Right. Will we see many animals?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "You'll see plenty of seabirds, but the main attraction for most passengers is the group of seals on the sandbank.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Wonderful. Do you provide drinks on board?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Receptionist",
-       "gender": "female",
-       "text": "We sell hot tea and coffee, but we recommend passengers pack a snack as the trip lasts three hours.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Noah",
-       "gender": "male",
-       "text": "Okay, I'll make sure to bring something to eat. Thanks for your help!",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a heritage officer called Nadia talking to a group of visitors about a walking trail through an old mining district. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Welcome everyone to the Glenwood Mining Trail! Before we set off, I'd like to share a brief background. Mining here began in the eighteenth century, but the valley reached peak commercial activity during the Victorian era when copper extraction dominated the local economy. Although lead and tin were also mined briefly, it was copper that brought massive prosperity and led to the expansion of our settlement.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "When the main mines closed at the start of the twentieth century, the landscape was completely left to decay for decades. Many locals wanted to turn the valley into a modern housing development, and industrial developers proposed building a timber factory. However, the district council eventually decided to transform the entire area into a nature reserve, preserving the old ruins alongside native wildlife.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Regarding safety along the trail, please stay on the marked gravel paths at all times. While some visitors worry about falling rocks near the cliff edges, the main hazard actually comes from exposed tree roots that cross the footpaths after heavy rain. Old open shaft entrances have all been securely fenced off, so they pose no danger whatsoever.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "If you are interested in guided tours today, please note the schedule changes. We used to run tours every hour on the hour, but due to staffing changes, we now start precisely at quarter past ten. Please avoid waiting for the eleven o'clock slot, as that session has been reserved for a private school group.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Now let me run through the main spots you will encounter along the route. First is the Engine House ruins. While many historic buildings are closed for safety, this site is actively undergoing restoration work by specialists, so please observe from behind the wooden barrier.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Next, you will reach the Miners' Cottage museum. Inside, you can see authentic furniture from the nineteenth century, but to protect the fragile exhibits from light damage, photography is strictly prohibited inside the rooms.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Further up the hill is the Drainage Adit tunnel. It is quite long and completely dark inside, so flashlights are necessary to enter if you want to explore past the portal.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "As you head down towards the stream, you will pass the Old Quarry Lookout. The path leading up to this viewpoint has smooth ramps and level stone, meaning full wheelchair access is currently available all the way to the top terrace.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Near the midpoint of the loop is the Smelting Mill clearing. It's a broad, grassy area surrounded by trees where wooden picnic tables are provided for visitors wishing to rest and take lunch.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Nadia",
-       "gender": "female",
-       "text": "Finally, the Black Crags section leads up a steep cliff side. The surface is slick and rocky, so sturdy footwear is strictly required for anyone attempting this upper portion of the track.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students, Sam and Grace, discussing their project proposal on the decline of local high streets. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Hi Sam, we really need to finalize our dissertation focus on why local high streets are declining.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Right. We've got five main factors listed here: high business rates, parking fees, online shopping competition, lack of store variety, and poor public transport links.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "I initially thought business rates were the main driver, but recent reports show many councils actually froze them last year.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "True, and although transport links come up in local surveys, most shoppers say buses run frequently enough.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "What about parking fees? Small traders constantly complain that expensive parking deters customers.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, I agree, that's definitely a crucial factor we must include in our primary focus.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "And we can't ignore online shopping competition; the statistics on e-commerce growth over the last decade are undeniable.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Absolutely. Lack of store variety is an issue, but it's really a symptom of those other two main drivers.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Okay, so parking costs and online retail are our two key drivers. Now, let's look at the sources we plan to use for our literature review.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "First, the council planning reports from 2020.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "They contain good local figures, but the statistical methodology they used is quite flawed, so we shouldn't rely on them.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Fair point. What about Dr Thorley's journal article on retail trends?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "It provides brilliant historical context, but it's twenty years old now, so it lacks up-to-date data.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Right, outdated information. Next is the national high street survey published last year.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "I looked through that. It covers fifty major towns and offers really thorough analysis across every region.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Great, so that's a comprehensive resource. Finally, the local chamber of commerce interview transcripts.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "They're interesting, but because they only represent business owners' views, the conclusions are somewhat biased.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Now, let's talk about the case study for our field research. I thought we could analyze Oakhaven, but it's mostly residential.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "I suggested Millfield at first because of its large shopping centre, but actually, Westbridge would be ideal since it recently redeveloped its market square to attract shoppers.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "You're right, Westbridge offers the best example of recent structural changes.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "How should we gather data from shoppers in Westbridge? I considered online questionnaires, but elderly shoppers might be missed.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "We could host a focus group, but recruiting participants takes weeks. Let's do face-to-face interviews on the street instead.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Agreed, intercept interviews will give us a direct and representative sample.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "What about the deadline for our first draft? The tutor suggested mid-October, but that gives us very little time after interviews.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "I thought end of November would be safer, but the department guidelines strictly state all draft submissions must be turned in by early November.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Early November it is, then. We'll have to work efficiently.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Finally, how should we divide the final presentation responsibilities?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "I can handle the slide design, and you can present the data analysis section.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Actually, I think it's better if we present all sections jointly to show equal contribution, though you can still format the slides beforehand.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "That sounds fair. Joint presentation works best.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture about the history of street lighting. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we will be looking at the fascinating history of street lighting, from early private initiatives to modern electric grids. Before organised municipal lighting existed, walking through towns at night was fraught with danger. In medieval Europe, citizens were expected to hang lanterns outside their homes, but this was rarely enforced. Instead, wealthy individuals relied on hired guide boys, known as link-boys, who carried torches made from bundles of wood or rope dipped in pitch. However, these crude torches produced thick smoke and posed a major risk of fire to timber buildings.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "By the seventeenth century, major European cities began passing formal regulations. Paris was a pioneer in this regard, installing oil lanterns across its main thoroughfares in 1667. These early lanterns used tallow, which was essentially animal fat, as their primary fuel source, though vegetable oil was also experimented with briefly. Although tallow was cheap, it emitted a foul odour and provided only a dim flicker. Nonetheless, city officials noted that crime rates dropped significantly in lit areas, proving that public illumination served a vital social purpose beyond basic navigation.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The eighteenth century brought significant technical improvements to oil lamps, particularly with the introduction of glass reflectors and glass chimneys that magnified brightness. However, maintaining these lamps required immense labor. Towns employed lamplighters who had to climb ladders each evening to ignite the lamps and return at dawn to extinguish them. The most demanding part of their daily routine was cleaning, as soot built up quickly inside the glass enclosures. If the soot was not removed regularly, the light output decreased by more than half, making daily maintenance crucial.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "A true revolution in street lighting occurred at the turn of the nineteenth century with the development of gas lighting. The Scottish engineer William Murdoch demonstrated the practical application of coal gas, leading to the world's first public gas streetlights being installed on Pall Mall in London in 1807. Gas lighting provided a far brighter and more reliable glow than oil. By the 1820s, gas pipes were buried beneath city pavements, creating centralized municipal energy networks that transformed urban night life and allowed factories to operate evening shifts.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Despite its overwhelming success, gas lighting was not without severe drawbacks. The distribution networks were prone to leaks, which frequently caused dangerous explosions. Furthermore, burning coal gas released harmful pollutants into the air, including ammonia and sulphur. Inside homes and narrow streets, gas flames consumed oxygen rapidly, often leaving residents with headaches and dizziness. Despite these health hazards, gas remained the dominant form of street illumination for nearly a century because no viable alternative existed until the advent of practical electricity.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In the late 1870s, electric lighting made its public debut in the form of arc lamps. Russian engineer Paul Jablochkoff developed an arc lamp known as the 'electric candle', which was used to illuminate the Avenue de l'Opéra in Paris in 1878. These arc lamps produced an intensely bright, intense white light. While ideal for broad avenues and public squares, they were far too harsh for narrow residential streets. Additionally, the carbon rods in arc lamps burned down rapidly and required frequent replacement, making them expensive to maintain.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The breakthrough for residential street lighting came with Thomas Edison and Joseph Swan, who independently developed the incandescent filament bulb. Unlike arc lamps, incandescent bulbs produced a soft, warm light that was safe and pleasant for smaller urban spaces. The key to making these bulbs long-lasting was finding the right filament material. After testing thousands of organic fibers, Edison settled on carbonized bamboo, which could burn for over a thousand hours without snapping. This innovation made widespread residential electrification commercially feasible.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "As electric street lighting spread rapidly during the early twentieth century, cities began to recognize new, unintended consequences. The continuous illumination disrupted natural ecological cycles, particularly for nocturnal animals and migratory birds. Furthermore, astronomers found it increasingly difficult to observe celestial bodies due to artificial glow in the sky. To address this issue, modern lighting designers now prioritize shielding on street fixtures. Proper shielding directs light downward onto roads and footpaths, preventing waste heat and reducing light pollution while preserving visibility for drivers and pedestrians.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man phones a wildlife tour company to book a boat trip to see seals and seabirds.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-1/part1-VO79kWneU1AJSgbqiQUIcLrr9BqHmw.mp3",
-     "duration": 209.98,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 26.45,
-      "p1-01": 31.98,
-      "p1-02": 37.48,
-      "p1-03": 44.4,
-      "p1-04": 49.2,
-      "p1-05": 53.1,
-      "p1-06": 56.85,
-      "p1-07": 62.85,
-      "p1-08": 67.9,
-      "p1-09": 72.05,
-      "p1-10": 78.52,
-      "p1-11": 83.5,
-      "p1-12": 93.47,
-      "p1-13": 98.15,
-      "p1-14": 102.45,
-      "p1-15": 106.87,
-      "p1-16": 114.15,
-      "p1-n3": 118.55,
-      "p1-n4": 136.8,
-      "p1-17": 142.42,
-      "p1-18": 149.22,
-      "p1-19": 153.6,
-      "p1-20": 161.1,
-      "p1-21": 164.57,
-      "p1-22": 172.22,
-      "p1-23": 176.1,
-      "p1-24": 183.35,
-      "p1-n5": 190.1
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Coastal Wildlife Tour Booking Form",
-      "lines": [
-       "Customer surname: {1}",
-       "Date of trip: {2} July",
-       "Departure time: {3} am",
-       "Cost per person: £ {4}",
-       "Departure point: {5} Pier",
-       "Parking fee: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorpe"
-        ],
-        "ref": "p1-04",
-        "explanation": "Noah spells his surname as T-H-O-R-P-E."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "19th",
-         "19",
-         "nineteenth"
-        ],
-        "ref": "p1-07",
-        "explanation": "Noah mentions the 18th first, but confirms they can only go on the 19th of July."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "10.30",
-         "10:30"
-        ],
-        "ref": "p1-09",
-        "spokenDifferently": true,
-        "explanation": "The receptionist explains that while they used to leave at 10.00, the departure time is now 10.30."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "30",
-         "thirty"
-        ],
-        "ref": "p1-11",
-        "explanation": "The full standard price is 35 pounds, but with the discount applied the price is 30 pounds."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "North"
-        ],
-        "ref": "p1-13",
-        "explanation": "The receptionist states the boat leaves from North Pier, distinguishing it from the central marina."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "free"
-        ],
-        "ref": "p1-15",
-        "explanation": "The receptionist notes that parking in the adjacent car park is free for tour passengers."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Trip Details and Advice",
-      "lines": [
-       "Must wear a warm {7} on the boat",
-       "Recommended footwear: trainers or {8}",
-       "Main wildlife sight: a colony of {9}",
-       "Passengers should bring a {10} for the 3-hour trip"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "jacket"
-        ],
-        "ref": "p1-17",
-        "explanation": "The receptionist recommends bringing a warm jacket because it gets chilly on the water."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "boots"
-        ],
-        "ref": "p1-19",
-        "explanation": "The receptionist warns against heels and sandals, advising passengers to bring boots or trainers."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "seals"
-        ],
-        "ref": "p1-21",
-        "explanation": "Although seabirds are visible, the receptionist highlights seals as the main attraction."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "snack"
-        ],
-        "ref": "p1-23",
-        "explanation": "Hot drinks are sold on board, but passengers are advised to pack a snack."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A local heritage officer, Nadia, gives a talk to visitors about a walking trail through an old mining area.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-1/part2-Wbv5QfmKtqWsGZHRZnWh1nomO94Qbt.mp3",
-     "duration": 262.06,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 27.8,
-      "p2-01": 33.8,
-      "p2-02": 61.39,
-      "p2-03": 87.95,
-      "p2-04": 111.16,
-      "p2-n3": 133.78,
-      "p2-n4": 151.6,
-      "p2-05": 157.5,
-      "p2-06": 175.94,
-      "p2-07": 191.06,
-      "p2-08": 202.01,
-      "p2-09": 216.76,
-      "p2-10": 228.93,
-      "p2-n5": 242.28
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What primary resource drove the economic prosperity of the valley during the Victorian era?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Lead"
-         },
-         {
-          "key": "B",
-          "text": "Copper"
-         },
-         {
-          "key": "C",
-          "text": "Tin"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Nadia states that although lead and tin were mined briefly, copper was the resource that brought massive prosperity and dominated the local economy."
-       },
-       {
-        "number": 12,
-        "prompt": "What was the former mining site eventually converted into?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A housing estate"
-         },
-         {
-          "key": "B",
-          "text": "A timber factory"
-         },
-         {
-          "key": "C",
-          "text": "A nature reserve"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Nadia mentions that proposals for housing and a timber factory were rejected, and the council decided to transform the area into a nature reserve."
-       },
-       {
-        "number": 13,
-        "prompt": "What does the speaker highlight as the primary hazard for walkers along the trail?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Exposed tree roots"
-         },
-         {
-          "key": "B",
-          "text": "Falling rocks"
-         },
-         {
-          "key": "C",
-          "text": "Open mine shafts"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Nadia clarifies that while people worry about rocks and open shafts are fenced off, the main hazard comes from exposed tree roots crossing footpaths."
-       },
-       {
-        "number": 14,
-        "prompt": "What time does the morning public guided tour begin?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Ten o'clock"
-         },
-         {
-          "key": "B",
-          "text": "Quarter past ten"
-         },
-         {
-          "key": "C",
-          "text": "Eleven o'clock"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-04",
-        "explanation": "Nadia explains that tours no longer start at ten o'clock, and the eleven o'clock slot is private, so the public tour starts precisely at quarter past ten."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What activity or restriction applies to each of the following locations along the trail? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Trail Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "Picnic tables are provided for visitors"
-       },
-       {
-        "key": "B",
-        "text": "Sturdy footwear is strictly required"
-       },
-       {
-        "key": "C",
-        "text": "Photography is prohibited inside"
-       },
-       {
-        "key": "D",
-        "text": "Flashlights are necessary to enter"
-       },
-       {
-        "key": "E",
-        "text": "Wheelchair access is currently available"
-       },
-       {
-        "key": "F",
-        "text": "Restoration work is currently taking place"
-       },
-       {
-        "key": "G",
-        "text": "Audio guides can be picked up here"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Engine House",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-05",
-        "explanation": "Nadia explains that the Engine House is actively undergoing restoration work."
-       },
-       {
-        "number": 16,
-        "prompt": "Miners' Cottage",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "Nadia states that photography is strictly prohibited inside the Miners' Cottage museum."
-       },
-       {
-        "number": 17,
-        "prompt": "Drainage Adit",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-07",
-        "explanation": "Nadia says that because the tunnel is completely dark, flashlights are necessary to enter."
-       },
-       {
-        "number": 18,
-        "prompt": "Old Quarry Lookout",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-08",
-        "explanation": "Nadia notes that smooth ramps mean full wheelchair access is currently available at the viewpoint."
-       },
-       {
-        "number": 19,
-        "prompt": "Smelting Mill clearing",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-09",
-        "explanation": "Nadia mentions that picnic tables are provided for visitors in this clearing."
-       },
-       {
-        "number": 20,
-        "prompt": "Black Crags section",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-10",
-        "explanation": "Nadia states that due to the slick rocky path, sturdy footwear is strictly required."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Sam and Grace, discussing their dissertation plan on the decline of local high streets.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-1/part3-N54QWxPWCBCicIVbyMS8h15e8vhLvz.mp3",
-     "duration": 324.35,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.18,
-      "p3-01": 33.4,
-      "p3-02": 41.18,
-      "p3-03": 53.88,
-      "p3-04": 62.63,
-      "p3-05": 71.07,
-      "p3-06": 78.45,
-      "p3-07": 85.92,
-      "p3-08": 95.27,
-      "p3-09": 103.8,
-      "p3-10": 114,
-      "p3-11": 118.9,
-      "p3-12": 127.47,
-      "p3-13": 133.85,
-      "p3-14": 141.4,
-      "p3-15": 149.4,
-      "p3-16": 157.72,
-      "p3-17": 165.82,
-      "p3-n3": 175,
-      "p3-n4": 193.45,
-      "p3-18": 199.55,
-      "p3-19": 208.77,
-      "p3-20": 220.7,
-      "p3-21": 227.42,
-      "p3-22": 236.05,
-      "p3-23": 245.65,
-      "p3-24": 251.57,
-      "p3-25": 261.27,
-      "p3-26": 271.45,
-      "p3-27": 276.57,
-      "p3-28": 281.97,
-      "p3-29": 288.62,
-      "p3-30": 298.3,
-      "p3-n5": 304.4
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO drivers of high street decline do the students agree to focus on in their research?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "High business rates"
-       },
-       {
-        "key": "B",
-        "text": "Expensive parking fees"
-       },
-       {
-        "key": "C",
-        "text": "Online shopping competition"
-       },
-       {
-        "key": "D",
-        "text": "Lack of store variety"
-       },
-       {
-        "key": "E",
-        "text": "Poor public transport links"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-07",
-      "explanation": "In line 6 and line 7, Sam and Grace agree to focus on parking fees and online shopping competition.",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What decision do the students make about each of the following research sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Decisions",
-      "options": [
-       {
-        "key": "A",
-        "text": "It contains biased conclusions."
-       },
-       {
-        "key": "B",
-        "text": "It provides a comprehensive overview."
-       },
-       {
-        "key": "C",
-        "text": "It relies on flawed methodology."
-       },
-       {
-        "key": "D",
-        "text": "It lacks up-to-date data."
-       },
-       {
-        "key": "E",
-        "text": "It focuses on irrelevant locations."
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Council planning reports",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-11",
-        "explanation": "Grace states that the council planning reports used a flawed statistical methodology."
-       },
-       {
-        "number": 24,
-        "prompt": "Dr Thorley's journal article",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-13",
-        "explanation": "Grace mentions that the article is twenty years old and lacks up-to-date data."
-       },
-       {
-        "number": 25,
-        "prompt": "National high street survey",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-15",
-        "explanation": "Sam agrees that the survey is a comprehensive resource covering fifty major towns."
-       },
-       {
-        "number": 26,
-        "prompt": "Chamber of commerce transcripts",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-17",
-        "explanation": "Grace points out that the interview transcripts present biased conclusions because they only represent business owners."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "Which town do the students choose for their primary case study?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Oakhaven"
-         },
-         {
-          "key": "B",
-          "text": "Millfield"
-         },
-         {
-          "key": "C",
-          "text": "Westbridge"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-20",
-        "explanation": "They decide on Westbridge because of its recent market square redevelopment, ruling out Oakhaven and Millfield."
-       },
-       {
-        "number": 28,
-        "prompt": "What method of data collection do the students select for shoppers?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Online questionnaires"
-         },
-         {
-          "key": "B",
-          "text": "Face-to-face interviews"
-         },
-         {
-          "key": "C",
-          "text": "Focus groups"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-23",
-        "explanation": "They decide to conduct face-to-face (intercept) interviews on the street, rejecting online questionnaires and focus groups."
-       },
-       {
-        "number": 29,
-        "prompt": "When do the students agree to submit their first dissertation draft?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Mid-October"
-         },
-         {
-          "key": "B",
-          "text": "Early November"
-         },
-         {
-          "key": "C",
-          "text": "End of November"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-26",
-        "explanation": "Grace notes that departmental guidelines strictly require submission by early November."
-       },
-       {
-        "number": 30,
-        "prompt": "How do the students decide to deliver their final presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Divide the speaking topics equally between them"
-         },
-         {
-          "key": "B",
-          "text": "Have Grace deliver the main data analysis section alone"
-         },
-         {
-          "key": "C",
-          "text": "Present all sections jointly together"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-29",
-        "explanation": "Grace suggests presenting all sections jointly to show equal contribution, and Sam agrees."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture on the history and evolution of street lighting.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-1/part4-o6LOVypApZ8zxGiJIITXIIIjnp7aXC.mp3",
-     "duration": 381.44,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 34.53,
-      "p4-01": 40.6,
-      "p4-02": 82.53,
-      "p4-03": 125.18,
-      "p4-04": 164.14,
-      "p4-05": 203.27,
-      "p4-06": 243.07,
-      "p4-07": 282.23,
-      "p4-08": 321.21,
-      "p4-n3": 366.67
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Notes on the History of Street Lighting",
-      "lines": [
-       "## Early Methods",
-       "Early street illumination relied on torches, which produced smoke and posed a danger of {31}.",
-       "Paris introduced public lanterns using {32} fat as fuel.",
-       "## Oil Lamp Era",
-       "The primary daily task for lamplighters was {33} the glass on oil lamps.",
-       "## Gas Lighting Revolution",
-       "Gas streetlights were first tested publicly in London on {34} Mall.",
-       "Gas lighting required an extensive network of underground {35}.",
-       "## Drawbacks of Gas",
-       "Gas leaks created a risk of unexpected {36}.",
-       "## Electric Arc Lamps",
-       "Arc lamps were too bright for small streets, making them better suited for a public {37}.",
-       "Early arc lamps were costly because the carbon {38} had to be replaced often.",
-       "## Incandescent Bulbs",
-       "Edison discovered that carbonized {39} made a durable filament for incandescent bulbs.",
-       "## Modern Developments",
-       "Modern street fixtures utilize {40} to minimize light pollution."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "fire"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer explains that crude torches carried by link-boys produced smoke and 'posed a major risk of fire'."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "animal"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer states that tallow was 'essentially animal fat'."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "cleaning"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer notes that the most demanding part of the routine was 'cleaning' soot off the glass enclosures."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "Pall"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer mentions that the first public gas streetlights were installed on 'Pall Mall in London'."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "pipes"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer notes that 'gas pipes were buried beneath city pavements'."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "explosions"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer states that gas leaks 'frequently caused dangerous explosions'."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "squares"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer mentions arc lamps were ideal for broad avenues and 'public squares'."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "rods"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer explains that the 'carbon rods' in arc lamps burned down rapidly and needed frequent replacement."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "bamboo"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer states that Edison settled on 'carbonized bamboo' as a long-lasting filament material."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "shielding"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer mentions that lighting designers now prioritize 'shielding' on fixtures to direct light downward."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-10",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-10-2",
