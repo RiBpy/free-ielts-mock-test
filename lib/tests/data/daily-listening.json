@@ -1555,6 +1555,1545 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-12-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 12 December 2026",
+  "summary": "Furniture Restoration Course Enquiry · Home-Swap Holiday Club Presentation · Group Assignment on Open-Plan Office Noise · The Development of Urban Public Transport",
+  "questionCount": 40,
+  "durationMinutes": 22,
+  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-12-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a woman telephoning a community college receptionist to ask about an evening course in furniture restoration. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Good afternoon, Redford Community College. Leo speaking. How can I help you?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Hello. I am calling to ask about your evening classes. I am particularly interested in the furniture restoration module.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Certainly. Let me take down a few details first. Can I have your full name, please?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Yes, it is Elena Thorley. That is E. L. E. N. A. and the surname is T. H. O. R. L. E. Y.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Thank you, Ms Thorley. And what is the best telephone number to contact you on?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "My home number is 01632 960144, but my mobile is much better. That is 07700 900352.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Got it. Now, regarding the furniture restoration course, we have two levels: introductory and advanced. Which one were you looking for?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Definitely the introductory one. I have never done any woodwork before.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Right. That course runs for eight weeks. It starts next month on the 12th of October. Oh, wait, sorry, that is the pottery class. The restoration course begins on the 14th of October.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "The 14th of October, fine. And what time do the sessions start?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "They run from 6.30 to 8.30 every Thursday evening.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "That suits me well. Where are the classes held? Is it in the main campus building?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "No, the main building is for theory subjects. The craft classes take place in the workshop at the back of the campus.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Okay, the workshop. And how much does the course cost?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "The standard fee is 150 pounds, but if you book before the end of this week, there is an early bird price of 135 pounds.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Oh, wonderful! I will definitely register today then.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Before you register, there are just a few requirements for the first day. All students must wear protective boots in the room for safety.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Are trainers acceptable? I do not own work boots.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "No, trainers are not allowed due to safety regulations. You must have proper boots with hard toes.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Fair enough. Do I need to buy any specific tools, like chisels or saws?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "The college provides all heavy equipment and hand tools. However, you should bring your own apron to protect your clothes from varnish and stain.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "I can easily bring an apron. Is there a textbook we need to read?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "There is no set textbook, but the tutor recommends bringing a notebook so you can write down practical tips and techniques during demonstrations.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "That makes sense. Can I bring my own small piece of furniture to work on?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Leo",
+       "gender": "male",
+       "text": "Yes, from week three onwards. For the first two sessions, everyone practices on a wooden frame supplied by the tutor.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Elena",
+       "gender": "female",
+       "text": "Great. Thank you so much for your help!",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a presentation about a home-swap holiday scheme. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Hello everyone, my name is Priya and I'd like to welcome you all to our annual orientation for the International Home Exchange Network. When our organisation was founded thirty years ago, it catered exclusively to retired couples looking for long winter breaks. Over the decades, however, our membership demographic shifted dramatically towards young families, though currently it is working professionals without children who make up the largest proportion of active home-swappers.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Before you list your property on our directory, it is essential to prepare your house properly. While many hosts think they ought to completely redecorate or hire professional cleaners, we actually advise against spending money unnecessarily. What we do require from every participant is to clear out personal paperwork and confidential documents to guarantee security during the exchange period.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Regarding vehicle swapping during your stay, our policy is very specific. Although many guests ask if petrol costs are included in the agreement, those must always be settled independently by the driver. The primary benefit of opting into our official car-swap program is that our legal insurance covers all foreign drivers automatically, eliminating the need to arrange temporary cover with private insurers.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "If any emergency arises while you are staying in your guest property, your first step should not be calling our headquarters, as our telephone team only handles general bookings. Instead, you ought to contact the designated local coordinator whose details are listed on the kitchen noticeboard in every home. Only if they are completely unreachable should you resort to contacting the property owner directly.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Now let us take a look at some of our most popular destinations for home swaps this year. First, the Lakeside Cottage in Westshire. While many visitors expect it to be a quiet retreat for reading, its position right next to mountain trails and water activity centres makes it a top choice for people passionate about outdoor sports.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Next up is the Central City Apartment in London. It is situated right in the heart of the cultural district, and guests love the fact that there is no need to hire a car, given that train and bus stops are directly on its doorstep.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Moving on to the Coastal Villa in Devon. This property is particularly popular during the summer holidays, so if you are planning to secure a stay here, you will certainly need to make your reservation many months ahead of time.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Then we have the Farmhouse Retreat in Yorkshire. Unlike urban apartments that have strict rules against animals, this home has enclosed grounds and welcoming facilities, making it completely suitable for those traveling with domestic pets.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Another favourite is the Historic Townhouse in Edinburgh. Located in the old quarter, guests staying here can easily walk to famous castles and ancient structures within minutes.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Priya",
+       "gender": "female",
+       "text": "Finally, the Riverside Bungalow in Norfolk offers a unique extra for visitors; the hosts leave several well-maintained pushbikes in the shed for guests to use free of charge throughout their trip.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Victor and Wen, discussing a group assignment on open-plan office noise. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Hi Wen, we really need to finalize the outline for our research report on open-plan office acoustic design.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Yes, Victor. I was reviewing our initial survey results. Before we write the main section, which two specific workplace challenges should we focus on as the primary drivers of stress?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Well, some workers complained about temperature fluctuations, but that is not related to acoustics. Others mentioned lighting levels, but again, that is outside our scope.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "That's true. However, continuous background chatter from colleagues was overwhelmingly cited as the top acoustic issue causing concentration loss.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "I agree completely, background conversations definitely need to be highlighted. And what about phone calls on speaker mode? That was also heavily criticized for interrupting deep focus.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Exactly. Machinery noise like printers didn't bother people as much as expected, so let's definitely select background conversations and phone call disruptions.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Great. Now, let's go through the four acoustic solutions we researched and decide what to do with each one in our presentation.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "First, sound-absorbing ceiling tiles. I thought we could analyze them, but Dr. Aris already covered them in detail during last week's lecture.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Right, so there's no point repeating that. Let's omit sound-absorbing ceiling tiles entirely.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Agreed. What about desk dividers? I prepared a comprehensive case study on felt partitions.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "That sounds ideal. Let's include desk dividers as our main case study example.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Perfect. Next is white noise machines. I found contradictory evidence about whether masking sound actually improves focus.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "In that case, we should critically evaluate white noise machines in the discussion section rather than presenting them as a proven solution.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Good idea. Finally, designated quiet zones. Should we draft guidelines for those?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "We don't have enough time to write full guidelines, but we ought to recommend designated quiet zones for further research at the end of our paper.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "That makes sense.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Now, about the practical experiment part of our assignment. Where should we conduct our noise measurements?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "I initially suggested the campus library, but it's far too quiet. Then I thought about the student union cafe, but the traffic there is too unpredictable. I think the administrative study hall is the best choice because it has a steady open-plan layout.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "You're right, the administrative study hall gives us the most realistic environment for testing.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "How many participant responses do we need for the questionnaire section?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "I hoped we could collect fifty, but that might take too long. My supervisor suggested thirty, but looking at our schedule, forty is a realistic target that still gives us reliable data.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Okay, let's aim for forty completed surveys.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Who is going to analyze the decibel tracking data?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "I was thinking we could ask a statistics tutor to do it, or use automated software. But actually, it would be much better practice if we process the raw sound levels ourselves.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "I agree, doing the data analysis ourselves will help us understand the findings better.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Finally, when should we submit the draft to Dr. Aris for feedback?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "The final deadline is Friday, so I proposed Wednesday. But Dr. Aris mentioned he is out of the office on Thursday, so sending it on Tuesday gives him enough time to review it.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Wen",
+       "gender": "female",
+       "text": "Tuesday sound perfect then.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture on the history of urban public transport systems. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning everyone. Today we shall explore how urban transit evolved from basic horse-drawn carriages to modern rapid transit networks. In the early nineteenth century, most city dwellers walked to work, but as urban areas expanded, public omnibus services emerged. The earliest forms relied on horses, but urban planners soon realised that wooden wheels created excessive noise and friction on cobblestone roads. To solve this, operators laid metal tracks into streets. Although iron was initially tested, steel proved far more durable, significantly improving ride smoothness and speed.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "As urban populations surged, horse-drawn omnibuses struggled with efficiency, leading to the adoption of steam power for suburban commuter lines. However, steam locomotives produced dense smoke, which caused severe pollution in enclosed spaces. Consequently, engineers turned their attention to electricity during the late 1800s. Electric streetcars quickly transformed urban travel by providing clean and quiet transit. Operators quickly discovered that reliable power was essential; early battery trials failed, so overhead wires became the standard method for distributing electrical energy.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "With surface streets becoming intensely congested by cars, pedestrians, and streetcars, cities searched for alternative spaces. London pioneered the solution by constructing underground railways. Excavating tunnels beneath established neighbourhoods posed enormous engineering hurdles. Builders initially used cut-and-cover methods, but to tunnel deeper without disrupting surface structures, they developed the protective shield. This heavy steel cylinder allowed workers to dig through soft clay safely, laying the groundwork for deep-level tube lines.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Funding these ambitious infrastructure projects required novel economic strategies. While early omnibuses were privately owned and funded solely through passenger fares, underground networks demanded immense capital investment. Municipal governments began offering subsidies to transit companies to guarantee completion. Furthermore, planners realized that transport hubs boosted property values. Transit authorities acquired surrounding land before building stations, later selling or leasing it to developers to generate long-term income.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Passenger management also underwent major changes during the twentieth century. Early systems required conductors to collect cash and issue paper tickets manually, which caused massive delays at busy stops. To streamline boarding, cities introduced automated turnstiles at station entry points. Passengers initially inserted metal tokens into these gates to gain entry, reducing queuing time significantly. Later, paper magnetic cards replaced tokens, paved the way for modern contactless payment systems.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Urban transport networks also exerted a profound influence on city geography. Before affordable public transit, workers had to live near factories and downtown business districts, resulting in severe overcrowding. The expansion of suburban railway lines allowed middle-class families to move away from polluted central districts. This shift led to the rapid growth of the suburbs, altering land use patterns permanently and establishing the modern pattern of daily commuting.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Safety standards evolved alongside technological advancements. Early streetcars suffered frequent collisions due to ineffective mechanical brakes. The invention of pneumatic braking systems, powered by compressed air, dramatic reduced accidents and allowed trains to travel safely at higher speeds. Additionally, central control rooms were established, where signal operators monitored train positions using electronic displays to prevent collisions on shared tracks.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Looking back, the evolution of public transit reveals a constant interplay between technology, governance, and urban design. Modern planners continue to draw lessons from nineteenth-century innovations as they design zero-emission transit networks for growing metropolises. Tomorrow we will examine specific case studies from South America and Asia to see how these historic principles apply to modern Bus Rapid Transit systems. Thank you for your attention.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman called Elena calls a community college receptionist named Leo to enquire about evening classes in furniture restoration.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-2/part1-1Y6czO2E5JxstkTZE2GFaOXTZDVlcW.mp3",
+     "duration": 264.5,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 27.33,
+      "p1-01": 32.85,
+      "p1-02": 38.73,
+      "p1-03": 47.1,
+      "p1-04": 52.85,
+      "p1-05": 60.68,
+      "p1-06": 66.93,
+      "p1-07": 81.27,
+      "p1-08": 89.67,
+      "p1-09": 95.17,
+      "p1-10": 106.77,
+      "p1-11": 112.17,
+      "p1-12": 118.55,
+      "p1-13": 124.65,
+      "p1-14": 132.22,
+      "p1-15": 136.92,
+      "p1-16": 146.65,
+      "p1-n3": 152.8,
+      "p1-n4": 171,
+      "p1-17": 176.62,
+      "p1-18": 185.32,
+      "p1-19": 190,
+      "p1-20": 196.85,
+      "p1-21": 202.55,
+      "p1-22": 211.62,
+      "p1-23": 216.92,
+      "p1-24": 226.22,
+      "p1-25": 231.82,
+      "p1-26": 239.72,
+      "p1-n5": 244.65
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Furniture Restoration Course Details",
+      "lines": [
+       "Surname: {1}",
+       "Contact number: {2}",
+       "Start date: {3} October",
+       "Start time: {4} pm",
+       "Location: {5} building",
+       "Discounted fee: £ {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Elena spells out her surname letter by letter as T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "07700 900352",
+         "07700900352"
+        ],
+        "ref": "p1-06",
+        "explanation": "Elena mentions her home phone first, but clarifies that her mobile is much better and gives 07700 900352."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "14th",
+         "14",
+         "fourteenth"
+        ],
+        "ref": "p1-06",
+        "explanation": "Leo initially mentions the 12th of October for pottery, but corrects himself to say the restoration course begins on the 14th of October."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "6.30",
+         "6:30"
+        ],
+        "ref": "p1-11",
+        "explanation": "Leo confirms the sessions run from 6.30 to 8.30 pm."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "workshop"
+        ],
+        "ref": "p1-13",
+        "explanation": "Leo states that craft classes take place in the workshop, not the main building."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "135"
+        ],
+        "ref": "p1-15",
+        "explanation": "Leo explains that while the standard fee is 150 pounds, the early bird price for booking this week is 135 pounds."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Course Requirements and Equipment",
+      "lines": [
+       "Must wear protective {7} in the workshop.",
+       "Students should bring their own {8} to class.",
+       "Recommended to take notes in a {9}.",
+       "First two weeks will involve practicing on a wooden {10}."
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "boots"
+        ],
+        "ref": "p1-17",
+        "explanation": "Leo explains that safety rules require protective boots; Elena asks about trainers, but Leo confirms trainers are not allowed."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "apron"
+        ],
+        "ref": "p1-21",
+        "explanation": "Leo states that tools are provided, but students should bring their own apron to protect clothes."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "notebook"
+        ],
+        "ref": "p1-23",
+        "explanation": "Leo mentions there is no textbook required, but recommends bringing a notebook for practical tips."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "frame"
+        ],
+        "ref": "p1-25",
+        "explanation": "Leo says students can bring personal items later, but for the first two sessions everyone practices on a wooden frame."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a representative from a home-swap holiday organisation giving advice to new members.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-2/part2-7Xnzby4814oVhXQlDNPhFfJojvuvvV.mp3",
+     "duration": 275.79,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 24.1,
+      "p2-01": 30.08,
+      "p2-02": 60.39,
+      "p2-03": 86.28,
+      "p2-04": 113.27,
+      "p2-n3": 140.96,
+      "p2-n4": 158.86,
+      "p2-05": 164.76,
+      "p2-06": 186,
+      "p2-07": 201.02,
+      "p2-08": 215.29,
+      "p2-09": 230.86,
+      "p2-10": 242.33,
+      "p2-n5": 256.01
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Which group currently makes up the largest proportion of network members?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Retired couples"
+         },
+         {
+          "key": "B",
+          "text": "Young families"
+         },
+         {
+          "key": "C",
+          "text": "Working professionals"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "Priya explains that although it started with retired couples and shifted to young families, currently working professionals without children make up the largest proportion."
+       },
+       {
+        "number": 12,
+        "prompt": "What must members do before hosting their first exchange?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Redecorate the property"
+         },
+         {
+          "key": "B",
+          "text": "Remove confidential paperwork"
+         },
+         {
+          "key": "C",
+          "text": "Hire a professional cleaning service"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Priya notes that redecorating or professional cleaning is unnecessary, but clearing out personal paperwork and confidential documents is required."
+       },
+       {
+        "number": 13,
+        "prompt": "What is the main advantage of using the official vehicle-swap scheme?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Fuel costs are included in the price"
+         },
+         {
+          "key": "B",
+          "text": "Insurance cover is provided automatically"
+         },
+         {
+          "key": "C",
+          "text": "Private insurance companies offer discounts"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Priya states that petrol must be paid independently, but legal insurance covers foreign drivers automatically without needing private cover."
+       },
+       {
+        "number": 14,
+        "prompt": "Who should members contact first in an emergency during their stay?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The network headquarters"
+         },
+         {
+          "key": "B",
+          "text": "The local coordinator"
+         },
+         {
+          "key": "C",
+          "text": "The property owner"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Priya clarifies that members should not call headquarters or the owner first, but should contact the designated local coordinator listed on the noticeboard."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What key feature does the speaker mention for each of the following popular swap locations? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "A suitable option for pet owners"
+       },
+       {
+        "key": "B",
+        "text": "Offers excellent public transport links"
+       },
+       {
+        "key": "C",
+        "text": "Requires booking several months in advance"
+       },
+       {
+        "key": "D",
+        "text": "Ideal for outdoor sports enthusiasts"
+       },
+       {
+        "key": "E",
+        "text": "Has strict noise restrictions at night"
+       },
+       {
+        "key": "F",
+        "text": "Located near historical monuments"
+       },
+       {
+        "key": "G",
+        "text": "Provides complimentary bicycle rental"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Lakeside Cottage",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-05",
+        "explanation": "The speaker mentions its proximity to trails and water sports makes it top choice for outdoor sports enthusiasts."
+       },
+       {
+        "number": 16,
+        "prompt": "Central City Apartment",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "The speaker notes train and bus stops are on its doorstep, offering excellent public transport links."
+       },
+       {
+        "number": 17,
+        "prompt": "Coastal Villa",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-07",
+        "explanation": "The speaker mentions that guests need to make a reservation many months ahead of time."
+       },
+       {
+        "number": 18,
+        "prompt": "Farmhouse Retreat",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-08",
+        "explanation": "The speaker explains it has enclosed grounds and welcomes domestic pets."
+       },
+       {
+        "number": 19,
+        "prompt": "Historic Townhouse",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-09",
+        "explanation": "The speaker mentions guests can walk to famous castles and ancient structures (historical monuments)."
+       },
+       {
+        "number": 20,
+        "prompt": "Riverside Bungalow",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-10",
+        "explanation": "The speaker notes that hosts leave pushbikes for guests to use free of charge (complimentary bicycle rental)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Victor and Wen, discuss their research project on noise levels in open-plan offices.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-2/part3-b9fUQJbTctHei700EETiXWiKqByizB.mp3",
+     "duration": 335.59,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.4,
+      "p3-01": 33.63,
+      "p3-02": 43.1,
+      "p3-03": 55.15,
+      "p3-04": 68.18,
+      "p3-05": 78.52,
+      "p3-06": 92.82,
+      "p3-07": 103.95,
+      "p3-08": 114.12,
+      "p3-09": 123.87,
+      "p3-10": 131.67,
+      "p3-11": 138.6,
+      "p3-12": 145.7,
+      "p3-13": 154.75,
+      "p3-14": 165.2,
+      "p3-15": 171.72,
+      "p3-16": 182.27,
+      "p3-n3": 186.2,
+      "p3-n4": 204.65,
+      "p3-17": 210.82,
+      "p3-18": 218.52,
+      "p3-19": 236.31,
+      "p3-20": 243.91,
+      "p3-21": 249.16,
+      "p3-22": 263.56,
+      "p3-23": 267.89,
+      "p3-24": 272.52,
+      "p3-25": 284.24,
+      "p3-26": 291.99,
+      "p3-27": 297.07,
+      "p3-28": 310.87,
+      "p3-n5": 315.69
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO workplace acoustic challenges do the students agree to focus on in their report?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Temperature fluctuations"
+       },
+       {
+        "key": "B",
+        "text": "Background chatter from colleagues"
+       },
+       {
+        "key": "C",
+        "text": "Inadequate lighting"
+       },
+       {
+        "key": "D",
+        "text": "Speakerphone call disruptions"
+       },
+       {
+        "key": "E",
+        "text": "Printing machinery noise"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p3-06",
+      "explanation": "Wen and Victor agree to select background conversations (B) and phone call disruptions (D), while dismissing temperature, lighting, and machinery noise.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What decision do the students make about each of the following acoustic solutions? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Decisions",
+      "options": [
+       {
+        "key": "A",
+        "text": "Omit it from the report"
+       },
+       {
+        "key": "B",
+        "text": "Use it as a main case study"
+       },
+       {
+        "key": "C",
+        "text": "Evaluate it critically"
+       },
+       {
+        "key": "D",
+        "text": "Recommend it for further research"
+       },
+       {
+        "key": "E",
+        "text": "Summarize lecture notes on it"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Sound-absorbing ceiling tiles",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-09",
+        "explanation": "Victor states that because the lecturer covered ceiling tiles in detail, they should omit them entirely."
+       },
+       {
+        "number": 24,
+        "prompt": "Desk dividers",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-11",
+        "explanation": "Victor suggests including desk dividers as their main case study example."
+       },
+       {
+        "number": 25,
+        "prompt": "White noise machines",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-13",
+        "explanation": "Victor says they should critically evaluate white noise machines due to contradictory evidence."
+       },
+       {
+        "number": 26,
+        "prompt": "Designated quiet zones",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-15",
+        "explanation": "Victor recommends designated quiet zones for further research at the end of their paper."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "Where do the students decide to conduct their noise measurement experiment?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The campus library"
+         },
+         {
+          "key": "B",
+          "text": "The student union cafe"
+         },
+         {
+          "key": "C",
+          "text": "The administrative study hall"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-18",
+        "explanation": "Wen rejects the library for being too quiet and the cafe for being unpredictable, deciding on the administrative study hall."
+       },
+       {
+        "number": 28,
+        "prompt": "How many survey responses do the students aim to collect?",
+        "options": [
+         {
+          "key": "A",
+          "text": "30"
+         },
+         {
+          "key": "B",
+          "text": "40"
+         },
+         {
+          "key": "C",
+          "text": "50"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-21",
+        "explanation": "Victor mentions 50 and 30, but settles on 40 as a realistic target for reliable data."
+       },
+       {
+        "number": 29,
+        "prompt": "How will the decibel tracking data be analyzed?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By using automated software"
+         },
+         {
+          "key": "B",
+          "text": "By the students themselves"
+         },
+         {
+          "key": "C",
+          "text": "With the assistance of a statistics tutor"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-24",
+        "explanation": "Wen considers a tutor and software, but decides it is better practice to process the sound levels themselves, which Victor agrees with."
+       },
+       {
+        "number": 30,
+        "prompt": "When do the students plan to submit their draft report to Dr. Aris?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Tuesday"
+         },
+         {
+          "key": "B",
+          "text": "Wednesday"
+         },
+         {
+          "key": "C",
+          "text": "Thursday"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-27",
+        "explanation": "Victor initially proposed Wednesday, but changes to Tuesday so Dr. Aris has time to review it before being out of the office on Thursday."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture on the history of public transport systems in cities.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-12-2/part4-gJ6LODEn9J1tlxoSuaJg8I5NQFjSQy.mp3",
+     "duration": 344.25,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34.7,
+      "p4-01": 40.78,
+      "p4-02": 82.03,
+      "p4-03": 123.41,
+      "p4-04": 160.34,
+      "p4-05": 197.42,
+      "p4-06": 233.05,
+      "p4-07": 265.33,
+      "p4-08": 296.54,
+      "p4-n3": 329.48
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Urban Public Transport History",
+      "lines": [
+       "## Early Surface Transit",
+       "Early track systems switched from iron to {31} to enhance durability.",
+       "Electric streetcars depended on overhead {32} for continuous power delivery.",
+       "## Underground Railways",
+       "Deep tunnelling was made safe through soft {33} using a protective shield.",
+       "## Funding and Economics",
+       "Governments provided financial assistance in the form of {34} to support construction.",
+       "Revenue was also raised by purchasing and leasing nearby {35} around new stations.",
+       "## Passenger Management",
+       "The use of metal {36} at turnstiles helped reduce boarding queues.",
+       "## Impact on Urban Growth",
+       "Improved transit links encouraged the expansion of outer {37} areas.",
+       "## Safety Innovations",
+       "The introduction of compressed air allowed for effective {38} braking.",
+       "Operators tracked train movements using electronic {39} in control rooms.",
+       "## Future Directions",
+       "Future lectures will cover modern rapid systems using zero-emission {40} networks."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "steel"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer mentions iron was tested first, but steel proved far more durable."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "wires"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer explains that battery trials failed, so overhead wires became the standard."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "clay"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker specifies that the protective shield enabled digging safely through soft clay."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "subsidies"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer notes that governments offered subsidies to transit companies rather than relying only on fares."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "land"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer explains that authorities acquired surrounding land to sell or lease to developers."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "tokens"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer says passengers inserted metal tokens into gates, which were later replaced by magnetic cards."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "suburbs"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer mentions that moving away from central districts led to the rapid growth of the suburbs."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "pneumatic"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer refers to the invention of pneumatic braking systems powered by compressed air."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "displays"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer states that signal operators monitored train positions using electronic displays."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "transit"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer mentions designing zero-emission transit networks for growing cities."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-12",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-11-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 11 December 2026",
@@ -4718,1526 +6257,6 @@
    }
   ],
   "daily": "2026-12-11",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-10-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 10 December 2026",
-  "summary": "Arranging flat repairs · The Oak Tree Shared Workspace · Presentation on the Economics of Music Festivals · Ant Colony Organisation",
-  "questionCount": 40,
-  "durationMinutes": 21,
-  "durationLabel": "About 19 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-10-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between a tenant, Sam, and a property manager, Grace, about arranging repairs to a rented flat. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Good morning, Westside Property Management, Grace speaking. How can I help you today?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Hello, my name is Sam Thorley. I am calling to log some maintenance issues in my flat.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Certainly, Mr Thorley. Could you spell your surname for me, please?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, it is T. H. O. R. L. E. Y.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Thank you. And which flat are you calling from?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Flat 4B at number 18 High Street. Oh wait, sorry, we moved from number 18 last year-we are at number 24 now.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Got it, number 24 High Street. Now, what seems to be the main problem?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Well, there are a couple of things, but the most urgent one is a leaking pipe.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Right, where is the pipe leaking?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "It is underneath the basin in the bathroom. The kitchen sink is fine.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Okay, bathroom pipe leak noted. Is there anything else?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, the heating in the bedroom is not working properly, specifically the radiator.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Understood. I can send a plumber out to inspect both issues. When would someone be at home?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "I am working from home on Thursday, so that day works best for me.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Let me check our schedule. We have an opening in the afternoon. Would 2.30 p.m. suit you?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "I have a conference call at two thirty. Could we make it half past three instead?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Yes, three thirty is fine. The engineer will arrive then.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Before I finalize this, could you give me a contact phone number?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Sure, my mobile number is 07700 900341.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Great. Will the repair technician need parking permission?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, they will need a permit to park outside the building. I can leave one on the kitchen table.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "That would be very helpful. Is there any entry code for the main door?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, press button 4B and then type 5821 on the keypad.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Grace",
-       "gender": "female",
-       "text": "Excellent. Also, please ensure the floor around the repair area is kept clear of any clutter.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "No problem at all, I will make sure the area is completely clear.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a manager giving a talk about a new shared workspace for local small businesses. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Good morning, everyone, and welcome to Oak Tree Workspace. When we first designed this hub, many assumed our main priority was to cut down on office overheads or to offer high-speed internet. However, our key motivation from the start was to foster a sense of community among local entrepreneurs who usually work in isolation at home.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Regarding membership plans, we initially planned to offer a pay-as-you-go day rate, and we considered an annual contract with a steep discount. In the end, we decided that a rolling monthly subscription offers the best balance of flexibility and commitment for growing companies.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Parking can often be a hassle in the town centre. While there is a public multi-storey building five minutes away and some limited street bays, our members benefit from dedicated underground spaces reserved exclusively for building users.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "We are also proud of our environmental efforts. Although we had hoped to install solar panels on the roof, structural limits prevented that, and our rainwater harvesting system is still being developed. What we have successfully introduced right now is an energy-efficient heating and cooling system throughout the building.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Now, let me walk you through the key areas within the building. First of all, the Main Reception Desk is staffed during office hours, but members can access it using their smart keycards around the clock, seven days a week.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Next is the Quiet Zone on the second floor. To ensure people can focus without distractions, we have installed custom soundproof booths for taking phone calls and online meetings.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Moving on to the Executive Conference Suite, this space cannot just be walked into. You must reserve your slot in advance via our online portal before using it.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "The Kitchenette and Lounge area is very popular. Here, members can help themselves to free fresh coffee, herbal teas, and fruit throughout the day.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "We also have the Creative Studio. While standard hot-deskers can access most floors, access to this specialist multimedia suite is restricted to premium members.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Priya",
-       "gender": "female",
-       "text": "Finally, the Central Courtyard provides a pleasant outdoor space. We regularly display paintings and sculptures created by artists from the surrounding area there.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students called Olivia and Sam discussing a university presentation about the economics of music festivals. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Hi Sam, we really need to finalize our presentation structure today. Have you had a chance to think about which main economic impacts we should focus on for the introduction?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, I was reading about how local transport networks get overcrowded, but I don't think that's strictly an economic point. Instead, I think we should definitely include local business revenue, as shops and cafes see a huge increase in sales.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I agree completely, that's a key factor. And what about job creation? Temporary employment for staging and security is a major benefit.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "That's true, but temporary employment is so short-lived. I was thinking regional tourism growth might be better, though maybe that's too broad. Actually, job creation is much easier to demonstrate with data, so let's stick with local business revenue and job creation as our two key points.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Great, so business revenue and job creation it is. Now, let's look at the four sources we found and decide what to do with each of them in our talk.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "First is the report by Dr Aris Thorne, spelt T. H. O. R. N. E. His analysis on ticket pricing models is brilliant.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "It is, but it's really detailed and technical. I think we should just summarize the key points rather than going through all his statistics.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Fair enough, a brief summary of Thorne's report will save time. Next is the case study on the Green Valley Festival.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I read that yesterday. Honestly, the data in it is from over ten years ago, so it doesn't reflect current costs at all. We ought to leave it out entirely.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Right, omitting the Green Valley study makes sense. What about the interview with the event organizer, Sarah Jenkins?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I thought her insights on vendor fees were great. We should quote her directly during our section on council permits.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Definitely, direct quotes from her will add authenticity. Finally, we have the council financial audit document.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "That's full of raw numbers. Should we present those figures as a chart on our slides?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, turning that audit data into a simple graph will help the audience visualising council expenditure.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Now, let's discuss how we'll explain ticket price inflation over recent years.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Well, artists demanding higher performance fees is often cited as the main driver, but I wonder if artist fees are really the primary reason.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Actually, recent industry papers show that insurance premiums and security expenses have increased far more dramatically than artist fees or staging hire. That's what organizers spend most on now.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "You're right. So the spike in operational safety costs is the real main factor behind rising ticket prices.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "What about the section on vendor fees? I thought vendors paid a flat rate to set up stalls.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "I used to think that too, but most major events actually take a percentage of total sales from each vendor instead of a fixed upfront charge.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Ah, so their contribution depends on how much profit they make during the weekend. That's a fairer system.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Moving on to environmental costs, I was surprised to read that rubbish disposal isn't the biggest expense for organizers.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Yes, I thought waste management would top the list, but repairing damaged farmland and restoring grass turned out to be significantly more costly after wet weekends.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "That makes sense. Land restoration takes weeks after thousands of people have churned up the mud.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Finally, how should we conclude our presentation?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "We could predict future trends in festival funding, or suggest policy changes for local councils, but perhaps recommending further research into long-term community benefits would be most academic.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I agree. Highlighting areas where more economic research is needed leaves a strong impression on the tutor.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about ant colony organisation. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are examining how ant colonies function without a central manager directing operations. While people often imagine the queen ant rules the nest, her primary function is actually reproduction. The main decisions regarding daily operations are made collectively by worker ants. Communication is the foundation of this system, relying primarily on chemical signals known as pheromones. By depositing these trails on the ground, ants pass on critical details about food locations or potential dangers.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Division of labour in an ant nest depends heavily on an individual ant's age rather than its physical strength, a phenomenon known as temporal polyethism. Younger ants usually begin their working lives indoors, focusing on nursery duties like caring for larvae. As ants grow older, their roles transition. Middle-aged workers typically move on to maintenance tasks inside the nest, such as clearing away waste material to keep the chambers clean and hygienic.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Eventually, the oldest ants take on the most hazardous duty of all, which is foraging for resources outside the security of the colony. Because leaving the nest exposes them to predators and harsh weather, older ants are sacrificed first to protect younger members. In addition to age, physical size can influence work allocation in some species. For instance, larger workers act as soldiers to defend the entrance, while smaller ones gather food.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "When a worker ant discovers a rich food supply, it returns to the nest while laying down a pheromone trail. Other ants detect this scent using their antennae and follow the path to the food. Interestingly, the strength of the chemical trail depends on the quality of the resource. Ants return repeatedly if the food is rich in sugar, reinforcing the trail, whereas low-energy foods result in faint signals that fade quickly.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another fascinatng aspect of ant behaviour is task switching based on interaction rates. If a foraging ant encounters many nestmates returning with food, it senses that supply is high and may switch to building work. Conversely, if contacts drop, more ants leave to forage. Scientists once believed visual cues triggered this adaptation, but recent experiments confirm that touch between workers is the key trigger for changing roles.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Ant colonies also exhibit remarkable problem-solving skills when constructing their nests. To control internal temperatures, certain wood ant species build tall mounds out of pine needles and small twigs. These structures trap heat from the sun during cool mornings. In extreme heat, however, workers alter the architecture by opening small vents near the top to release warm air, ensuring the interior remains stable.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In times of flooding, some ant species perform extraordinary collective actions to survive. Instead of climbing vegetation, worker ants link their bodies together using their legs to form a living raft. The queen and larvae are placed safely in the center of this floating structure. This floating raft can survive on water for weeks until the colony finds dry land.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Finally, we must consider how ant colonies regulate their population size relative to available resources. When food becomes scarce, worker ants do not simply stop collecting it. Instead, they reduce the amount of food given to the larvae, slowing down their growth rate. This ensures the colony conserves energy until external conditions improve, demonstrating their impressive adaptability.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A tenant contacts a property manager to report issues and arrange repairs for a rented flat.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-2/part1-nixPdfcFwh0JNjV3j4JhtlxNSRGkX2.mp3",
-     "duration": 231.95,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 28.03,
-      "p1-01": 33.55,
-      "p1-02": 39.92,
-      "p1-03": 47.2,
-      "p1-04": 52.38,
-      "p1-05": 56.8,
-      "p1-06": 60.58,
-      "p1-07": 70.6,
-      "p1-08": 76.45,
-      "p1-09": 82.52,
-      "p1-10": 85.82,
-      "p1-11": 91.85,
-      "p1-12": 96.87,
-      "p1-13": 103.82,
-      "p1-14": 110.5,
-      "p1-15": 116,
-      "p1-16": 123.57,
-      "p1-17": 129.75,
-      "p1-n3": 136.27,
-      "p1-n4": 154.47,
-      "p1-18": 160.1,
-      "p1-19": 165.17,
-      "p1-20": 174.12,
-      "p1-21": 178.75,
-      "p1-22": 186.02,
-      "p1-23": 191.27,
-      "p1-24": 197.97,
-      "p1-25": 204.87,
-      "p1-n5": 212.1
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Flat Repair Request Form",
-      "lines": [
-       "Tenant's surname: {1}",
-       "Building number: {2} High Street",
-       "Urgent problem: {3} leaking",
-       "Location of problem: {4}",
-       "Faulty appliance/item: {5} in bedroom",
-       "Time of appointment: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-02",
-        "explanation": "Sam spells out his surname as T. H. O. R. L. E. Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "24",
-         "twenty-four"
-        ],
-        "ref": "p1-06",
-        "explanation": "Sam initially mentions number 18 by mistake, but corrects himself to number 24."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "pipe"
-        ],
-        "ref": "p1-08",
-        "explanation": "Sam says the most urgent problem is a leaking pipe."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "bathroom"
-        ],
-        "ref": "p1-10",
-        "explanation": "Sam mentions the leak is in the bathroom, noting that the kitchen sink is fine."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "radiator"
-        ],
-        "ref": "p1-12",
-        "explanation": "Sam mentions that the radiator in the bedroom is not working properly."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "3.30",
-         "3:30"
-        ],
-        "ref": "p1-17",
-        "spokenDifferently": true,
-        "explanation": "Grace suggests 2.30 p.m. first, but Sam asks for half past three (3.30 p.m.), which Grace confirms."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Additional Details for Repair Visit",
-      "lines": [
-       "Contact telephone number: {7}",
-       "Technician requires a parking {8}",
-       "Main entrance keypad code: {9}",
-       "Tenant must ensure the {10} around the work area is clear"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "07700 900341",
-         "07700900341"
-        ],
-        "ref": "p1-19",
-        "explanation": "Sam provides his mobile number as 07700 900341."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "permit"
-        ],
-        "ref": "p1-21",
-        "explanation": "Sam mentions that the technician will need a permit to park outside."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "5821"
-        ],
-        "ref": "p1-23",
-        "explanation": "Sam states that the entry code to type on the keypad is 5821 (after pressing 4B)."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "floor"
-        ],
-        "ref": "p1-24",
-        "explanation": "Grace asks Sam to ensure the floor around the repair area is kept clear."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a venue manager introducing a new shared workspace for small businesses.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-2/part2-AaI6vHtlp7hGlBGu4f3UULS5XeZBJX.mp3",
-     "duration": 224.44,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 25.83,
-      "p2-01": 31.8,
-      "p2-02": 54.69,
-      "p2-03": 72.73,
-      "p2-04": 89.18,
-      "p2-n3": 112.02,
-      "p2-n4": 129.92,
-      "p2-05": 135.82,
-      "p2-06": 149.89,
-      "p2-07": 161.39,
-      "p2-08": 171.89,
-      "p2-09": 181.44,
-      "p2-10": 192.54,
-      "p2-n5": 204.66
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What was the main reason for establishing Oak Tree Workspace?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To reduce overhead costs for businesses"
-         },
-         {
-          "key": "B",
-          "text": "To encourage networking and collaboration"
-         },
-         {
-          "key": "C",
-          "text": "To provide access to advanced technology"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Priya states that while cutting overheads and offering high-speed internet were mentioned by others, their key motivation was to foster a sense of community among entrepreneurs who work alone."
-       },
-       {
-        "number": 12,
-        "prompt": "What type of membership option was finally selected?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A daily pay-as-you-go rate"
-         },
-         {
-          "key": "B",
-          "text": "A discounted annual contract"
-         },
-         {
-          "key": "C",
-          "text": "A flexible monthly subscription"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Priya explains that they considered day rates and annual contracts, but ultimately decided on a rolling monthly subscription."
-       },
-       {
-        "number": 13,
-        "prompt": "Where can members park their vehicles?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In an underground car park on site"
-         },
-         {
-          "key": "B",
-          "text": "In nearby street parking bays"
-         },
-         {
-          "key": "C",
-          "text": "In a multi-storey public facility"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Priya mentions public multi-storey parking and street bays, but confirms members have dedicated underground spaces inside the building."
-       },
-       {
-        "number": 14,
-        "prompt": "Which eco-friendly feature is currently functioning in the building?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Rooftop solar panels"
-         },
-         {
-          "key": "B",
-          "text": "A rainwater harvesting system"
-         },
-         {
-          "key": "C",
-          "text": "An energy-efficient heating system"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-04",
-        "explanation": "Solar panels could not be installed and rainwater harvesting is still being developed, but energy-efficient heating and cooling has been successfully introduced."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What feature is described for each of the following areas in the building? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "Requires prior booking online"
-       },
-       {
-        "key": "B",
-        "text": "Features artwork by local artists"
-       },
-       {
-        "key": "C",
-        "text": "Restricted to premium members only"
-       },
-       {
-        "key": "D",
-        "text": "Contains complimentary refreshments"
-       },
-       {
-        "key": "E",
-        "text": "Available twenty-four hours a day"
-       },
-       {
-        "key": "F",
-        "text": "Equipped with soundproof booths"
-       },
-       {
-        "key": "G",
-        "text": "Undergoing maintenance work"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Main Reception Desk",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-05",
-        "explanation": "Priya mentions that members can access this area using keycards around the clock, twenty-four hours a day."
-       },
-       {
-        "number": 16,
-        "prompt": "Quiet Zone",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-06",
-        "explanation": "Priya explains that soundproof booths have been installed in this zone for private calls."
-       },
-       {
-        "number": 17,
-        "prompt": "Executive Conference Suite",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-07",
-        "explanation": "Priya notes that members must reserve their slot in advance via the online portal."
-       },
-       {
-        "number": 18,
-        "prompt": "Kitchenette and Lounge",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-08",
-        "explanation": "Priya states that members can help themselves to free coffee, teas, and fruit here."
-       },
-       {
-        "number": 19,
-        "prompt": "Creative Studio",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-09",
-        "explanation": "Priya clarifies that access to this specialist suite is restricted to premium members."
-       },
-       {
-        "number": 20,
-        "prompt": "Central Courtyard",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-10",
-        "explanation": "Priya says they display paintings and sculptures by local artists in the courtyard."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two geography and economics students, Olivia and Sam, are discussing their upcoming presentation on the economics of music festivals.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-2/part3-Geylac1pH4wP4gZ7Ric5HAaVrhAOIK.mp3",
-     "duration": 358.81,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.6,
-      "p3-01": 34.83,
-      "p3-02": 46.6,
-      "p3-03": 64.5,
-      "p3-04": 74.75,
-      "p3-05": 96.81,
-      "p3-06": 107.51,
-      "p3-07": 118.71,
-      "p3-08": 128.46,
-      "p3-09": 138.01,
-      "p3-10": 148.73,
-      "p3-11": 157.73,
-      "p3-12": 165.76,
-      "p3-13": 174.88,
-      "p3-14": 180.81,
-      "p3-n3": 190.86,
-      "p3-n4": 209.31,
-      "p3-15": 215.48,
-      "p3-16": 221.66,
-      "p3-17": 232.83,
-      "p3-18": 247.26,
-      "p3-19": 256.68,
-      "p3-20": 263.01,
-      "p3-21": 273.84,
-      "p3-22": 281.26,
-      "p3-23": 291.11,
-      "p3-24": 302.94,
-      "p3-25": 310.84,
-      "p3-26": 314.84,
-      "p3-27": 329.49,
-      "p3-n5": 338.91
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO economic impacts do the students agree to focus on in their introduction?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Transport infrastructure costs"
-       },
-       {
-        "key": "B",
-        "text": "Local business revenue"
-       },
-       {
-        "key": "C",
-        "text": "Job creation"
-       },
-       {
-        "key": "D",
-        "text": "Regional tourism growth"
-       },
-       {
-        "key": "E",
-        "text": "Environmental clean-up expenses"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-04",
-      "explanation": "Sam suggests local business revenue and initially hesitates about job creation, but on line 4 he confirms that job creation is easy to demonstrate with data, so they agree on local business revenue (B) and job creation (C).",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What decision do the students make about each of the following sources? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Decisions",
-      "options": [
-       {
-        "key": "A",
-        "text": "Summarize the main points"
-       },
-       {
-        "key": "B",
-        "text": "Exclude it completely"
-       },
-       {
-        "key": "C",
-        "text": "Quote from it directly"
-       },
-       {
-        "key": "D",
-        "text": "Present the data as a visual graph"
-       },
-       {
-        "key": "E",
-        "text": "Compare it with another source"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Dr Thorne's report",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-08",
-        "explanation": "Sam agrees on line 8 to provide a brief summary of Thorne's report."
-       },
-       {
-        "number": 24,
-        "prompt": "Green Valley Festival study",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-10",
-        "explanation": "Sam agrees on line 10 to omit the Green Valley study entirely because the data is outdated."
-       },
-       {
-        "number": 25,
-        "prompt": "Interview with Sarah Jenkins",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-12",
-        "explanation": "Sam agrees on line 12 that using direct quotes from Sarah Jenkins will add authenticity."
-       },
-       {
-        "number": 26,
-        "prompt": "Council financial audit document",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-14",
-        "explanation": "Sam confirms on line 14 that turning the audit data into a graph will help the audience."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What do the students identify as the primary cause of rising ticket prices?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Increased performer fees"
-         },
-         {
-          "key": "B",
-          "text": "Higher operational safety costs"
-         },
-         {
-          "key": "C",
-          "text": "Rising stage equipment rental rates"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-18",
-        "explanation": "Sam concludes on line 4 that the spike in operational safety costs (insurance and security) is the main factor behind rising prices."
-       },
-       {
-        "number": 28,
-        "prompt": "How do major festivals usually charge food vendors?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A fixed daily fee"
-         },
-         {
-          "key": "B",
-          "text": "A percentage of their earnings"
-         },
-         {
-          "key": "C",
-          "text": "A deposit refunded after site clearance"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-20",
-        "explanation": "Sam states on line 6 that festivals take a percentage of total sales from each vendor rather than a fixed fee."
-       },
-       {
-        "number": 29,
-        "prompt": "Which environmental cost is unexpectedly the highest for festival organizers?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Waste collection and recycling"
-         },
-         {
-          "key": "B",
-          "text": "Water supply and sewage treatment"
-         },
-         {
-          "key": "C",
-          "text": "Ground restoration and land repair"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-23",
-        "explanation": "Olivia points out on line 9 that repairing damaged farmland and restoring grass turned out to be significantly more costly than waste management."
-       },
-       {
-        "number": 30,
-        "prompt": "How do the students decide to conclude their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By pointing out gaps where further study is required"
-         },
-         {
-          "key": "B",
-          "text": "By offering policy recommendations for local government"
-         },
-         {
-          "key": "C",
-          "text": "By forecasting future trends in festival financing"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-27",
-        "explanation": "Olivia agrees with Sam on line 13 that highlighting areas where more economic research is needed (gaps for further study) is the best conclusion."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture by a biologist on how ant colonies organise their social structures and tasks.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-10-2/part4-6b4k1c2LhiYkFe67Zs5AnnjhhYhBty.mp3",
-     "duration": 297.35,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 33.88,
-      "p4-01": 39.95,
-      "p4-02": 78.38,
-      "p4-03": 110.24,
-      "p4-04": 140.25,
-      "p4-05": 168.98,
-      "p4-06": 199.06,
-      "p4-07": 227.97,
-      "p4-08": 253.18,
-      "p4-n3": 282.57
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "How Ant Colonies Organise Tasks",
-      "lines": [
-       "## General Colony Structure",
-       "The primary role of the ant queen is {31}, not commanding workers.",
-       "Ants communicate primarily by using chemical trails called {32}.",
-       "## Division of Labour",
-       "Young worker ants are responsible for looking after the {33} inside the nest.",
-       "Middle-aged ants handle internal nest tasks like removing {34}.",
-       "The oldest worker ants carry out {35} outside the nest.",
-       "## Foraging Behaviour",
-       "Ants detect chemical trails created by others using their {36}.",
-       "Trails leading to foods high in {37} are reinforced more frequently.",
-       "## Adaptability and Nest Building",
-       "Task changes are mainly triggered by physical {38} between worker ants.",
-       "In warm weather, ants regulate nest temperature by opening {39} at the top.",
-       "During floods, workers link bodies to build a floating {40} to protect the queen."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "reproduction"
-        ],
-        "ref": "p4-01",
-        "explanation": "The speaker mentions that people think the queen rules, but her main function is reproduction."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "pheromones"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that communication relies primarily on chemical signals called pheromones."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "larvae"
-        ],
-        "ref": "p4-02",
-        "explanation": "Younger ants work indoors caring for larvae, while middle-aged ants focus on waste maintenance."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "waste"
-        ],
-        "ref": "p4-02",
-        "explanation": "Middle-aged workers clear away waste material to keep the chambers clean."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "foraging"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker notes that the oldest ants perform the hazardous duty of foraging outside."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "antennae"
-        ],
-        "ref": "p4-04",
-        "explanation": "The speaker explicitly mentions that ants detect the scent of food paths using their antennae."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "sugar"
-        ],
-        "ref": "p4-04",
-        "explanation": "Ants reinforce trails repeatedly if food is rich in sugar, whereas low-energy foods produce faint signals."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "touch"
-        ],
-        "ref": "p4-05",
-        "explanation": "Scientists once thought visual cues were responsible, but experiments proved that touch is the key trigger."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "vents"
-        ],
-        "ref": "p4-06",
-        "explanation": "Workers alter the mound structure by opening small vents near the top to release warm air."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "raft"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer states that ants link their bodies together to form a living raft during floods."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-10",
   "slot": 2
  }
 ]
