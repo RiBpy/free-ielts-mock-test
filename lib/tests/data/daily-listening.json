@@ -1518,6 +1518,1584 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-13-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 13 December 2026",
+  "summary": "Evening Language Course Enrollment · Welcome to the Hope House Charity Shop · Discussion on Social Media Strategy for Small Charities · Desert Animal Survival Strategies",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "Written and checked by AI (not calibrated)",
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-13-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a woman who wants to enroll on an evening language course and a community college receptionist. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Good morning, Westbury Community College enrollment office. Victor speaking. How can I help you?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Hello. I would like to register for an evening language course starting next month, please.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Certainly. I just need to take a few details down to complete the form. Could I have your surname first?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Yes, it is Thorley. That is spelled T. H. O. R. L. E. Y.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Thank you, Ms Thorley. And what is your first name?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "It is Hannah.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Got it. Which language course are you interested in taking?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "I was thinking about Spanish at first, but I actually need Italian for my upcoming work trip.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Right, Italian it is. We have courses starting on different dates. When would you prefer to start?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Is there anything starting on the twelfth of October? That would fit my schedule best.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Let me check... Ah, that class is already full. The next available intake is on the seventeenth of October.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Okay, the seventeenth of October will be fine then.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Great. What level would you say you are? We have beginner, intermediate, and advanced classes.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "I studied a bit at school, so I think intermediate would be the right level for me.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Perfect. Now, regarding the timetable, the intermediate Italian class meets twice a week. What time works for you?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "I finish work at six, so could I do the seven o'clock class? I saw on your website there was also one at half past six.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "The seven o'clock session is fully booked, unfortunately, but we do have spaces in the class that begins at seven fifteen.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Seven fifteen is ideal, actually. That gives me plenty of time to get there.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Excellent. Now, how will you be paying the registration fee? We accept credit cards, debit cards, and bank transfers.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "I usually pay by card, but I will use a credit payment today, please.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "That is all set for your registration. Now, just a few useful notes about the college facility and materials.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Thank you. Do I need to buy a textbook before the first session?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "No, all course handouts are provided, but you should bring your own notebook to take notes during lessons.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "That is easy enough. And where will the classes take place?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "They are held in the main building, specifically in the hall on the ground floor.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Okay, the hall. Is parking available on site?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Yes, but space is limited. The car park is located right behind the library, so just turn left after you enter the main gates.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Good to know. And if I have any questions before the course starts, who should I contact?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "You can contact the department coordinator, Nadia. She handles all course queries.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-30",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Wonderful. Thank you very much for your help today, Victor.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a charity shop manager talking to a group of new volunteers. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Good morning, everyone, and welcome to the team! I'm Victor, the retail manager here at the Hope House Charity Shop. Before we get started with your training, I wanted to explain a bit about our primary goal. Although many people assume we raise funds for local environmental schemes, or that our main purpose is providing cheap clothing to the public, our sole reason for operating is to generate profits for medical research into rare illnesses.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Now, let's talk about opening hours and your shifts. We used to open at eight thirty in the morning, but we found foot traffic was too low, and we considered shifting to ten o'clock. However, we settled on nine fifteen as our standard start time for trading, so we ask volunteers on the morning shift to arrive by nine o'clock sharp.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "As for clothing donations, we have to be quite strict about what we process in store. We can accept vintage leather items and good quality winter coats, but owing to fire safety regulations, we can no longer take upholstered furniture or mattresses. Books and bric-a-brac are also welcome, but furniture is definitely off-limits.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Finally, regarding parking for volunteers, please note that the spaces directly outside the shop entrance are reserved for customer drop-offs only. You can park for free in the multi-storey car park on Thorley Street, that's T. H. O. R. L. E. Y. Street, provided you display a volunteer permit on your windscreen.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Now, let me walk you through the different zones in the shop building. First is the Back Delivery Bay. This is where donors pull up with bags of items, so the main duty here is examining incoming sacks and categorising items into boxes.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Next to that is the Garment Preparation Room. Here, volunteers spend their shift pressing fabrics and using the heavy-duty appliance to smooth out wrinkles before clothes go onto hangers.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Moving along to the Testing Station, this area requires specialised attention. Volunteers assigned here check all plugged appliances to ensure they satisfy electrical safety regulations before being put on sale.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Then we have the Main Till Counter near the front doors. If you're assigned here, your main job will be ringing up purchases and handling cash or card payments.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Upstairs, you'll find the Media Nook. This quiet corner is where volunteers evaluate secondhand paperbacks, CDs, and vinyl records to stick value labels on them.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Victor",
+       "gender": "male",
+       "text": "Finally, at the very front of the building is the Streetfront Feature Spot. Volunteers working in this section get creative by setting up attractive mannequin arrangements to draw passers-by into the shop.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two students called Hannah and Daniel discussing a seminar presentation on the use of social media by small charities. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Hi Hannah, we need to finalize the structure for our seminar presentation on how small charities utilize social media.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Yes, Daniel. I was reviewing our research notes. We need to select two main benefits of social media platforms for smaller non-profit organisations to highlight at the beginning.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Well, many people think it's about reducing overall administrative costs or gaining international publicity, but smaller charities usually operate locally.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "That's true. What really stood out in the surveys was how social media allows them to build direct relationships with local supporters. It creates an authentic community connection.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "I agree completely. And another huge advantage mentioned by several charity managers was recruitment-it gives them a fast, cost-effective way to attract new volunteers for local events.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Exactly, so let's focus on volunteer recruitment and community engagement rather than general fundraising figures.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Great. Now, what about the four case studies we agreed to evaluate for the second part of the seminar?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Let's start with the local wildlife trust campaign. They posted daily videos of rescued animals.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "I thought the videos were visually appealing, but the data showed they failed to reach their target demographic because they didn't use paid promotion. It was quite disappointing overall.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Right, so we can classify that one as producing disappointing outcomes.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Next is the community food bank project. Their digital campaign brought in hundreds of food donations within forty-eight hours.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Yes, but remember what the report said? The sudden influx overwhelmed their storage capacity and staff. It created unexpected practical difficulties for their daily operations.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Good point. Then there's the youth sports club fundraising drive. They managed to raise thousands of pounds for new equipment.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "That was impressive. Everyone in the sector praised how effective their strategy was, so we should present it as a remarkable success story.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Finally, what about the elderly care helpline initiative?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "They used interactive posts to raise awareness, but the user feedback was completely split-half the audience found the content engaging while the other half felt it was overly complex.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "So that campaign clearly received mixed responses from the public.",
+       "voice": "am_michael"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Now, for the conclusion of our seminar, we should discuss recommendations for small charities. What do you think about content schedules?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Initially, I thought recommending daily posts was vital. But after reading Professor Lawson's paper, I realise that consistency matters far more than frequency, so charities should focus on maintaining a regular posting routine rather than posting constantly.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "That makes sense. What about staff training?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "I suggested hiring external digital consultants at first, but that's too expensive for small charities. It's much better if existing team members receive basic training to manage platforms in-house.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "I agree. Now, how should we structure the audience Q and A session at the end of our presentation?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "We could collect written questions on index cards during the break, or use an online polling app.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Apps often have connection issues in the lecture hall. Taking questions directly from the floor encourages more spontaneous discussion, which I think works best.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "You're right, let's invite questions directly from the audience then.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "Finally, when should we meet to do our practice run before the seminar on Thursday?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "I'm busy all day Tuesday. How about Wednesday morning at ten o'clock?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Daniel",
+       "gender": "male",
+       "text": "I have a seminar until eleven on Wednesday. Could we do two o'clock Wednesday afternoon instead?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Hannah",
+       "gender": "female",
+       "text": "Wednesday afternoon suits me perfectly. Let's meet in the library study room then.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture about how desert animals survive in extreme heat. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are continuing our series on extreme environments by focusing on how wildlife survives in the arid deserts of the world. Desert temperatures can soar to dangerous levels, so animals must employ specialised physiological and behavioural mechanisms. We will start by examining behavioral adaptations. While some smaller mammals build underground burrows to escape the sun, larger desert mammals cannot fit into these spaces. Instead, they rely heavily on shade to protect themselves. For example, large herbivores like camels often rest near rocks or beneath sparse vegetation during the hottest hours of the day to maintain a stable temperature.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Another crucial behavioural modification relates to activity patterns. Although many people assume desert animals are predominantly active during the day, most are actually nocturnal. By hunting or foraging at night, they avoid peak heat entirely. However, species that must venture out in daylight often adjust their movement to limit ground contact. Certain lizards, for instance, lift their feet in turn while standing on blistering sands, a behavior known as thermal dancing. Meanwhile, some desert birds reduce heat gain by keeping their feathers flat against their bodies rather than fluffing them up, which reduces the trapping of hot air.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Turning now to physiological adaptations, cooling mechanisms are vital for maintaining life functions. Sweating is a common way for humans to cool down, but for small desert mammals, it uses far too much precious fluid. Instead, many rely on panting to dissipate excess warmth. This action allows moisture to evaporate from the upper respiratory tract without draining internal water reserves too rapidly. Furthermore, the specialized structure of their nasal passages helps recover water vapor from exhaled air before it escapes into the dry atmosphere, conserving essential fluids.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Body shape and surface feature modifications also play a significant role in heat management. Take the fennec fox, for example. Its most famous feature is its oversized ears. While some researchers initially thought these large organs were primarily evolved to detect hidden prey underground, their main survival function in the desert is heat loss. Blood flows through dense networks of tiny vessels near the skin surface of the ears, allowing thermal energy to radiate outward into the air. This helps keep the fox cool without wasting water through evaporation.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Next, let us consider water conservation, which is directly linked to heat tolerance. Desert creatures have evolved extraordinary internal organs to prevent dehydration. In particular, the kidney function in desert rodents like kangaroo rats is remarkably efficient. Their kidneys produce extremely concentrated urine, which extracts almost every drop of liquid before waste is excreted. Interestingly, while you might expect these animals to rely on liquid storage in their stomachs or bladders, their primary source of hydration comes from the metabolic processing of dry seeds rather than drinking standing water.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Physical outer coverings also offer essential protection against extreme solar radiation. Scales on reptiles reflect light, but mammalian fur acts differently. Rather than keeping warmth in, light-coloured fur on desert mammals reflects solar rays, while dense coats act as insulation against ambient air heat. In addition, the outer skin layer of many desert insects contains specialized wax coatings. This barrier prevents moisture from evaporating through the exoskeleton, ensuring that fluids remain locked inside the insect despite scorching exterior conditions.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Finally, we must look at metabolic adaptations, particularly dormant states. When temperatures become unbearable and food becomes scarce, some species enter a state of inactivity. While hibernation occurs during cold winters, the summer equivalent in deserts is known as estivation. During estivation, an animal's metabolic rate drops dramatically, reducing its need for food and oxygen. Amphibians like the desert spadefoot toad survive prolonged droughts by burying themselves deep underground in protective cocoons until rain finally arrives.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To wrap up, understanding these adaptations provides valuable insights into ecological resilience. As global temperatures rise, studying how desert animals survive high heat and limited resources helps scientists predict how wildlife in other ecosystems might respond to changing climates. Research in this field is ongoing, and future studies will likely reveal even more complex survival strategies employed by these remarkably resilient creatures. Thank you for your attention.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman called Hannah is telephoning a community college receptionist named Victor to enroll on an evening language course.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part1-zR2HWz9DrOqO4LRo6ym8OpHxIMHtHe.mp3",
+     "duration": 262.83,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 28.13,
+      "p1-01": 33.65,
+      "p1-02": 40.38,
+      "p1-03": 46.45,
+      "p1-04": 53.13,
+      "p1-05": 58.53,
+      "p1-06": 63.13,
+      "p1-07": 65.5,
+      "p1-08": 70.22,
+      "p1-09": 77.07,
+      "p1-10": 83.62,
+      "p1-11": 89.8,
+      "p1-12": 97.15,
+      "p1-13": 101.52,
+      "p1-14": 107.77,
+      "p1-15": 113.65,
+      "p1-16": 121.3,
+      "p1-17": 129.52,
+      "p1-18": 137.8,
+      "p1-19": 143.92,
+      "p1-20": 151.75,
+      "p1-n3": 158.7,
+      "p1-n4": 176.9,
+      "p1-21": 182.52,
+      "p1-22": 190.17,
+      "p1-23": 194.75,
+      "p1-24": 201.82,
+      "p1-25": 206.47,
+      "p1-26": 211.92,
+      "p1-27": 216.27,
+      "p1-28": 224.87,
+      "p1-29": 230.9,
+      "p1-30": 237.15,
+      "p1-n5": 242.97
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Language Course Enrollment Form",
+      "lines": [
+       "Surname: {1}",
+       "Language requested: {2}",
+       "Start date: {3} October",
+       "Course level: {4}",
+       "Class time: {5} p.m.",
+       "Payment method: {6} card"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Thorley"
+        ],
+        "ref": "p1-04",
+        "explanation": "Hannah spells out her surname: T. H. O. R. L. E. Y."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "Italian"
+        ],
+        "ref": "p1-08",
+        "explanation": "Hannah mentions Spanish first as a distractor, but clarifies that she needs Italian for her work trip."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "17",
+         "17th",
+         "seventeenth"
+        ],
+        "ref": "p1-11",
+        "explanation": "Hannah asks for 12th October, but Victor says that class is full and confirms the next start date is the 17th."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "intermediate"
+        ],
+        "ref": "p1-14",
+        "explanation": "Hannah mentions she studied at school and confirms that intermediate is the correct level for her."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "7.15",
+         "7:15"
+        ],
+        "ref": "p1-17",
+        "spokenDifferently": true,
+        "explanation": "Hannah asks about 7.00 and mentions 6.30, but Victor confirms the available class starts at 7.15."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "credit"
+        ],
+        "ref": "p1-20",
+        "explanation": "Hannah states she will use credit payment today."
+       }
+      ]
+     },
+     {
+      "id": "g1-g2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Course Information and Facilities",
+      "lines": [
+       "Students must bring their own {7} to class.",
+       "Classes take place in the college {8}.",
+       "Car park is situated behind the {9}.",
+       "Contact person for course queries: {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "notebook"
+        ],
+        "ref": "p1-23",
+        "explanation": "Victor explains that handouts are provided, but students should bring a notebook."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "hall"
+        ],
+        "ref": "p1-25",
+        "explanation": "Victor states that the classes are held in the hall on the ground floor."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "library"
+        ],
+        "ref": "p1-27",
+        "explanation": "Victor specifies that the car park is located behind the library."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "Nadia"
+        ],
+        "ref": "p1-29",
+        "explanation": "Victor gives the name of the department coordinator, Nadia."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A manager gives an introductory talk to new volunteers at a charity shop.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part2-5s6TmVNUzklQ9pcLsZ7AESEWbwrsgD.mp3",
+     "duration": 252.94,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 24.75,
+      "p2-01": 30.73,
+      "p2-02": 59.86,
+      "p2-03": 81.78,
+      "p2-04": 104.17,
+      "p2-n3": 132.85,
+      "p2-n4": 150.75,
+      "p2-05": 156.65,
+      "p2-06": 173.74,
+      "p2-07": 185.19,
+      "p2-08": 198.79,
+      "p2-09": 208.34,
+      "p2-10": 219.09,
+      "p2-n5": 233.16
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What is the primary objective of the Hope House Charity Shop?",
+        "options": [
+         {
+          "key": "A",
+          "text": "To support local environmental projects"
+         },
+         {
+          "key": "B",
+          "text": "To fund research into rare diseases"
+         },
+         {
+          "key": "C",
+          "text": "To offer affordable clothes to the community"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Victor explicitly states that the shop's 'sole reason for operating is to generate profits for medical research into rare illnesses', while mentioning environmental schemes and cheap clothing as misconceptions."
+       },
+       {
+        "number": 12,
+        "prompt": "What time does the shop currently open for customers?",
+        "options": [
+         {
+          "key": "A",
+          "text": "08:30"
+         },
+         {
+          "key": "B",
+          "text": "09:15"
+         },
+         {
+          "key": "C",
+          "text": "10:00"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Victor explains that they used to open at 08:30 and considered 10:00, but settled on 09:15 as the standard start time for trading."
+       },
+       {
+        "number": 13,
+        "prompt": "Which items are currently NOT accepted by the shop?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Upholstered furniture"
+         },
+         {
+          "key": "B",
+          "text": "Winter coats"
+         },
+         {
+          "key": "C",
+          "text": "Vintage leather goods"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-03",
+        "explanation": "Victor says 'we can no longer take upholstered furniture or mattresses' due to safety regulations, whereas leather goods and coats are accepted."
+       },
+       {
+        "number": 14,
+        "prompt": "Where are volunteers permitted to park their vehicles?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Directly outside the front entrance"
+         },
+         {
+          "key": "B",
+          "text": "In the customer drop-off zone"
+         },
+         {
+          "key": "C",
+          "text": "In the multi-storey car park"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-04",
+        "explanation": "Victor specifies that volunteers can park for free in the multi-storey car park on Thorley Street with a permit, while spaces outside are strictly for customer drop-offs."
+       }
+      ]
+     },
+     {
+      "id": "g1-g4",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What task or responsibility is assigned to each of the following shop areas? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Tasks and Responsibilities",
+      "options": [
+       {
+        "key": "A",
+        "text": "Sorting through newly donated items"
+       },
+       {
+        "key": "B",
+        "text": "Steaming and ironing donated clothes"
+       },
+       {
+        "key": "C",
+        "text": "Operating the main cash register"
+       },
+       {
+        "key": "D",
+        "text": "Testing electrical items for safety standard compliance"
+       },
+       {
+        "key": "E",
+        "text": "Pricing books and media items"
+       },
+       {
+        "key": "F",
+        "text": "Arranging window displays"
+       },
+       {
+        "key": "G",
+        "text": "Storing excess seasonal inventory"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Back Delivery Bay",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-05",
+        "explanation": "Victor states the main duty in the Back Delivery Bay is 'examining incoming sacks and categorising items into boxes', which matches 'Sorting through newly donated items'."
+       },
+       {
+        "number": 16,
+        "prompt": "Garment Preparation Room",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "Victor notes volunteers here spend their shift 'pressing fabrics and using the heavy-duty appliance to smooth out wrinkles', which corresponds to 'Steaming and ironing donated clothes'."
+       },
+       {
+        "number": 17,
+        "prompt": "Testing Station",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-07",
+        "explanation": "Victor explains volunteers check plugged appliances to ensure they satisfy 'electrical safety regulations', matching 'Testing electrical items for safety standard compliance'."
+       },
+       {
+        "number": 18,
+        "prompt": "Main Till Counter",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-08",
+        "explanation": "Victor mentions the job here is 'ringing up purchases and handling cash or card payments', matching 'Operating the main cash register'."
+       },
+       {
+        "number": 19,
+        "prompt": "Media Nook",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-09",
+        "explanation": "Victor describes evaluating paperbacks, CDs, and records to 'stick value labels on them', matching 'Pricing books and media items'."
+       },
+       {
+        "number": 20,
+        "prompt": "Streetfront Feature Spot",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-10",
+        "explanation": "Victor explains volunteers get creative by 'setting up attractive mannequin arrangements', which matches 'Arranging window displays'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Hannah and Daniel, are discussing their upcoming seminar presentation about how small charities use social media.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part3-4D5pPmvLY4XbDyW4LPiDgTZCaBz4Ip.mp3",
+     "duration": 355.72,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.9,
+      "p3-01": 35.13,
+      "p3-02": 45.18,
+      "p3-03": 57.08,
+      "p3-04": 69.88,
+      "p3-05": 81.88,
+      "p3-06": 96.32,
+      "p3-07": 105.07,
+      "p3-08": 113.12,
+      "p3-09": 120.3,
+      "p3-10": 133.72,
+      "p3-11": 139.45,
+      "p3-12": 149.52,
+      "p3-13": 161.62,
+      "p3-14": 171.45,
+      "p3-15": 180.97,
+      "p3-16": 186.05,
+      "p3-17": 198.47,
+      "p3-n3": 205.5,
+      "p3-n4": 223.95,
+      "p3-18": 230.12,
+      "p3-19": 240.45,
+      "p3-20": 258.64,
+      "p3-21": 262.77,
+      "p3-22": 276.24,
+      "p3-23": 284.17,
+      "p3-24": 291.02,
+      "p3-25": 303.15,
+      "p3-26": 308.35,
+      "p3-27": 314.55,
+      "p3-28": 320.15,
+      "p3-29": 328.07,
+      "p3-n5": 335.82
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g5",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO benefits of social media for small charities do the students agree to focus on?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Lower overall administrative costs"
+       },
+       {
+        "key": "B",
+        "text": "Broader international publicity"
+       },
+       {
+        "key": "C",
+        "text": "Stronger engagement with local supporters"
+       },
+       {
+        "key": "D",
+        "text": "Increased recruitment of volunteers"
+       },
+       {
+        "key": "E",
+        "text": "Higher direct monetary donations"
+       }
+      ],
+      "answer": [
+       "C",
+       "D"
+      ],
+      "ref": "p3-06",
+      "explanation": "Hannah suggests focusing on building direct relationships with local supporters (Option C), and Daniel adds attracting new volunteers (Option D), which Hannah confirms in line 6.",
+      "questions": []
+     },
+     {
+      "id": "g1-g6",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What conclusion do the students reach about each of the following charity campaigns? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Conclusions",
+      "options": [
+       {
+        "key": "A",
+        "text": "It generated mixed responses from the public."
+       },
+       {
+        "key": "B",
+        "text": "It led to unexpected practical difficulties."
+       },
+       {
+        "key": "C",
+        "text": "It was regarded as a remarkable success story."
+       },
+       {
+        "key": "D",
+        "text": "It yielded disappointing outcomes."
+       },
+       {
+        "key": "E",
+        "text": "It required extra funding from sponsors."
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Wildlife trust campaign",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-09",
+        "explanation": "Daniel notes that the campaign failed to reach its target demographic and calls it quite disappointing overall, matched to D."
+       },
+       {
+        "number": 24,
+        "prompt": "Community food bank project",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-12",
+        "explanation": "Hannah mentions that the sudden influx overwhelmed storage and staff, creating unexpected practical difficulties (Option B)."
+       },
+       {
+        "number": 25,
+        "prompt": "Youth sports club drive",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-14",
+        "explanation": "Hannah notes that everyone praised the strategy and suggests presenting it as a remarkable success story (Option C)."
+       },
+       {
+        "number": 26,
+        "prompt": "Elderly care helpline initiative",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-16",
+        "explanation": "Hannah states that feedback was completely split, and Daniel confirms it received mixed responses from the public (Option A)."
+       }
+      ]
+     },
+     {
+      "id": "g1-g7",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "What recommendation do the students decide to make regarding posting content?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Charities should aim to post original material every day."
+         },
+         {
+          "key": "B",
+          "text": "Charities ought to prioritise consistency over high frequency."
+         },
+         {
+          "key": "C",
+          "text": "Charities must focus primarily on producing video content."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-19",
+        "explanation": "Hannah shifts from suggesting daily posts to recommending maintaining a regular posting routine over frequency (Option B)."
+       },
+       {
+        "number": 28,
+        "prompt": "What do the students agree about social media management for small charities?",
+        "options": [
+         {
+          "key": "A",
+          "text": "External consultants should handle major campaigns."
+         },
+         {
+          "key": "B",
+          "text": "Existing staff members should be trained to manage it."
+         },
+         {
+          "key": "C",
+          "text": "Specialized software should be purchased to save time."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-21",
+        "explanation": "Hannah suggests hiring consultants initially but changes her mind to recommend basic training for existing team members to manage platforms in-house (Option B)."
+       },
+       {
+        "number": 29,
+        "prompt": "How do the students decide to conduct the question and answer session?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By using a digital audience polling application"
+         },
+         {
+          "key": "B",
+          "text": "By asking people to submit written cards beforehand"
+         },
+         {
+          "key": "C",
+          "text": "By taking questions directly from the room"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-25",
+        "explanation": "Daniel suggests taking questions directly from the floor for spontaneous discussion, and Hannah agrees in line 8 (Option C)."
+       },
+       {
+        "number": 30,
+        "prompt": "When will the students meet for their practice run?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Tuesday morning"
+         },
+         {
+          "key": "B",
+          "text": "Wednesday morning"
+         },
+         {
+          "key": "C",
+          "text": "Wednesday afternoon"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-29",
+        "explanation": "Hannah proposed Wednesday morning, but Daniel suggested Wednesday afternoon at two o'clock due to a class, which Hannah agrees to in line 12 (Option C)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about how animals survive extreme heat and drought in desert environments.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part4-oIbiIeW4njVPR9rz0kgga6UcvKzck8.mp3",
+     "duration": 378.5,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.63,
+      "p4-01": 41.7,
+      "p4-02": 88.7,
+      "p4-03": 131.7,
+      "p4-04": 171.3,
+      "p4-05": 210.4,
+      "p4-06": 251.18,
+      "p4-07": 290.39,
+      "p4-08": 328.72,
+      "p4-n3": 363.73
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-g8",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Desert Animal Survival Strategies",
+      "lines": [
+       "## Behavioural Adaptations",
+       "Larger mammals tend to seek out {31} to avoid direct sun exposure.",
+       "Most species avoid daytime heat by becoming {32} in their activity.",
+       "Desert birds keep their {33} flat to reduce heat trapping.",
+       "## Cooling Mechanisms",
+       "Small desert animals prefer {34} over sweating to conserve body fluid.",
+       "Water vapor is recovered through modified {35} passages.",
+       "## Body Features",
+       "The large {36} of the fennec fox allow thermal radiation.",
+       "## Water Conservation",
+       "Rodents maintain hydration mainly through the metabolic intake of {37} rather than drinking water.",
+       "## Outer Coverings",
+       "Insects possess a layer of {38} on their skin to stop evaporation.",
+       "## Metabolic Adaptations",
+       "Summer inactivity, or {39}, reduces metabolic needs during droughts.",
+       "Amphibians protect themselves underground inside {40} until rainfall occurs."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "shade"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that larger desert mammals rely heavily on shade to protect themselves from the sun."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "nocturnal"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer notes that although people assume they are active during the day, most desert animals are actually nocturnal."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "feathers"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer explains that birds keep their feathers flat against their bodies rather than fluffing them up."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "panting"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer states that sweating uses too much fluid, so small mammals rely on panting to dissipate excess warmth."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "nasal"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker mentions that the specialized structure of their nasal passages helps recover water vapor from exhaled air."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "ears"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer explains that while some thought they were for detecting prey, the large ears of the fennec fox serve to radiate heat outward."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "seeds"
+        ],
+        "ref": "p4-05",
+        "explanation": "The speaker notes that kangaroo rats get hydration from processing dry seeds rather than drinking standing water or relying on internal liquid storage."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "wax"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer states that the outer skin layer of many desert insects contains specialized wax coatings to prevent evaporation."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "estivation"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer contrasts hibernation with estivation, which is the summer state of dormancy in hot climates."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "cocoons"
+        ],
+        "ref": "p4-07",
+        "explanation": "The speaker explains that desert spadefoot toads bury themselves deep underground in protective cocoons until rain arrives."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-13",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-12-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 12 December 2026",
@@ -4609,1593 +6187,6 @@
    }
   ],
   "daily": "2026-12-12",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-11-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 11 December 2026",
-  "summary": "Joining the Oakfield Community Theatre Group · Theatre Backstage Tour · Case Study on a Family-Run Hotel · Accidental Inventions and Innovations",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-11-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a conversation between a woman named Chloe and a theatre officer named Owen about joining a local community theatre group. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Hello, Oakfield Community Theatre, Owen speaking. How can I help you today?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Hi there! I'm interested in joining the theatre group and wanted to get some information about membership.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "That's great! I can take down your details now to register you as a new member. Could I start with your full name, please?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Yes, it's Chloe Thorley.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Could you spell your surname for me?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Of course. It's T. H. O. R. L. E. Y.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Thank you. And what is your current address, Chloe?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "I live at 42 High Street... oh wait, sorry, we actually moved last month to 42 Orchard Road.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Got it, 42 Orchard Road. And could I have a contact phone number?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Sure, my mobile number is 07700 900412.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Perfect. Now, which type of membership are you looking for? We have performing members, stage crew, and front-of-house volunteers.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "I'm really keen on acting, so performing membership, please.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Wonderful. The annual fee for performing members is sixty pounds, though it's forty-five pounds if you're a student.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "I'm working full-time, so it will be sixty pounds.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Right. And when would you like to start attending rehearsal sessions?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "I can start on the twelfth of October.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Ah, our next term actually starts a week earlier on the fifth, but you can join from the twelfth of October if that suits you better.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Yes, the twelfth of October is best for me.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "No problem. Lastly, how did you hear about our theatre group? Was it from our flyer?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Actually, a colleague at work mentioned it to me.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Now, let me give you some quick details about our weekly rehearsals and upcoming production.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Great. Where do rehearsals take place?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "We used to meet in the Main Hall, but currently we use the Studio on the second floor because of renovation work.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Okay, the Studio. What time do the evening rehearsals finish?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "They start at seven and finish promptly at nine o'clock every Tuesday.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "That sounds very manageable. What is the title of the play you're currently preparing?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "We are putting on a production called 'The Lantern'. It's an exciting mystery set in the 1920s.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Sounds intriguing! Do I need to bring anything specific to my first session?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-29",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "We'll provide the script, but please remember to bring a notebook to write down director's notes and staging details.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-30",
-       "speaker": "Chloe",
-       "gender": "female",
-       "text": "Will do! Thanks so much for all the information, Owen.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a tour guide giving visitors a backstage tour of the Grand Theatre. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Welcome to the Grand Theatre backstage tour! My name is Isla, and I shall be leading you through areas the public rarely gets to see. The original Victorian building was completed in 1888, but a major overhaul took place recently. While some local historians wished we had refurbished the Victorian façade, and the artistic team initially requested a completely modern auditorium, the board decided that expanding the storage facilities for scenery and props was the absolute priority.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Now, as we walk down this corridor, you will notice the historic dressing rooms on your left. In the past, actors had to share cramped quarters on the upper floors, but nowadays these main dressing rooms are strictly reserved for lead performers. Supporting cast members now use the larger communal rooms downstairs, while stage crew members have their own break room near the wings.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Moving on to safety, working behind the scenes during a live show involves many hazards. While heavy lighting rigs and fast-moving scenery traps are obvious dangers, our health and safety audits show that injuries most frequently result from actors tripping over loose stage cables in the dark. We also monitor pyrotechnics carefully, but incidents there are exceptionally rare.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Before we head up to the wardrobe department, I should mention our public open evening next month. Admission will be entirely free for everyone, though you must reserve a ticket in advance on our website. We used to charge a small fee for adults and offer student discounts, but we have simplified the policy so no payment is required at all.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Let us take a look at specific backstage rooms, starting with the Green Room. Although people often think this is where actors put on makeup, it actually functions as the space where performers stretch and do vocal exercises right before stepping onto the stage.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Next door is the Scene Shop. You might expect this to be a retail souvenir store, but it is actually the workshop where set pieces are built and painted by our technical crew.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Directly above us is the Wardrobe Vault. Unlike the general laundry room, this climate-controlled space is specifically designed to store delicate historical garments worn in period dramas.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "If we look through this window, you can see the Sound Studio. It is equipped with advanced audio gear and is primarily used to test special sound effects before they are integrated into live performances.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Further along the corridor is the Prompt Corner. Positioned just offstage, this is the area where crew members manage lighting and sound cues throughout the show.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Finally, we have the Quick-Change Booths situated right beside the wings. These small alcoves serve as the ideal spot for actors to make rapid makeup and hair adjustments between scenes.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students called Isla and Owen talking about a business case study on a family-run hotel. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Hi Owen. We need to finalize the main challenges faced by the Oak Tree Inn for our tutorial presentation next week.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Right, Isla. I read the background notes. Do you think high staff turnover was a major issue for them?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Well, the manager mentioned that employee retention was actually surprisingly good because it's a family culture. But what really damaged their reputation was poor online feedback from unhappy guests.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "That's true, negative reviews were a huge problem. And what about their supply chain issues? They struggled to source fresh local ingredients.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Actually, their local suppliers were reliable. The real concern was outdated booking technology, which caused double bookings and lost reservations.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Yes, you're right. So negative customer reviews and obsolete booking systems were the two key operational problems.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Great. Now, let's divide up the research sources we found to evaluate their usefulness.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "First, the annual financial report from three years ago. What did you think of it?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "I thought it would give us accurate figures, but honestly, it contained far too many complex charts that were hard to interpret.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Okay, so the financial report was confusing to analyze.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "What about the guest feedback survey from last summer?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "I was hoping for detailed comments, but it provided very limited insights because only a handful of people completed it.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Right, so that survey didn't give enough detailed information.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Then there's the interview transcript with the hotel founder.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "That was brilliant! It offered clear practical examples of how they handled management conflicts.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Agreed, it contained useful real-world illustrations. Finally, the industry consultant report.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "I found it repetitive at first, but it actually gave a very accurate prediction of market trends for small hotels.",
-       "voice": "af_sarah"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Now, let's talk about the structure of our presentation slides.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "I was thinking we should start with a detailed history of the hotel's founding, but maybe that's too long.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "I agree. It would be much better to begin by summarizing the core management issues right away to grab the audience's attention.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Yes, starting with the core management problems makes complete sense.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "For the section on marketing strategies, should we recommend increasing their budget for local newspaper advertising?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "Print ads are outdated. I originally thought social media promotions were best, but focusing on building direct email campaigns for existing guests will yield a higher return.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Fair point, focusing on email campaigns aimed at customer loyalty is much smarter.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "What about the proposed staff training workshop? Who should deliver it?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "At first I thought hiring an external consultant would be best, but it's too expensive. Having the general manager run it might lack objectivity. In the end, using senior hotel supervisors to mentor junior team members is the ideal solution.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "I completely agree, internal peer mentoring will work best.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Lastly, how long should our final discussion segment be?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Isla",
-       "gender": "female",
-       "text": "The tutor suggested five minutes, but I think ten minutes will allow enough time for questions from the class.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Ten minutes sounds perfect to cover all questions properly.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture on accidental inventions and how they were developed. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are exploring the fascinating world of accidental inventions and how serendipity, combined with careful investigation, transforms unexpected mistakes into groundbreaking products. While many people assume that technological breakthroughs emerge entirely from structured planning, historical records show that curiosity about errors is equally vital. Take, for instance, early attempt at creating Synthetic dyes. A chemist was originally trying to synthesize a treatment for malaria, specifically quinine. Instead of achieving that medical goal, he produced a murky dark residue. Rather than discarding it, he analyzed the substance and discovered it had a vibrant purple color, which became the world's first aniline dye.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another famous example is the development of safety glass. In the early twentieth century, a scientist accidentally knocked a glass flask off his lab shelf. He expected it to shatter into countless dangerous fragments across the floor, but to his surprise, the vessel cracked without breaking apart. The interior had been coated with a cellulose film from a previous experiment that held the pieces together. Although initial tests focused on using this material for goggles, manufacturers quickly realized its real potential lay in automobile windows, dramatically reducing injuries during road accidents.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Moving on to modern household products, superglue was also an unintended invention. During World War Two, researchers were attempting to design clear plastic sights for weapons. They discarded a specific chemical compound because it was excessively sticky and adhered to everything it touched. Years later, an engineer re-examined this abandoned formula. While many believed it might serve as a protective coating, he recognized that its extraordinary strength made it an ideal adhesive. This shift in perspective turned an annoying laboratory failure into an essential tool used worldwide today.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Let us also examine the story behind post-it notes. A researcher was attempting to invent a super-strong glue for aerospace engineering, but he ended up creating a very weak pressure-sensitive agent instead. Initially, his colleagues suggested using it as a temporary spray, but that proved impractical. It was only when another scientist wanted a reliable bookmark that would not fall out of his book of music that the true application emerged. The removable paper slips revolutionized office communication by turning an apparent flaw into a key feature.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In medicine, serendipity has played an enormous role. Penicillin is perhaps the most famous case, where a forgotten culture plate developed mold that killed nearby bacteria. However, similar accidental discoveries occurred with cardiac devices. An engineer building a recording device to monitor heart rhythms inserted the wrong electronic component by mistake. Instead of recording signals, the circuit emitted periodic electrical pulses. He immediately recognized that this mechanism could be used to regulate heartbeats, leading directly to the modern internal pacemaker.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Food science offers equally striking examples of accidental innovation. Microwave cooking was discovered when an engineer working on radar technology noticed that a chocolate bar in his pocket had melted while he stood near an active vacuum tube. Intrigued, he placed popcorn kernels near the tube and watched them expand. Though some team members speculated that the heat came from surrounding warm air, tests confirmed it was electromagnetic waves. This led to the development of commercial microwave ovens that altered global cooking habits.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Similarly, the invention of potato crisps arose from a restaurant dispute. A customer repeatedly sent back his fried potatoes, complaining that they were far too thick and soggy. Frustrated by these complaints, the chef decided to slice the potatoes as thin as paper and fry them until crispy, heavy salting them as a prank. Far from being offended, the diner praised the dish. What began as an act of irritation soon became a popular snack item served across the country.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Finally, we must consider the mindset required to turn accidents into success. Researchers often fail to notice accidental breakthroughs because they are overly focused on their original hypothesis. Psychological studies reveal that adaptability is the single most critical quality in an inventor. Without the willingness to abandon pre-conceived ideas and investigate odd results, many of our most valuable modern technologies would simply have been swept away as laboratory trash.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A customer services officer at a community theatre talks to a local resident interested in joining.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-11-2/part1-oqbd7hBmnLIHprIPPfyFTJXvNPraZm.mp3",
-     "duration": 250.63,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 28.35,
-      "p1-01": 33.88,
-      "p1-02": 39.78,
-      "p1-03": 47.1,
-      "p1-04": 54.83,
-      "p1-05": 57.93,
-      "p1-06": 61.23,
-      "p1-07": 65.28,
-      "p1-08": 69.15,
-      "p1-09": 76.53,
-      "p1-10": 81.95,
-      "p1-11": 89.58,
-      "p1-12": 97.48,
-      "p1-13": 102.35,
-      "p1-14": 109.75,
-      "p1-15": 114.07,
-      "p1-16": 118.9,
-      "p1-17": 122.8,
-      "p1-18": 131.4,
-      "p1-19": 135.3,
-      "p1-20": 141.4,
-      "p1-n3": 147.02,
-      "p1-n4": 165.22,
-      "p1-21": 170.85,
-      "p1-22": 177.3,
-      "p1-23": 180.9,
-      "p1-24": 188.45,
-      "p1-25": 193.45,
-      "p1-26": 198.77,
-      "p1-27": 204.95,
-      "p1-28": 211.72,
-      "p1-29": 217.37,
-      "p1-30": 225.05,
-      "p1-n5": 230.77
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Oakfield Community Theatre - Membership Registration Form",
-      "lines": [
-       "Surname: {1}",
-       "Address: 42 {2} Road",
-       "Contact number: {3}",
-       "Membership category: {4}",
-       "Annual fee: £ {5}",
-       "Preferred start date: 12th {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-04",
-        "explanation": "Chloe spells out her surname T. H. O. R. L. E. Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "Orchard"
-        ],
-        "ref": "p1-08",
-        "explanation": "Chloe starts giving her old address on High Street before correcting herself to Orchard Road."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "07700 900412",
-         "07700900412"
-        ],
-        "ref": "p1-10",
-        "explanation": "Chloe gives her phone number clearly."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "performing"
-        ],
-        "ref": "p1-12",
-        "explanation": "Chloe mentions she is interested in acting and confirms performing membership."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "60",
-         "sixty"
-        ],
-        "ref": "p1-14",
-        "explanation": "Owen mentions a discounted student rate of £45, but Chloe states she works full-time, so the fee is £60."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "October"
-        ],
-        "ref": "p1-16",
-        "explanation": "Owen notes that the term begins on the 5th, but confirms Chloe's chosen start date of the 12th October."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Information about Rehearsals and Upcoming Show",
-      "lines": [
-       "Rehearsals take place in the {7} on the second floor.",
-       "Evening rehearsals end at {8} every Tuesday.",
-       "Title of upcoming play: The {9}",
-       "New members should bring a {10} to their first session."
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "Studio"
-        ],
-        "ref": "p1-23",
-        "explanation": "Owen explains they used to use the Main Hall, but currently use the Studio."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "9",
-         "nine",
-         "9.00",
-         "9:00",
-         "9 o'clock"
-        ],
-        "ref": "p1-25",
-        "explanation": "Owen mentions rehearsals start at seven and finish at nine o'clock."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "Lantern"
-        ],
-        "ref": "p1-27",
-        "explanation": "Owen gives the title of the play as 'The Lantern'."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "notebook"
-        ],
-        "ref": "p1-29",
-        "explanation": "Owen notes that scripts are provided, but members must bring a notebook for director's notes."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A tour guide giving visitors a backstage tour of the Grand Theatre.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-11-2/part2-bFvTxbxwG6syf11WGDxeJ0kqIEMseC.mp3",
-     "duration": 258.08,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 25.08,
-      "p2-01": 31.05,
-      "p2-02": 64.08,
-      "p2-03": 88.62,
-      "p2-04": 113.76,
-      "p2-n3": 137.45,
-      "p2-n4": 155.35,
-      "p2-05": 161.26,
-      "p2-06": 177.95,
-      "p2-07": 188.9,
-      "p2-08": 201.55,
-      "p2-09": 214.37,
-      "p2-10": 224.62,
-      "p2-n5": 238.3
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What was the main purpose of the recent theatre renovation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To restore the Victorian façade"
-         },
-         {
-          "key": "B",
-          "text": "To enlarge the storage areas"
-         },
-         {
-          "key": "C",
-          "text": "To modernise the main auditorium"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Isla states that although restoring the façade and modernising the auditorium were suggested, the board decided expanding the storage facilities was the absolute priority."
-       },
-       {
-        "number": 12,
-        "prompt": "Who currently uses the main dressing rooms?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The stage crew"
-         },
-         {
-          "key": "B",
-          "text": "The supporting cast"
-         },
-         {
-          "key": "C",
-          "text": "The lead performers"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Isla explains that the main dressing rooms are strictly reserved for lead performers, while supporting cast and crew use other rooms."
-       },
-       {
-        "number": 13,
-        "prompt": "According to the guide, what causes the most injuries backstage?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Loose stage cables"
-         },
-         {
-          "key": "B",
-          "text": "Heavy lighting equipment"
-         },
-         {
-          "key": "C",
-          "text": "Pyrotechnic effects"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Isla mentions that injuries most frequently result from actors tripping over loose stage cables in the dark."
-       },
-       {
-        "number": 14,
-        "prompt": "What is the policy for the upcoming public open evening?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Tickets must be paid for online."
-         },
-         {
-          "key": "B",
-          "text": "Discounted rates apply to students."
-         },
-         {
-          "key": "C",
-          "text": "Entry is free but requires booking."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-04",
-        "explanation": "Isla confirms that admission is entirely free for everyone, but visitors must reserve a ticket in advance."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What function does each of the following backstage areas serve? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Functions",
-      "options": [
-       {
-        "key": "A",
-        "text": "Used for emergency first aid"
-       },
-       {
-        "key": "B",
-        "text": "Houses delicate historical costumes"
-       },
-       {
-        "key": "C",
-        "text": "Where scenery is painted and constructed"
-       },
-       {
-        "key": "D",
-        "text": "Location for final makeup adjustments"
-       },
-       {
-        "key": "E",
-        "text": "Where actors warm up before going on stage"
-       },
-       {
-        "key": "F",
-        "text": "Contains controls for sound and lighting"
-       },
-       {
-        "key": "G",
-        "text": "Used to test special sound effects"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Green Room",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-05",
-        "explanation": "Isla mentions that the Green Room is where actors stretch and do vocal exercises (warm up) right before going on stage."
-       },
-       {
-        "number": 16,
-        "prompt": "Scene Shop",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "Isla clarifies that the Scene Shop is the workshop where set pieces (scenery) are built and painted."
-       },
-       {
-        "number": 17,
-        "prompt": "Wardrobe Vault",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-07",
-        "explanation": "Isla states that the Wardrobe Vault stores delicate historical garments worn in period dramas."
-       },
-       {
-        "number": 18,
-        "prompt": "Sound Studio",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-08",
-        "explanation": "Isla explains that the Sound Studio is primarily used to test special sound effects."
-       },
-       {
-        "number": 19,
-        "prompt": "Prompt Corner",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-09",
-        "explanation": "Isla notes that the Prompt Corner is where crew members manage (control) lighting and sound cues."
-       },
-       {
-        "number": 20,
-        "prompt": "Quick-Change Booths",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-10",
-        "explanation": "Isla states that the Quick-Change Booths are used for rapid makeup and hair adjustments between scenes."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two students, Isla and Owen, are discussing their presentation on a case study about a family-run hotel.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-11-2/part3-hgDo60yIkXlfrGer3ViVFqSw4Xr1KO.mp3",
-     "duration": 326.46,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.05,
-      "p3-01": 33.28,
-      "p3-02": 42.63,
-      "p3-03": 50.58,
-      "p3-04": 65.13,
-      "p3-05": 75.9,
-      "p3-06": 87.12,
-      "p3-07": 96.32,
-      "p3-08": 103.5,
-      "p3-09": 110,
-      "p3-10": 119,
-      "p3-11": 124.75,
-      "p3-12": 129,
-      "p3-13": 137.92,
-      "p3-14": 143.05,
-      "p3-15": 148.17,
-      "p3-16": 155.65,
-      "p3-17": 164.1,
-      "p3-n3": 174.12,
-      "p3-n4": 192.57,
-      "p3-18": 198.75,
-      "p3-19": 203.95,
-      "p3-20": 211.37,
-      "p3-21": 221.37,
-      "p3-22": 227,
-      "p3-23": 235.75,
-      "p3-24": 248.62,
-      "p3-25": 256.1,
-      "p3-26": 261.45,
-      "p3-27": 281.49,
-      "p3-28": 286.82,
-      "p3-29": 291.82,
-      "p3-30": 299.72,
-      "p3-n5": 306.57
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO challenges facing the Oak Tree Inn do the students agree to focus on in their presentation?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "High staff turnover"
-       },
-       {
-        "key": "B",
-        "text": "Negative customer reviews"
-       },
-       {
-        "key": "C",
-        "text": "Supply chain disruptions"
-       },
-       {
-        "key": "D",
-        "text": "Obsolete booking technology"
-       },
-       {
-        "key": "E",
-        "text": "Excessive marketing costs"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p3-06",
-      "explanation": "Owen confirms that negative reviews and obsolete booking systems were the two main operational problems they agree to focus on.",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What evaluation do the students give for each research source? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Evaluations",
-      "options": [
-       {
-        "key": "A",
-        "text": "Provided useful real-world illustrations"
-       },
-       {
-        "key": "B",
-        "text": "Offered accurate market trend predictions"
-       },
-       {
-        "key": "C",
-        "text": "Contained confusing data"
-       },
-       {
-        "key": "D",
-        "text": "Provided very limited insights"
-       },
-       {
-        "key": "E",
-        "text": "Contained biased perspectives"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Annual financial report",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-09",
-        "explanation": "Isla explains that the annual financial report contained far too many complex charts that were hard to interpret, matching 'Contained confusing data'."
-       },
-       {
-        "number": 24,
-        "prompt": "Guest feedback survey",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-12",
-        "explanation": "Owen states that the survey provided very limited insights because very few guests completed it."
-       },
-       {
-        "number": 25,
-        "prompt": "Interview transcript",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-15",
-        "explanation": "Isla notes that the interview transcript offered clear practical examples of handling management conflicts, matching 'Provided useful real-world illustrations'."
-       },
-       {
-        "number": 26,
-        "prompt": "Industry consultant report",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-17",
-        "explanation": "Isla mentions that the report gave a very accurate prediction of market trends for small hotels."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What do the students decide to put at the beginning of their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A detailed history of the hotel's founding"
-         },
-         {
-          "key": "B",
-          "text": "A summary of core management issues"
-         },
-         {
-          "key": "C",
-          "text": "An introduction to the hotel staff"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-21",
-        "explanation": "Isla agrees with Owen that starting by summarizing the core management problems makes complete sense."
-       },
-       {
-        "number": 28,
-        "prompt": "Which marketing approach do the students decide to recommend?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Local newspaper advertising"
-         },
-         {
-          "key": "B",
-          "text": "Social media promotions"
-         },
-         {
-          "key": "C",
-          "text": "Direct email campaigns"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-24",
-        "explanation": "Owen agrees with Isla that focusing on direct email campaigns aimed at customer loyalty is the best approach."
-       },
-       {
-        "number": 29,
-        "prompt": "Who do the students agree should deliver the staff training workshop?",
-        "options": [
-         {
-          "key": "A",
-          "text": "An external consultant"
-         },
-         {
-          "key": "B",
-          "text": "The general manager"
-         },
-         {
-          "key": "C",
-          "text": "Senior hotel supervisors"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-26",
-        "explanation": "Owen decides that using senior hotel supervisors to mentor junior staff is ideal, and Isla agrees."
-       },
-       {
-        "number": 30,
-        "prompt": "How long do the students agree their final discussion segment should be?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Five minutes"
-         },
-         {
-          "key": "B",
-          "text": "Ten minutes"
-         },
-         {
-          "key": "C",
-          "text": "Fifteen minutes"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-30",
-        "explanation": "Owen confirms that spending ten minutes on the final discussion segment sounds perfect."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about how accidental discoveries lead to successful inventions.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-11-2/part4-O7W9NaP68G1QHVhXHhc5yBvMePCWt2.mp3",
-     "duration": 370.1,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.75,
-      "p4-01": 41.83,
-      "p4-02": 93.17,
-      "p4-03": 133.42,
-      "p4-04": 173.37,
-      "p4-05": 211.15,
-      "p4-06": 251.13,
-      "p4-07": 287.69,
-      "p4-08": 320.59,
-      "p4-n3": 355.33
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Accidental Inventions",
-      "lines": [
-       "## Early Chemical Discoveries",
-       "Early synthetic dyes resulted from a failed attempt to create a {31} treatment.",
-       "Safety glass was developed after a flask cracked but kept its shape due to a {32} film inside.",
-       "Safety glass was eventually applied to car {33} to increase passenger safety.",
-       "## Household Innovations",
-       "Superglue was originally rejected because it was too sticky for gun {34}",
-       "Post-it notes were inspired by a need for a reliable {35} in a songbook.",
-       "## Medical Advances",
-       "The pacemaker was created after installing an incorrect electronic {36}",
-       "The prototype device emitted electrical {37} which could control heartbeats.",
-       "## Food Industry Developments",
-       "Microwave cooking was observed after a chocolate bar melted near a vacuum {38}",
-       "Potato crisps were created by a chef who sliced potatoes extremely {39} out of frustration.",
-       "## Key Mindset",
-       "Key mindset: Inventors need high levels of {40} to capitalize on mistakes."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "malaria"
-        ],
-        "ref": "p4-01",
-        "explanation": "The speaker mentions that the chemist was trying to synthesize a treatment for malaria, not a general cure, before producing the dark residue that led to the dye."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "cellulose"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker explains that a cellulose coating inside the flask held the pieces together, whereas initial tests had explored goggles before choosing automobile windows."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "windows"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer mentions goggles as an initial test idea, but clarifies that the real application was for car windows."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "sights"
-        ],
-        "ref": "p4-03",
-        "explanation": "The compound was rejected during efforts to design clear plastic sights for weapons, not protective coatings."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "bookmark"
-        ],
-        "ref": "p4-04",
-        "explanation": "A colleague suggested a temporary spray first, but the idea truly took off when a scientist needed a bookmark for his book of music."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "component"
-        ],
-        "ref": "p4-05",
-        "explanation": "The engineer inserted an incorrect component, which caused the device to emit pulses rather than simply record heart rhythms."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "pulses"
-        ],
-        "ref": "p4-05",
-        "explanation": "Instead of recording heart signals, the circuit generated periodic pulses that helped regulate heartbeats."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "tube"
-        ],
-        "ref": "p4-06",
-        "explanation": "The engineer noticed his chocolate melted while standing near an active vacuum tube, ruling out simple warm air heat."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "thin"
-        ],
-        "ref": "p4-07",
-        "explanation": "The customer complained the potatoes were thick and soggy, so the chef cut them thin out of annoyance."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "adaptability"
-        ],
-        "ref": "p4-08",
-        "explanation": "The speaker notes that while focus on a hypothesis is common, adaptability is the essential trait for recognizing value in accidents."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-11",
   "slot": 2
  }
 ]
