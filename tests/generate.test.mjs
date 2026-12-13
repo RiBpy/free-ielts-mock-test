@@ -5,6 +5,7 @@ import { GENERATORS } from "@/lib/ai/generate";
 import { generateListeningTest } from "@/lib/ai/generate/listening";
 import { GenerationProblem } from "@/lib/ai/generate/shared";
 import { LISTENING_PART1 } from "@/lib/ai/generate/topics";
+import { LAYOUTS } from "@/lib/ai/generate/listening";
 import { stripOptionLetters } from "@/lib/ai/generate/shared";
 import { allNumbers, groupNumbers, scriptLineIndex } from "@/lib/tests/test-data";
 import { exceedsLimit } from "@/lib/scoring/answer-check";
@@ -14,89 +15,67 @@ import { toPublicTest } from "@/lib/tests/public";
 
 /* ---------- Canned AI output, chosen by what the prompt asks for ---------- */
 
-const say = (speakers, texts) => texts.map((text, i) => ({ speaker: speakers[i % speakers.length], text }));
-const gap = (before, answers, line, after = "") => ({ before, after, answers, line, explanation: "Because the speaker says so." });
-const mcq = (question, line, correct = "B") => ({ question, options: ["first option", "second option", "third option"], correct, line, explanation: "Stated in the script." });
-const match = (item, correct, line) => ({ item, correct, line, explanation: "Stated in the script." });
+const WORDS = ["apple", "river", "garden", "ticket", "museum", "bridge", "candle", "forest", "harbour", "island", "jacket", "kitchen", "ladder", "market", "needle", "orchard", "pencil", "rocket", "saddle", "tunnel", "violin", "window", "yogurt", "basket", "copper", "dolphin", "engine", "feather", "glacier", "helmet"];
+const LETTERS = "ABCDEFGH".split("");
 
-const LISTENING = {
-  1: {
-    title: "Hiring bikes",
-    context: "A telephone call about hiring bikes",
-    narratorIntro: "You will hear a man hiring bikes for a day out",
-    speakers: [
-      { name: "Agent", gender: "female" },
-      { name: "Tom", gender: "male" },
-    ],
-    formHeading: "Bike hire booking",
-    formScript: say(["Agent", "Tom"], ["Hello, Cycle Hire.", "Hi, my name is Tom Baxter.", "How many bikes?", "Three bikes, please.", "Which day?", "On Friday.", "Where are you going?", "We want to ride round the reservoir. Sorry, I mean the lake.", "What time?", "At nine thirty.", "Anything else?", "A helmet for my son."]),
-    form: [gap("Surname:", ["Baxter"], 2), gap("Number of bikes:", ["3", "three"], 4), gap("Day:", ["Friday"], 6), gap("Route: around the", ["lake"], 7), gap("Start time:", ["9.30", "nine thirty"], 10), gap("Also needs: a", ["helmet"], 12)],
-    notesHeading: "Practical details",
-    notesScript: say(["Agent", "Tom"], ["The cost is twenty pounds.", "Great.", "Bring your licence.", "Okay.", "Park at the station.", "Thanks.", "Return them by six."]),
-    notes: [gap("Cost: £", ["20", "twenty"], 1), gap("Bring your", ["licence"], 3), gap("Park at the", ["station"], 5), gap("Return by", ["6", "six"], 7)],
-  },
-  2: {
-    title: "A garden tour",
-    context: "A guide introducing a historic garden.",
-    narratorIntro: "You will hear a guide talking to visitors.",
-    speakers: [{ name: "Guide", gender: "female" }],
-    mcqScript: say(["Guide"], ["Welcome. The garden opened in the spring.", "The café now serves soup.", "Please stay on the paths.", "Tickets include a map."]),
-    mcq: [mcq("When did it open?", 1), mcq("What is new?", 2, "A"), mcq("What must visitors do?", 3, "C"), mcq("What do tickets include?", 4)],
-    matchingInstruction: "What does the guide say about each area?",
-    matchingOptionsTitle: "Comments",
-    matchingOptions: ["It is closed.", "It is new.", "It is busy.", "It is free.", "It is quiet.", "It is wet.", "It is far."],
-    matchingScript: say(["Guide"], ["The rose garden is new.", "The maze is busy.", "The lake path is wet.", "The tower is closed.", "The orchard is quiet.", "The shop is far."]),
-    matching: [match("rose garden", "B", 1), match("maze", "C", 2), match("lake path", "F", 3), match("tower", "A", 4), match("orchard", "E", 5), match("shop", "G", 6)],
-  },
-  3: {
-    title: "A project on playgrounds",
-    context: "Two students discussing a project.",
-    narratorIntro: "You will hear two students discussing their project.",
-    speakers: [
-      { name: "Ana", gender: "female" },
-      { name: "Leo", gender: "male" },
-    ],
-    firstScript: say(["Ana", "Leo"], ["Let's list the problems.", "The survey was short and late.", "The museum source is old.", "We drop it.", "The interview is good.", "Keep it for the end.", "The study is strong.", "Use it most.", "And the website?", "Check it."]),
-    multiPrompt: "Which TWO problems do they mention?",
-    multiOptions: ["too short", "too late", "too long", "too expensive", "too early"],
-    multiCorrect: ["B", "A"],
-    multiLine: 2,
-    multiExplanation: "They say it was short and late.",
-    matchingInstruction: "What do they decide about each source?",
-    matchingOptionsTitle: "Decisions",
-    matchingOptions: ["drop it", "use it at the end", "use it most", "check it", "ignore it"],
-    matching: [match("museum source", "A", 4), match("interview", "B", 6), match("study", "C", 8), match("website", "D", 10)],
-    mcqScript: say(["Leo", "Ana"], ["Who presents?", "I will.", "When do we practise?", "Thursday.", "How long?", "Ten minutes.", "Slides?", "Fewer words."]),
-    mcq: [mcq("Who presents?", 2, "A"), mcq("When?", 4), mcq("How long?", 6, "C"), mcq("Slides?", 8)],
-  },
-  4: {
-    title: "Lighthouses",
-    context: "A lecture on lighthouses.",
-    narratorIntro: "You will hear part of a lecture about lighthouses.",
-    speakers: [{ name: "Lecturer", gender: "male" }],
-    notesHeading: "Lighthouses",
-    script: say(["Lecturer"], [
-      "Early lighthouses burned wood on towers.",
-      "Later, oil lamps and mirrors were used.",
-      "A lens made the light far stronger.",
-      "Keepers lived in the tower with their families.",
-      "Today most lights are automatic and powered by solar panels.",
-      "Some old towers are now museums or hotels.",
-    ]),
-    notes: [
-      { ...gap("Early fires burned", ["wood"], 1), section: "History" },
-      { ...gap("Later lamps used", ["oil"], 2), section: "History" },
-      { ...gap("Light reflected by", ["mirrors"], 2), section: "History" },
-      { ...gap("A", ["lens"], 3, "made the light stronger"), section: "Technology" },
-      { ...gap("Keepers lived with their", ["families"], 4), section: "Keepers" },
-      { ...gap("Lights are now", ["automatic"], 5), section: "Today" },
-      { ...gap("Powered by", ["solar"], 5, "panels"), section: "Today" },
-      { ...gap("Old towers became", ["museums"], 6), section: "Today" },
-      { ...gap("Others became", ["hotels"], 6), section: "Today" },
-      { ...gap("Early towers burned", ["wood"], 1, "(again)"), section: "Today" },
-    ],
-  },
-};
+/**
+ * Canned AI output for any layout: every answer is said in its own line. Part 1
+ * opens with three special cases: a surname, a time said in words (its digit
+ * form is the only answer within the word limit) and a wrong line reference.
+ */
+function fakePart(partNo, layout) {
+  const speakers = partNo === 2 || partNo === 4 ? [{ name: partNo === 4 ? "Lecturer" : "Sam", gender: "male" }] : [{ name: "Ana", gender: "female" }, { name: "Tom", gender: "male" }];
+  const raw = { title: `Topic of part ${partNo}`, context: "A context sentence", narratorIntro: "You will hear something", speakers };
+  let w = 0;
+  layout.sections.forEach((blocks, si) => {
+    const script = [];
+    const say = (text, speaker = speakers[script.length % speakers.length].name) => script.push({ speaker, text });
+    const section = { script };
+    blocks.forEach((block, bi) => {
+      const key = `q${bi + 1}`;
+      if (["form", "notes", "sentences"].includes(block.type)) {
+        const gaps = [];
+        for (let i = 0; i < block.count; i++) {
+          let answers;
+          let line;
+          if (partNo === 1 && si === 0 && bi === 0 && i === 0) {
+            say("Hello, how can I help?", "Ana");
+            line = say("Hi, my name is Tom Baxter.", "Tom");
+            answers = ["Baxter"];
+          } else if (partNo === 1 && si === 0 && bi === 0 && i === 1) {
+            line = say("We start at nine thirty.");
+            answers = ["9.30", "nine thirty"];
+          } else if (partNo === 1 && si === 0 && bi === 0 && i === 2) {
+            say("We'll ride round the reservoir.");
+            line = say("Sorry, I mean the lake.") - 1; // deliberately one line too early
+            answers = ["lake"];
+          } else {
+            const word = WORDS[w++ % WORDS.length];
+            line = say(`The answer here is ${word}.`);
+            answers = [word];
+          }
+          gaps.push({ before: "Item:", after: "", answers, line, explanation: "The speaker says so.", ...(block.type === "notes" && { section: i < block.count / 2 ? "First" : "Second" }) });
+        }
+        section[key] = { heading: "Heading", gaps };
+      } else if (block.type === "mcq") {
+        section[key] = {
+          questions: Array.from({ length: block.count }, (_, i) => ({ question: `Question ${i + 1}?`, options: ["one", "two", "three"], correct: "B", line: say("It is two, not one."), explanation: "Stated." })),
+        };
+      } else if (block.type === "multi") {
+        section[key] = { prompt: "Which TWO are chosen?", options: ["a", "b", "c", "d", "e"], correct: ["C", "B"], line: say("We chose b and c."), explanation: "Stated." };
+      } else {
+        section[key] = {
+          instruction: "What is said about each item?",
+          optionsTitle: "Comments",
+          options: LETTERS.slice(0, block.options).map((l) => `comment ${l}`),
+          items: Array.from({ length: block.count }, (_, i) => ({ item: `item ${i + 1}`, correct: LETTERS[i], line: say(`Item ${i + 1} gets comment ${LETTERS[i]}.`), explanation: "Stated." })),
+        };
+      }
+    });
+    raw[`section${si + 1}`] = section;
+  });
+  return raw;
+}
 
 const WRITING = {
   academicTask1: {
@@ -126,8 +105,8 @@ function fakeProvider() {
     async generateStructured({ prompt, schema }) {
       calls.push(prompt);
       let raw;
-      const listening = prompt.match(/Write Part (\d) of an original IELTS Listening/);
-      if (listening) raw = LISTENING[listening[1]];
+      const listening = prompt.match(/Write Part (\d) of an original IELTS Listening test \(layout (\w+)\)/);
+      if (listening) raw = fakePart(Number(listening[1]), LAYOUTS.flat().find((l) => l.id === listening[2]));
       else if (/four tasks of an original IELTS Writing/.test(prompt)) raw = WRITING;
       else throw new Error(`unexpected prompt: ${prompt.slice(0, 80)}`);
       // The canned output must itself satisfy the schema the generator asked for.
@@ -173,19 +152,54 @@ test("a generated Listening test is complete, valid and markable", async () => {
       }
     }
   }
-  // The wrong line given for "lake" is corrected to the line that says it.
-  const q4 = t.sections[0].groups[0].questions[3];
-  assert.ok(lines[q4.ref].text.includes("lake"));
+  const [q1, q2, q3] = t.sections[0].groups[0].questions;
+  assert.deepEqual(q1.answer, ["Baxter"]);
   // "nine thirty" exceeds the word limit and is dropped; the digits are spoken as words.
-  const q5 = t.sections[0].groups[0].questions[4];
-  assert.deepEqual(q5.answer, ["9.30"]);
-  assert.equal(q5.spokenDifferently, true);
-  // The two-answer question is stored in letter order.
-  assert.deepEqual(t.sections[2].groups[0].answer, ["A", "B"]);
+  assert.deepEqual(q2.answer, ["9.30"]);
+  assert.equal(q2.spokenDifferently, true);
+  // The wrong line given for "lake" is corrected to the line that says it.
+  assert.ok(lines[q3.ref].text.includes("lake"));
+  // A two-answer question is stored in letter order.
+  const multi = t.sections.flatMap((s) => s.groups).find((g) => g.kind === "multi-select");
+  if (multi) assert.deepEqual(multi.answer, ["B", "C"]);
 
-  const marked = markObjectiveAttempt(t, { 1: "baxter", 21: ["A", "B"] });
-  assert.equal(marked.raw, 3);
+  const marked = markObjectiveAttempt(t, { 1: "baxter", ...(multi && { [multi.numbers[0]]: ["B", "C"] }) });
+  assert.equal(marked.raw, multi ? 3 : 1);
   assert.equal(marked.results[0].evidence[0].gender, "male");
+});
+
+test("every layout of every part assembles into ten valid questions", async () => {
+  const { assemblePart } = await import("@/lib/ai/generate/listening");
+  LAYOUTS.forEach((layouts, index) => {
+    for (const layout of layouts) {
+      const part = assemblePart(index, layout, fakePart(index + 1, layout));
+      const numbers = part.groups.flatMap((g) => (g.kind === "multi-select" ? g.numbers : g.questions.map((q) => q.number)));
+      assert.deepEqual(numbers, Array.from({ length: 10 }, (_, i) => index * 10 + 1 + i), layout.id);
+      const sections = part.lines.filter((l) => /Now listen carefully/.test(l.text ?? "")).length;
+      assert.equal(sections, layout.sections.length, `${layout.id}: narrator announces each section`);
+    }
+  });
+});
+
+test("with a seed, layouts and names change from test to test, and the accent is followed", async () => {
+  const { partPlan } = await import("@/lib/ai/generate/listening");
+  const { NAMES } = await import("@/lib/ai/generate/topics");
+  for (let index = 0; index < 4; index++) {
+    const ids = new Set(Array.from({ length: LAYOUTS[index].length }, (_, seed) => partPlan(index, { seed }).layout.id));
+    assert.equal(ids.size, LAYOUTS[index].length, `Part ${index + 1} uses every layout in turn`);
+  }
+  const surnames = new Set(Array.from({ length: 20 }, (_, seed) => partPlan(0, { seed }).surname));
+  assert.ok(surnames.size >= 14, "surnames vary");
+  assert.deepEqual(partPlan(0, { seed: 7 }), partPlan(0, { seed: 7 }), "a seed always gives the same plan");
+  const us = partPlan(2, { seed: 3, accent: "american" });
+  for (const p of us.people) assert.ok(NAMES.american[p.gender].includes(p.name));
+  assert.notEqual(us.people[0].name, us.people[1].name);
+
+  const provider = fakeProvider();
+  const t = await generateListeningTest(provider, { seed: 5, accent: "american" });
+  assert.equal(t.accent, "american");
+  assert.equal(t.layouts.length, 4);
+  assert.ok(provider.calls.every((p) => /North American English/.test(p) && !/THORLEY|Thorley/.test(p)));
 });
 
 test("the public version of a generated Listening test carries speech but no answers", async () => {

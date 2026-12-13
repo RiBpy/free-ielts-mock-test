@@ -50,7 +50,7 @@ const { createOpenAICompatibleProvider, listModels } = await import("@/lib/ai/pr
 const { createWriterChain } = await import("@/lib/ai/generate/writer-chain");
 const { generateListeningTest } = await import("@/lib/ai/generate/listening");
 const { createReviewer } = await import("@/lib/ai/generate/review");
-const { DAILY_SLOTS, addDailyTest, asDailyTest, audioUrls, dailyTestId, dayNumber, missingSlot } = await import("@/lib/tests/daily");
+const { DAILY_SLOTS, accentForSlot, addDailyTest, asDailyTest, audioUrls, dailyTestId, dayNumber, missingSlot } = await import("@/lib/tests/daily");
 const { listeningProblems } = await import("@/lib/tests/validate");
 
 const FILE = path.join(ROOT, "lib", "tests", "data", "daily-listening.json");
@@ -97,6 +97,7 @@ if (slot === null) {
   process.exit(0);
 }
 const id = dailyTestId(date, slot);
+const ACCENT = accentForSlot(slot);
 if (!opts.force && !opts.dryRun && saved.some((t) => t.id === id)) {
   console.log(`${id} is already published. Use --force to write it again.`);
   process.exit(0);
@@ -179,11 +180,12 @@ function patient(provider, tries = BUSY_TRIES) {
 async function write() {
   const review = createReviewer(reviewerProvider);
   const seed = dayNumber(date) * DAILY_SLOTS + (slot - 1);
+  console.log(`  accent: ${ACCENT}`);
   // Parts already written and reviewed survive a failed attempt.
   const done = [];
   for (let attempt = 1; ; attempt++) {
     try {
-      return await generateListeningTest(writer, { seed, review, tries: TRIES_PER_PART, oneAtATime: true, done });
+      return await generateListeningTest(writer, { seed, accent: ACCENT, review, tries: TRIES_PER_PART, oneAtATime: true, done });
     } catch (err) {
       const code = err?.code ?? "unexpected";
       if (!TRANSIENT.has(code) || attempt === ATTEMPTS) {
@@ -205,7 +207,7 @@ if (opts.dryRun) {
   process.exit(0);
 }
 
-const script = audio.assignVoices(generated.script);
+const script = audio.assignVoices(generated.script, { accent: ACCENT });
 const recordings = await audio.recordListening(script);
 const uploaded = [];
 let test;

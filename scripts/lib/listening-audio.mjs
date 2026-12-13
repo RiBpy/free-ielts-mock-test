@@ -13,10 +13,11 @@ const GAP_NEW_SPEAKER = 0.6;
 
 export const NARRATOR_VOICE = "bf_alice";
 
-// Kokoro voices, as used by the ready-made tests: mostly British, with some North American.
+// Kokoro voices with each accent: enough of each gender that two speakers in a
+// part never share a voice. The best-rated voices come first.
 const VOICES = {
-  british: { female: ["bf_emma", "bf_isabella", "bf_lily"], male: ["bm_george", "bm_lewis", "bm_daniel", "bm_fable"] },
-  american: { female: ["af_heart", "af_bella", "af_sarah"], male: ["am_michael", "am_liam"] },
+  british: { female: ["bf_emma", "bf_isabella", "bf_lily", "bf_alice"], male: ["bm_george", "bm_fable", "bm_lewis", "bm_daniel"] },
+  american: { female: ["af_heart", "af_bella", "af_nicole", "af_sarah", "af_aoede", "af_kore"], male: ["am_michael", "am_fenrir", "am_puck", "am_liam", "am_eric"] },
 };
 
 const shuffled = (list) => {
@@ -29,29 +30,24 @@ const shuffled = (list) => {
 };
 
 /**
- * Give every line of a generated script a voice: the narrator always sounds
- * the same, each speaker keeps one voice within a part, and two speakers in a
- * part never share a voice. Like the ready-made tests, Part 3 has one
- * North American student; everyone else is British.
+ * Give every line of a generated script a voice. All speakers use the test's
+ * accent ("british" or "american"); as in the exam, the narrator who reads the
+ * instructions is always the same British voice. Each speaker keeps one voice
+ * within a part, and two speakers in a part never share a voice.
  */
-export function assignVoices(script) {
+export function assignVoices(script, { accent = "british" } = {}) {
+  const pool = VOICES[accent] ?? VOICES.british;
   return {
     ...script,
-    parts: script.parts.map((part, partIndex) => {
-      const pools = {
-        female: { british: shuffled(VOICES.british.female), american: shuffled(VOICES.american.female) },
-        male: { british: shuffled(VOICES.british.male), american: shuffled(VOICES.american.male) },
-      };
+    parts: script.parts.map((part) => {
+      const free = { female: shuffled(pool.female), male: shuffled(pool.male) };
       const chosen = new Map();
-      let americanUsed = partIndex !== 2;
       const voiceFor = (line) => {
-        if (chosen.has(line.speaker)) return chosen.get(line.speaker);
-        const gender = line.gender === "male" ? "male" : "female";
-        const accent = americanUsed ? "british" : "american";
-        americanUsed = true;
-        const voice = pools[gender][accent].shift() ?? pools[gender].british.shift() ?? VOICES.british[gender][0];
-        chosen.set(line.speaker, voice);
-        return voice;
+        if (!chosen.has(line.speaker)) {
+          const gender = line.gender === "male" ? "male" : "female";
+          chosen.set(line.speaker, free[gender].shift() ?? pool[gender][0]);
+        }
+        return chosen.get(line.speaker);
       };
       return {
         ...part,
