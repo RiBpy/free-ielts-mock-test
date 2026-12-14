@@ -1,5 +1,1548 @@
 [
  {
+  "id": "daily-listening-2026-12-15-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 15 December 2026",
+  "summary": "Hiring Bicycles for a Weekend Holiday · Charity Fun Run Briefing · Discussion on Literature Review about Tourism · History of Salt Trade",
+  "questionCount": 40,
+  "durationMinutes": 22,
+  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1E",
+   "2C",
+   "3D",
+   "4C"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-15-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer, Katie, and a rental company employee, Holly, about hiring bicycles for a weekend cycling holiday. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Good morning, Coastal Bike Hire, Holly speaking. How can I help you?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Hello. My husband and I are planning a cycling trip next month, and we'd like to hire a couple of bicycles for the weekend.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Certainly! We have several types available. Are you planning to stick to paved roads or venture onto rougher paths?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Mostly country lanes, but we do want to go along the forest paths, so a hybrid bike would be best.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "That's fine. Our hybrid bikes come fitted with a sturdy frame and reliable disc brakes, which are ideal for mixed terrain.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Great. What about accessories? Do you provide helmets?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Yes, helmets are included in the hire fee. We also provide a lock for each bicycle at no extra charge.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Oh, that's very useful. Will we need to bring our own panniers for carrying luggage?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "We actually supply a pannier bag with every hybrid bike, but we don't supply lights, so you'll need to bring those yourselves if you plan to cycle after dark.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "That's fine, we have our own lights. What are your opening times for collection?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "We open at eight in the morning on weekdays, but at weekends we open a bit later, at eight thirty. We close at six o'clock every day.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Right. And how much is the daily rental fee?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Normally our standard road bikes are eighteen pounds a day, but the hybrid models are twenty-two pounds per day.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Okay, twenty-two pounds sounds reasonable. Is there a deposit required?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Yes, there's a refundable security deposit of fifty pounds per bike, which we take when you collect them.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Shall I go ahead and take down your details to set up the booking?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Yes, please. My name is Katie Fairbairn.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Could you spell your surname for me, please?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Yes, it's F-A-I-R-B-A-I-R-N.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Thank you. And what is your contact phone number?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "My mobile is 07700 900341.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Got it. What date would you like to collect the bikes?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "We were thinking of starting on the fourteenth of June, but we've decided to begin on the sixteenth instead.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "That's fine, the sixteenth of June. And how many days will you need them for?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Katie",
+       "gender": "female",
+       "text": "Just three days, returning them on the Monday.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Lovely. I'll send the confirmation email across to you shortly.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a race organiser named Harry briefing runners before a charity fun run. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Good morning, everyone, and welcome to the annual Oakfield Charity Fun Run! Before we head down to the starting line, I have a few essential announcements regarding today's schedule and facilities. Firstly, registration was originally planned to finish at eight fifteen, but because of traffic delays near the main gate, we extended it until half past eight, so everyone should be signed in by now.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "For your personal belongings, please head to the sports hall rather than the pavilion, as the pavilion is being used by first aid responders today. There is also a small marquee near the finish line, but that is exclusively reserved for race volunteers and officials.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Regarding water points along the route, you will find the main hydration station just as you pass the four-kilometre mark, right beside the lake. Many runners expected it at the two-kilometre mark, but the park council refused permission for that location, and the station at the seven-kilometre mark has been moved to the finish area instead.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "As for safety guidelines, we ask that all participants wear their race numbers clearly on the front of their shirts. Although some runners prefer pinning them to their shorts or wearing them on their back, our race marshals need to see them immediately at eye level.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Finally, I want to emphasize that the overall goal of today's event is to raise funds for the local children's hospice. While some of you might be trying to set a personal best time or simply enjoy a gentle jog in the park, raising twenty thousand pounds for the hospice remains our primary objective today.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Now, moving on to the post-race arrangements, we have plenty of activities lined up for you and your supporters. At the finish area, every participant will receive a medal, and you can also pick up a complimentary voucher for a hot beverage at the café.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "If you feel stiff after running, student physiotherapists from the local college will be providing a free massage service inside the main tent. You do not need to book in advance, but please queue up near the banner.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "We are also holding a prize draw around midday. Make sure you hang onto your race bib, as the number printed on it will act as your raffle ticket for a chance to win a bicycle.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "For families attending today, there is a children's play area near the fountain, and near the main entrance you can find a face painter, which is sure to keep the younger kids entertained while waiting.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Finally, if you lose any keys or mobile phones during the run, please report to the information booth near the car park. Our lost property box will be held there until five o'clock this afternoon.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Gemma and Hamish, discussing their research project and literature review on sustainable tourism. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Hi Hamish, have you managed to start organizing the notes for our tutorial on the sustainable tourism literature review?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "I have, Gemma. But I'm still a bit confused about our main focus. Should we concentrate on regional economic benefits, or perhaps environmental preservation?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Well, our lecturer Dr Vance mentioned those as background contexts, but she explicitly said she wants us to evaluate how local communities are affected by seasonal employment.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Ah, right! That makes sense because most existing papers focus solely on hotel revenues rather than resident welfare.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Exactly. Now, what did you think about Professor Miller's recent study on coastal resort development?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "I thought his statistical methodology was impressive, but his conclusions felt a bit outdated. He relied heavily on surveys conducted over a decade ago.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "I agree. The data might have been accurate then, but it doesn't reflect current travel trends post-pandemic.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Right. Also, how are we going to divide the actual writing of the review structure?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "I was thinking I could draft the methodology section while you write the theoretical framework, but maybe it's better if we work on the analytical synthesis together first.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Yes, co-authoring the thematic analysis section will ensure our arguments are coherent before we split the remaining chapters.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Great idea. What about our deadline for submitting the draft to Dr Vance for feedback?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "The portal says Friday the 14th, but Dr Vance mentioned in class that she needs it by Wednesday the 12th so she can read it before our meeting.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Okay, let's aim for Wednesday the 12th then, so we don't fall behind.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Now, let's go over the key studies we selected for the literature matrix and decide what main contribution each one provides.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Sure. First is the paper by Arkwright on ecotourism certification schemes.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Right. Many researchers praised its data collection, but its real value lies in offering a original conceptual framework for assessing green standards.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Agreed. Next is the study by Bennet and Soares on heritage site management.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "That one was quite controversial, wasn't it? But it highlighted significant gaps in current government policy regarding visitor limits.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Yes, it exposed crucial missing elements in regional governance policies. What about Chen's research on urban tourism footprint?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "Chen's paper stands out because of its innovative research methodology, particularly how high-frequency tracking data was gathered.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Definitely, that survey approach was groundbreaking. Then we have Davies and Green on transport infrastructure funding.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "I found that one quite practical. It provides detailed practical guidelines for local authority planners.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "That's true; it gives clear action steps for municipal councils. What about Evans' paper on cruise ship waste management?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "It was very thorough, though some critics questioned the sample size. However, it presents convincing evidence of long-term ecological damage.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Yes, the empirical proof regarding marine habitat disruption was undeniable. Finally, there's the paper by Gupta on community-led accommodation.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Gemma",
+       "gender": "female",
+       "text": "That paper challenges several widespread assumptions about homestay profitability that most academics had taken for granted.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Hamish",
+       "gender": "male",
+       "text": "Exactly, it really re-examines traditional industry theories. I think we have a solid analysis for all six studies now!",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the history of salt as a trade good. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. Today we are exploring how salt evolved from a basic mineral into one of the most vital commodities in human history. In ancient societies, long before refrigeration existed, salt was essential for preserving meat and fish. However, its value was not merely functional. Because high-grade salt deposits were rare in many inland locations, possession of salt quickly became a clear symbol of wealth. Wealthy landowners would display refined white salt at banquets to show off their elevated position.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Salt extraction techniques varied significantly depending on local geography. Coastal populations relied primarily on solar evaporation, channeling seawater into shallow artificial ponds. Inland communities, on the other hand, had to mine rock salt deep underground. In some regions, workers evaporated brine drawn from natural underground springs. This required immense amounts of timber to fuel the boiling fires. As a direct result of this intensive process, widespread deforestation occurred in several early European salt-producing hubs.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "The transport of salt led to the creation of extensive trading networks. One of the earliest documented commercial routes in Europe was the Via Salaria in Italy. Roman soldiers used this road to carry salt from coastal pans near the capital into the mountainous interior. Although popular legend claims soldiers were paid directly in salt, historical records show they were actually given an allowance of money specifically intended for purchasing salt, which is where our modern word salary originates.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Moving on to West Africa, salt played a pivotal role in transatlantic and trans-Saharan commerce between the sixth and sixteenth centuries. Merchants from the northern desert carried heavy slabs of rock salt south to urban trading hubs like Timbuktu. In these markets, salt was traded for local goods of equal value. While spices and textiles were exchanged occasionally, salt was most frequently bartered for gold, which was abundant in southern forest zones but scarce in the north.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To handle the massive weight of salt slabs across treacherous desert dunes, traders relied almost exclusively on camels. These resilient beasts of burden could travel long distances without water while carrying up to two hundred kilograms of salt each. However, the trek was far from easy. The extreme heat caused severe dehydration, but the most constant hazard faced by caravans was the sudden onset of a sandstorm, which could bury entire expeditions and destroy their cargo.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Because salt was an indispensable necessity for survival, ruling authorities soon realized its potential as a revenue stream. Government monopolies were established to control its production and sale. In ancient China, revenues from the imperial salt monopoly helped finance massive public works projects. Many people assume these funds were spent on royal palaces, but in fact, salt taxes primarily paid for the construction of the Great Wall, securing the empire's northern frontier.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "A similar reliance on salt taxation occurred in pre-revolutionary France. The infamous tax known as the gabelle was universally despised by the peasantry. It was applied unfairly across different provinces, forcing residents in certain regions to pay up to twenty times more than their neighbours. This blatant injustice fueled widespread public anger, making the salt tax one of the main causes of the French Revolution in seventeen eighty-nine.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "The method of harvesting salt also shaped regional culinary traditions. For example, in Scandinavia, coastal communities developed methods to smoke salted fish over hardwood fires. This not only extended the shelf life of cod and herring during long winters but also added a distinct flavor profile that remains popular today. Interestingly, while honey was used to preserve some fruits, salt remained the primary preservative for animal products throughout the region.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "By the nineteenth century, technological developments transformed the salt industry forever. The invention of industrial drilling techniques allowed companies to reach massive subterranean salt domes with minimal labor. Consequently, the market price of salt plummeted dramatically. As salt became cheap and abundant worldwide, it lost its status as a luxury good and transformed into an ordinary chemical raw material used heavily in manufacturing.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In modern times, only a small percentage of global salt production is destined for human consumption. Today, the majority of harvested salt is utilized in the chemical sector to produce chlorine and caustic soda. Additionally, large quantities of coarse salt are spread onto roads during winter to melt ice and ensure safe travel. Thus, salt continues to play a fundamental role in modern infrastructure and industry.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "Katie calls Holly at a bicycle rental agency to enquire about hiring bikes for a weekend trip.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-1/part1-cV2QDDoqvG1HcCuIPG3TpyH18Ei3rb.mp3",
+     "duration": 239.38,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 29.5,
+      "p1-01": 35.03,
+      "p1-02": 40.35,
+      "p1-03": 48.65,
+      "p1-04": 56.2,
+      "p1-05": 63.5,
+      "p1-06": 72,
+      "p1-07": 76.58,
+      "p1-08": 84.23,
+      "p1-09": 90.07,
+      "p1-10": 100.25,
+      "p1-11": 105.87,
+      "p1-12": 115.05,
+      "p1-13": 119.25,
+      "p1-14": 126.8,
+      "p1-15": 132.9,
+      "p1-n3": 141.45,
+      "p1-n4": 159.65,
+      "p1-16": 165.27,
+      "p1-17": 169.9,
+      "p1-18": 173.77,
+      "p1-19": 177.42,
+      "p1-20": 180.97,
+      "p1-21": 184.9,
+      "p1-22": 192.3,
+      "p1-23": 196.32,
+      "p1-24": 203.5,
+      "p1-25": 209.15,
+      "p1-26": 213.1,
+      "p1-n5": 219.52
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 1–6",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Coastal Bike Hire - Reservation Details",
+      "lines": [
+       "## Equipment",
+       "Bike type selected: hybrid bike with disc {1}",
+       "Included accessory: a standard {2} for security",
+       "Renter must bring their own {3}",
+       "## Hire Details",
+       "Weekend opening time: {4} am",
+       "Daily rate per hybrid bike: £ {5}",
+       "Refundable deposit: £ {6} per bike"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "brakes"
+        ],
+        "ref": "p1-05",
+        "explanation": "Holly mentions that the hybrid bikes come fitted with a sturdy frame and reliable disc brakes. Distractor: 'frame' is mentioned, but 'brakes' follows 'disc'."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "lock"
+        ],
+        "ref": "p1-07",
+        "explanation": "Holly states that a lock is provided for each bicycle at no extra charge. Distractor: 'helmets' are mentioned as included, but the lock is specifically for security."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "lights"
+        ],
+        "ref": "p1-09",
+        "explanation": "Holly explains that they do not supply lights, so the renter must bring their own. Distractor: 'panniers' are supplied by the shop."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "8.30",
+         "8:30"
+        ],
+        "ref": "p1-11",
+        "spokenDifferently": true,
+        "explanation": "Holly says they open at eight on weekdays, but at eight thirty at weekends. Distractor: 'eight' (weekday time)."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "22",
+         "twenty-two"
+        ],
+        "ref": "p1-13",
+        "explanation": "Holly clarifies that road bikes are eighteen pounds, but hybrid models are twenty-two pounds per day. Distractor: '18' (road bike rate)."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "50",
+         "fifty"
+        ],
+        "ref": "p1-15",
+        "explanation": "Holly states that the refundable deposit is fifty pounds per bike."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 7–10",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Customer Booking Form",
+      "lines": [
+       "Surname: {7}",
+       "Contact number: {8}",
+       "Date of collection: {9} June",
+       "Hire duration: {10} days"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "Fairbairn"
+        ],
+        "ref": "p1-17",
+        "explanation": "Katie spells out her surname letter by letter as F-A-I-R-B-A-I-R-N. Line 2 also gives her full name. Not to be confused with her first name Katie. Phone number: 07700 900341. Date of collection: 16th June (distractor: 14th June). Hire duration: 3 days. Focus on line 4 spelling confirmation."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "07700 900341",
+         "07700900341"
+        ],
+        "ref": "p1-21",
+        "explanation": "Katie gives her mobile number clearly as 07700 900341."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "16",
+         "16th",
+         "sixteenth"
+        ],
+        "ref": "p1-23",
+        "explanation": "Katie initially mentions the fourteenth of June, but corrects it to the sixteenth of June. Distractor: 'fourteenth'."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "3",
+         "three"
+        ],
+        "ref": "p1-25",
+        "explanation": "Katie states they will need the bikes for three days."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "An organiser gives a briefing to participants before a local charity fun run.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-1/part2-rvH1JWLyrFqM0BopU8PgvBirsaTkp6.mp3",
+     "duration": 262.39,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 25.35,
+      "p2-01": 31.3,
+      "p2-02": 59.69,
+      "p2-03": 78.41,
+      "p2-04": 102.4,
+      "p2-05": 120.47,
+      "p2-n3": 144.12,
+      "p2-n4": 162.04,
+      "p2-06": 167.99,
+      "p2-07": 186.21,
+      "p2-08": 201.39,
+      "p2-09": 213.96,
+      "p2-10": 227.11,
+      "p2-n5": 242.61
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What time did the registration desk actually close?",
+        "options": [
+         {
+          "key": "A",
+          "text": "8.15 am"
+         },
+         {
+          "key": "B",
+          "text": "8.30 am"
+         },
+         {
+          "key": "C",
+          "text": "8.45 am"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Harry explains that registration was originally planned to finish at eight fifteen (8.15 am), but it was extended until half past eight (8.30 am) due to traffic delays."
+       },
+       {
+        "number": 12,
+        "prompt": "Where should runners leave their personal bags?",
+        "options": [
+         {
+          "key": "A",
+          "text": "in the pavilion"
+         },
+         {
+          "key": "B",
+          "text": "in the marquee"
+         },
+         {
+          "key": "C",
+          "text": "in the sports hall"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-02",
+        "explanation": "Harry states that bags should be left in the sports hall, mentioning that the pavilion is for first aid and the marquee is reserved for volunteers."
+       },
+       {
+        "number": 13,
+        "prompt": "Where is the water station located on the course?",
+        "options": [
+         {
+          "key": "A",
+          "text": "at the 2km mark"
+         },
+         {
+          "key": "B",
+          "text": "at the 4km mark"
+         },
+         {
+          "key": "C",
+          "text": "at the 7km mark"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "The main hydration station is situated at the four-kilometre mark beside the lake; the 2km location was refused permission and the 7km station was moved to the finish line."
+       },
+       {
+        "number": 14,
+        "prompt": "Where must race numbers be attached?",
+        "options": [
+         {
+          "key": "A",
+          "text": "on the back of the top"
+         },
+         {
+          "key": "B",
+          "text": "on the front of the top"
+         },
+         {
+          "key": "C",
+          "text": "on the shorts"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Harry specifies that race numbers must be on the front of their shirts so marshals can see them easily, rejecting options like shorts or the back."
+       },
+       {
+        "number": 15,
+        "prompt": "What is the main objective of today's fun run?",
+        "options": [
+         {
+          "key": "A",
+          "text": "to secure personal best times"
+         },
+         {
+          "key": "B",
+          "text": "to promote community fitness"
+         },
+         {
+          "key": "C",
+          "text": "to collect money for a children's hospice"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-05",
+        "explanation": "Harry states that the overall goal of the event is to raise funds for the local children's hospice, targetting twenty thousand pounds."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 16–20",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Post-Race Information and Activities",
+      "lines": [
+       "## Rewards and Refreshments",
+       "Runners can collect a free voucher for a hot {16} at the café.",
+       "A complimentary {17} will be available in the main tent.",
+       "## Entertainment",
+       "The prize draw raffle ticket is the runner's race {18}.",
+       "Children can visit the face {19} located by the main entrance.",
+       "## General Facilities",
+       "Lost property will be kept at the information {20} until 5.00 pm."
+      ],
+      "questions": [
+       {
+        "number": 16,
+        "answer": [
+         "beverage",
+         "drink"
+        ],
+        "ref": "p2-06",
+        "explanation": "Harry mentions that participants receive a complimentary voucher for a hot beverage at the café."
+       },
+       {
+        "number": 17,
+        "answer": [
+         "massage"
+        ],
+        "ref": "p2-07",
+        "explanation": "Harry states that student physiotherapists will offer a free massage service in the main tent."
+       },
+       {
+        "number": 18,
+        "answer": [
+         "number",
+         "bib"
+        ],
+        "ref": "p2-08",
+        "explanation": "Harry explains that the number printed on your race bib acts as your raffle ticket."
+       },
+       {
+        "number": 19,
+        "answer": [
+         "painter"
+        ],
+        "ref": "p2-09",
+        "explanation": "Harry notes that near the main entrance there is a face painter for kids."
+       },
+       {
+        "number": 20,
+        "answer": [
+         "booth"
+        ],
+        "ref": "p2-10",
+        "explanation": "Harry says lost items will be taken to the information booth near the car park."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Gemma and Hamish, are discussing their upcoming tutorial on writing a literature review about tourism.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-1/part3-FpKlENRsrQ4s242zXj4V9kXCFEHlm8.mp3",
+     "duration": 331.6,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.9,
+      "p3-01": 35.17,
+      "p3-02": 43.6,
+      "p3-03": 56.15,
+      "p3-04": 68.13,
+      "p3-05": 78.27,
+      "p3-06": 85.42,
+      "p3-07": 97.8,
+      "p3-08": 105.1,
+      "p3-09": 111.8,
+      "p3-10": 123,
+      "p3-11": 132.67,
+      "p3-12": 138.95,
+      "p3-13": 150.25,
+      "p3-n3": 156.87,
+      "p3-n4": 175.4,
+      "p3-14": 181.47,
+      "p3-15": 190.27,
+      "p3-16": 197.22,
+      "p3-17": 207.6,
+      "p3-18": 214.55,
+      "p3-19": 223.57,
+      "p3-20": 233.82,
+      "p3-21": 243.12,
+      "p3-22": 252.45,
+      "p3-23": 260.05,
+      "p3-24": 269.37,
+      "p3-25": 279.22,
+      "p3-26": 291.38,
+      "p3-27": 300.6,
+      "p3-n5": 311.7
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–24",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What is the primary focus of the students' literature review?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Regional economic growth"
+         },
+         {
+          "key": "B",
+          "text": "Environmental conservation efforts"
+         },
+         {
+          "key": "C",
+          "text": "Impact of seasonal jobs on residents"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-03",
+        "explanation": "Gemma explicitly states that their lecturer wants them to evaluate how local communities are affected by seasonal employment, ruling out economic benefits (A) and environmental preservation (B) as main focus areas."
+       },
+       {
+        "number": 22,
+        "prompt": "What main weakness do the students identify in Professor Miller's study?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The research sample was too small."
+         },
+         {
+          "key": "B",
+          "text": "The underlying data is out of date."
+         },
+         {
+          "key": "C",
+          "text": "The analytical methods were flawed."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-06",
+        "explanation": "Hamish points out that Miller relied heavily on surveys conducted over a decade ago, which Gemma agrees makes the conclusions outdated and unreflective of current trends."
+       },
+       {
+        "number": 23,
+        "prompt": "How do the students decide to begin their joint writing process?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By drafting the methodology section individually"
+         },
+         {
+          "key": "B",
+          "text": "By collaborating on the thematic analysis"
+         },
+         {
+          "key": "C",
+          "text": "By outlining the theoretical framework together"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-10",
+        "explanation": "Hamish suggests co-authoring the thematic analysis (analytical synthesis) section together first before splitting other chapters, which Gemma agrees to."
+       },
+       {
+        "number": 24,
+        "prompt": "When must the draft review be submitted to their lecturer?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Wednesday 12th"
+         },
+         {
+          "key": "B",
+          "text": "Friday 14th"
+         },
+         {
+          "key": "C",
+          "text": "Monday 17th"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-12",
+        "explanation": "Although the portal lists Friday 14th, Hamish clarifies that Dr Vance explicitly requested the draft by Wednesday 12th prior to their tutorial."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "What key contribution does the literature review highlight for each of the following studies? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionsTitle": "Key Contributions",
+      "options": [
+       {
+        "key": "A",
+        "text": "It offers an original conceptual framework."
+       },
+       {
+        "key": "B",
+        "text": "It identifies gaps in government policy."
+       },
+       {
+        "key": "C",
+        "text": "It introduces an innovative research methodology."
+       },
+       {
+        "key": "D",
+        "text": "It provides detailed practical guidelines."
+       },
+       {
+        "key": "E",
+        "text": "It presents convincing evidence of damage."
+       },
+       {
+        "key": "F",
+        "text": "It challenges widespread assumptions."
+       },
+       {
+        "key": "G",
+        "text": "It compares international regulations."
+       },
+       {
+        "key": "H",
+        "text": "It analyzes historical economic trends."
+       }
+      ],
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "Arkwright",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-16",
+        "explanation": "Gemma notes that Arkwright's paper offers an original conceptual framework for assessing green standards."
+       },
+       {
+        "number": 26,
+        "prompt": "Bennet and Soares",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-18",
+        "explanation": "Gemma points out that Bennet and Soares highlighted significant gaps in current government policy regarding visitor limits."
+       },
+       {
+        "number": 27,
+        "prompt": "Chen",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-20",
+        "explanation": "Gemma explains that Chen's paper stands out because of its innovative research methodology."
+       },
+       {
+        "number": 28,
+        "prompt": "Davies and Green",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-22",
+        "explanation": "Gemma states that Davies and Green's paper provides detailed practical guidelines for local authority planners."
+       },
+       {
+        "number": 29,
+        "prompt": "Evans",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-24",
+        "explanation": "Gemma highlights that Evans presents convincing evidence of long-term ecological damage."
+       },
+       {
+        "number": 30,
+        "prompt": "Gupta",
+        "answer": [
+         "F"
+        ],
+        "ref": "p3-26",
+        "explanation": "Gemma mentions that Gupta's study challenges several widespread assumptions about homestay profitability."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture about the history of salt as a valuable trade commodity.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-1/part4-jWDVi2wxlnkAdwUmEaFIv2cDDJX6IR.mp3",
+     "duration": 387.56,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34,
+      "p4-01": 40.08,
+      "p4-02": 77.6,
+      "p4-03": 117.45,
+      "p4-04": 150.56,
+      "p4-05": 182.44,
+      "p4-06": 214.45,
+      "p4-07": 247.56,
+      "p4-08": 278.08,
+      "p4-09": 309.91,
+      "p4-10": 341.27,
+      "p4-n3": 372.78
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "History of the Salt Trade",
+      "lines": [
+       "## Early Uses and Extraction",
+       "In ancient times, owning high-grade salt was considered a sign of {31}.",
+       "Boiling brine to produce salt caused severe {32} in some European regions.",
+       "## Trade Routes",
+       "Roman soldiers received money to buy salt, leading to the origin of the word ' {33} '.",
+       "In West African trade, salt was commonly exchanged for {34}.",
+       "Desert caravans transporting salt frequently faced the threat of a {35}.",
+       "## Taxation and Monopolies",
+       "In ancient China, salt taxes helped finance the construction of the Great {36}.",
+       "Unequal salt taxes in France created extreme {37} among ordinary people.",
+       "## Preservation Techniques",
+       "Scandinavian fish was preserved using salt and then treated with {38} to enhance flavor.",
+       "## Modern Era",
+       "Industrial {39} in the 19th century drastically reduced the price of salt.",
+       "Today, large amounts of coarse salt are used on {40} in winter."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "wealth"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker mentions that possessing salt became a clear 'symbol of wealth'. Distractors like 'meat' and 'fish' are mentioned as things preserved by salt, not what salt signified."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "deforestation"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker states that using timber to boil brine led to 'widespread deforestation'. 'Timber' is mentioned as the fuel, not the negative consequence."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "salary"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer explains soldiers were given money for salt, which is where the word 'salary' originates. Legend claimed they were paid in salt itself, but money allowance led to the term."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "gold"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker explicitly notes that while spices and textiles were exchanged occasionally, salt was most frequently bartered for 'gold'."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "sandstorm"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer mentions extreme heat caused dehydration, but the most constant hazard was a 'sandstorm'."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "Wall"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker notes people assume taxes paid for royal palaces, but they actually paid for the Great 'Wall'."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "anger"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer states that the unfair tax fueled widespread public 'anger'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "smoke"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker explains communities developed methods to 'smoke' salted fish over hardwood fires. Honey is mentioned as a fruit preservative distractor."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "drilling"
+        ],
+        "ref": "p4-09",
+        "explanation": "The lecturer states that the invention of industrial 'drilling' techniques caused the price to plummet."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "roads"
+        ],
+        "ref": "p4-10",
+        "explanation": "The speaker notes that salt is spread onto 'roads' during winter to melt ice."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-15",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-14-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 14 December 2026",
@@ -3197,1524 +4740,6 @@
   ],
   "daily": "2026-12-14",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-13-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 13 December 2026",
-  "summary": "Booking a Family Celebration at a Restaurant · Welcome to Oakridge Manor and Gardens · Museum Label Design Project · History of the Bicycle",
-  "questionCount": 40,
-  "durationMinutes": 20,
-  "durationLabel": "About 18 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-13-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a conversation between a customer and a restaurant manager about booking a family celebration. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Good morning, Oak Tree Bistro. Sam speaking, how can I help you?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "Hello, Sam. I'd like to book a private dining area for a family celebration next month.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Certainly! May I have your surname first, please?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "Yes, it's Thorley. That's T-H-O-R-L-E-Y.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Thank you, Mr Thorley. And what date are you looking at?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "We originally thought about Friday the 14th of November, but several relatives can only make it on Saturday the 15th.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Saturday the 15th of November is available. How many guests will there be in total?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "We initially planned for twelve, but two couldn't get time off work, so there will be ten of us.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Ten guests, perfect. And what time would you like to sit down for dinner?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "Would seven o'clock be possible? Or half past seven?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Half past seven works much better for our kitchen staff, if that suits you.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "That's fine with us. We'll aim for half past seven.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Great. Now, for the main course selection, we offer standard, vegetarian, and vegan options. Does anyone have special dietary requirements?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "Yes, my sister has a severe allergy to nuts, so her dish must be completely nut-free.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Noted. We will inform the chef immediately about the allergy.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "Also, regarding the celebration cake, my mother prefers chocolate, but my nephew insists on vanilla. In the end, we decided on a strawberry cake.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Strawberry it is! We can easily arrange that with our baker.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "To secure the room, we require a deposit of fifty pounds, which will be deducted from your final bill.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "Fifty pounds sounds very reasonable. Can I pay that by card now?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, of course. Also, please note that the deposit is fully refundable if you cancel at least five days before the event.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "That's good to know. Where should we park when we arrive?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Our private carpark is currently closed for repairs, but guests can use the park nearby, right opposite the station.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Jamal",
-       "gender": "male",
-       "text": "Opposite the station, got it. Will we receive a written confirmation?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Sam",
-       "gender": "male",
-       "text": "Yes, I will send a confirmation voucher straight to your email once the payment goes through.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a guide giving visitors an introduction to Oakridge Manor and gardens. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Good morning, everyone, and welcome to Oakridge Manor. Before we begin our walking tour of the grounds, I would like to share a brief history of the estate. Built in 1740 by Sir Arthur Oakridge, the manor originally served as a modest summer retreat rather than a permanent family residence.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Major renovations took place in the Victorian era, but the most dramatic modern transformation happened in 1985. That was the year the local municipal council took over ownership of the property, preserving it for the public after decades of private ownership.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Today, maintaining the estate requires significant funding. While we receive some help from local heritage grants, our primary source of ongoing revenue is ticket sales from daily visitors, which exceeds the income we generate from hosting private events.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "As you explore the house today, please note that photography is restricted. You are very welcome to take photos throughout the outdoor gardens and in the main courtyard, but photographs are strictly prohibited inside the historical rooms to protect the artwork.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Now, let me highlight a few specific areas you can visit around the grounds today. First, the Old Coach House, located near the main entrance, functions today as our visitor tearoom, where you can buy hot drinks, fresh cakes, and light lunches.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Next to the tearoom is the Walled Garden. Inside its glasshouses, our head gardener manages a magnificent collection of rare tropical plants brought here from overseas.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "If you follow the path past the walled garden, you will reach the Sunken Terrace. At its centre, visitors can admire a beautifully restored stone water fountain that was re-opened just last month.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Further down the main path sits the Great Barn. This ancient wooden building now houses a fascinating display of antique farm tools used on the estate over two centuries ago.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Over in the West Lawn area, you will find an open space surrounded by mature oak trees. During the summer months, this open lawn is used to host popular seasonal outdoor theatrical plays.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Tom",
-       "gender": "male",
-       "text": "Finally, don't miss the Long Gallery inside the main house itself. The walls along this corridor showcase an extensive series of historical family portraits spanning three centuries.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Olivia and Leo, discussing their joint project on museum label design. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Hi Leo, we need to finalize what we are focusing on for our museum label project before our seminar tomorrow.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Right. We were asked to identify two key goals for redesigning the labels in the local history section.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I thought about adding interactive digital screens, but the museum manager said that budget isn't available, so we shouldn't focus on high-tech devices.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Agreed. What about making the text easier to read for visual impairments? That seems essential for improving accessibility.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Definitely, adjusting the font size and contrast is crucial. And I also think we should ensure the vocabulary is suitable for non-native speakers of English.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Yes, simplified terminology helps visitors from abroad immensely, so let's make that our second main goal. I know some suggested shortening the total text length, but concise labels miss out too much background story.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Now, let's go through the four sections of our case study museum and decide how we'll handle each display.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "First, the Maritime Gallery. There are so many old maps and navigational instruments there.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I think we should replace all the existing text cards there with completely new ones because the current information is outdated.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Good point. What about the Industrial Heritage section?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "The information there is actually accurate, but it's far too detailed, so we just need to shorten the existing text without rewriting it from scratch.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "That makes sense. Next is the Ancient Pottery display.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "For that one, the text is fine, but visitors struggle to match labels to objects, so we ought to add visual diagrams alongside the text.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I agree. Finally, what about the Costume Room?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "Well, the text is great, but it is placed far too low on the glass cases, so we should keep the wording exactly as it is and just change the physical positioning.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Perfect, that covers all four sections.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "For our research methodology, how should we gather feedback on our proposed label designs?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I initially thought about distributing paper questionnaires at the exit, but people usually rush past. So I think observing visitor behavior as they read the new labels will give us the most honest data.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "That's a good plan. What about interviewing the curator?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I spoke to her yesterday. She was initially worried that shorter labels would diminish academic value, but after seeing our draft mock-ups, she felt confident our redesign strikes the right balance.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "That's reassuring. Who is going to present our preliminary findings in next week's workshop?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I was thinking you could do it, Leo, since you missed the last seminar presentation.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Actually, I'd feel much more comfortable if we delivered the presentation together as a joint effort.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "All right, let's share the speaking roles then.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "Great. Finally, what should we focus on for our individual essays afterwards?",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Olivia",
-       "gender": "female",
-       "text": "I'm going to examine how lighting affects label readability.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Leo",
-       "gender": "male",
-       "text": "I was going to look into digital audio guides, but Dr. Aris suggested I analyze the historical development of museum signage instead, which sounds much more relevant.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture given by a historian about the early history and development of the bicycle. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are going to look at the historical evolution of the bicycle, an invention that completely transformed personal transport in the nineteenth century. Early wooden devices without pedals appeared around 1817, created by Karl von Drais. While many scholars thought his primary motivation was urban recreation, historical evidence shows that a severe shortage of timber was not the trigger; rather, it was a lack of oats to feed horses following major climate disturbances. Therefore, his famous dandy horse was created to offer a reliable alternative to animal travel.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Riders propelled this early device by pushing their feet against the ground, using a simple mechanism to direct the front wheel. Early designs lacked any sophisticated steering system, so the rider guided the machine using a basic handlebar, though some mistakenly believe a simple lever was used. The main frame was constructed from wood, which made the vehicle surprisingly heavy and cumbersome to steer. However, despite these physical limitations, it quickly became a fashionable pastime for wealthy young men across European cities.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "By the 1860s, a major innovation occurred in France with the introduction of mechanical pedals attached directly to the front hub. This new model was nicknamed the boneshaker because the ride was notoriously rough. The iron tyres mounted on wooden wheels offered zero shock absorption on cobblestone roads, so passengers experienced constant vibration. Interestingly, designers initially experimented with solid rubber, but iron remained the standard choice for manufacturing because it was far cheaper to produce at the time.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "To increase speed without adding complex gearing, engineers designed the high-wheeled bicycle, commonly known as the penny-farthing. The huge front wheel allowed riders to travel much further with each turn of the pedals. However, this design raised the center of gravity drastically, making mounting and dismounting extremely difficult. The machine was particularly dangerous on downhill slopes, where a sudden bump could throw the rider forward over the front bar in an accident known as a header.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Safety concerns spurred further innovations in the 1880s, leading directly to the invention of the safety bicycle. This vehicle featured equal-sized wheels and a chain drive connecting the pedals to the rear wheel. A major pioneer of this modern layout was an English engineer named James Starley, though it was his nephew John Starley who truly perfected the commercial model called the Rover. The key improvement was stability, which made cycling accessible to a much broader section of the general public.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another crucial breakthrough was the pneumatic tyre, patented by John Boyd Dunlop in 1888. Originally developed to provide a smoother ride for his young son's tricycle, Dunlop filled rubber tubes with compressed air rather than solid materials. This invention dramatically enhanced comfort and reduced rolling friction. Although early pneumatic tyres were prone to punctures and difficult to repair, they rapidly replaced solid alternatives, making long-distance cycling far more practical and appealing for everyday commuters.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The mass adoption of the safety bicycle had profound social effects, particularly for women. It provided unprecedented mobility and independence, altering traditional social norms. Cycling led directly to changes in female fashion, as restrictive Victorian dresses were gradually abandoned in favour of practical trousers or bloomers. The bicycle was famously described by contemporary activists as a powerful machine for emancipation, helping to advance the broader campaign for women's voting rights.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Furthermore, the bicycle exerted a powerful influence on industrial infrastructure. The widespread popularity of cycling led to demands for better road surfaces, which paved the way for modern highway construction long before automobiles dominated the scene. Manufacturing techniques developed for bicycles, such as mass-produced steel tubing, ball bearings, and precision gearing, were later adopted by pioneer car and aircraft manufacturers, laying the essential technical foundation for twentieth-century transportation engineering.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man named Jamal is phoning a restaurant manager, Sam, to book a family celebration dinner.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-1/part1-uJTV4XKoD18bTXGuggFfykO8UrB8a2.mp3",
-     "duration": 232.3,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 26.25,
-      "p1-01": 31.78,
-      "p1-02": 37.58,
-      "p1-03": 44.1,
-      "p1-04": 48.4,
-      "p1-05": 52.43,
-      "p1-06": 57.25,
-      "p1-07": 65.72,
-      "p1-08": 72.72,
-      "p1-09": 78.75,
-      "p1-10": 84.7,
-      "p1-11": 89.07,
-      "p1-12": 95.07,
-      "p1-13": 99.17,
-      "p1-14": 110.25,
-      "p1-15": 116.8,
-      "p1-16": 122.07,
-      "p1-17": 131.82,
-      "p1-n3": 138.55,
-      "p1-n4": 156.8,
-      "p1-18": 162.42,
-      "p1-19": 170.57,
-      "p1-20": 175.85,
-      "p1-21": 185.5,
-      "p1-22": 189.55,
-      "p1-23": 198.4,
-      "p1-24": 203.37,
-      "p1-n5": 212.42
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Celebration Dinner Booking Form",
-      "lines": [
-       "Customer surname: {1}",
-       "Date of booking: {2} November",
-       "Number of guests: {3}",
-       "Time of dinner: {4}",
-       "Dietary requirement: allergy to {5}",
-       "Cake flavour: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-04",
-        "explanation": "Jamal spells out his surname as T-H-O-R-L-E-Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "15th",
-         "15",
-         "fifteenth"
-        ],
-        "ref": "p1-06",
-        "explanation": "Jamal mentions Friday the 14th first, but corrects it to Saturday the 15th because relatives can only make that date."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "10",
-         "ten"
-        ],
-        "ref": "p1-08",
-        "explanation": "Jamal initially planned for twelve guests, but two cannot attend, leaving ten."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "7.30",
-         "7:30"
-        ],
-        "ref": "p1-11",
-        "spokenDifferently": true,
-        "explanation": "Jamal asks about 7.00 or 7.30, and Sam confirms that half past seven works better for the kitchen."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "nuts",
-         "nut"
-        ],
-        "ref": "p1-14",
-        "explanation": "Jamal specifies that his sister has a severe allergy to nuts."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "strawberry"
-        ],
-        "ref": "p1-16",
-        "explanation": "Jamal mentions chocolate and vanilla as options considered, but states they finally decided on strawberry."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Booking Confirmation and Payment Details",
-      "lines": [
-       "Deposit required: {7} pounds",
-       "Full refund available if cancelled {8} days in advance",
-       "Parking available opposite the {9}",
-       "Confirmation will be sent as a {10} by email"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "50",
-         "fifty"
-        ],
-        "ref": "p1-18",
-        "explanation": "Sam states that a deposit of fifty pounds is required to secure the room."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "5",
-         "five"
-        ],
-        "ref": "p1-20",
-        "explanation": "Sam explains that the deposit is fully refundable if cancelled at least five days prior to the event."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "station"
-        ],
-        "ref": "p1-22",
-        "explanation": "Sam says their own carpark is under repair, so guests should use the park opposite the station."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "voucher"
-        ],
-        "ref": "p1-24",
-        "explanation": "Sam mentions he will email a confirmation voucher after payment."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a tour guide introducing Oakridge Manor and its surrounding gardens to visitors.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-1/part2-OaNceNfOELFquTfEQPwqqYmjFBrVZ1.mp3",
-     "duration": 223.17,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 25.28,
-      "p2-01": 31.28,
-      "p2-02": 51.74,
-      "p2-03": 69.24,
-      "p2-04": 86.26,
-      "p2-n3": 104.03,
-      "p2-n4": 121.85,
-      "p2-05": 127.75,
-      "p2-06": 143.62,
-      "p2-07": 154.57,
-      "p2-08": 166.6,
-      "p2-09": 178.2,
-      "p2-10": 190.22,
-      "p2-n5": 203.4
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What was Oakridge Manor originally built to be?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A primary family home"
-         },
-         {
-          "key": "B",
-          "text": "A summer retreat"
-         },
-         {
-          "key": "C",
-          "text": "A municipal office"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "The guide states that the manor originally served as a modest summer retreat rather than a permanent family residence."
-       },
-       {
-        "number": 12,
-        "prompt": "What significant event occurred at Oakridge Manor in 1985?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It underwent major Victorian renovations."
-         },
-         {
-          "key": "B",
-          "text": "It was sold to a private collector."
-         },
-         {
-          "key": "C",
-          "text": "It was acquired by the local council."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "The guide explains that in 1985 the local municipal council took over ownership of the property."
-       },
-       {
-        "number": 13,
-        "prompt": "What is the main source of income for maintaining the estate?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Visitor admission tickets"
-         },
-         {
-          "key": "B",
-          "text": "Local heritage grants"
-         },
-         {
-          "key": "C",
-          "text": "Private event bookings"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "The speaker confirms that their primary source of ongoing revenue is ticket sales from daily visitors."
-       },
-       {
-        "number": 14,
-        "prompt": "Where are visitors permitted to take photographs?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Inside the historical rooms"
-         },
-         {
-          "key": "B",
-          "text": "Only in the outdoor gardens and courtyard"
-         },
-         {
-          "key": "C",
-          "text": "Everywhere on the estate without restriction"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-04",
-        "explanation": "The guide notes that visitors are welcome to take photos in the outdoor gardens and courtyard, but not inside the historical rooms."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What function or feature does the guide mention for each of the following areas of the estate? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Features and Functions",
-      "options": [
-       {
-        "key": "A",
-        "text": "Houses a collection of rare tropical plants"
-       },
-       {
-        "key": "B",
-        "text": "Offers guided archery workshops"
-       },
-       {
-        "key": "C",
-        "text": "Contains a display of antique farm tools"
-       },
-       {
-        "key": "D",
-        "text": "Serves light refreshments and teas"
-       },
-       {
-        "key": "E",
-        "text": "Features a recently restored water fountain"
-       },
-       {
-        "key": "F",
-        "text": "Displays historical family portraits"
-       },
-       {
-        "key": "G",
-        "text": "Host seasonal outdoor theatrical plays"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "The Old Coach House",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-05",
-        "explanation": "The guide mentions that the Old Coach House functions as a tearoom serving drinks, cakes, and light lunches (light refreshments)."
-       },
-       {
-        "number": 16,
-        "prompt": "The Walled Garden",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-06",
-        "explanation": "The Walled Garden houses a collection of rare tropical plants inside its glasshouses."
-       },
-       {
-        "number": 17,
-        "prompt": "The Sunken Terrace",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-07",
-        "explanation": "The Sunken Terrace features a recently restored stone water fountain."
-       },
-       {
-        "number": 18,
-        "prompt": "The Great Barn",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-08",
-        "explanation": "The Great Barn contains a display of antique farm tools."
-       },
-       {
-        "number": 19,
-        "prompt": "The West Lawn",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-09",
-        "explanation": "The West Lawn is used to host seasonal outdoor theatrical plays."
-       },
-       {
-        "number": 20,
-        "prompt": "The Long Gallery",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-10",
-        "explanation": "The Long Gallery displays an extensive series of historical family portraits."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two geography and heritage students, Olivia and Leo, are discussing their collaborative project on museum label design.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-1/part3-N7eMjPIsmNy8qhoX2Q2t6HyPIJb8j5.mp3",
-     "duration": 305.6,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.68,
-      "p3-01": 33.9,
-      "p3-02": 42.03,
-      "p3-03": 50.23,
-      "p3-04": 60.55,
-      "p3-05": 70.08,
-      "p3-06": 81.38,
-      "p3-07": 97.13,
-      "p3-08": 104.53,
-      "p3-09": 112,
-      "p3-10": 120.9,
-      "p3-11": 125.8,
-      "p3-12": 136.02,
-      "p3-13": 141.35,
-      "p3-14": 151.25,
-      "p3-15": 155.9,
-      "p3-16": 167.12,
-      "p3-n3": 172.52,
-      "p3-n4": 190.97,
-      "p3-17": 197.07,
-      "p3-18": 204.12,
-      "p3-19": 217.8,
-      "p3-20": 222.77,
-      "p3-21": 235.9,
-      "p3-22": 243.1,
-      "p3-23": 248.95,
-      "p3-24": 256.55,
-      "p3-25": 260.12,
-      "p3-26": 266.58,
-      "p3-27": 271.48,
-      "p3-n5": 285.65
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO improvements to museum labels do Olivia and Leo agree to prioritize?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Introducing digital touchscreens"
-       },
-       {
-        "key": "B",
-        "text": "Improving legibility for visually impaired visitors"
-       },
-       {
-        "key": "C",
-        "text": "Simplifying language for non-native speakers"
-       },
-       {
-        "key": "D",
-        "text": "Reducing the overall word count"
-       },
-       {
-        "key": "E",
-        "text": "Adding multi-language translations"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-05",
-      "explanation": "In line 4 and line 5, the students agree that improving legibility for visual impairments (Option B) and using simplified language suitable for non-native English speakers (Option C) are their two key goals.",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What decision do the students make about the labels in each museum section? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Decisions",
-      "options": [
-       {
-        "key": "A",
-        "text": "Replace the text completely"
-       },
-       {
-        "key": "B",
-        "text": "Reduce the length of the text"
-       },
-       {
-        "key": "C",
-        "text": "Include visual diagrams"
-       },
-       {
-        "key": "D",
-        "text": "Alter the physical placement"
-       },
-       {
-        "key": "E",
-        "text": "Translate into another language"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Maritime Gallery",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-09",
-        "explanation": "Olivia suggests replacing all existing text cards with completely new ones, which corresponds to Option A."
-       },
-       {
-        "number": 24,
-        "prompt": "Industrial Heritage section",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-11",
-        "explanation": "Olivia suggests shortening the existing text, which corresponds to Option B."
-       },
-       {
-        "number": 25,
-        "prompt": "Ancient Pottery display",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-13",
-        "explanation": "Olivia recommends adding visual diagrams alongside the text, matching Option C."
-       },
-       {
-        "number": 26,
-        "prompt": "Costume Room",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-15",
-        "explanation": "Olivia states they should keep the wording and just change the physical positioning, which matches Option D."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "How do the students plan to evaluate visitor response to the new labels?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By conducting exit interviews"
-         },
-         {
-          "key": "B",
-          "text": "By distributing paper questionnaires"
-         },
-         {
-          "key": "C",
-          "text": "By observing visitor behavior"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-18",
-        "explanation": "Olivia rejects paper questionnaires and decides that observing visitor behavior as they read the labels will yield the best data."
-       },
-       {
-        "number": 28,
-        "prompt": "What reaction did the museum curator have to the redesign proposal?",
-        "options": [
-         {
-          "key": "A",
-          "text": "She remained skeptical about the project's educational value."
-         },
-         {
-          "key": "B",
-          "text": "She felt confident after viewing the draft designs."
-         },
-         {
-          "key": "C",
-          "text": "She insisted on maintaining the original label length."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-20",
-        "explanation": "Olivia mentions that although the curator was initially worried, seeing the draft mock-ups made her feel confident."
-       },
-       {
-        "number": 29,
-        "prompt": "How will the students handle next week's workshop presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Leo will present the findings on his own."
-         },
-         {
-          "key": "B",
-          "text": "Olivia will deliver the entire talk."
-         },
-         {
-          "key": "C",
-          "text": "Both students will present the material together."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-24",
-        "explanation": "Leo suggests delivering the presentation together as a joint effort, and Olivia agrees to share the speaking roles."
-       },
-       {
-        "number": 30,
-        "prompt": "What is Leo's topic for his individual essay?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The impact of lighting on label readability"
-         },
-         {
-          "key": "B",
-          "text": "The historical development of museum signage"
-         },
-         {
-          "key": "C",
-          "text": "The integration of digital audio guides"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-27",
-        "explanation": "Leo mentions that he changed his focus from audio guides to analyzing the historical development of museum signage upon his lecturer's advice."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture on the historical development of the bicycle.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-1/part4-1tohKDdnqtJGKnPUMqBzHGplATWoHQ.mp3",
-     "duration": 344.71,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 36.2,
-      "p4-01": 42.28,
-      "p4-02": 84.03,
-      "p4-03": 119.82,
-      "p4-04": 155.98,
-      "p4-05": 188.51,
-      "p4-06": 222.57,
-      "p4-07": 258.21,
-      "p4-08": 293.14,
-      "p4-n3": 329.93
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "The Development of the Bicycle",
-      "lines": [
-       "## Early Innovations",
-       "Created as an alternative transport due to a lack of {31} for horses.",
-       "The machine was guided by a basic {32} rather than a lever.",
-       "The high weight was mainly due to the frame made of {33}.",
-       "## The Boneshaker Era",
-       "The 1860s model had tyres made of {34} to save production costs.",
-       "Riders suffered from constant {35} due to poor shock absorption.",
-       "## The High-Wheeled Bicycle",
-       "Riders of the high-wheeled bicycle faced risks on {36} slopes.",
-       "## The Safety Bicycle",
-       "The safety bicycle achieved greater {37} by using equal-sized wheels.",
-       "## Pneumatic Tyres",
-       "Dunlop's tyres were filled with compressed {38}.",
-       "## Social Impact",
-       "Bicycle use brought significant changes to female {39}.",
-       "Cycling groups successfully campaigned for improvements to road {40}."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "oats"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that the invention was triggered by a lack of oats for horses, whereas timber is mentioned as a distractor."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "handlebar"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer clarifies that the rider guided the machine using a handlebar, though some mistakenly think a lever was used."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "wood"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer states that the main frame was constructed from wood, making the vehicle heavy."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "iron"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer explains that iron tyres were used because iron was far cheaper than rubber."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "vibration"
-        ],
-        "ref": "p4-03",
-        "explanation": "The text states that riders experienced constant vibration because of the iron tyres on cobblestones."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "downhill"
-        ],
-        "ref": "p4-04",
-        "explanation": "The machine was particularly dangerous on downhill slopes."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "stability"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer highlights that the key improvement of the safety bicycle was stability."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "air"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer states that Dunlop filled rubber tubes with compressed air."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "fashion"
-        ],
-        "ref": "p4-07",
-        "explanation": "The text mentions that cycling led directly to changes in female fashion."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "surfaces"
-        ],
-        "ref": "p4-08",
-        "explanation": "The speaker notes that cycling led to demands for better road surfaces."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-13",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-13-2",
