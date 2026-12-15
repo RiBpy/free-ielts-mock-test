@@ -1,5 +1,1543 @@
 [
  {
+  "id": "daily-listening-2026-12-16-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 16 December 2026",
+  "summary": "Arranging Delivery of Online Furniture · Oakfield Museum New Exhibition · Research project on cycling to work · Decline and Recovery of River Fish",
+  "questionCount": 40,
+  "durationMinutes": 21,
+  "durationLabel": "About 19 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1C",
+   "2A",
+   "3B",
+   "4A"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-16-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer, Edward, and a furniture store assistant, Oscar, arranging a delivery. First, you have some time to look at questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Good morning, Oakridge Furniture Services. Oscar speaking, how can I help you today?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "Hello, I recently ordered a wooden dining table online, and I need to arrange the delivery date.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Of course. May I have your surname and order reference number first?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "Yes, my surname is Haldane. That's H-A-L-D-A-N-E.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Thank you, Mr Haldane. And the reference number?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "It's TR8942.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Great. Now, what is the street address where the table should be delivered?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "It's flat 4 at number 18 Grange Road.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Got it. What about your preferred delivery day? We have slots available on Thursday and Friday.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "Thursday would be ideal for me, please.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Perfect. Our morning window is between eight and twelve, or we have afternoon between two and six.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "I have an appointment early on, so the afternoon slot suits me much better.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Right, afternoon slot confirmed. Now, is there a contact mobile number the driver can call when they are nearby?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "Yes, it's 07700 900341.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Thank you. Lastly, is there any specific instruction for accessing the property?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "Please tell the driver to park near the side garage because the main driveway is blocked by works.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Now, regarding the standard delivery charge, usually it's fifteen pounds, but for heavy furniture items like dining tables, there is a ten-pound surcharge, bringing the total to twenty-five pounds.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "That sounds reasonable. Does that include carrying it up to the flat?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Our standard service is doorstep delivery, but we offer a two-person team to carry items upstairs for an additional fee. However, as your flat is on the ground floor, the standard driver delivery is fine.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "Oh, actually my flat is on the second floor, so I will definitely need the two-person assembly and carrying option.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Understood. Also, please note that if you need to cancel or change your delivery time, you must let us know at least twenty-four hours in advance to avoid a penalty fee.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Edward",
+       "gender": "male",
+       "text": "That's good to know. Thank you very much for your help, Oscar.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a guide called Ruby talking to visitors at the Oakfield Museum. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "Welcome to the Oakfield Museum everyone, my name is Ruby. Before we begin our tour of the new Maritime History exhibition, I have a few quick announcements about today's arrangements. First of all, regarding photography, while flash photography was prohibited in our previous display, you are actually permitted to take photos anywhere in this gallery, provided you do not use tripod equipment or video cameras.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "If you brought large rucksacks or coats with you today, please note our cloakroom policy. We used to charge two pounds per item, but following recent feedback, all storage facilities are now free for ticket holders, though you must still collect a token from the main desk before leaving your belongings.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "For those interested in guided tours of the special collection, we run three sessions daily. The morning tour at ten o'clock is currently fully booked, so the next available one starts at a quarter past one, followed by a final late afternoon session at four.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "Finally, if you wish to purchase the commemorative exhibition catalogue, you can buy it at a reduced rate today. It normally retails for fifteen pounds, but visitors attending this morning can get a copy for just nine pounds fifty, rather than the standard concession price of twelve pounds.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "Now, let me tell you about some key areas in the museum building so you can navigate easily. If you walk past the main reception and head straight down the central corridor, you will find the Discovery Room on your right. This room was recently refurbished and now features interactive touchscreens where visitors can explore digital archives.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "Next to the Discovery Room, just before you reach the stairs, is the Maritime Archives area. It contains a collection of rare 18th-century maps, which are kept under strict climate control, so please make sure the door is kept closed.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "If you head up to the first floor via the west staircase, you will come across the Restoration Workshop. Here, visitors can watch conservators at work through a large glass window as they repair historical wooden artifacts.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "Just opposite the workshop on the same landing is the Founders' Gallery. This quiet space houses original portraits of the family who established the museum back in 1885.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "Moving down to the ground floor outdoor courtyard, you will find the Model Ship Display. This area is particularly popular with families as it offers hands-on activities for children, such as constructing miniature wooden boats.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Ruby",
+       "gender": "female",
+       "text": "Finally, adjacent to the exit doors leading to the gift shop, you will see the Audio-Visual Theatre. It continuously screens a short documentary film about local shipbuilding history every twenty minutes.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Liam and Anna, discussing their research project on urban commuting habits. First, you have some time to look at questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Hi Anna, we really need to finalize the plan for our research project on commuting by bicycle.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "I agree. First, let's clarify our main aim. I initially thought we could assess council funding for cycle lanes, but that's a bit too broad.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Yes, and I was keen on analyzing traffic speed reductions, but that requires data we don't have. So understanding personal motives for cycling is definitely our best focus.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "That sounds right. Now, regarding our target participants, should we focus only on university staff or students?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Well, targeting campus staff would be easy, but we decided it might be biased. We really ought to recruit adult workers across the entire city centre to get representative results.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Great. What about our data collection method? I know online surveys are popular, but response rates can be terrible.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "True, and phone calls take ages to organize. Face-to-face interviews in public plazas will allow us to collect detailed qualitative answers quickly.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Agreed. Now, what do you think will be the biggest challenge while gathering responses?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Some might worry about finding enough willing participants during rush hour, or dealing with wet weather, but I think people are quite helpful.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "My main concern is actually keeping the interviews short enough so people don't lose interest mid-way through.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Good point. Finally, how should we present our initial findings to our tutor next week?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "We could prepare a slide slideshow presentation, but Dr Green said he prefers reading a structured written summary beforehand.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Right, so we won't submit an audio recording either. A written report outline is what we'll deliver.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Now, let's review the different sections of our research report and divide up the tasks.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Sure. First is the Literature Review. I noticed there are so many published studies that it's tough to decide what to include.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Yes, it certainly feels overwhelming due to the sheer volume of material available.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "What about the Methodology section?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "That should be straightforward. We just need to describe our interview procedure clearly so anyone could replicate it.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Right, so that section will be easy to write.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Next is the Data Analysis part. Interpreting all those qualitative answers will take a huge amount of effort.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Definitely. It's going to be very time-consuming to transcribe and code everything.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "How do you feel about the Discussion section?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "I think that's where we'll need to think critically and come up with fresh perspectives that haven't been highlighted in previous papers.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "I agree, original thinking is key there. And lastly, what about the Conclusion?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Well, we need to make sure our final recommendations are practical for city council planners to actually implement.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Liam",
+       "gender": "male",
+       "text": "Exactly. Giving realistic policy suggestions will make our work truly useful.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the decline and recovery of a species of river fish. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are looking at the environmental history of the brown trout in British river systems, specifically focusing on its steep decline during the late twentieth century and subsequent recovery. Historically, these fish thrived in clear, oxygen-rich waters. However, rapid industrial expansion led to severe pollution. While early researchers assumed that chemical waste from factories was the primary driver of fish mortality, recent historical data reveals that agricultural run-off, particularly excessive nitrogen, was actually the main cause of the initial habitat degradation.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "As the water quality deteriorated, secondary problems began to emerge. Higher nutrient levels encouraged rapid algae growth, which in turn drastically reduced the amount of light reaching the river bed. This change destroyed vital underwater plants where young trout found shelter. Furthermore, high water temperatures during warmer summers accelerated oxygen depletion. Although many believed that rising sediment levels posed the greatest threat to adult fish, scientists confirmed that the loss of oxygen was what directly caused widespread population drops.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The physical structure of rivers was also heavily modified during this era. To prevent flooding in nearby urban areas, many natural riverbanks were replaced with artificial concrete walls. This prevented rivers from meandering naturally and destroyed essential spawning grounds. Interestingly, while older reports suggested that wooden barriers were the most damaging artificial structures, engineers later identified deep concrete channels as the primary barrier preventing trout from migrating upstream to spawn successfully.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "By the late 1990s, local communities and conservation groups realized that urgent action was necessary. Initial recovery plans focused on artificial restocking, but this proved largely ineffective because hatchery fish lacked survival skills. Consequently, environmental agencies shifted their focus toward habitat restoration. Instead of introducing laboratory-bred fish, conservationists prioritized restoring the natural flow of the river, which allowed native populations to recover organically over time.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "One of the most effective early steps in the restoration campaign was establishing gravel beds. Female trout require loose gravel of a specific size to construct their nests, known as redds. While researchers experimented with crushed stone and fine sand, field trials proved that coarse gravel created the ideal conditions for egg survival, as it allowed oxygenated water to flow freely around the developing embryos.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In addition to improving the riverbed, conservation teams addressed the issue of riverbank vegetation. Overhanging trees were strategically planted along southern banks. Although some volunteers suggested planting low shrubs to provide ground cover, tall trees were chosen because their extensive shade helped to regulate water temperature during hot summer months, keeping the aquatic environment suitable for delicate trout populations.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Another crucial aspect of the recovery programme involved managing land use in surrounding catchments. Farmers were encouraged to establish wide buffer strips along watercourses. These vegetated zones prevented soil erosion and trapped agricultural chemicals before they reached the stream. Additionally, farmers were asked to build fence lines to prevent livestock from entering the water, which successfully prevented riverbank collapse.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Monitoring the success of these restoration projects required consistent data collection. Scientists initially relied on net trapping, but this method caused undue stress to the fish. Instead, researchers adopted non-invasive methods, such as taking water samples to analyze environmental DNA. By measuring trace genetic material, researchers could accurately track population numbers without causing any physical distress to the trout.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The results of these integrated conservation efforts have been remarkably positive. In rivers where trout had been entirely absent for over three decades, self-sustaining populations have re-established. Along with the fish, key invertebrate species have returned, most notably the freshwater mussel, which relies on trout gills to complete its larval stage, indicating a healthy and balanced ecosystem.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Looking ahead, the long-term survival of river trout depends heavily on continued community involvement. While government funding provides necessary resources for major infrastructure projects, ongoing monitoring is largely carried out by dedicated volunteers. These citizens regularly test water samples and report pollution incidents, proving that public engagement is vital for sustained ecological recovery.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A customer calls a furniture store representative to arrange delivery of an online purchase.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-1/part1-v7uCGcQBabdEmlF35mnCHMCFjhf4yM.mp3",
+     "duration": 239.1,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 27.75,
+      "p1-01": 33.28,
+      "p1-02": 40.25,
+      "p1-03": 47.33,
+      "p1-04": 52.95,
+      "p1-05": 57.85,
+      "p1-06": 62.3,
+      "p1-07": 66.97,
+      "p1-08": 72.67,
+      "p1-09": 77.02,
+      "p1-10": 84.4,
+      "p1-11": 88.17,
+      "p1-12": 95.65,
+      "p1-13": 101.62,
+      "p1-14": 111,
+      "p1-15": 118.22,
+      "p1-16": 125,
+      "p1-n3": 133.47,
+      "p1-n4": 151.57,
+      "p1-17": 157.1,
+      "p1-18": 171.9,
+      "p1-19": 177.1,
+      "p1-20": 192.22,
+      "p1-21": 200.27,
+      "p1-22": 213.1,
+      "p1-n5": 219.25
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–7",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Furniture Delivery Details",
+      "lines": [
+       "Customer surname: {1}",
+       "Order reference: {2}",
+       "Delivery address: 18 {3} Road",
+       "Delivery day: {4}",
+       "Time window: {5}",
+       "Contact number: {6}",
+       "Parking instruction: near the {7}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Haldane"
+        ],
+        "ref": "p1-04",
+        "explanation": "Edward spells his surname out letter by letter as H-A-L-D-A-N-E."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "TR8942"
+        ],
+        "ref": "p1-06",
+        "explanation": "Edward gives the order reference number clearly as TR8942."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "Grange"
+        ],
+        "ref": "p1-08",
+        "explanation": "Edward states that the address is Grange Road."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "Thursday"
+        ],
+        "ref": "p1-10",
+        "explanation": "Oscar offers Thursday and Friday; Edward selects Thursday as ideal."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "afternoon"
+        ],
+        "ref": "p1-12",
+        "explanation": "Edward states that the afternoon slot suits him much better than the morning option."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "07700 900341",
+         "07700900341"
+        ],
+        "ref": "p1-14",
+        "explanation": "Edward provides his contact mobile number as 07700 900341."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "garage"
+        ],
+        "ref": "p1-16",
+        "explanation": "Edward asks the driver to park near the side garage as the main driveway is blocked."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 8–10",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 8,
+        "prompt": "How much is the total delivery fee for Edward's order?",
+        "options": [
+         {
+          "key": "A",
+          "text": "£15"
+         },
+         {
+          "key": "B",
+          "text": "£25"
+         },
+         {
+          "key": "C",
+          "text": "£35"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p1-17",
+        "explanation": "Oscar mentions the standard charge is £15 plus a £10 surcharge for heavy items, making the total £25."
+       },
+       {
+        "number": 9,
+        "prompt": "Why does Edward require the two-person delivery option?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The table is too heavy for one person."
+         },
+         {
+          "key": "B",
+          "text": "His flat is located on an upper level."
+         },
+         {
+          "key": "C",
+          "text": "He wants the table to be assembled in his room."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p1-20",
+        "explanation": "Edward clarifies that his flat is on the second floor, so he needs the two-person carrying option."
+       },
+       {
+        "number": 10,
+        "prompt": "To avoid a penalty fee, changes to the delivery time must be made at least",
+        "options": [
+         {
+          "key": "A",
+          "text": "12 hours in advance."
+         },
+         {
+          "key": "B",
+          "text": "24 hours in advance."
+         },
+         {
+          "key": "C",
+          "text": "48 hours in advance."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p1-21",
+        "explanation": "Oscar explicitly states that changes must be notified at least twenty-four hours in advance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A museum guide gives a talk to a group of visitors about a new history exhibition and the museum layout.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-1/part2-EsZ8EQsd3jhyTdNfsK9tbyqt8jQGan.mp3",
+     "duration": 250.65,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 25,
+      "p2-01": 30.98,
+      "p2-02": 57.52,
+      "p2-03": 76.36,
+      "p2-04": 93.21,
+      "p2-n3": 113.25,
+      "p2-n4": 131.15,
+      "p2-05": 137.05,
+      "p2-06": 158.89,
+      "p2-07": 174.69,
+      "p2-08": 189.18,
+      "p2-09": 200.78,
+      "p2-10": 216.08,
+      "p2-n5": 230.88
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What is allowed inside the new Maritime History exhibition?",
+        "options": [
+         {
+          "key": "A",
+          "text": "using video recording devices"
+         },
+         {
+          "key": "B",
+          "text": "taking photographs without flash"
+         },
+         {
+          "key": "C",
+          "text": "taking photographs with tripods"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Ruby states that visitors are permitted to take photos anywhere in the gallery, provided they do not use tripod equipment or video cameras."
+       },
+       {
+        "number": 12,
+        "prompt": "What is the current policy for using the cloakroom?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It is free of charge for ticket holders."
+         },
+         {
+          "key": "B",
+          "text": "It costs two pounds per item."
+         },
+         {
+          "key": "C",
+          "text": "It is only available to those with tokens."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "Ruby explains that although they used to charge two pounds, all storage facilities are now free for ticket holders."
+       },
+       {
+        "number": 13,
+        "prompt": "When is the next available guided tour today?",
+        "options": [
+         {
+          "key": "A",
+          "text": "10.00 am"
+         },
+         {
+          "key": "B",
+          "text": "1.15 pm"
+         },
+         {
+          "key": "C",
+          "text": "4.00 pm"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "The 10.00 am tour is fully booked, so the next available one starts at 1.15 pm."
+       },
+       {
+        "number": 14,
+        "prompt": "How much does the exhibition catalogue cost for morning visitors today?",
+        "options": [
+         {
+          "key": "A",
+          "text": "£9.50"
+         },
+         {
+          "key": "B",
+          "text": "£12.00"
+         },
+         {
+          "key": "C",
+          "text": "£15.00"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-04",
+        "explanation": "The catalog normally costs £15 and concessions are £12, but morning visitors can buy it today for £9.50."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What does the speaker say about each of the following museum areas? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "hands-on activities for children"
+       },
+       {
+        "key": "B",
+        "text": "rare 18th-century maps"
+       },
+       {
+        "key": "C",
+        "text": "original portraits of the family"
+       },
+       {
+        "key": "D",
+        "text": "a short documentary film"
+       },
+       {
+        "key": "E",
+        "text": "interactive touchscreens"
+       },
+       {
+        "key": "F",
+        "text": "conservators at work"
+       },
+       {
+        "key": "G",
+        "text": "a collection of antique coins"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Discovery Room",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-05",
+        "explanation": "The Discovery Room features interactive touchscreens."
+       },
+       {
+        "number": 16,
+        "prompt": "Maritime Archives",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "The Maritime Archives contains a collection of rare 18th-century maps."
+       },
+       {
+        "number": 17,
+        "prompt": "Restoration Workshop",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-07",
+        "explanation": "At the Restoration Workshop, visitors can watch conservators at work."
+       },
+       {
+        "number": 18,
+        "prompt": "Founders' Gallery",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-08",
+        "explanation": "The Founders' Gallery houses original portraits of the family who established the museum."
+       },
+       {
+        "number": 19,
+        "prompt": "Model Ship Display",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-09",
+        "explanation": "The Model Ship Display offers hands-on activities for children."
+       },
+       {
+        "number": 20,
+        "prompt": "Audio-Visual Theatre",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-10",
+        "explanation": "The Audio-Visual Theatre continuously screens a short documentary film."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Liam and Anna, discuss their joint research project on why people choose to cycle to work.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-1/part3-TJ1Pw3VKgjIjWIAdewdUma3h7TYnDN.mp3",
+     "duration": 277.58,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.75,
+      "p3-01": 34.1,
+      "p3-02": 41.55,
+      "p3-03": 51.23,
+      "p3-04": 62.88,
+      "p3-05": 71.1,
+      "p3-06": 82.73,
+      "p3-07": 90.9,
+      "p3-08": 101.22,
+      "p3-09": 107.15,
+      "p3-10": 116.02,
+      "p3-11": 123.6,
+      "p3-12": 129.95,
+      "p3-13": 139.2,
+      "p3-n3": 147.67,
+      "p3-n4": 166.07,
+      "p3-14": 172.1,
+      "p3-15": 178.45,
+      "p3-16": 186.9,
+      "p3-17": 193.4,
+      "p3-18": 196.85,
+      "p3-19": 204.62,
+      "p3-20": 208.5,
+      "p3-21": 216.62,
+      "p3-22": 223,
+      "p3-23": 226.8,
+      "p3-24": 235.52,
+      "p3-25": 241.77,
+      "p3-26": 250,
+      "p3-n5": 257.67
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–25",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What is the primary aim of Liam and Anna's research project?",
+        "options": [
+         {
+          "key": "A",
+          "text": "To evaluate local investment in cycling infrastructure"
+         },
+         {
+          "key": "B",
+          "text": "To investigate personal reasons for commuting by bike"
+         },
+         {
+          "key": "C",
+          "text": "To measure the impact of cycling on city traffic speed"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-03",
+        "explanation": "Liam states that understanding personal motives for cycling is their best focus, after rejecting funding (A) and traffic speed (C)."
+       },
+       {
+        "number": 22,
+        "prompt": "Which group of people have the students decided to study?",
+        "options": [
+         {
+          "key": "A",
+          "text": "University staff members"
+         },
+         {
+          "key": "B",
+          "text": "Students commuting across campus"
+         },
+         {
+          "key": "C",
+          "text": "Adult employees working in the city centre"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-05",
+        "explanation": "Liam confirms they will recruit adult workers across the entire city centre, rather than just university staff or students."
+       },
+       {
+        "number": 23,
+        "prompt": "How will the students collect their primary data?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By conducting in-person interviews"
+         },
+         {
+          "key": "B",
+          "text": "By sending out online questionnaires"
+         },
+         {
+          "key": "C",
+          "text": "By carrying out telephone surveys"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-07",
+        "explanation": "Liam suggests face-to-face interviews in public plazas, dismissing online surveys and phone calls."
+       },
+       {
+        "number": 24,
+        "prompt": "What does Anna consider to be the main potential difficulty during data collection?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Bad weather conditions outdoor"
+         },
+         {
+          "key": "B",
+          "text": "Managing time limits for each interview"
+         },
+         {
+          "key": "C",
+          "text": "Finding enough people willing to participate"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-10",
+        "explanation": "Anna states her main concern is keeping interviews short enough so participants don't lose interest, despite Liam mentioning weather and recruitment."
+       },
+       {
+        "number": 25,
+        "prompt": "How will the students share their initial findings with their tutor?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By delivering a digital slide presentation"
+         },
+         {
+          "key": "B",
+          "text": "By handing in a structured written summary"
+         },
+         {
+          "key": "C",
+          "text": "By submitting an audio recording of interviews"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-12",
+        "explanation": "Anna explains Dr Green prefers reading a structured written summary beforehand, which Liam confirms over slides or audio."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 26–30",
+      "instructions": "What comment do the students make about each of the following report sections? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "It requires innovative thinking."
+       },
+       {
+        "key": "B",
+        "text": "It is simple to complete."
+       },
+       {
+        "key": "C",
+        "text": "It involves too much reading material."
+       },
+       {
+        "key": "D",
+        "text": "It must offer actionable advice."
+       },
+       {
+        "key": "E",
+        "text": "It demands a lot of time."
+       },
+       {
+        "key": "F",
+        "text": "It needs financial support."
+       },
+       {
+        "key": "G",
+        "text": "It contains confidential data."
+       }
+      ],
+      "questions": [
+       {
+        "number": 26,
+        "prompt": "Literature Review",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-16",
+        "explanation": "Liam agrees that the Literature Review feels overwhelming due to the sheer volume of published material available."
+       },
+       {
+        "number": 27,
+        "prompt": "Methodology",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-19",
+        "explanation": "Anna notes that the Methodology section will be easy (simple) to write."
+       },
+       {
+        "number": 28,
+        "prompt": "Data Analysis",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-21",
+        "explanation": "Anna agrees that analyzing the data will be very time-consuming."
+       },
+       {
+        "number": 29,
+        "prompt": "Discussion",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-23",
+        "explanation": "Anna mentions needing to come up with fresh perspectives, and Liam agrees that original (innovative) thinking is key."
+       },
+       {
+        "number": 30,
+        "prompt": "Conclusion",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-25",
+        "explanation": "Anna states that final recommendations must be practical to implement, which Liam describes as realistic policy suggestions (actionable advice)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the decline and recovery of the freshwater trout in local rivers.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-1/part4-BgHo9qwhAjxiI1R79mxFzxgIp72qgJ.mp3",
+     "duration": 376.06,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.25,
+      "p4-01": 41.33,
+      "p4-02": 82.91,
+      "p4-03": 120.73,
+      "p4-04": 155.27,
+      "p4-05": 190.68,
+      "p4-06": 218.42,
+      "p4-07": 246.61,
+      "p4-08": 275.25,
+      "p4-09": 305.28,
+      "p4-10": 332.15,
+      "p4-n3": 361.29
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Decline and Recovery of River Trout",
+      "lines": [
+       "## Reasons for Decline",
+       "High levels of {31} from farming were the main cause of early habitat damage.",
+       "A lack of {32} in the water led directly to high mortality rates.",
+       "The construction of concrete {33} prevented fish from migrating.",
+       "## Restoration Strategies",
+       "Initial efforts focused on habitat restoration rather than artificial {34}.",
+       "Placing coarse {35} in rivers created ideal conditions for nesting.",
+       "Planting tall {36} helped lower water temperatures in summer.",
+       "Installing a {37} along riverbanks kept livestock away from the water.",
+       "## Monitoring and Results",
+       "Researchers tracked fish numbers by testing {38} samples for genetic material.",
+       "The return of the freshwater {39} showed the ecosystem was balanced.",
+       "Future protection relies on ongoing work carried out by local {40}."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "nitrogen"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker mentions chemical waste from factories as a assumed cause, but confirms that excessive nitrogen from agriculture was the main cause."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "oxygen"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer notes that while many thought sediment was the main threat, scientists confirmed that loss of oxygen caused the population drops."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "channels"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker contrasts wooden barriers with concrete channels, confirming the channels were the main barrier to migration."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "restocking"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecture explains that artificial restocking was ineffective, so environmental agencies shifted focus to habitat restoration."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "gravel"
+        ],
+        "ref": "p4-05",
+        "explanation": "The speaker mentions crushed stone and fine sand, but states coarse gravel was proven ideal for egg survival."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "trees"
+        ],
+        "ref": "p4-06",
+        "explanation": "Low shrubs were suggested, but tall trees were selected because their shade regulated water temperature."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "fence"
+        ],
+        "ref": "p4-07",
+        "explanation": "Farmers built fence lines (a fence) to prevent livestock from entering the water and damaging banks."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "water"
+        ],
+        "ref": "p4-08",
+        "explanation": "Rather than net trapping, scientists analyzed water samples to collect environmental DNA."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "mussel"
+        ],
+        "ref": "p4-09",
+        "explanation": "The return of the freshwater mussel was highlighted as a key indicator of a healthy ecosystem."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "volunteers"
+        ],
+        "ref": "p4-10",
+        "explanation": "Government funding helps, but ongoing monitoring relies mainly on dedicated volunteers."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-16",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-15-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 15 December 2026",
@@ -3152,1642 +4690,6 @@
   ],
   "daily": "2026-12-15",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-14-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 14 December 2026",
-  "summary": "Renting a Flat · Oakfield Summer Festival · University Library Usage Study · Development of the First Public Libraries",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "British English · written and checked by AI (not calibrated)",
-  "accent": "british",
-  "layouts": [
-   "1C",
-   "2A",
-   "3A",
-   "4D"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-14-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a man telephoning a letting agency to enquire about renting a flat. First, you have some time to look at questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Good morning, Westside Lettings. Rory speaking. How can I help you today?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Hello, I'm calling to register my details for renting a flat in the area.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Certainly. Let me take down a few details first. Can I have your full name, please?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Yes, it's Stuart Danvers. That's D A N V E R S.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Thank you, Mr Danvers. And what is the best contact phone number for you?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "You can reach me on my mobile. It's zero seven seven zero zero, nine zero zero eight one four.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Got it. Now, what kind of property are you looking for?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "I need a two-bedroom flat. I initially thought a one-bedroom place would be fine, but I need extra space for a home office.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Understood. And what is your target move-in date?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "I was hoping to move on the tenth of September, but my current lease doesn't expire until the fourteenth of September, so that's when I need to start the new tenancy.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "That's fine. What about your maximum monthly budget for rent?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Well, my limit was eight hundred pounds, but rents seem high, so I can go up to eight hundred and fifty pounds per month maximum.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Great. Are there any specific features you require?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "I definitely need a place with a balcony. A garden would be nice, but outdoor seating high up is essential for me.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Noted. And preferred location?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Ideally close to the station, as I commute every weekday.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Perfect. I have a couple of suitable options on our books right now.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "Let me tell you about a flat on High Street. It's available immediately.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Oh, what's included in the rent for that one?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "The landlord covers water rates, though tenants have to arrange their own electricity and broadband connection.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "That sounds fair. What about parking facilities?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "There isn't a garage, unfortunately, but the flat comes with an allocated space in the private rear courtyard. On-street parking requires a local permit, which you wouldn't need.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "That's convenient. When would I be able to view the property?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Rory",
-       "gender": "male",
-       "text": "We have viewings booked for tomorrow morning at ten, but that's fully booked now. However, I can fit you in on Thursday at two in the afternoon. Friday morning is also open, but Thursday is earlier.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Thursday afternoon suits me perfectly, thank you.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a radio presenter giving information about events at the Oakfield Summer Festival. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Welcome back to Radio Oakfield. I'm Oliver, and today I'm delighted to share the highlights of this year's Oakfield Summer Festival, which kicks off this Friday. First off, regarding the main opening parade, it was originally planned to start at the town hall, but owing to street repairs, it will now begin outside the central library before finishing at the riverside park.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "If you're planning to attend the open-air cinema evening on Saturday, please note a slight change to ticket pricing. Although early bird passes were advertised at eight pounds and standard adult tickets at twelve pounds, the festival committee has capped all general admission tickets at ten pounds for everyone to encourage more local families to attend.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Now, for those interested in the artisan food market on Sunday, space is strictly limited inside the guildhall. Organisers recommend booking an entry slot online in advance, as ticket sales at the door have been completely scrapped this year to avoid long queues outside.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Finally, a quick note about parking during the weekend. While the multi-storey park near the station remains open, drivers are encouraged to use the temporary park-and-ride service running from the sports centre, which is completely free for all festival visitors.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Next, let us look at some specific workshops and activities running throughout the festival week. First, the youth drama workshop on Monday afternoon has been moved indoors to the community centre hall because wet weather is forecast.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "On Tuesday, the acoustic music session in the square promises a relaxing atmosphere. Please bear in mind that seating is very limited, so attendees are advised to bring their own folding chairs or blankets.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Moving on to Wednesday, the guided heritage walk through the old quarter has proven exceptionally popular. Registration filled up weeks ago, so unfortunately no further bookings can be accepted for this session.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "On Thursday evening, the photography exhibition will host a special guest speaker. Local professional photographer Sarah Jenkins will be giving a keynote talk on urban photography.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Friday brings the children's craft workshop in the park. Parents should be aware that children must be accompanied by an adult at all times during the session.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Finally, on Saturday night, the charity gala concert will take place in the main pavilion. All proceeds from ticket sales will go directly to supporting the local hospice.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Jessica and Adam, discussing a project about how students use the university library. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "Hi Adam, have you had a chance to look over our initial plans for the library usage study?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Yes I have, Jessica. Overall, it looks like a solid proposal, but we need to narrow down our main research objectives before submitting it to Dr Henderson.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "I agree. Originally, I thought we could assess if students prefer digital resources to physical books, but another group is already researching online databases.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "That's true. And while tracking general footfall across different days of the week sounded useful at first, the library staff already publish those statistics monthly on the portal.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "Right, so there's no point repeating that. What about evaluating how noisy different areas get throughout the day? Noise levels directly impact concentration.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Definitely. That's a key issue students complain about, so measuring acoustic levels in study zones should be one of our core aims.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "Great. We should also investigate how effectively students utilise the university's book reservation service, as many people claim it takes too long.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Actually, I think examining room booking efficiency is too complex for our brief. Instead, why don't we focus on determining the main reasons why undergraduates choose specific study areas?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "That's a much better idea. Finding out what drives their choice of environment will give us actionable insights for our report.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Perfect. Now, let's go through the specific library locations we plan to evaluate in our survey to see what feedback we've collected so far.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "First is the Ground Floor Social Hub. Most respondents mentioned that although it has plenty of seating, the constant glare from the overhead lamps makes reading really uncomfortable.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Yes, poor lighting was the main grievance there. What about the First Floor Silent Zone?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "Well, people like the quiet environment, but several mentioned that the temperature control is terrible-it gets uncomfortably cold after sitting there for an hour.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "I've experienced that myself! And what did students say about the Second Floor Computer Lab?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "Interestingly, nobody complained about the hardware, but almost everyone said the wifi signal drops constantly, making it frustrating to complete work online.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "That definitely needs fixing. Finally, how did the Third Floor Group Project Suites fair?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "The feedback was clear: students love the facilities, but there simply aren't enough suites available to meet the demand, so most people can never find a free space.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Right, so limited availability is the primary issue there.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Now, regarding the methodology for gathering data, how should we distribute our questionnaire?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "We could hand out paper copies outside the main entrance, but that might take days to collect enough responses.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "True. If we upload the questionnaire to the student union website instead, we can reach a wider audience instantly and save paper.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "That's a brilliant suggestion. Let's set up an online survey link there.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "What about the deadline for completing our fieldwork? Dr Henderson said we have three weeks in total.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "I think we should finish collecting all survey responses by the end of the second week so we have a full week left to analyse the data.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Good plan. That gives us plenty of time to process the results without rushing.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "How many total survey responses should we aim for to make the sample representative?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "I originally thought fifty would be enough, but Dr Henderson advised aiming for at least one hundred and fifty.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "Actually, to get really reliable statistical results, let's target two hundred completed surveys.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "Agreed, two hundred will give us a strong dataset. And finally, who will present our findings at the seminar next month?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "Since you are doing most of the statistical analysis, maybe you should present it on your own?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-31",
-       "speaker": "Adam",
-       "gender": "male",
-       "text": "I'd prefer if we shared the presentation equally, with you introducing the project background and me covering the results.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-32",
-       "speaker": "Jessica",
-       "gender": "female",
-       "text": "That sounds fair. We'll deliver the presentation together then.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about the history and development of early public libraries in the nineteenth century. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. In today's lecture, we shall examine the evolution of public libraries during the nineteenth century. Before the passage of formal library legislation, access to collections of books was largely restricted to wealthy scholars or members of private subscription societies. Although some early municipal collections existed in town halls, their primary purpose was to preserve official documentation rather than to provide general public access. Consequently, most working citizens relied on small commercial lending stalls to purchase affordable reading material.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The key catalyst for change in Britain was the Public Libraries Act of eighteen fifty. While many campaigners advocated for national funding, Parliament decided that local councils would be given the legal power to fund these institutions. Interestingly, the initial legislation permitted councils to spend revenue on erecting buildings, but expressly forbade using public funds to buy books. The founders assumed that all the reading material would be provided entirely through private donation, though this assumption proved somewhat optimistic in practice.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "To ensure widespread public support, early library committees had to overcome significant social opposition. Some contemporary critics argued that free libraries would encourage workers to waste time on trivial entertainments. To counter these concerns, advocates argued that access to literature would promote self-improvement and reduce levels of crime among the urban population. City authorities were persuaded that providing educational spaces would ultimately foster social order and stability.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The physical architecture of early libraries was carefully planned to reflect their civic importance. Initial proposals favoured simple, functional wooden structures to keep construction costs low. However, municipal authorities eventually chose to build grand facilities constructed predominantly of stone. These impressive facades were intended to inspire pride among local residents and symbolise the value placed on knowledge by the civic leadership.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Now, let us turn to the internal organization of these pioneer libraries. The layout reflected strict management controls aimed at protecting valuable volumes. Readers were not permitted to browse the shelves directly. Instead, they had to consult a printed catalogue and request specific titles from an assistant behind a central counter.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "To monitor which volumes were currently available without constantly checking the storerooms, libraries introduced a mechanical system known as an indicator. This large framed board displayed numbers corresponding to each book. A blue marker indicated that a volume was available for loan, whereas a red marker signaled that it had already been borrowed.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Regarding membership regulations, early libraries instituted strict entry conditions. Although membership was theoretically open to all residents, applicants were required to obtain a formal guarantee signed by a local ratepayer before they could borrow items. This measure was intended to prevent the loss or theft of valuable property.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The nature of the library collections also evolved over time. While educational texts and reference manuals formed the core of early acquisitions, public demand led to changes. Libraries initially restricted fiction, believing it lacked moral value, but eventually acquired large quantities of novels to attract broader audiences.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Furthermore, early libraries recognized the need to provide specialized spaces for specific groups of visitors. Separate rooms were created for newspapers and periodicals to keep casual readers apart from serious scholars. Additionally, dedicated spaces were established for children to encourage early literacy habits.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Finally, the financial management of nineteenth-century libraries faced persistent challenges. While local rates provided basic maintenance funds, expansion relied heavily on wealthy philanthropists. Many facilities operated on restricted hours until private benefactors donated funds specifically earmarked for hiring additional staff, allowing extended evening opening.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man is telephoning a letting agency to enquire about renting a flat.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-14-1/part1-5cbAC7eKPsE8pl2JBbgiJYdWOBmiwQ.mp3",
-     "duration": 241.63,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 24.95,
-      "p1-01": 30.48,
-      "p1-02": 36.35,
-      "p1-03": 43.08,
-      "p1-04": 49.05,
-      "p1-05": 54.48,
-      "p1-06": 60.2,
-      "p1-07": 68.65,
-      "p1-08": 73.1,
-      "p1-09": 82.78,
-      "p1-10": 87.12,
-      "p1-11": 98.82,
-      "p1-12": 103.82,
-      "p1-13": 113.35,
-      "p1-14": 117.75,
-      "p1-15": 126.52,
-      "p1-16": 130.27,
-      "p1-17": 135.7,
-      "p1-n3": 142.22,
-      "p1-n4": 160.32,
-      "p1-18": 165.85,
-      "p1-19": 171.45,
-      "p1-20": 175.7,
-      "p1-21": 183.42,
-      "p1-22": 188,
-      "p1-23": 199,
-      "p1-24": 203.77,
-      "p1-25": 215.7,
-      "p1-n5": 221.77
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–7",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Flat Rental Application Form",
-      "lines": [
-       "Surname: {1}",
-       "Contact number: {2}",
-       "Property type: flat with {3} bedrooms",
-       "Move-in date: {4} September",
-       "Maximum rent: £ {5} per month",
-       "Required feature: must have a {6}",
-       "Preferred location: near the {7}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Danvers"
-        ],
-        "ref": "p1-04",
-        "explanation": "Stuart spells his surname out clearly as D A N V E R S."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "07700900814",
-         "07700 900814"
-        ],
-        "ref": "p1-06",
-        "spokenDifferently": true,
-        "explanation": "Stuart gives his mobile number as 07700 900814."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "2",
-         "two"
-        ],
-        "ref": "p1-08",
-        "explanation": "Stuart considered a one-bedroom flat initially, but states he needs a two-bedroom flat."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "14",
-         "14th",
-         "fourteenth"
-        ],
-        "ref": "p1-10",
-        "explanation": "Stuart hoped to move on the 10th of September, but confirms he needs the move-in date to be the 14th of September when his current lease ends."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "850"
-        ],
-        "ref": "p1-12",
-        "spokenDifferently": true,
-        "explanation": "Stuart mentions an initial limit of £800, but clarifies he can pay up to £850 per month maximum."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "balcony"
-        ],
-        "ref": "p1-14",
-        "explanation": "Stuart mentions a garden would be nice, but says he definitely needs a balcony."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "station"
-        ],
-        "ref": "p1-16",
-        "explanation": "Stuart states he ideally wants to be close to the station for his weekday commute."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 8–10",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 8,
-        "prompt": "Which utility bill is included in the monthly rent for the High Street flat?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Broadband"
-         },
-         {
-          "key": "B",
-          "text": "Electricity"
-         },
-         {
-          "key": "C",
-          "text": "Water"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p1-20",
-        "explanation": "Rory states that the landlord covers water rates, while electricity and broadband must be arranged by the tenant."
-       },
-       {
-        "number": 9,
-        "prompt": "Where is the parking spot located for the flat?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In a private courtyard"
-         },
-         {
-          "key": "B",
-          "text": "On the street"
-         },
-         {
-          "key": "C",
-          "text": "In a garage"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p1-22",
-        "explanation": "Rory explains there is no garage, and on-street parking requires a permit, but the flat includes a space in the private rear courtyard."
-       },
-       {
-        "number": 10,
-        "prompt": "When is Stuart scheduled to view the property?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Wednesday morning"
-         },
-         {
-          "key": "B",
-          "text": "Thursday afternoon"
-         },
-         {
-          "key": "C",
-          "text": "Friday morning"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p1-24",
-        "explanation": "Tomorrow morning (Wednesday) is full, and while Friday morning is open, Stuart agrees to the appointment on Thursday at two in the afternoon."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A monologue from a local radio broadcast about the upcoming Oakfield Summer Festival.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-14-1/part2-moKDQxINJmNzpzeiqNSfaTdP83afA1.mp3",
-     "duration": 230.75,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26,
-      "p2-01": 31.98,
-      "p2-02": 55.69,
-      "p2-03": 77.19,
-      "p2-04": 94.98,
-      "p2-n3": 113.55,
-      "p2-n4": 131.45,
-      "p2-05": 137.35,
-      "p2-06": 151.97,
-      "p2-07": 164.87,
-      "p2-08": 177.62,
-      "p2-09": 188.92,
-      "p2-10": 198.22,
-      "p2-n5": 210.97
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Where will the opening parade begin this year?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Outside the town hall"
-         },
-         {
-          "key": "B",
-          "text": "Outside the central library"
-         },
-         {
-          "key": "C",
-          "text": "In the riverside park"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Oliver mentions that while it was originally planned to start at the town hall, it will now begin outside the central library."
-       },
-       {
-        "number": 12,
-        "prompt": "How much is a general admission ticket for the open-air cinema?",
-        "options": [
-         {
-          "key": "A",
-          "text": "£8"
-         },
-         {
-          "key": "B",
-          "text": "£10"
-         },
-         {
-          "key": "C",
-          "text": "£12"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-02",
-        "explanation": "Early bird passes were £8 and standard adult tickets £12, but all general admission tickets have been set at £10."
-       },
-       {
-        "number": 13,
-        "prompt": "How should visitors get entry to the artisan food market?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By buying tickets at the door"
-         },
-         {
-          "key": "B",
-          "text": "By showing a festival pass"
-         },
-         {
-          "key": "C",
-          "text": "By reserving a time online"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-03",
-        "explanation": "Oliver explains that visitors should book an entry slot online in advance, as door sales have been scrapped."
-       },
-       {
-        "number": 14,
-        "prompt": "Where is free parking provided for festival visitors?",
-        "options": [
-         {
-          "key": "A",
-          "text": "At the sports centre"
-         },
-         {
-          "key": "B",
-          "text": "Near the train station"
-         },
-         {
-          "key": "C",
-          "text": "Beside the guildhall"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-04",
-        "explanation": "Oliver states that the temporary park-and-ride service from the sports centre is completely free for visitors."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What does the speaker say about each of the following festival activities? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Information",
-      "options": [
-       {
-        "key": "A",
-        "text": "It requires advance online registration."
-       },
-       {
-        "key": "B",
-        "text": "It is suitable only for adults."
-       },
-       {
-        "key": "C",
-        "text": "It has been relocated due to weather."
-       },
-       {
-        "key": "D",
-        "text": "It features an expert speaker."
-       },
-       {
-        "key": "E",
-        "text": "It raises money for a local cause."
-       },
-       {
-        "key": "F",
-        "text": "Participants should bring their own seating."
-       },
-       {
-        "key": "G",
-        "text": "Children must be supervised by an adult."
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Youth drama workshop",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Oliver notes that the drama workshop has been moved indoors due to wet weather."
-       },
-       {
-        "number": 16,
-        "prompt": "Acoustic music session",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-06",
-        "explanation": "Oliver mentions that seating is limited and attendees should bring their own folding chairs or blankets."
-       },
-       {
-        "number": 17,
-        "prompt": "Guided heritage walk",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-07",
-        "explanation": "The walk required prior registration which filled up weeks ago."
-       },
-       {
-        "number": 18,
-        "prompt": "Photography exhibition",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-08",
-        "explanation": "Guest speaker Sarah Jenkins will give a keynote talk."
-       },
-       {
-        "number": 19,
-        "prompt": "Children's craft workshop",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-09",
-        "explanation": "Oliver states that children must be accompanied by an adult at all times."
-       },
-       {
-        "number": 20,
-        "prompt": "Charity gala concert",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-10",
-        "explanation": "Proceeds from ticket sales will go directly to supporting the local hospice."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Jessica and Adam, discussing their research project on library usage.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-14-1/part3-Ka4yiN5Q6iMwp41b6rRilmi7yUvXOf.mp3",
-     "duration": 369.5,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.5,
-      "p3-01": 34.73,
-      "p3-02": 41.2,
-      "p3-03": 53.53,
-      "p3-04": 64.7,
-      "p3-05": 77.88,
-      "p3-06": 88.73,
-      "p3-07": 98.7,
-      "p3-08": 109.02,
-      "p3-09": 123.37,
-      "p3-10": 132.05,
-      "p3-11": 143.2,
-      "p3-12": 155.2,
-      "p3-13": 162.32,
-      "p3-14": 173.05,
-      "p3-15": 180.57,
-      "p3-16": 191.62,
-      "p3-17": 198.7,
-      "p3-18": 209.7,
-      "p3-n3": 216.57,
-      "p3-n4": 235.02,
-      "p3-19": 241.2,
-      "p3-20": 248.07,
-      "p3-21": 255.85,
-      "p3-22": 266.1,
-      "p3-23": 271.65,
-      "p3-24": 279.5,
-      "p3-25": 288.7,
-      "p3-26": 295.18,
-      "p3-27": 301.7,
-      "p3-28": 310.4,
-      "p3-29": 317.93,
-      "p3-30": 327.1,
-      "p3-31": 333.78,
-      "p3-32": 343.38,
-      "p3-n5": 349.6
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO objectives do the students decide to focus on for their research project?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Comparing preference for printed books versus digital resources"
-       },
-       {
-        "key": "B",
-        "text": "Monitoring overall daily library visitor numbers"
-       },
-       {
-        "key": "C",
-        "text": "Measuring noise levels in different study zones"
-       },
-       {
-        "key": "D",
-        "text": "Evaluating the efficiency of the book reservation service"
-       },
-       {
-        "key": "E",
-        "text": "Identifying reasons for students' choice of study locations"
-       }
-      ],
-      "answer": [
-       "C",
-       "E"
-      ],
-      "ref": "p3-06",
-      "explanation": "In lines 5-6, Adam agrees that measuring acoustic/noise levels in study zones should be a core aim (C). In lines 8-9, Adam suggests focusing on determining why undergraduates choose specific study areas, which Jessica agrees is a much better idea (E). Option A is rejected in line 3 because another group is doing it. Option B is rejected in line 4 because library staff already publish footfall data. Option D is mentioned in line 7 but dismissed in line 8 as too complex.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What comment do the students make about each of the following library locations? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "The lighting is unsuitable."
-       },
-       {
-        "key": "B",
-        "text": "The temperature is unpleasant."
-       },
-       {
-        "key": "C",
-        "text": "The wireless connection is unreliable."
-       },
-       {
-        "key": "D",
-        "text": "The equipment is out of date."
-       },
-       {
-        "key": "E",
-        "text": "The quantity of space is insufficient."
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Ground Floor Social Hub",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-11",
-        "explanation": "Jessica notes that 'glare from the overhead lamps makes reading really uncomfortable' and Adam confirms 'poor lighting was the main grievance', matching A."
-       },
-       {
-        "number": 24,
-        "prompt": "First Floor Silent Zone",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-13",
-        "explanation": "Jessica explains that 'temperature control is terrible—it gets uncomfortably cold', which matches B."
-       },
-       {
-        "number": 25,
-        "prompt": "Second Floor Computer Lab",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-15",
-        "explanation": "Jessica states 'the wifi signal drops constantly', matching C (unreliable wireless connection). Hardware/equipment is mentioned as fine, ruling out D."
-       },
-       {
-        "number": 26,
-        "prompt": "Third Floor Group Project Suites",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-17",
-        "explanation": "Jessica mentions 'there simply aren't enough suites available to meet the demand', which matches E (insufficient quantity of space)."
-       }
-      ]
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "How will the students distribute their research questionnaire?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By handing out printed copies at the entrance"
-         },
-         {
-          "key": "B",
-          "text": "By posting a link on the student union website"
-         },
-         {
-          "key": "C",
-          "text": "By emailing it directly to library members"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-21",
-        "explanation": "Adam suggests uploading the questionnaire to the student union website, which Jessica agrees to in line 4. Option A (printed copies) is considered in line 2 but rejected for being too slow. Option C is not chosen."
-       },
-       {
-        "number": 28,
-        "prompt": "When do the students plan to finish collecting their data?",
-        "options": [
-         {
-          "key": "A",
-          "text": "At the end of the first week"
-         },
-         {
-          "key": "B",
-          "text": "At the end of the second week"
-         },
-         {
-          "key": "C",
-          "text": "At the end of the third week"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-24",
-        "explanation": "Jessica suggests finishing data collection by the end of the second week to leave time for analysis, which Adam agrees to. Three weeks is mentioned in line 5 as the total time given by Dr Henderson."
-       },
-       {
-        "number": 29,
-        "prompt": "What is the target number of completed survey responses?",
-        "options": [
-         {
-          "key": "A",
-          "text": "50"
-         },
-         {
-          "key": "B",
-          "text": "150"
-         },
-         {
-          "key": "C",
-          "text": "200"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-28",
-        "explanation": "Adam mentions 50 as his original thought and 150 as Dr Henderson's advice, but Jessica proposes targeting 200 for reliable results, which Adam agrees to in line 11."
-       },
-       {
-        "number": 30,
-        "prompt": "Who will give the final project presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Jessica alone"
-         },
-         {
-          "key": "B",
-          "text": "Adam alone"
-         },
-         {
-          "key": "C",
-          "text": "Both Jessica and Adam"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-32",
-        "explanation": "Jessica suggests Adam do it alone in line 12, but Adam suggests sharing it equally in line 13, and Jessica agrees in line 14 that they will deliver it together."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "You will hear a lecture about the history and development of early public libraries in the nineteenth century.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-14-1/part4-a2QdU8m4yKx2LcbcERHhrCLdkIB1z3.mp3",
-     "duration": 340.45,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 36.4,
-      "p4-01": 42.48,
-      "p4-02": 82.38,
-      "p4-03": 118.19,
-      "p4-04": 152.45,
-      "p4-05": 182.79,
-      "p4-06": 206.49,
-      "p4-07": 229.83,
-      "p4-08": 253.32,
-      "p4-09": 276.29,
-      "p4-10": 297.43,
-      "p4-n3": 325.67
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 31–34",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Early History of Libraries",
-      "lines": [
-       "Before official library laws were established, municipal collections were primarily used to hold official {31} rather than books for the general public.",
-       "The Public Libraries Act of 1850 allowed local authorities to build libraries, but prohibited spending public money on {32}.",
-       "Supporters believed that public libraries would help to decrease {33} in industrial towns.",
-       "Early public library buildings were mostly built out of {34} to show civic pride."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "documentation"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that municipal collections were used to preserve official 'documentation' rather than provide general public access."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "books"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker mentions that councils could spend money on buildings, but the act 'expressly forbade using public funds to buy books'."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "crime"
-        ],
-        "ref": "p4-03",
-        "explanation": "Advocates argued that library access would promote self-improvement and 'reduce levels of crime'."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "stone"
-        ],
-        "ref": "p4-04",
-        "explanation": "Although wooden structures were initially considered, authorities chose buildings 'constructed predominantly of stone'."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 35–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Library Operations in the Nineteenth Century",
-      "lines": [
-       "## Internal System",
-       "Visitors had to use a printed {35} to find books.",
-       "A board with a red marker showed that a book was {36}.",
-       "## Rules and Collections",
-       "Borrowers needed a signature from a local {37} to register.",
-       "Popular demand forced libraries to stock more {38} over time.",
-       "## Facilities and Staffing",
-       "Special rooms were set up specifically for reading newspapers and {39}.",
-       "Donations from benefactors were used to pay for extra {40} so libraries could stay open longer."
-      ],
-      "questions": [
-       {
-        "number": 35,
-        "answer": [
-         "catalogue",
-         "catalog"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer notes that readers had to consult a printed 'catalogue' to request books from behind a counter."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "borrowed"
-        ],
-        "ref": "p4-06",
-        "explanation": "The indicator board used a blue marker for available books, whereas a red marker showed a volume had been 'borrowed'."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "ratepayer"
-        ],
-        "ref": "p4-07",
-        "explanation": "Applicants had to get a formal guarantee signed by a local 'ratepayer' to join."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "novels"
-        ],
-        "ref": "p4-08",
-        "explanation": "Although fiction was initially restricted, libraries eventually acquired large quantities of 'novels'."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "periodicals"
-        ],
-        "ref": "p4-09",
-        "explanation": "The lecturer mentions that separate rooms were created for newspapers and 'periodicals'."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "staff"
-        ],
-        "ref": "p4-10",
-        "explanation": "Private benefactors provided funds earmarked for hiring additional 'staff', which allowed longer opening hours."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-14",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-14-2",
