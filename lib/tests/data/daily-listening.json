@@ -1543,6 +1543,1617 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-15-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 15 December 2026",
+  "summary": "Gym Membership Application · Welcome to Oakridge Sports Center · Presentation on Traditional Building Materials · Roman Road Construction",
+  "questionCount": 40,
+  "durationMinutes": 22,
+  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1B",
+   "2E",
+   "3A",
+   "4D"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-15-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a conversation between a prospective member named Allison and a gym receptionist named Kayla about joining a sports club. First, you have some time to look at questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Good morning! Welcome to Northside Fitness Center. How can I help you today?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Hi! I just moved to the neighborhood, and I'd like to get some information about signing up for a gym membership.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Great! We'd love to have you. I can take down your contact details first and then go over our options. May I have your full name?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Sure, it's Allison Beaumont. That's A-L-L-I-S-O-N, and the last name is spelled B-E-A-U-M-O-N-T.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Got it. And what address should we put on your account?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "I'm currently at 418 Elm Street, apartment 3B.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Thanks. Is that in the West End district?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Actually, it's in Oakridge. The zip code is 97204.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Perfect. And what is the best phone number to reach you at?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "You can use my cell phone. It's 555-0194.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Excellent. Now, how did you hear about our fitness center? Was it online or through a friend?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "I saw an ad on a billboard near my office, though my coworker did mention it later.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Okay, I'll note down billboard. Lastly, what primary activity are you interested in joining us for?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "I used to do swimming, but right now I really want to focus on yoga classes.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Wonderful. We have fantastic studio instructors here.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Now, let's talk about our membership plans. We have three tiers: Standard, Preferred, and Executive.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "What does the Standard plan include?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "The Standard plan is fifty dollars per month, but access is restricted to off-peak hours. The Preferred plan gives full access anytime for seventy-five dollars a month.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Seventy-five dollars sounds reasonable since I come after work. Does that include locker rental?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "With Preferred, locker access is included. However, if you want a dedicated private locker, there is an extra fee of ten dollars per month.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "I don't need a private one, regular shared locker access is fine.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Sounds good. There is also a one-time registration fee. Normally it's fifty dollars, but this month we have a discount, so it's only twenty-five dollars.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "That's a nice savings! Are there any perks included with the Preferred package?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Yes, you get one complimentary session with a personal trainer and a free water bottle.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Oh, neat! When is the gym open on weekends?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "On weekdays we're open from six in the morning until ten at night. On weekends, we open a bit later, at eight in the morning, and close at eight in the evening.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Opening at eight on Saturdays works great for me. Can I pay by card today?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Kayla",
+       "gender": "female",
+       "text": "Absolutely, we take all major credit cards. Let's complete the payment now.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear the manager of a new sports center introducing the facilities to new members. First, you have some time to look at questions 11 to 16.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 16.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "Hello everyone, my name is Carlos, and I'm delighted to welcome you to the grand opening of the Oakridge Sports Center. Although construction was originally scheduled to finish last fall, unexpected delays pushed back our launch until this month, but we're finally fully operational. Our primary goal here is to make physical fitness accessible to every single family in our neighborhood.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "Let me start by explaining our parking setup. The main lot directly in front of the building is strictly reserved for staff and maintenance vehicles, so please don't park there. Members can use the multi-level parking garage located just around the corner on Pine Street, which offers complimentary parking for up to three hours.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "Moving on to our facilities, our Olympic-sized swimming pool is open daily. While open swimming is available most of the day, please note that lane three is permanently saved for individual lap swimming, whereas coaching sessions for children take place exclusively in the shallow end.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "Our state-of-the-art fitness center on the second floor features top-of-the-line cardio equipment and free weights. For safety reasons, anyone under the age of sixteen must be accompanied by an adult, even if they have previous gymnasium experience.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "We also offer a wide variety of group exercise classes. Most sessions, including yoga and Pilates, are included in your standard monthly membership fee. However, due to high demand and specialized equipment, our weekly spin cycling classes require a separate ten-dollar registration fee per session.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "Finally, if you need to discuss your membership details or upgrade your package, please speak to our administrative team. The main reception desk only handles day-to-day check-ins and locker rentals, so administrative staff are stationed in the corner office right beside the juice bar.",
+       "voice": "am_michael"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 17 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "Now, let me share some information about our upcoming facility expansions. Next month, we will be opening two brand-new indoor tennis courts to accommodate growing interest. While we originally planned to add a sauna and an outdoor climbing wall this season, those projects have been postponed until next year. However, members will be pleased to know that our new rooftop running track is also opening next week.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "We are also introducing several new member benefits starting this Friday. Every member will receive a complimentary personal training consultation during their first month. Additionally, we are offering free smoothie coupons at the juice bar to celebrate our opening week. Please note that towel rental services will now carry a nominal charge, and while childcare services were considered, we cannot offer them at present.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "To help you make the most of your membership, we encourage everyone to download our mobile application. You can use it to track your weekly workout statistics and book studio classes up to seven days in advance. We had hoped to include direct messaging with trainers, but that feature is still in development.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Carlos",
+       "gender": "male",
+       "text": "Thank you for joining us today! Please feel free to look around the facility, ask our staff any questions, and enjoy your workout.",
+       "voice": "am_michael"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two architecture students, Mason and Madison, discussing their presentation on traditional building materials. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Hi Madison, thanks for meeting up to finalize our seminar presentation on traditional building materials.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Sure thing, Mason. I was reading our instructor's guidelines again, and we need to make sure we fulfill the key presentation goals.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Right. I know the rubric emphasizes demonstrating how traditional techniques reduce environmental impact compared to modern concrete, so we definitely need to cover that.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Absolutely, low carbon emissions are a major advantage of earth and timber structures. Also, Professor Miller specifically asked us to explain how local weather conditions affected the choice of materials in historic housing.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Good point, so climate adaptation is essential too. Should we include a step-by-step tutorial on constructing a cob wall?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Well, the prompt says to avoid practical building instructions since this isn't a workshop, and we don't need to break down building costs or calculate financial savings either.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Fair enough. And while comparing regional architectural styles sounds interesting, the guide explicitly advises us to focus on materials rather than aesthetics.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Great, so we're clear on our primary focus. Now let's go over the four material case studies we selected for the slides.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "First is rammed earth. I know some people think it degrades quickly in heavy rain, but modern testing shows it actually hardens over time and resists moisture very well.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "That's true, its unexpected durability really surprises most people who assume dirt buildings are temporary.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Next up is timber framing. People often assume wood frame structures require specialized skilled labor, but traditional timber frames actually relied on standardized joinery that allowed general laborers to assemble them quickly.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Right, so it was much easier to assemble than most students think.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Then we have thatch roofing. Many people assume straw roofs were cheap and accessible for everyone, but high-grade water reed was actually quite expensive and hard to source locally.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Yes, so its high cost was a major misconception.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Finally, stone masonry. People assume thick stone walls keep interiors cold all year round, but they actually absorb heat during the day and release it slowly at night, keeping indoor temperatures very comfortable.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Exactly, their thermal regulation is far better than people realize.",
+       "voice": "af_sarah"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Now, regarding our research source, did you get a chance to read the study on the adobe restoration project in New Mexico?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "I did! I initially thought the project failed because of a lack of funding or poor material selection, but the report clearly stated that community participation was the real key to its success.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "That's great. What about the visual aids for the introduction? Should we display photos of modern eco-houses or historical diagrams?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "I think starting with a short video clip showing local craftspeople preparing raw materials will grab the audience's attention best.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Sounds good. And how should we divide the actual speaking time during the talk?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "Rather than one person taking the first half and the other taking the second, let's alternate after every slide so the delivery feels more dynamic.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Agreed. Finally, what should we prepare for the question-and-answer session at the end?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Madison",
+       "gender": "female",
+       "text": "We should print a handout listing additional reading materials so we can hand those out if people want deeper technical details.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Perfect, that will keep our answers concise while offering extra resources.",
+       "voice": "am_puck"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the engineering techniques used by ancient Romans to construct roads. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning. Today, we're going to examine the remarkable engineering behind Roman roads. Although many people think these routes were built primarily for trade, their true purpose was military movement. Roman legions needed to travel swiftly across the empire to defend borders and quell rebellions. Commercial merchants certainly took advantage of these paved highways later, but national defense was the initial motivation.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "When planning a new route, Roman surveyors aimed for maximum efficiency. While modern engineers often curve roads around steep hills or natural obstacles, Roman builders preferred a straight path whenever possible. They believed direct lines saved valuable marching time, even if it meant climbing difficult terrain.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To achieve this precise alignment, surveyors relied on specialized sighting instruments. The most famous was the groma, a cross-shaped wooden device with plumb lines hanging from each arm. By looking along these lines, surveyors could establish exact right angles across vast distances.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Once the alignment was established, excavation began. Workers dug a deep trench, known as the fossa, until they reached solid bedrock. If the ground was soft, wooden piles were driven into the soil to create a stable foundation before laying any stones.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The first layer placed in the trench was the statumen, made of large stones bound with mortar or clay. On top of this, builders placed the rudus, a thick bed of crushed rock or broken bricks mixed with lime, which provided strength and flexibility.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Above the rudus came the nucleus, a finer layer consisting of sand or gravel pounded flat. This level acted as a cushioned base for the top surface and absorbed heavy impacts from marching troops and heavy wagons.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Finally, the surface layer, or pavimentum, was added. In cities, smooth basalt slabs were carefully fitted together. In rural regions, however, builders frequently utilized flint stones, which were exceptionally hard and resistant to wear.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "A key innovation in Roman highway design was the camber-a slight curve given to the surface of the road. By raising the center higher than the sides, rainwater flowed off easily into side ditches, preventing water damage and erosion.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To assist travelers, Roman authorities placed cylindrical stones called milestones along major routes. Rather than indicating distance in modern miles, these markers measured lengths in paces, with one thousand double paces equaling a Roman mile.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Along key highways, the state maintained official resting stations known as mansiones. While ordinary travelers used informal inns, these government facilities were specifically reserved for messengers carrying official state correspondence.",
+       "voice": "af_heart"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman inquires about joining a local gym and filling out a membership form.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-2/part1-Lghv8UHJfL2T5ieZuf3EzDZgAUB3zL.mp3",
+     "duration": 320.18,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 28.18,
+      "p1-01": 33.73,
+      "p1-02": 42.18,
+      "p1-03": 49.53,
+      "p1-04": 63.48,
+      "p1-05": 71.08,
+      "p1-06": 76.8,
+      "p1-07": 82.1,
+      "p1-08": 87.3,
+      "p1-09": 93.57,
+      "p1-10": 99.72,
+      "p1-11": 105.9,
+      "p1-12": 116.3,
+      "p1-13": 122.25,
+      "p1-14": 133.5,
+      "p1-15": 139.55,
+      "p1-n3": 147.12,
+      "p1-n4": 165.17,
+      "p1-16": 170.7,
+      "p1-17": 181.47,
+      "p1-18": 184.57,
+      "p1-19": 203.75,
+      "p1-20": 211.02,
+      "p1-21": 226.5,
+      "p1-22": 231.65,
+      "p1-23": 248.7,
+      "p1-24": 254.17,
+      "p1-25": 263.12,
+      "p1-26": 267.1,
+      "p1-27": 284.2,
+      "p1-28": 290.23,
+      "p1-n5": 300.33
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 1–5",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "New Member Information Form",
+      "lines": [
+       "## Personal Details",
+       "Applicant's surname: {1}",
+       "Neighborhood/District: {2}",
+       "Contact phone number: {3}",
+       "## Membership Context",
+       "Source of referral: {4}",
+       "Main area of interest: {5} classes"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Beaumont"
+        ],
+        "ref": "p1-04",
+        "explanation": "Allison spells out her last name as B-E-A-U-M-O-N-T."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "Oakridge"
+        ],
+        "ref": "p1-08",
+        "explanation": "Kayla asks if the address is in West End, but Allison corrects her, stating it is in Oakridge."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "555-0194",
+         "5550194"
+        ],
+        "ref": "p1-10",
+        "explanation": "Allison gives her cell phone number as 555-0194."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "billboard"
+        ],
+        "ref": "p1-12",
+        "explanation": "Allison mentions a coworker mentioned it, but confirms she first saw an ad on a billboard, which Kayla notes down."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "yoga"
+        ],
+        "ref": "p1-14",
+        "explanation": "Allison mentions she used to do swimming, but currently wants to focus on yoga classes."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 6–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Membership Options and Details",
+      "lines": [
+       "## Selected Package: Preferred Plan",
+       "Monthly fee for Preferred Plan: $ {6}",
+       "Extra monthly fee for private locker: $ {7}",
+       "Discounted initial joining fee: $ {8}",
+       "## Member Benefits",
+       "Free gift included: water {9}",
+       "## Facility Hours",
+       "Weekend opening time: {10} a.m."
+      ],
+      "questions": [
+       {
+        "number": 6,
+        "answer": [
+         "75",
+         "seventy-five"
+        ],
+        "ref": "p1-18",
+        "explanation": "Kayla mentions Standard is $50, but Preferred is $75 per month."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "10",
+         "ten"
+        ],
+        "ref": "p1-20",
+        "explanation": "Kayla mentions standard locker access is included, but a private locker costs an extra $10 per month."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "25",
+         "twenty-five"
+        ],
+        "ref": "p1-22",
+        "explanation": "The regular registration fee is $50, but it is currently discounted to $25."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "bottle"
+        ],
+        "ref": "p1-24",
+        "explanation": "Kayla states that new members receive a complimentary personal training session and a free water bottle."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "8",
+         "eight",
+         "8.00",
+         "8:00"
+        ],
+        "ref": "p1-26",
+        "explanation": "Weekdays open at 6 a.m., but weekends open at 8 in the morning."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A manager gives a welcome talk to new members of a community sports center.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-2/part2-Q4Pkod1AUq0jrAsN87haSEC5KMjMdP.mp3",
+     "duration": 314.09,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 25.63,
+      "p2-01": 31.58,
+      "p2-02": 60.49,
+      "p2-03": 85.18,
+      "p2-04": 106.12,
+      "p2-05": 125.77,
+      "p2-06": 149.93,
+      "p2-n3": 173.21,
+      "p2-n4": 191.28,
+      "p2-07": 197.43,
+      "p2-08": 228.51,
+      "p2-09": 260.22,
+      "p2-10": 283.19,
+      "p2-n5": 294.32
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–16",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What is the main purpose of the Oakridge Sports Center?",
+        "options": [
+         {
+          "key": "A",
+          "text": "To train professional athletes"
+         },
+         {
+          "key": "B",
+          "text": "To provide accessible fitness for local families"
+         },
+         {
+          "key": "C",
+          "text": "To complete a construction project on time"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Carlos states that their primary goal is to make physical fitness accessible to every single family in the neighborhood. Option A is not mentioned, and option C is incorrect because construction was actually delayed."
+       },
+       {
+        "number": 12,
+        "prompt": "Where should center members park their vehicles?",
+        "options": [
+         {
+          "key": "A",
+          "text": "In the main lot in front of the building"
+         },
+         {
+          "key": "B",
+          "text": "On the street near the entrance"
+         },
+         {
+          "key": "C",
+          "text": "In the garage on Pine Street"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-02",
+        "explanation": "Carlos explains that the main lot is for staff only, while members can use the multi-level parking garage around the corner on Pine Street."
+       },
+       {
+        "number": 13,
+        "prompt": "What is lane three of the swimming pool reserved for?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Children's coaching sessions"
+         },
+         {
+          "key": "B",
+          "text": "Individual lap swimming"
+         },
+         {
+          "key": "C",
+          "text": "Open recreational swimming"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Carlos mentions that lane three is permanently saved for individual lap swimming. Children's coaching takes place in the shallow end."
+       },
+       {
+        "number": 14,
+        "prompt": "What rule applies to the fitness center on the second floor?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Youth under 16 must be accompanied by an adult."
+         },
+         {
+          "key": "B",
+          "text": "Users must book their time slot in advance."
+         },
+         {
+          "key": "C",
+          "text": "Free weights are only available during supervised hours."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-04",
+        "explanation": "Carlos explicitly mentions that anyone under sixteen must be accompanied by an adult for safety reasons."
+       },
+       {
+        "number": 15,
+        "prompt": "Which activity requires an extra fee?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Yoga classes"
+         },
+         {
+          "key": "B",
+          "text": "Spin cycling classes"
+         },
+         {
+          "key": "C",
+          "text": "Pilates sessions"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-05",
+        "explanation": "Carlos states that yoga and Pilates are included in standard membership, but spin cycling classes require a separate ten-dollar fee."
+       },
+       {
+        "number": 16,
+        "prompt": "Where can members go to discuss membership package upgrades?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The main reception desk"
+         },
+         {
+          "key": "B",
+          "text": "The locker rental counter"
+         },
+         {
+          "key": "C",
+          "text": "The office beside the juice bar"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-06",
+        "explanation": "Carlos explains that main reception handles check-ins, while administrative staff who handle membership upgrades are located in the corner office next to the juice bar."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 17–18",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO new facilities are opening within the next month?",
+      "select": 2,
+      "numbers": [
+       17,
+       18
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Indoor tennis courts"
+       },
+       {
+        "key": "B",
+        "text": "A sauna room"
+       },
+       {
+        "key": "C",
+        "text": "An outdoor climbing wall"
+       },
+       {
+        "key": "D",
+        "text": "A rooftop running track"
+       },
+       {
+        "key": "E",
+        "text": "A daycare center"
+       }
+      ],
+      "answer": [
+       "A",
+       "D"
+      ],
+      "ref": "p2-07",
+      "explanation": "Carlos confirms that indoor tennis courts (A) open next month and a rooftop running track (D) opens next week. The sauna (B) and outdoor climbing wall (C) have been postponed until next year, and daycare/childcare is not offered.",
+      "questions": []
+     },
+     {
+      "id": "g2-3",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 19–20",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO benefits are currently included for new members?",
+      "select": 2,
+      "numbers": [
+       19,
+       20
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Free personal training consultation"
+       },
+       {
+        "key": "B",
+        "text": "Complimentary towel service"
+       },
+       {
+        "key": "C",
+        "text": "Free smoothie coupons"
+       },
+       {
+        "key": "D",
+        "text": "Free childcare services"
+       },
+       {
+        "key": "E",
+        "text": "Direct messaging with trainers"
+       }
+      ],
+      "answer": [
+       "A",
+       "C"
+      ],
+      "ref": "p2-08",
+      "explanation": "Carlos states that members get a complimentary personal training consultation (A) and free smoothie coupons (C). Towel service (B) now carries a charge, childcare (D) is not available, and direct messaging with trainers (E, mentioned in line 3) is still in development.",
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two architecture students, Mason and Madison, discuss their upcoming presentation on traditional building materials.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-2/part3-RQoc9NL1vvDRsQqXlPwkVVmNz4auWz.mp3",
+     "duration": 327.59,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.03,
+      "p3-01": 34.25,
+      "p3-02": 42.33,
+      "p3-03": 51.7,
+      "p3-04": 63.83,
+      "p3-05": 80.9,
+      "p3-06": 90.15,
+      "p3-07": 102.24,
+      "p3-08": 113.47,
+      "p3-09": 122.52,
+      "p3-10": 134.17,
+      "p3-11": 142.59,
+      "p3-12": 158.91,
+      "p3-13": 164.26,
+      "p3-14": 176.61,
+      "p3-15": 181.41,
+      "p3-16": 195.94,
+      "p3-n3": 203.39,
+      "p3-n4": 221.84,
+      "p3-17": 228.01,
+      "p3-18": 236.74,
+      "p3-19": 250.44,
+      "p3-20": 260.09,
+      "p3-21": 269.26,
+      "p3-22": 274.89,
+      "p3-23": 285.36,
+      "p3-24": 291.27,
+      "p3-25": 300.47,
+      "p3-n5": 307.69
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO main objectives do the students agree to focus on in their presentation?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Illustrating environmental benefits of historical techniques"
+       },
+       {
+        "key": "B",
+        "text": "Providing step-by-step construction instructions"
+       },
+       {
+        "key": "C",
+        "text": "Analyzing the financial cost of traditional materials"
+       },
+       {
+        "key": "D",
+        "text": "Explaining how local climate influenced material choice"
+       },
+       {
+        "key": "E",
+        "text": "Comparing regional architectural styles"
+       }
+      ],
+      "answer": [
+       "A",
+       "D"
+      ],
+      "ref": "p3-04",
+      "explanation": "In lines 3-4, Mason mentions demonstrating how traditional techniques reduce environmental impact (A), and Madison adds that the professor asked them to explain how local weather conditions affected the choice of materials (D). Step-by-step instructions (B) are ruled out in line 6 ('avoid practical building instructions'), financial costs (C) are rejected in line 6 ('don't need to break down building costs'), and comparing regional styles (E) is dismissed in line 7 ('focus on materials rather than aesthetics').",
+      "questions": []
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What comment do the students make about each of the following building materials? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "Its durability is often underestimated."
+       },
+       {
+        "key": "B",
+        "text": "It was less affordable than commonly believed."
+       },
+       {
+        "key": "C",
+        "text": "It required specialized machinery to transport."
+       },
+       {
+        "key": "D",
+        "text": "It was simpler to erect than expected."
+       },
+       {
+        "key": "E",
+        "text": "Its insulating qualities are widely misunderstood."
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Rammed earth",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-10",
+        "explanation": "Madison notes in line 10 that rammed earth's unexpected durability surprises people who assume dirt buildings are temporary."
+       },
+       {
+        "number": 24,
+        "prompt": "Timber framing",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-12",
+        "explanation": "Madison notes in line 12 that timber framing was much easier to assemble (erect) than most students think."
+       },
+       {
+        "number": 25,
+        "prompt": "Thatch roofing",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-14",
+        "explanation": "Madison points out in line 14 that the high cost of thatch roofing was a major misconception, making it less affordable than believed."
+       },
+       {
+        "number": 26,
+        "prompt": "Stone masonry",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-16",
+        "explanation": "Madison notes in line 16 that stone masonry's thermal regulation (insulation) is far better than people realize, correcting a common misunderstanding."
+       }
+      ]
+     },
+     {
+      "id": "g3-3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "What factor contributed most to the success of the adobe restoration project in New Mexico?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Adequate financial support"
+         },
+         {
+          "key": "B",
+          "text": "Active involvement of local residents"
+         },
+         {
+          "key": "C",
+          "text": "Careful screening of building materials"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-18",
+        "explanation": "Madison mentions that although she initially thought funding (A) or material selection (C) were factors, the report stated that community participation (active involvement of local residents, B) was the key to success."
+       },
+       {
+        "number": 28,
+        "prompt": "Which visual aid do the students decide to use at the beginning of their talk?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Photographs of contemporary sustainable homes"
+         },
+         {
+          "key": "B",
+          "text": "Architectural diagrams of historical buildings"
+         },
+         {
+          "key": "C",
+          "text": "A video showing traditional preparation methods"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-20",
+        "explanation": "Mason suggests modern photos (A) or historical diagrams (B), but Madison convinces him that a short video clip showing craftspeople preparing raw materials (C) is best."
+       },
+       {
+        "number": 29,
+        "prompt": "How do the students plan to structure their speaking roles?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Switch speakers after each individual slide"
+         },
+         {
+          "key": "B",
+          "text": "Divide the presentation into two equal sections"
+         },
+         {
+          "key": "C",
+          "text": "Have one main presenter and one assistant"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-22",
+        "explanation": "Madison explicitly rejects splitting the talk into two halves (B) and suggests alternating after every slide (A)."
+       },
+       {
+        "number": 30,
+        "prompt": "How will the students handle complex questions during the Q&A session?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Refer audience members to a supplementary reading handout"
+         },
+         {
+          "key": "B",
+          "text": "Direct technical questions to their professor"
+         },
+         {
+          "key": "C",
+          "text": "Limit the Q&A section to ten minutes"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-24",
+        "explanation": "Madison suggests printing a handout listing additional reading materials to give to people wanting deeper technical details, which Mason agrees with in line 9."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "You will hear a lecture about how ancient Romans constructed their extensive road network.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-15-2/part4-WKlWNePkB6Iab02pB2GpF3L29a6Mp1.mp3",
+     "duration": 249.57,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 36.35,
+      "p4-01": 42.43,
+      "p4-02": 72.53,
+      "p4-03": 94.82,
+      "p4-04": 114.61,
+      "p4-05": 132.55,
+      "p4-06": 149.52,
+      "p4-07": 164.67,
+      "p4-08": 182.11,
+      "p4-09": 198.68,
+      "p4-10": 216.43,
+      "p4-n3": 234.8
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "sentences",
+      "title": "Questions 31–34",
+      "instructions": "Complete the sentences below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Roman Road Planning",
+      "lines": [
+       "The primary reason for building Roman roads was to facilitate {31} deployment across the empire.",
+       "Surveyors preferred to design roads along a {32} route to minimize travel time.",
+       "Surveyors used a tool called a groma to ensure accurate {33} were measured.",
+       "Excavation continued downwards until workers reached firm {34} beneath the surface."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "military"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that while people think trade was the primary reason, the true purpose was military movement."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "straight"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker contrasts modern curved roads with the Roman preference for a straight path to save marching time."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "angles"
+        ],
+        "ref": "p4-03",
+        "explanation": "The groma was used to establish exact right angles over long distances."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "bedrock"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer notes that workers dug down until they reached solid bedrock."
+       }
+      ]
+     },
+     {
+      "id": "g4-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 35–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Construction Layers and Features",
+      "lines": [
+       "## Structural Layers",
+       "Second layer (rudus): composed of lime mixed with broken rocks or {35}.",
+       "Third layer (nucleus): made of pounded gravel or {36} to absorb impact.",
+       "Surface layer (pavimentum): rural roads often used tough {37} instead of basalt.",
+       "## Drainage and Markers",
+       "Design feature: a raised center, or camber, allowed {38} to drain into gutters.",
+       "Distance markers: milestones measured distance using {39} rather than modern miles.",
+       "Resting stations (mansiones): provided accommodation exclusively for official {40}."
+      ],
+      "questions": [
+       {
+        "number": 35,
+        "answer": [
+         "bricks"
+        ],
+        "ref": "p4-05",
+        "explanation": "The rudus layer was made of crushed rock or broken bricks mixed with lime."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "sand"
+        ],
+        "ref": "p4-06",
+        "explanation": "The nucleus consisted of sand or gravel pounded flat to cushion the surface."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "flint"
+        ],
+        "ref": "p4-07",
+        "explanation": "In cities basalt was used, but in rural areas builders used flint stones."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "rainwater"
+        ],
+        "ref": "p4-08",
+        "explanation": "The raised center allowed rainwater to flow off into side ditches."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "paces"
+        ],
+        "ref": "p4-09",
+        "explanation": "Milestones measured lengths in paces rather than modern miles."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "messengers"
+        ],
+        "ref": "p4-10",
+        "explanation": "Informal inns were for ordinary travelers, whereas mansiones were reserved for official messengers."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-15",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-14-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 14 December 2026",
@@ -4739,1584 +6350,6 @@
    }
   ],
   "daily": "2026-12-14",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-13-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 13 December 2026",
-  "summary": "Evening Language Course Enrollment · Welcome to the Hope House Charity Shop · Discussion on Social Media Strategy for Small Charities · Desert Animal Survival Strategies",
-  "questionCount": 40,
-  "durationMinutes": 23,
-  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
-  "difficulty": "Written and checked by AI (not calibrated)",
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-13-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between a woman who wants to enroll on an evening language course and a community college receptionist. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Good morning, Westbury Community College enrollment office. Victor speaking. How can I help you?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Hello. I would like to register for an evening language course starting next month, please.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Certainly. I just need to take a few details down to complete the form. Could I have your surname first?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Yes, it is Thorley. That is spelled T. H. O. R. L. E. Y.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Thank you, Ms Thorley. And what is your first name?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "It is Hannah.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Got it. Which language course are you interested in taking?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "I was thinking about Spanish at first, but I actually need Italian for my upcoming work trip.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Right, Italian it is. We have courses starting on different dates. When would you prefer to start?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Is there anything starting on the twelfth of October? That would fit my schedule best.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Let me check... Ah, that class is already full. The next available intake is on the seventeenth of October.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Okay, the seventeenth of October will be fine then.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Great. What level would you say you are? We have beginner, intermediate, and advanced classes.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "I studied a bit at school, so I think intermediate would be the right level for me.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Perfect. Now, regarding the timetable, the intermediate Italian class meets twice a week. What time works for you?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "I finish work at six, so could I do the seven o'clock class? I saw on your website there was also one at half past six.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "The seven o'clock session is fully booked, unfortunately, but we do have spaces in the class that begins at seven fifteen.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Seven fifteen is ideal, actually. That gives me plenty of time to get there.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Excellent. Now, how will you be paying the registration fee? We accept credit cards, debit cards, and bank transfers.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "I usually pay by card, but I will use a credit payment today, please.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "That is all set for your registration. Now, just a few useful notes about the college facility and materials.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Thank you. Do I need to buy a textbook before the first session?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "No, all course handouts are provided, but you should bring your own notebook to take notes during lessons.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "That is easy enough. And where will the classes take place?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "They are held in the main building, specifically in the hall on the ground floor.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Okay, the hall. Is parking available on site?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Yes, but space is limited. The car park is located right behind the library, so just turn left after you enter the main gates.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Good to know. And if I have any questions before the course starts, who should I contact?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-29",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "You can contact the department coordinator, Nadia. She handles all course queries.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-30",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Wonderful. Thank you very much for your help today, Victor.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a charity shop manager talking to a group of new volunteers. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Good morning, everyone, and welcome to the team! I'm Victor, the retail manager here at the Hope House Charity Shop. Before we get started with your training, I wanted to explain a bit about our primary goal. Although many people assume we raise funds for local environmental schemes, or that our main purpose is providing cheap clothing to the public, our sole reason for operating is to generate profits for medical research into rare illnesses.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Now, let's talk about opening hours and your shifts. We used to open at eight thirty in the morning, but we found foot traffic was too low, and we considered shifting to ten o'clock. However, we settled on nine fifteen as our standard start time for trading, so we ask volunteers on the morning shift to arrive by nine o'clock sharp.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "As for clothing donations, we have to be quite strict about what we process in store. We can accept vintage leather items and good quality winter coats, but owing to fire safety regulations, we can no longer take upholstered furniture or mattresses. Books and bric-a-brac are also welcome, but furniture is definitely off-limits.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Finally, regarding parking for volunteers, please note that the spaces directly outside the shop entrance are reserved for customer drop-offs only. You can park for free in the multi-storey car park on Thorley Street, that's T. H. O. R. L. E. Y. Street, provided you display a volunteer permit on your windscreen.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Now, let me walk you through the different zones in the shop building. First is the Back Delivery Bay. This is where donors pull up with bags of items, so the main duty here is examining incoming sacks and categorising items into boxes.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Next to that is the Garment Preparation Room. Here, volunteers spend their shift pressing fabrics and using the heavy-duty appliance to smooth out wrinkles before clothes go onto hangers.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Moving along to the Testing Station, this area requires specialised attention. Volunteers assigned here check all plugged appliances to ensure they satisfy electrical safety regulations before being put on sale.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Then we have the Main Till Counter near the front doors. If you're assigned here, your main job will be ringing up purchases and handling cash or card payments.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Upstairs, you'll find the Media Nook. This quiet corner is where volunteers evaluate secondhand paperbacks, CDs, and vinyl records to stick value labels on them.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Victor",
-       "gender": "male",
-       "text": "Finally, at the very front of the building is the Streetfront Feature Spot. Volunteers working in this section get creative by setting up attractive mannequin arrangements to draw passers-by into the shop.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students called Hannah and Daniel discussing a seminar presentation on the use of social media by small charities. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Hi Hannah, we need to finalize the structure for our seminar presentation on how small charities utilize social media.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Yes, Daniel. I was reviewing our research notes. We need to select two main benefits of social media platforms for smaller non-profit organisations to highlight at the beginning.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Well, many people think it's about reducing overall administrative costs or gaining international publicity, but smaller charities usually operate locally.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "That's true. What really stood out in the surveys was how social media allows them to build direct relationships with local supporters. It creates an authentic community connection.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "I agree completely. And another huge advantage mentioned by several charity managers was recruitment-it gives them a fast, cost-effective way to attract new volunteers for local events.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Exactly, so let's focus on volunteer recruitment and community engagement rather than general fundraising figures.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Great. Now, what about the four case studies we agreed to evaluate for the second part of the seminar?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Let's start with the local wildlife trust campaign. They posted daily videos of rescued animals.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "I thought the videos were visually appealing, but the data showed they failed to reach their target demographic because they didn't use paid promotion. It was quite disappointing overall.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Right, so we can classify that one as producing disappointing outcomes.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Next is the community food bank project. Their digital campaign brought in hundreds of food donations within forty-eight hours.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Yes, but remember what the report said? The sudden influx overwhelmed their storage capacity and staff. It created unexpected practical difficulties for their daily operations.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Good point. Then there's the youth sports club fundraising drive. They managed to raise thousands of pounds for new equipment.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "That was impressive. Everyone in the sector praised how effective their strategy was, so we should present it as a remarkable success story.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Finally, what about the elderly care helpline initiative?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "They used interactive posts to raise awareness, but the user feedback was completely split-half the audience found the content engaging while the other half felt it was overly complex.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "So that campaign clearly received mixed responses from the public.",
-       "voice": "am_michael"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Now, for the conclusion of our seminar, we should discuss recommendations for small charities. What do you think about content schedules?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Initially, I thought recommending daily posts was vital. But after reading Professor Lawson's paper, I realise that consistency matters far more than frequency, so charities should focus on maintaining a regular posting routine rather than posting constantly.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "That makes sense. What about staff training?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "I suggested hiring external digital consultants at first, but that's too expensive for small charities. It's much better if existing team members receive basic training to manage platforms in-house.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "I agree. Now, how should we structure the audience Q and A session at the end of our presentation?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "We could collect written questions on index cards during the break, or use an online polling app.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Apps often have connection issues in the lecture hall. Taking questions directly from the floor encourages more spontaneous discussion, which I think works best.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "You're right, let's invite questions directly from the audience then.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "Finally, when should we meet to do our practice run before the seminar on Thursday?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "I'm busy all day Tuesday. How about Wednesday morning at ten o'clock?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Daniel",
-       "gender": "male",
-       "text": "I have a seminar until eleven on Wednesday. Could we do two o'clock Wednesday afternoon instead?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Hannah",
-       "gender": "female",
-       "text": "Wednesday afternoon suits me perfectly. Let's meet in the library study room then.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture about how desert animals survive in extreme heat. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are continuing our series on extreme environments by focusing on how wildlife survives in the arid deserts of the world. Desert temperatures can soar to dangerous levels, so animals must employ specialised physiological and behavioural mechanisms. We will start by examining behavioral adaptations. While some smaller mammals build underground burrows to escape the sun, larger desert mammals cannot fit into these spaces. Instead, they rely heavily on shade to protect themselves. For example, large herbivores like camels often rest near rocks or beneath sparse vegetation during the hottest hours of the day to maintain a stable temperature.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another crucial behavioural modification relates to activity patterns. Although many people assume desert animals are predominantly active during the day, most are actually nocturnal. By hunting or foraging at night, they avoid peak heat entirely. However, species that must venture out in daylight often adjust their movement to limit ground contact. Certain lizards, for instance, lift their feet in turn while standing on blistering sands, a behavior known as thermal dancing. Meanwhile, some desert birds reduce heat gain by keeping their feathers flat against their bodies rather than fluffing them up, which reduces the trapping of hot air.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Turning now to physiological adaptations, cooling mechanisms are vital for maintaining life functions. Sweating is a common way for humans to cool down, but for small desert mammals, it uses far too much precious fluid. Instead, many rely on panting to dissipate excess warmth. This action allows moisture to evaporate from the upper respiratory tract without draining internal water reserves too rapidly. Furthermore, the specialized structure of their nasal passages helps recover water vapor from exhaled air before it escapes into the dry atmosphere, conserving essential fluids.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Body shape and surface feature modifications also play a significant role in heat management. Take the fennec fox, for example. Its most famous feature is its oversized ears. While some researchers initially thought these large organs were primarily evolved to detect hidden prey underground, their main survival function in the desert is heat loss. Blood flows through dense networks of tiny vessels near the skin surface of the ears, allowing thermal energy to radiate outward into the air. This helps keep the fox cool without wasting water through evaporation.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Next, let us consider water conservation, which is directly linked to heat tolerance. Desert creatures have evolved extraordinary internal organs to prevent dehydration. In particular, the kidney function in desert rodents like kangaroo rats is remarkably efficient. Their kidneys produce extremely concentrated urine, which extracts almost every drop of liquid before waste is excreted. Interestingly, while you might expect these animals to rely on liquid storage in their stomachs or bladders, their primary source of hydration comes from the metabolic processing of dry seeds rather than drinking standing water.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Physical outer coverings also offer essential protection against extreme solar radiation. Scales on reptiles reflect light, but mammalian fur acts differently. Rather than keeping warmth in, light-coloured fur on desert mammals reflects solar rays, while dense coats act as insulation against ambient air heat. In addition, the outer skin layer of many desert insects contains specialized wax coatings. This barrier prevents moisture from evaporating through the exoskeleton, ensuring that fluids remain locked inside the insect despite scorching exterior conditions.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Finally, we must look at metabolic adaptations, particularly dormant states. When temperatures become unbearable and food becomes scarce, some species enter a state of inactivity. While hibernation occurs during cold winters, the summer equivalent in deserts is known as estivation. During estivation, an animal's metabolic rate drops dramatically, reducing its need for food and oxygen. Amphibians like the desert spadefoot toad survive prolonged droughts by burying themselves deep underground in protective cocoons until rain finally arrives.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "To wrap up, understanding these adaptations provides valuable insights into ecological resilience. As global temperatures rise, studying how desert animals survive high heat and limited resources helps scientists predict how wildlife in other ecosystems might respond to changing climates. Research in this field is ongoing, and future studies will likely reveal even more complex survival strategies employed by these remarkably resilient creatures. Thank you for your attention.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A woman called Hannah is telephoning a community college receptionist named Victor to enroll on an evening language course.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part1-zR2HWz9DrOqO4LRo6ym8OpHxIMHtHe.mp3",
-     "duration": 262.83,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 28.13,
-      "p1-01": 33.65,
-      "p1-02": 40.38,
-      "p1-03": 46.45,
-      "p1-04": 53.13,
-      "p1-05": 58.53,
-      "p1-06": 63.13,
-      "p1-07": 65.5,
-      "p1-08": 70.22,
-      "p1-09": 77.07,
-      "p1-10": 83.62,
-      "p1-11": 89.8,
-      "p1-12": 97.15,
-      "p1-13": 101.52,
-      "p1-14": 107.77,
-      "p1-15": 113.65,
-      "p1-16": 121.3,
-      "p1-17": 129.52,
-      "p1-18": 137.8,
-      "p1-19": 143.92,
-      "p1-20": 151.75,
-      "p1-n3": 158.7,
-      "p1-n4": 176.9,
-      "p1-21": 182.52,
-      "p1-22": 190.17,
-      "p1-23": 194.75,
-      "p1-24": 201.82,
-      "p1-25": 206.47,
-      "p1-26": 211.92,
-      "p1-27": 216.27,
-      "p1-28": 224.87,
-      "p1-29": 230.9,
-      "p1-30": 237.15,
-      "p1-n5": 242.97
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Language Course Enrollment Form",
-      "lines": [
-       "Surname: {1}",
-       "Language requested: {2}",
-       "Start date: {3} October",
-       "Course level: {4}",
-       "Class time: {5} p.m.",
-       "Payment method: {6} card"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Thorley"
-        ],
-        "ref": "p1-04",
-        "explanation": "Hannah spells out her surname: T. H. O. R. L. E. Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "Italian"
-        ],
-        "ref": "p1-08",
-        "explanation": "Hannah mentions Spanish first as a distractor, but clarifies that she needs Italian for her work trip."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "17",
-         "17th",
-         "seventeenth"
-        ],
-        "ref": "p1-11",
-        "explanation": "Hannah asks for 12th October, but Victor says that class is full and confirms the next start date is the 17th."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "intermediate"
-        ],
-        "ref": "p1-14",
-        "explanation": "Hannah mentions she studied at school and confirms that intermediate is the correct level for her."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "7.15",
-         "7:15"
-        ],
-        "ref": "p1-17",
-        "spokenDifferently": true,
-        "explanation": "Hannah asks about 7.00 and mentions 6.30, but Victor confirms the available class starts at 7.15."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "credit"
-        ],
-        "ref": "p1-20",
-        "explanation": "Hannah states she will use credit payment today."
-       }
-      ]
-     },
-     {
-      "id": "g1-g2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Course Information and Facilities",
-      "lines": [
-       "Students must bring their own {7} to class.",
-       "Classes take place in the college {8}.",
-       "Car park is situated behind the {9}.",
-       "Contact person for course queries: {10}"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "notebook"
-        ],
-        "ref": "p1-23",
-        "explanation": "Victor explains that handouts are provided, but students should bring a notebook."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "hall"
-        ],
-        "ref": "p1-25",
-        "explanation": "Victor states that the classes are held in the hall on the ground floor."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "library"
-        ],
-        "ref": "p1-27",
-        "explanation": "Victor specifies that the car park is located behind the library."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "Nadia"
-        ],
-        "ref": "p1-29",
-        "explanation": "Victor gives the name of the department coordinator, Nadia."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A manager gives an introductory talk to new volunteers at a charity shop.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part2-5s6TmVNUzklQ9pcLsZ7AESEWbwrsgD.mp3",
-     "duration": 252.94,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 24.75,
-      "p2-01": 30.73,
-      "p2-02": 59.86,
-      "p2-03": 81.78,
-      "p2-04": 104.17,
-      "p2-n3": 132.85,
-      "p2-n4": 150.75,
-      "p2-05": 156.65,
-      "p2-06": 173.74,
-      "p2-07": 185.19,
-      "p2-08": 198.79,
-      "p2-09": 208.34,
-      "p2-10": 219.09,
-      "p2-n5": 233.16
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What is the primary objective of the Hope House Charity Shop?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To support local environmental projects"
-         },
-         {
-          "key": "B",
-          "text": "To fund research into rare diseases"
-         },
-         {
-          "key": "C",
-          "text": "To offer affordable clothes to the community"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Victor explicitly states that the shop's 'sole reason for operating is to generate profits for medical research into rare illnesses', while mentioning environmental schemes and cheap clothing as misconceptions."
-       },
-       {
-        "number": 12,
-        "prompt": "What time does the shop currently open for customers?",
-        "options": [
-         {
-          "key": "A",
-          "text": "08:30"
-         },
-         {
-          "key": "B",
-          "text": "09:15"
-         },
-         {
-          "key": "C",
-          "text": "10:00"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-02",
-        "explanation": "Victor explains that they used to open at 08:30 and considered 10:00, but settled on 09:15 as the standard start time for trading."
-       },
-       {
-        "number": 13,
-        "prompt": "Which items are currently NOT accepted by the shop?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Upholstered furniture"
-         },
-         {
-          "key": "B",
-          "text": "Winter coats"
-         },
-         {
-          "key": "C",
-          "text": "Vintage leather goods"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Victor says 'we can no longer take upholstered furniture or mattresses' due to safety regulations, whereas leather goods and coats are accepted."
-       },
-       {
-        "number": 14,
-        "prompt": "Where are volunteers permitted to park their vehicles?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Directly outside the front entrance"
-         },
-         {
-          "key": "B",
-          "text": "In the customer drop-off zone"
-         },
-         {
-          "key": "C",
-          "text": "In the multi-storey car park"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-04",
-        "explanation": "Victor specifies that volunteers can park for free in the multi-storey car park on Thorley Street with a permit, while spaces outside are strictly for customer drop-offs."
-       }
-      ]
-     },
-     {
-      "id": "g1-g4",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What task or responsibility is assigned to each of the following shop areas? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Tasks and Responsibilities",
-      "options": [
-       {
-        "key": "A",
-        "text": "Sorting through newly donated items"
-       },
-       {
-        "key": "B",
-        "text": "Steaming and ironing donated clothes"
-       },
-       {
-        "key": "C",
-        "text": "Operating the main cash register"
-       },
-       {
-        "key": "D",
-        "text": "Testing electrical items for safety standard compliance"
-       },
-       {
-        "key": "E",
-        "text": "Pricing books and media items"
-       },
-       {
-        "key": "F",
-        "text": "Arranging window displays"
-       },
-       {
-        "key": "G",
-        "text": "Storing excess seasonal inventory"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Back Delivery Bay",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-05",
-        "explanation": "Victor states the main duty in the Back Delivery Bay is 'examining incoming sacks and categorising items into boxes', which matches 'Sorting through newly donated items'."
-       },
-       {
-        "number": 16,
-        "prompt": "Garment Preparation Room",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-06",
-        "explanation": "Victor notes volunteers here spend their shift 'pressing fabrics and using the heavy-duty appliance to smooth out wrinkles', which corresponds to 'Steaming and ironing donated clothes'."
-       },
-       {
-        "number": 17,
-        "prompt": "Testing Station",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-07",
-        "explanation": "Victor explains volunteers check plugged appliances to ensure they satisfy 'electrical safety regulations', matching 'Testing electrical items for safety standard compliance'."
-       },
-       {
-        "number": 18,
-        "prompt": "Main Till Counter",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-08",
-        "explanation": "Victor mentions the job here is 'ringing up purchases and handling cash or card payments', matching 'Operating the main cash register'."
-       },
-       {
-        "number": 19,
-        "prompt": "Media Nook",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-09",
-        "explanation": "Victor describes evaluating paperbacks, CDs, and records to 'stick value labels on them', matching 'Pricing books and media items'."
-       },
-       {
-        "number": 20,
-        "prompt": "Streetfront Feature Spot",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-10",
-        "explanation": "Victor explains volunteers get creative by 'setting up attractive mannequin arrangements', which matches 'Arranging window displays'."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Hannah and Daniel, are discussing their upcoming seminar presentation about how small charities use social media.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part3-4D5pPmvLY4XbDyW4LPiDgTZCaBz4Ip.mp3",
-     "duration": 355.72,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.9,
-      "p3-01": 35.13,
-      "p3-02": 45.18,
-      "p3-03": 57.08,
-      "p3-04": 69.88,
-      "p3-05": 81.88,
-      "p3-06": 96.32,
-      "p3-07": 105.07,
-      "p3-08": 113.12,
-      "p3-09": 120.3,
-      "p3-10": 133.72,
-      "p3-11": 139.45,
-      "p3-12": 149.52,
-      "p3-13": 161.62,
-      "p3-14": 171.45,
-      "p3-15": 180.97,
-      "p3-16": 186.05,
-      "p3-17": 198.47,
-      "p3-n3": 205.5,
-      "p3-n4": 223.95,
-      "p3-18": 230.12,
-      "p3-19": 240.45,
-      "p3-20": 258.64,
-      "p3-21": 262.77,
-      "p3-22": 276.24,
-      "p3-23": 284.17,
-      "p3-24": 291.02,
-      "p3-25": 303.15,
-      "p3-26": 308.35,
-      "p3-27": 314.55,
-      "p3-28": 320.15,
-      "p3-29": 328.07,
-      "p3-n5": 335.82
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g5",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO benefits of social media for small charities do the students agree to focus on?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Lower overall administrative costs"
-       },
-       {
-        "key": "B",
-        "text": "Broader international publicity"
-       },
-       {
-        "key": "C",
-        "text": "Stronger engagement with local supporters"
-       },
-       {
-        "key": "D",
-        "text": "Increased recruitment of volunteers"
-       },
-       {
-        "key": "E",
-        "text": "Higher direct monetary donations"
-       }
-      ],
-      "answer": [
-       "C",
-       "D"
-      ],
-      "ref": "p3-06",
-      "explanation": "Hannah suggests focusing on building direct relationships with local supporters (Option C), and Daniel adds attracting new volunteers (Option D), which Hannah confirms in line 6.",
-      "questions": []
-     },
-     {
-      "id": "g1-g6",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What conclusion do the students reach about each of the following charity campaigns? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Conclusions",
-      "options": [
-       {
-        "key": "A",
-        "text": "It generated mixed responses from the public."
-       },
-       {
-        "key": "B",
-        "text": "It led to unexpected practical difficulties."
-       },
-       {
-        "key": "C",
-        "text": "It was regarded as a remarkable success story."
-       },
-       {
-        "key": "D",
-        "text": "It yielded disappointing outcomes."
-       },
-       {
-        "key": "E",
-        "text": "It required extra funding from sponsors."
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Wildlife trust campaign",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-09",
-        "explanation": "Daniel notes that the campaign failed to reach its target demographic and calls it quite disappointing overall, matched to D."
-       },
-       {
-        "number": 24,
-        "prompt": "Community food bank project",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-12",
-        "explanation": "Hannah mentions that the sudden influx overwhelmed storage and staff, creating unexpected practical difficulties (Option B)."
-       },
-       {
-        "number": 25,
-        "prompt": "Youth sports club drive",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-14",
-        "explanation": "Hannah notes that everyone praised the strategy and suggests presenting it as a remarkable success story (Option C)."
-       },
-       {
-        "number": 26,
-        "prompt": "Elderly care helpline initiative",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-16",
-        "explanation": "Hannah states that feedback was completely split, and Daniel confirms it received mixed responses from the public (Option A)."
-       }
-      ]
-     },
-     {
-      "id": "g1-g7",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What recommendation do the students decide to make regarding posting content?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Charities should aim to post original material every day."
-         },
-         {
-          "key": "B",
-          "text": "Charities ought to prioritise consistency over high frequency."
-         },
-         {
-          "key": "C",
-          "text": "Charities must focus primarily on producing video content."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-19",
-        "explanation": "Hannah shifts from suggesting daily posts to recommending maintaining a regular posting routine over frequency (Option B)."
-       },
-       {
-        "number": 28,
-        "prompt": "What do the students agree about social media management for small charities?",
-        "options": [
-         {
-          "key": "A",
-          "text": "External consultants should handle major campaigns."
-         },
-         {
-          "key": "B",
-          "text": "Existing staff members should be trained to manage it."
-         },
-         {
-          "key": "C",
-          "text": "Specialized software should be purchased to save time."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-21",
-        "explanation": "Hannah suggests hiring consultants initially but changes her mind to recommend basic training for existing team members to manage platforms in-house (Option B)."
-       },
-       {
-        "number": 29,
-        "prompt": "How do the students decide to conduct the question and answer session?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By using a digital audience polling application"
-         },
-         {
-          "key": "B",
-          "text": "By asking people to submit written cards beforehand"
-         },
-         {
-          "key": "C",
-          "text": "By taking questions directly from the room"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-25",
-        "explanation": "Daniel suggests taking questions directly from the floor for spontaneous discussion, and Hannah agrees in line 8 (Option C)."
-       },
-       {
-        "number": 30,
-        "prompt": "When will the students meet for their practice run?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Tuesday morning"
-         },
-         {
-          "key": "B",
-          "text": "Wednesday morning"
-         },
-         {
-          "key": "C",
-          "text": "Wednesday afternoon"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-29",
-        "explanation": "Hannah proposed Wednesday morning, but Daniel suggested Wednesday afternoon at two o'clock due to a class, which Hannah agrees to in line 12 (Option C)."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about how animals survive extreme heat and drought in desert environments.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-13-2/part4-oIbiIeW4njVPR9rz0kgga6UcvKzck8.mp3",
-     "duration": 378.5,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.63,
-      "p4-01": 41.7,
-      "p4-02": 88.7,
-      "p4-03": 131.7,
-      "p4-04": 171.3,
-      "p4-05": 210.4,
-      "p4-06": 251.18,
-      "p4-07": 290.39,
-      "p4-08": 328.72,
-      "p4-n3": 363.73
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-g8",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Desert Animal Survival Strategies",
-      "lines": [
-       "## Behavioural Adaptations",
-       "Larger mammals tend to seek out {31} to avoid direct sun exposure.",
-       "Most species avoid daytime heat by becoming {32} in their activity.",
-       "Desert birds keep their {33} flat to reduce heat trapping.",
-       "## Cooling Mechanisms",
-       "Small desert animals prefer {34} over sweating to conserve body fluid.",
-       "Water vapor is recovered through modified {35} passages.",
-       "## Body Features",
-       "The large {36} of the fennec fox allow thermal radiation.",
-       "## Water Conservation",
-       "Rodents maintain hydration mainly through the metabolic intake of {37} rather than drinking water.",
-       "## Outer Coverings",
-       "Insects possess a layer of {38} on their skin to stop evaporation.",
-       "## Metabolic Adaptations",
-       "Summer inactivity, or {39}, reduces metabolic needs during droughts.",
-       "Amphibians protect themselves underground inside {40} until rainfall occurs."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "shade"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that larger desert mammals rely heavily on shade to protect themselves from the sun."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "nocturnal"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer notes that although people assume they are active during the day, most desert animals are actually nocturnal."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "feathers"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer explains that birds keep their feathers flat against their bodies rather than fluffing them up."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "panting"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer states that sweating uses too much fluid, so small mammals rely on panting to dissipate excess warmth."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "nasal"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker mentions that the specialized structure of their nasal passages helps recover water vapor from exhaled air."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "ears"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer explains that while some thought they were for detecting prey, the large ears of the fennec fox serve to radiate heat outward."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "seeds"
-        ],
-        "ref": "p4-05",
-        "explanation": "The speaker notes that kangaroo rats get hydration from processing dry seeds rather than drinking standing water or relying on internal liquid storage."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "wax"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer states that the outer skin layer of many desert insects contains specialized wax coatings to prevent evaporation."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "estivation"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer contrasts hibernation with estivation, which is the summer state of dormancy in hot climates."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "cocoons"
-        ],
-        "ref": "p4-07",
-        "explanation": "The speaker explains that desert spadefoot toads bury themselves deep underground in protective cocoons until rain arrives."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-13",
   "slot": 2
  }
 ]
