@@ -1741,6 +1741,1546 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-18-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 18 December 2026",
+  "summary": "Catering Order for Office Party · Welcome to the New Westside Community Arts Center · Field Trip Report on River Estuary · The Role of Honeybees in Agriculture",
+  "questionCount": 40,
+  "durationMinutes": 22,
+  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1D",
+   "2B",
+   "3D",
+   "4C"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-18-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer, Allison Nakamura, and a catering manager, Parker, discussing an order for an office party. First, you have some time to look at questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Good morning, Gourmet Events Catering. Parker speaking. How can I help you today?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Hi, I'd like to book catering for an office party we're hosting next month.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Great! I can take down your details right now. Can I start with your full name?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Sure, it's Allison Nakamura. That's N-A-K-A-M-U-R-A.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Got it. And what date is the event scheduled for?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We originally planned for October fourteenth, but we had to change it to October eighteenth.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "October eighteenth, perfect. What is the address for the venue?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "It's at seven forty-two West Elm Street, Suite three hundred.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Thank you. And how many guests are you expecting?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We sent out sixty invitations, but so far forty-five people have confirmed.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Alright, forty-five guests. Finally, what's the best contact number for you?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "You can reach me on my cell phone at five five five, zero one nine four.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Thanks for those details. Now, let's talk about food choices. Do you have a preference for the style of service?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We'd prefer a buffet setup rather than a sit-down meal so people can mingle.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Excellent. For the main dish, our standard package includes roasted chicken, but we also offer salmon for an extra charge.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Let's stick with the roasted chicken option, please.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Understood. Are there any specific dietary restrictions we should note?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Yes, three of our colleagues require a vegan meal.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Noted. We can prepare separate plates for them. What about desserts?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We would like to order mini fruit tarts for dessert.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Parker",
+       "gender": "male",
+       "text": "Sounds delicious. What time would you like the delivery team to arrive?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "The party begins at six o'clock, so please deliver everything by five fifteen so we can set up.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a manager giving an orientation talk about the newly reopened Westside Community Arts Center. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "Hello everyone, my name is Garrett and I'm delighted to welcome you all to the grand reopening of the Westside Community Arts Center. Over the past year, our building has undergone an extensive renovation to better serve local residents. While our pottery studio and photography darkroom have always been popular, we noticed a growing demand for performing arts space. Consequently, we converted the old storage wing into a state-of-the-art dance studio with sprung floors. In addition, we constructed a dedicated digital media lab complete with modern editing software, which is a major update from our previous setup.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "Many people have asked about our existing spaces during the remodel. The main auditorium was thoroughly painted and re-carpeted, though its original seating layout remains unchanged. We also expanded our outdoor printmaking courtyard, but the ceramic kilns and darkroom facilities were simply cleaned and reopened without any new additions. So, if you are looking for brand-new spaces, the dance studio and the digital media lab are the two newest highlights of our center.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "Now, let me explain how community members can get involved this season. First, we are hosting weekend volunteer clean-up sessions, but those are already fully staffed. We are also looking for assistants to handle event ticket sales at the box office, though those positions require prior experience with our digital booking software. Instead, we are actively recruiting instructors to lead evening pottery and painting workshops, which is a fantastic opportunity for experienced artists. Furthermore, we need exhibition guides to lead weekend gallery tours for school groups and visitors.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "We also have a call for local performers for our upcoming summer festival, but submissions for that program closed last Friday. Additionally, while local businesses can sign up as financial sponsors for our annual catalog, that process is handled directly by our board rather than general sign-ups. Therefore, if you want to help out right away, applying to teach a workshop or serving as a gallery guide are the main roles open to the public.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "Let me walk you through the various rooms located in the north wing of the center and what visitors should keep in mind for each space. First, let's start with the Sculpture Annex. In the past, visitors were asked to register at the main desk before entering, but we have eliminated that requirement to make entry seamless.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "However, because of the heavy machinery and sharp tools used by resident sculptors, safety regulations dictate that protective eyewear must be worn at all times upon entering the annex. You can grab safety glasses from the rack near the doorway.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "Next is the Children's Art Studio. While we welcome young artists throughout the day, the materials used in the afternoon classes can be quite messy. Therefore, children and guardians are required to wear protective aprons, which are provided in bins by the entrance.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "Moving on to the Printmaking Lab, this room houses delicate presses and sensitive chemical inks. To ensure everyone's safety and avoid damage to ongoing print runs, visitors must be accompanied by a staff member whenever they enter.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "As for the Digital Audio Suite, we have recently installed high-end acoustic insulation and recording equipment. Because sound sensitive sessions take place regularly, all users and visitors must turn off mobile phones before stepping inside.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "The Community Gallery displays valuable artwork created by local masters and students alike. To maintain security and keep track of gallery attendance for grant funding, all guests must sign the visitor book at the front desk before entering the exhibition space.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p2-11",
+       "speaker": "Garrett",
+       "gender": "male",
+       "text": "Finally, we have the Weaver's Loft on the upper level. Due to spatial constraints around the large wooden looms, this area has a strict limit on maximum occupancy at any one time, so please wait outside if a group is already visiting.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two students, Brandon and Paige, discussing their project about a river estuary field trip. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Hey Paige, thanks for meeting up. We really need to finalize our report on the Hudson Estuary field trip before Friday.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Definitely, Brandon. I was looking through our initial outline. What did you think about our introduction section on tidal flow?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "It covers the basics, but I feel like we focused too much on general oceanography. The professor mentioned we should concentrate specifically on local brackish water movements.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "You're right. I'll rewrite the intro to emphasize the specific estuarine hydrodynamics instead of broad marine systems.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Great. Now, regarding the salinity charts from site B, did you manage to fix the formatting issues?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "I tried, but the software kept crashing. So I handed the raw data files over to the lab assistant yesterday, and he regenerated the entire set of visual graphs for us.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Oh, perfect! That saved us a lot of trouble. I thought I was going to have to plot every point manually tonight.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Me too! Now, what about the literature review section? Have you added the references yet?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "I started finding articles on sediment accumulation, but I realized most of them are over twenty years old. We need more recent journal articles from the past five years.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Good point. Up-to-date sources will make our analysis much stronger. I'll search the university database for papers published after 2018.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Awesome. Lastly, how should we split the conclusion? I was thinking we could both draft a summary of the ecological impact.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Actually, to make sure it sounds like one unified voice, it's better if one person writes the first draft of the conclusion while the other proofreads it later.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "That makes total sense. I'll take care of drafting the full conclusion section then.",
+       "voice": "am_eric"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Now let's review the feedback options for each section of our practical presentation slides.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Right. Let's start with Section 1, the background on sampling techniques.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "I think the slides are informative, but the text is way too dense. We should cut down the bullet points significantly so the audience isn't overwhelmed.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Agreed. Simplifying the text will make it much clearer. What about Section 2, the equipment list?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Well, we listed the water probes and nets, but we forgot to include the diagrams showing how the sensor probes were calibrated before testing.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Right, missing illustrations! I'll insert those calibration diagrams into Section 2 today.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Now for Section 3, the sediment core analysis.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "I noticed some of the depth measurements in the table contradict what we wrote in our findings summary paragraph.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Oh, good catch. We must eliminate those factual inconsistencies so the figures match our text exactly.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Moving on to Section 4, the water clarity measurements.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "I checked the turbidity values we recorded on day two. They seem impossibly high compared to standard river readings.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "You're right. We should re-check the original calculation figures to ensure our data points are accurate.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Okay. Next is Section 5, the macroinvertebrate survey.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "We currently have five slides on species counts. If we want to stay within our ten-minute limit, we need to reduce the time spent explaining this part.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Definitely. We'll condense the species discussion so we don't overrun our presentation slot.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Finally, Section 6, the future restoration recommendations.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Our proposed solutions sound good, but we didn't mention any real-world projects that successfully used these methods.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-31",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "True. Adding specific case studies will make our recommendations far more convincing to the panel.",
+       "voice": "af_bella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture on the role of honeybees in agricultural pollination. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. In today's lecture, we'll examine the critical role of honeybees in global agriculture. Many people assume managed honeybees are primarily kept to harvest honey, but their main economic value actually lies in pollination services. Around one third of the global food supply depends directly on animal pollinators, with bees doing the vast majority of that work. Without them, yield production for dozens of essential agricultural crops would plummet dramatically.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "When we look closely at commercial fruit production, the influence of honeybees becomes obvious. Take apples and cherries, for instance. While wind carries pollen effectively across fields of grain, it fails to pollinate orchards. Farmers once believed wild insects provided sufficient coverage, but research shows that honeybees are responsible for cross-pollinating over eighty percent of fruit trees in commercial orchards today.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In modern farming, pollination is no longer left to chance. Commercial beekeepers transport millions of hives across the country throughout the growing season. This practice is particularly crucial for almond cultivation in California, where almost all blooming trees require managed bee colonies. Last year, almond growers spent over two hundred million dollars hiring colonies-a massive budget compared to the thirty million spent on traditional fertilizer.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "The mechanism of pollination relies on bee behavior. As a honeybee collects nectar from blossoms, pollen grains stick to its fine hairs. While transferring pollen between flowers of the same species, the bee unwittingly facilitates fertilization. Scientists have discovered that flower color, rather than perfume or scent, acts as the primary visual signal attracting bees from long distances.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Despite their immense value, bee populations have faced severe decline over the past two decades. Researchers initially blamed urban expansion and habitat loss for this trend. However, widespread chemical usage has proven far more dangerous. Specifically, systemic insecticides applied to seeds accumulate in plant tissues, causing severe neurological damage in foraging worker bees.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Another serious hazard to hive health comes from biological parasites. While fungal infections occasionally affect hives during damp winters, the single greatest biological threat is the varroa mite. This tiny organism attaches itself to bees and transmits deadly viruses directly into their bloodstream, swiftly destroying entire colonies within a single season.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Poor nutrition also weakens bee colonies. Large agricultural areas dominated by monoculture crops provide pollen for only a few weeks each year. During the remaining months, bees suffer from severe malnutrition. Environmental scientists recommend planting wildflowers along field borders to provide a continuous source of nectar throughout spring and summer.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Extreme climate patterns are further disturbing honeybee behavior. Warming winter temperatures frequently cause worker bees to emerge from their hives prematurely, long before local plants begin to bloom. Finding no food, many bees freeze or starve, leading to severe colony losses before spring arrives.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To address these challenges, researchers are developing modern monitoring technologies. Traditional hive inspections were carried out using physical scales to weigh hives. Today, tiny sensor units installed inside hives measure internal temperature and sound patterns to detect early signs of distress, allowing keepers to intervene before a colony collapses.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Looking toward the future, public policy must align with ecological research. Governments are beginning to offer financial incentives to farmers who reduce chemical spraying and maintain natural habitats. Promoting sustainable agricultural practices is not just about saving bees; it is essential for securing our global food supply for generations to come.",
+       "voice": "am_eric"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A customer calls a catering company to place an order for an upcoming office event.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-2/part1-0hyXAVJcDepJPNaeSiHRMhj32tp18E.mp3",
+     "duration": 237.68,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 29.28,
+      "p1-01": 34.82,
+      "p1-02": 41.6,
+      "p1-03": 49.78,
+      "p1-04": 56.4,
+      "p1-05": 63.3,
+      "p1-06": 67.77,
+      "p1-07": 77.12,
+      "p1-08": 82.65,
+      "p1-09": 89.55,
+      "p1-10": 93.67,
+      "p1-11": 103,
+      "p1-12": 109.7,
+      "p1-n3": 120.4,
+      "p1-n4": 138.45,
+      "p1-13": 143.97,
+      "p1-14": 152.5,
+      "p1-15": 160.95,
+      "p1-16": 170.75,
+      "p1-17": 176.62,
+      "p1-18": 182.62,
+      "p1-19": 188.35,
+      "p1-20": 193.92,
+      "p1-21": 199.27,
+      "p1-22": 205.47,
+      "p1-n5": 217.82
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–5",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Catering Order Form",
+      "lines": [
+       "Customer surname: {1}",
+       "Date of event: October {2}",
+       "Street address: 742 West {3} Street",
+       "Number of confirmed guests: {4}",
+       "Contact phone number: 555- {5}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Nakamura"
+        ],
+        "ref": "p1-04",
+        "explanation": "Allison states her last name and spells it out as N-A-K-A-M-U-R-A."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "18",
+         "18th",
+         "eighteenth"
+        ],
+        "ref": "p1-06",
+        "explanation": "The original date was October 14th, but Allison clarifies that it was moved to October 18th."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "Elm"
+        ],
+        "ref": "p1-08",
+        "explanation": "Allison provides the street name as West Elm Street."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "45",
+         "forty-five"
+        ],
+        "ref": "p1-10",
+        "explanation": "Although 60 invitations were sent out, only 45 guests have actually confirmed."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "0194"
+        ],
+        "ref": "p1-12",
+        "spokenDifferently": true,
+        "explanation": "Allison gives her cell phone number ending in 0194."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "sentences",
+      "title": "Questions 6–10",
+      "instructions": "Complete the sentences below.",
+      "wordLimit": {
+       "words": 2,
+       "number": true
+      },
+      "wordLimitLabel": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "heading": "Event Details and Preferences",
+      "lines": [
+       "The organizers have requested a {6} format for the food service.",
+       "The main course selected for the event is {7}.",
+       "Special meals must be prepared for three {8} attendees.",
+       "The customer chose mini {9} as the dessert.",
+       "Food delivery is requested for {10} p.m."
+      ],
+      "questions": [
+       {
+        "number": 6,
+        "answer": [
+         "buffet"
+        ],
+        "ref": "p1-14",
+        "explanation": "Allison specifies that they prefer a buffet setup instead of a sit-down meal."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "roasted chicken",
+         "chicken"
+        ],
+        "ref": "p1-16",
+        "explanation": "Parker mentions salmon as an extra option, but Allison chooses the roasted chicken."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "vegan"
+        ],
+        "ref": "p1-18",
+        "explanation": "Allison states that three colleagues require a vegan meal."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "fruit tarts"
+        ],
+        "ref": "p1-20",
+        "explanation": "Allison specifies mini fruit tarts for dessert."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "5.15",
+         "5:15",
+         "five fifteen"
+        ],
+        "ref": "p1-22",
+        "explanation": "The event starts at 6.00, but Allison asks for delivery at 5.15."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A manager gives an orientation talk about the newly reopened Westside Community Arts Center.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-2/part2-zM9crjXAJ1K1TdjWDVHEAEUpJ1XMcW.mp3",
+     "duration": 323.52,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.95,
+      "p2-01": 32.92,
+      "p2-02": 71.63,
+      "p2-03": 100.96,
+      "p2-04": 136.72,
+      "p2-n3": 165.46,
+      "p2-n4": 183.36,
+      "p2-05": 189.26,
+      "p2-06": 208.53,
+      "p2-07": 223.77,
+      "p2-08": 241.09,
+      "p2-09": 255.81,
+      "p2-10": 270.98,
+      "p2-11": 287.2,
+      "p2-n5": 303.74
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 11–12",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO facilities at the center are brand new this year?",
+      "select": 2,
+      "numbers": [
+       11,
+       12
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "A dance studio"
+       },
+       {
+        "key": "B",
+        "text": "A digital media lab"
+       },
+       {
+        "key": "C",
+        "text": "A pottery darkroom"
+       },
+       {
+        "key": "D",
+        "text": "A main auditorium"
+       },
+       {
+        "key": "E",
+        "text": "A printmaking courtyard"
+       }
+      ],
+      "answer": [
+       "A",
+       "B"
+      ],
+      "ref": "p2-01",
+      "explanation": "Garrett mentions that they converted the storage wing into a state-of-the-art dance studio (A) and constructed a dedicated digital media lab (B). The pottery darkroom/kilns (C) were simply cleaned and reopened, the main auditorium (D) was repainted but not new, and the printmaking courtyard (E) was expanded rather than newly built.",
+      "questions": []
+     },
+     {
+      "id": "g2-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 13–14",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO volunteer opportunities are currently open for community sign-ups?",
+      "select": 2,
+      "numbers": [
+       13,
+       14
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Teaching creative workshops"
+       },
+       {
+        "key": "B",
+        "text": "Guiding gallery tours"
+       },
+       {
+        "key": "C",
+        "text": "Working at the box office"
+       },
+       {
+        "key": "D",
+        "text": "Performing at the summer festival"
+       },
+       {
+        "key": "E",
+        "text": "Assisting with weekend clean-ups"
+       }
+      ],
+      "answer": [
+       "A",
+       "B"
+      ],
+      "ref": "p2-03",
+      "explanation": "Garrett states they are actively recruiting instructors to lead evening workshops (A) and need exhibition guides for gallery tours (B). Weekend clean-ups (E) are fully staffed, box office positions (C) require prior software experience and are not open entry, and summer festival performer submissions (D) are already closed.",
+      "questions": []
+     },
+     {
+      "id": "g2-3",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What requirement applies to each of the following areas in the north wing? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "optionsTitle": "Requirements",
+      "options": [
+       {
+        "key": "A",
+        "text": "Visitors must wear protective eyewear."
+       },
+       {
+        "key": "B",
+        "text": "Visitors must be accompanied by staff."
+       },
+       {
+        "key": "C",
+        "text": "Visitors must sign the visitor book."
+       },
+       {
+        "key": "D",
+        "text": "Visitors must wear protective aprons."
+       },
+       {
+        "key": "E",
+        "text": "Visitors must turn off mobile phones."
+       },
+       {
+        "key": "F",
+        "text": "Visitors must respect maximum occupancy limits."
+       },
+       {
+        "key": "G",
+        "text": "Visitors must pay an additional entrance fee."
+       },
+       {
+        "key": "H",
+        "text": "Visitors must store personal belongings in lockers."
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Sculpture Annex",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-06",
+        "explanation": "Garrett explicitly notes that protective eyewear must be worn at all times upon entering the Sculpture Annex."
+       },
+       {
+        "number": 16,
+        "prompt": "Children's Art Studio",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-07",
+        "explanation": "Garrett states that children and guardians are required to wear protective aprons."
+       },
+       {
+        "number": 17,
+        "prompt": "Printmaking Lab",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "Garrett explains that visitors must be accompanied by a staff member whenever they enter the lab."
+       },
+       {
+        "number": 18,
+        "prompt": "Digital Audio Suite",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-09",
+        "explanation": "Garrett mentions that all users and visitors must turn off mobile phones before stepping inside."
+       },
+       {
+        "number": 19,
+        "prompt": "Community Gallery",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-10",
+        "explanation": "Garrett says all guests must sign the visitor book at the front desk before entering."
+       },
+       {
+        "number": 20,
+        "prompt": "Weaver's Loft",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-11",
+        "explanation": "Garrett specifies that the area has a strict limit on maximum occupancy at any one time."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two environmental science students, Brandon and Paige, discuss their joint field trip report on a local river estuary.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-2/part3-3CE1N3oe8kOY03TCrtHMrfZF24V2oC.mp3",
+     "duration": 326.58,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 26.75,
+      "p3-01": 33.03,
+      "p3-02": 41.15,
+      "p3-03": 50.55,
+      "p3-04": 61.38,
+      "p3-05": 71.05,
+      "p3-06": 77.65,
+      "p3-07": 90.37,
+      "p3-08": 97.57,
+      "p3-09": 104.6,
+      "p3-10": 115.85,
+      "p3-11": 126.45,
+      "p3-12": 134.57,
+      "p3-13": 145.55,
+      "p3-n3": 152.75,
+      "p3-n4": 171.27,
+      "p3-14": 177.35,
+      "p3-15": 183.7,
+      "p3-16": 189.9,
+      "p3-17": 199.1,
+      "p3-18": 206.77,
+      "p3-19": 215.32,
+      "p3-20": 222.85,
+      "p3-21": 227.05,
+      "p3-22": 234.75,
+      "p3-23": 242.1,
+      "p3-24": 246.95,
+      "p3-25": 254.67,
+      "p3-26": 262.65,
+      "p3-27": 267.45,
+      "p3-28": 278.07,
+      "p3-29": 284.45,
+      "p3-30": 290.3,
+      "p3-31": 297.85,
+      "p3-n5": 306.67
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–24",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What change do the students agree to make to the introduction?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Include more historical research data."
+         },
+         {
+          "key": "B",
+          "text": "Focus more closely on local water dynamics."
+         },
+         {
+          "key": "C",
+          "text": "Expand the theoretical background on oceanography."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-04",
+        "explanation": "Paige agrees to rewrite the intro to emphasize specific estuarine hydrodynamics (local brackish water movements) rather than broad marine systems."
+       },
+       {
+        "number": 22,
+        "prompt": "Who formatted the salinity charts for site B?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Brandon"
+         },
+         {
+          "key": "B",
+          "text": "Paige"
+         },
+         {
+          "key": "C",
+          "text": "A lab assistant"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-06",
+        "explanation": "Paige explains that she handed the data over to the lab assistant, who regenerated the entire set of visual graphs."
+       },
+       {
+        "number": 23,
+        "prompt": "What is the main problem with the current literature review sources?",
+        "options": [
+         {
+          "key": "A",
+          "text": "They are outdated."
+         },
+         {
+          "key": "B",
+          "text": "They are irrelevant to estuaries."
+         },
+         {
+          "key": "C",
+          "text": "They are difficult to access online."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-09",
+        "explanation": "Brandon mentions that most articles are over twenty years old, and Paige agrees that they need up-to-date sources published after 2018."
+       },
+       {
+        "number": 24,
+        "prompt": "How do they plan to write the conclusion section?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Both students will write separate sections."
+         },
+         {
+          "key": "B",
+          "text": "One student will write the entire draft."
+         },
+         {
+          "key": "C",
+          "text": "They will write it together in the library."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-12",
+        "explanation": "Paige suggests that one person write the draft to ensure a single unified voice, and Brandon agrees to draft the full conclusion."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "What action needs to be taken for each section of the presentation slides? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionsTitle": "Actions",
+      "options": [
+       {
+        "key": "A",
+        "text": "Shorten the text content"
+       },
+       {
+        "key": "B",
+        "text": "Add visual diagrams"
+       },
+       {
+        "key": "C",
+        "text": "Correct factual errors"
+       },
+       {
+        "key": "D",
+        "text": "Verify calculation numbers"
+       },
+       {
+        "key": "E",
+        "text": "Reduce presentation time"
+       },
+       {
+        "key": "F",
+        "text": "Include real-world examples"
+       },
+       {
+        "key": "G",
+        "text": "Re-record the audio narration"
+       },
+       {
+        "key": "H",
+        "text": "Change the color scheme"
+       }
+      ],
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "Section 1 (Sampling techniques)",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-16",
+        "explanation": "Brandon states that they should cut down the bullet points significantly because the text is too dense."
+       },
+       {
+        "number": 26,
+        "prompt": "Section 2 (Equipment list)",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-19",
+        "explanation": "Paige mentions missing illustrations and says she will insert calibration diagrams into Section 2."
+       },
+       {
+        "number": 27,
+        "prompt": "Section 3 (Sediment core analysis)",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-22",
+        "explanation": "Brandon says they must eliminate factual inconsistencies where depth measurements contradict the summary."
+       },
+       {
+        "number": 28,
+        "prompt": "Section 4 (Water clarity measurements)",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-24",
+        "explanation": "Paige says they should re-check the original calculation figures to ensure data accuracy."
+       },
+       {
+        "number": 29,
+        "prompt": "Section 5 (Macroinvertebrate survey)",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-26",
+        "explanation": "Paige notes they need to reduce the time spent explaining this part to stay within their time limit."
+       },
+       {
+        "number": 30,
+        "prompt": "Section 6 (Future restoration recommendations)",
+        "answer": [
+         "F"
+        ],
+        "ref": "p3-28",
+        "explanation": "Paige notes that adding specific case studies (real-world examples) will make their recommendations more convincing."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the importance of honeybees in crop pollination and the threats facing them.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-2/part4-TOIjBFBlNj67ze35cIyssgMeGXXWlH.mp3",
+     "duration": 312.44,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.92,
+      "p4-01": 42,
+      "p4-02": 73.98,
+      "p4-03": 100.99,
+      "p4-04": 129.7,
+      "p4-05": 155.61,
+      "p4-06": 181.27,
+      "p4-07": 205.46,
+      "p4-08": 229.54,
+      "p4-09": 249.11,
+      "p4-10": 272.32,
+      "p4-n3": 297.66
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Honeybees and Crop Pollination",
+      "lines": [
+       "## Economic Importance",
+       "Roughly one third of human {31} relies on insect pollination.",
+       "Honeybees pollinate more than 80% of {32} trees in orchards.",
+       "Almond growers spend more money on renting hives than on {33}.",
+       "## Bee Behavior and Pollination",
+       "Bees are primarily attracted to blossoms by their {34}.",
+       "## Threats to Honeybee Populations",
+       "The main cause of population decline is widespread {35} use.",
+       "The most dangerous parasite to hives is the varroa {36}.",
+       "Planting {37} along field edges can help reduce malnutrition.",
+       "Unusually warm {38} weather causes bees to leave hives too early.",
+       "## Solutions and Future Outlook",
+       "Modern hives use a {39} to track temperature and audio signals.",
+       "Governments are offering {40} rewards to farmers using sustainable practices."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "food"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer mentions that managed honeybees harvest honey, but their main economic value is pollination, noting that one third of the global food supply depends on pollinators."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "fruit"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer contrasts grain crops pollinated by wind with orchards, stating honeybees cross-pollinate over 80% of fruit trees."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "fertilizer",
+         "fertiliser"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer mentions $200 million spent on hiring bee colonies compared to $30 million spent on traditional fertilizer."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "color",
+         "colour"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker notes that flower color acts as the primary visual signal, rather than perfume or scent."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "chemical"
+        ],
+        "ref": "p4-05",
+        "explanation": "Researchers initially thought habitat loss was responsible, but chemical usage (systemic insecticides) proved far more dangerous."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "mite"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker contrasts fungal infections during damp winters with the single greatest threat: the varroa mite."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "wildflowers",
+         "wildflower"
+        ],
+        "ref": "p4-07",
+        "explanation": "Monocultures cause malnutrition; scientists recommend planting wildflowers along field borders to provide continuous nectar."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "winter"
+        ],
+        "ref": "p4-08",
+        "explanation": "Warming winter temperatures cause worker bees to emerge prematurely before plants bloom."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "sensor"
+        ],
+        "ref": "p4-09",
+        "explanation": "The lecturer contrasts older physical scales with modern sensor units inside hives."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "financial"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer explains that governments offer financial incentives to farmers who reduce spraying and protect habitats."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-18",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-17-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 17 December 2026",
@@ -4903,1579 +6443,6 @@
    }
   ],
   "daily": "2026-12-17",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-16-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 16 December 2026",
-  "summary": "Booking a Guided Walking Tour · Changes to City Recycling Collections · Student Halls Water Conservation Project · The History and Impact of the Printing Press",
-  "questionCount": 40,
-  "durationMinutes": 23,
-  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1D",
-   "2B",
-   "3C",
-   "4B"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-16-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between a visitor center employee and a customer booking a guided walking tour of a national park. First, you have some time to look at questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Good morning, West Valley National Park Information Center. Preston speaking. How can I help you today?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "Hi, I'd like to book a guided walking tour for next week, please. My name is Blake Oyelaran.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Certainly! Let me get your details down. How do you spell your last name?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "It's O-Y-E-L-A-R-A-N.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Thank you, Mr. Oyelaran. And what date are you looking to join the tour?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "We were hoping for Thursday the twelfth, but my friend can only make it on Friday the thirteenth of May.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Friday the thirteenth is open. We have two options for start times: nine o'clock or ten o'clock.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "The ten o'clock walk would suit us much better, thanks.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Great. Can I get a phone number where we can reach you?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "Sure, my cell phone number is 555-0194.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Got it. And could you tell me where you are staying locally, just in case we need to contact your lodging?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "We're staying at the Pines Hotel, not the Lakeside Lodge as originally planned.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Perfect. How many people will be in your group?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "There will be three adults in total.",
-       "voice": "am_michael"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Now, regarding the cost for the group, the regular adult ticket is thirty dollars per person.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "Oh, is there a discount for group bookings?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Yes, for three or more people, it is reduced to twenty-five dollars per person, so seventy-five dollars total.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "That sounds reasonable. Where do we meet the guide?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "The group meets right outside the gift shop near the main entrance.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "Okay, perfect. Is there anything specific we should bring with us?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "You should bring a waterproof jacket because mountain weather can change quickly. We provide water bottles, so you don't need to carry your own.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "Good to know. How long does the walking tour last?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "It usually takes about three hours to complete the loop.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Blake",
-       "gender": "male",
-       "text": "Great. And is parking available at the center?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Preston",
-       "gender": "male",
-       "text": "Yes, parking is free for tour participants, but you need to show your confirmation ticket at the gate.",
-       "voice": "am_fenrir"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a council officer named Mallory speaking about upcoming changes to city recycling collections. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Good evening, everyone. My name is Mallory, and I am here tonight on behalf of the city waste management office to outline some key changes coming to our residential recycling program next month. Firstly, I want to clarify which items will now be accepted in your blue curbside bins. Although there was talk of adding shredded paper, our processing facility cannot handle it, so please keep that out. However, we are pleased to announce that clean aluminum foil and tin foil pans can now go directly into your blue bins. Drink cartons like milk and juice cartons are also officially included starting next week, though glass bottles must still be taken to community drop-off sites, and plastic shopping bags remain strictly prohibited.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Many residents have asked why these adjustments are being made right now. Some speculated that the council was trying to cut operational expenditures, but our budget has actually increased this year. The real driving factor is our commitment to meeting new state environmental standards, which demand higher recovery rates for reusable materials. Additionally, we need to adapt to changing global market demands for recycled commodities, as overseas buyers now require much cleaner streams of materials. We looked into creating local jobs and improving resident satisfaction, but those were secondary benefits rather than our main reasons.",
-       "voice": "af_bella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Now, let me briefly explain how recycling services will differ across six specific types of locations in our area. First, if you live in a single-family house, your collection day will stay exactly the same, but you will receive a larger blue bin free of charge next week.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "For residents living in apartment complexes, private collection trucks will no longer handle your waste. Instead, the city is taking over all apartment services directly.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Moving on to downtown business offices, we are introducing a mandatory registration system where businesses must sign up online before requesting commercial collections.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Regarding public elementary schools, we are launching an educational initiative next term where city staff will conduct interactive workshops on waste reduction for students.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "As for the neighborhood recycling depot on Maple Street, please note that staff will no longer be stationed there, so it will operate entirely without supervision starting Monday.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Finally, the suburban composting facility will be temporarily closed for two months while construction crews expand the site and install new processing units.",
-       "voice": "af_bella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Colton and Lauren, discussing a research project on water use in student halls. First, you have some time to look at questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Hi Lauren, thanks for coming over to work on our environmental studies project. We need to finalize what we learned from our initial survey on water consumption in the campus halls.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Hey Colton. Yeah, the survey results were really interesting. I was surprised by how much water is wasted every day just through basic habits.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Right. So for the first part of our report, we have to identify the two main causes of high water usage in the freshmen residence halls based on our data.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Well, running washing machines half-empty came up a lot, but actually, leaving taps running while brushing teeth turned out to be one of the top two culprits.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Definitely. And while dripping kitchen faucets were noted by some residents, taking excessively long showers was identified as the second biggest source of waste.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Agreed. People mentioned leaving the dishwasher running continuously too, but that wasn't nearly as significant.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Now, what about the two main challenges we faced when gathering data from the residents for questions 23 and 24?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "I thought getting low response rates from off-campus housing would be hard, but we focused only on halls, so that wasn't an issue. However, residents provided inaccurate estimates of their daily usage, which was a real obstacle.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "That's true-people really struggled to estimate gallon figures accurately. Also, getting access to utility records from the housing office took forever and really delayed us.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Yes, administrative delays were tough. Finding time to conduct face-to-face interviews wasn't problematic since we used online forms, and technical glitches with the software were minor.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Great, so we have clear points for the first section of our proposal.",
-       "voice": "am_fenrir"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Let's move on to the practical solutions we want to propose to the university facilities manager.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "First, regarding low-flow showerheads, what should we emphasize in our recommendation?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "While some students might complain about water pressure, the main advantage is that installing them will reduce overall heating energy costs significantly.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "That's a solid point for the budget. Next is the proposed digital water meter installation in each bathroom.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Right. We initially thought they'd help maintenance detect leaks, but their primary purpose is to raise real-time awareness among residents.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Makes sense. How about the hall-wide awareness campaign? Should we organize poster competitions or workshops?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "I think offering a monthly incentive, like a small rebate or prize for the hall with the lowest usage, will be far more effective.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Good idea. Now, regarding graywater recycling for flushing toilets, what is the key limitation?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Although maintenance personnel voiced concerns about pipe upkeep, the primary obstacle is the high initial installation cost for older residence buildings.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "That makes sense given the campus budget constraints. What role should student volunteers play in this initiative?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Rather than inspecting equipment or collecting survey responses, their main responsibility should be conducting peer educational sessions in common areas.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Perfect. And finally, when presenting our final project report to the campus board next month, what focus should we take?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Lauren",
-       "gender": "female",
-       "text": "Instead of focusing purely on theoretical models or comparing our campus with other universities, we must highlight practical, long-term financial savings.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Colton",
-       "gender": "male",
-       "text": "Sounds like a complete plan. Let's start drafting the slides!",
-       "voice": "am_fenrir"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about the history and impact of the movable type printing press. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Good morning, everyone. Today we're going to examine one of the most transformative inventions in human history: Johannes Gutenberg's development of the movable type printing press in mid-fifteenth century Europe. While woodblock printing had existed in East Asia for centuries, Gutenberg introduced a novel combination of metal alloys, oil-based ink, and a re-engineered wooden press. Contrary to popular belief, his primary goal was not to decrease production expenses or to promote widespread literacy among the working classes, but rather to accelerate the speed of text duplication while maintaining exceptionally high visual standards equal to handmade manuscripts.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Prior to Gutenberg's mechanical innovation, books were laboriously copied by hand by scribes in monasteries and scriptoria. A single Bible could take an entire team of artisans up to three years to complete, making books immensely rare luxury items. However, with Gutenberg's new press operating at full capacity, a workshop could produce hundreds of pages in a single afternoon. This drastic increase in productivity meant that texts could be reproduced in months rather than years, fundamentally altering how knowledge was recorded and shared across continents.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "It's worth noting that the financial realities of early printing were fraught with challenges. Gutenberg spent years perfecting his oil-based ink and durability of lead-tin alloy type, which required substantial financial investment. He borrowed large sums of money from a wealthy merchant named Johann Fust. Sadly, before Gutenberg could reap the economic rewards of his famous forty-two-line Bible, Fust foreclosed on the loans and took control of the workshop, meaning Gutenberg never gained the vast wealth often associated with major historical pioneers.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Now, let's look at the mechanical components of this revolutionary system. The success of the press depended heavily on the formulation of a unique type of ink. Traditional water-based inks used for calligraphy were too thin and would run off metal letters, creating smudges. Gutenberg synthesized a thick, durable oil-based ink that would adhere evenly to the metal surface and transfer cleanly onto paper.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Another crucial innovation was the hand mold used to cast individual pieces of type. Each letter was carved into a hard steel punch, which was then hammered into a softer copper matrix. This matrix was placed inside a mold, into which molten metal was poured. Because lead alone was far too soft to withstand repeated pressure, Gutenberg created an alloy of lead, tin, and antimony, which provided the ideal balance of flexibility and strength.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "The wooden press itself was adapted from existing industrial machinery used in the agricultural sector. Specifically, Gutenberg modified the heavy screw presses used in wine making and olive oil extraction. By applying even downward pressure through a threaded wooden screw, the press pressed paper firmly against the inked type surface without tearing the sheet.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "The broader societal impacts of print culture were profound and immediate. Before printing, Latin was the dominant language of scholarship across Europe, understood only by the clergy and elite scholars. Printed works quickly expanded beyond Latin into local vernacular languages such as German, English, and French. This allowed ordinary people to read religious texts and literary works in their native languages for the first time.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Furthermore, the printing press laid the foundation for the scientific revolution by ensuring the standardization of charts and texts. Before printing, hand-copied scientific manuscripts were prone to cumulative human error in numbers, diagrams, and descriptions. Printing ensured that every copy of a scientific treatise was identical, allowing researchers in different geographic regions to compare findings accurately.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "The rapid spread of printed material also led to the birth of early news reporting and public discourse. Small pamphlets and broadsides were printed quickly to share current events, political arguments, and social commentary. For the first time, public opinion could be shaped rapidly across entire regions, giving rise to modern media cultures.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "In conclusion, Gutenberg's press was far more than a clever tool; it was the engine that powered the Renaissance, the Protestant Reformation, and modern science. By democratizing access to information, it transformed readers from passive listeners into active participants in global intellectual debates.",
-       "voice": "am_puck"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man calls a national park visitor center to book a guided walking tour.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-2/part1-rJ6qAxhnDt1nhUv9fTzldQxdLCkr3N.mp3",
-     "duration": 225.78,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 28.33,
-      "p1-01": 33.92,
-      "p1-02": 41.75,
-      "p1-03": 49.5,
-      "p1-04": 54.75,
-      "p1-05": 58,
-      "p1-06": 63.4,
-      "p1-07": 71.2,
-      "p1-08": 78.97,
-      "p1-09": 83.65,
-      "p1-10": 87.52,
-      "p1-11": 94.5,
-      "p1-12": 101.67,
-      "p1-13": 108.55,
-      "p1-14": 112,
-      "p1-n3": 116.87,
-      "p1-n4": 134.92,
-      "p1-15": 140.45,
-      "p1-16": 147.22,
-      "p1-17": 151.25,
-      "p1-18": 159.7,
-      "p1-19": 164.3,
-      "p1-20": 169.02,
-      "p1-21": 174.82,
-      "p1-22": 184.27,
-      "p1-23": 188.92,
-      "p1-24": 193.25,
-      "p1-25": 197.47,
-      "p1-n5": 205.9
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–5",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Guided Walking Tour Booking Form",
-      "lines": [
-       "Last name: {1}",
-       "Date of tour: May {2}",
-       "Start time: {3} a.m.",
-       "Contact cell phone number: {4}",
-       "Current accommodation: The {5} Hotel"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Oyelaran"
-        ],
-        "ref": "p1-02",
-        "explanation": "Blake spells his surname aloud as O-Y-E-L-A-R-A-N."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "13",
-         "13th",
-         "thirteenth"
-        ],
-        "ref": "p1-06",
-        "explanation": "Blake initial mentions Thursday the 12th, but clarifies that Friday the 13th is the date they require."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "10",
-         "10.00",
-         "10:00",
-         "ten"
-        ],
-        "ref": "p1-08",
-        "explanation": "Preston offers nine o'clock or ten o'clock, and Blake chooses ten o'clock."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "555-0194",
-         "5550194"
-        ],
-        "ref": "p1-10",
-        "explanation": "Blake gives his phone number as 555-0194."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "Pines"
-        ],
-        "ref": "p1-12",
-        "explanation": "Blake states they are at the Pines Hotel, changing from their original plan of Lakeside Lodge."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 6–10",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 2,
-       "number": true
-      },
-      "wordLimitLabel": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
-      "heading": "Tour Details and Requirements",
-      "lines": [
-       "The discounted cost per person is $ {6}.",
-       "Participants should gather outside the {7} before the tour starts.",
-       "Everyone is advised to bring a {8} due to changing weather conditions.",
-       "The total duration of the walking tour is approximately {9} hours.",
-       "Visitors must present their {10} to receive free parking."
-      ],
-      "questions": [
-       {
-        "number": 6,
-        "answer": [
-         "25",
-         "twenty-five"
-        ],
-        "ref": "p1-17",
-        "explanation": "Preston explains that the standard rate is $30, but group bookings receive a discounted rate of $25 per person."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "gift shop"
-        ],
-        "ref": "p1-19",
-        "explanation": "Preston specifies that the group meets outside the gift shop."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "waterproof jacket",
-         "jacket"
-        ],
-        "ref": "p1-21",
-        "explanation": "Preston advises bringing a waterproof jacket, while clarifying that water bottles are provided."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "3",
-         "three"
-        ],
-        "ref": "p1-23",
-        "explanation": "Preston states that the tour takes about three hours."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "confirmation ticket",
-         "ticket"
-        ],
-        "ref": "p1-25",
-        "explanation": "Preston mentions that parking is free if visitors show their confirmation ticket."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A council officer explaining changes to local recycling collections.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-2/part2-sutnUsqXlcQ7u1Hzu9mV3gkvKEtfzO.mp3",
-     "duration": 255.98,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 27,
-      "p2-01": 33,
-      "p2-02": 85.05,
-      "p2-n3": 132.23,
-      "p2-n4": 150.05,
-      "p2-03": 155.95,
-      "p2-04": 175.4,
-      "p2-05": 187.5,
-      "p2-06": 199.6,
-      "p2-07": 211.6,
-      "p2-08": 223.42,
-      "p2-n5": 236.2
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 11–12",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO items can now be placed in blue curbside recycling bins?",
-      "select": 2,
-      "numbers": [
-       11,
-       12
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Shredded paper"
-       },
-       {
-        "key": "B",
-        "text": "Aluminum foil"
-       },
-       {
-        "key": "C",
-        "text": "Glass bottles"
-       },
-       {
-        "key": "D",
-        "text": "Drink cartons"
-       },
-       {
-        "key": "E",
-        "text": "Plastic shopping bags"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p2-01",
-      "explanation": "Mallory states that aluminum foil (B) and drink cartons (D) are now accepted in blue bins. Shredded paper (A) was considered but rejected, glass bottles (C) must go to drop-off sites, and plastic shopping bags (E) remain prohibited.",
-      "questions": []
-     },
-     {
-      "id": "g2-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 13–14",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO reasons does Mallory give for making changes to the recycling system?",
-      "select": 2,
-      "numbers": [
-       13,
-       14
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "To lower city operational costs"
-       },
-       {
-        "key": "B",
-        "text": "To comply with new state standards"
-       },
-       {
-        "key": "C",
-        "text": "To create employment opportunities"
-       },
-       {
-        "key": "D",
-        "text": "To respond to global market demands"
-       },
-       {
-        "key": "E",
-        "text": "To increase local resident satisfaction"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p2-02",
-      "explanation": "Mallory explains that the changes are driven by new state environmental standards (B) and changing global market demands (D). Cutting costs (A) was not the reason as budgets increased, while job creation (C) and resident satisfaction (E) were merely secondary benefits.",
-      "questions": []
-     },
-     {
-      "id": "g2-3",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What change applies to each of the following locations? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
-      "optionsTitle": "Changes",
-      "options": [
-       {
-        "key": "A",
-        "text": "New larger bins will be provided"
-       },
-       {
-        "key": "B",
-        "text": "Operations will become completely unsupervised"
-       },
-       {
-        "key": "C",
-        "text": "Services will be managed directly by the city council"
-       },
-       {
-        "key": "D",
-        "text": "Operations will be temporarily suspended"
-       },
-       {
-        "key": "E",
-        "text": "Special educational workshops will be introduced"
-       },
-       {
-        "key": "F",
-        "text": "Prior online registration will be mandatory"
-       },
-       {
-        "key": "G",
-        "text": "Collection days will be moved to weekends"
-       },
-       {
-        "key": "H",
-        "text": "Fees will be introduced for commercial collections"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Single-family houses",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Single-family houses will receive a larger blue bin free of charge (A)."
-       },
-       {
-        "number": 16,
-        "prompt": "Apartment complexes",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-04",
-        "explanation": "Services for apartment complexes will now be handled directly by the city (C) rather than private contractors."
-       },
-       {
-        "number": 17,
-        "prompt": "Downtown business offices",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-05",
-        "explanation": "Business offices must register online prior to requesting collection services (F)."
-       },
-       {
-        "number": 18,
-        "prompt": "Public elementary schools",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-06",
-        "explanation": "Schools will receive interactive educational workshops conducted by city staff (E)."
-       },
-       {
-        "number": 19,
-        "prompt": "Neighborhood recycling depot",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-07",
-        "explanation": "The neighborhood recycling depot will no longer have staff present, making it operate without supervision (B)."
-       },
-       {
-        "number": 20,
-        "prompt": "Suburban composting facility",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-08",
-        "explanation": "The composting facility will be temporarily closed for construction work, meaning operations are suspended (D)."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Colton and Lauren, are discussing their research project on water consumption in campus residence halls.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-2/part3-Jeqsm10oJlBtBsF3Gdr4qY9OMHEHWw.mp3",
-     "duration": 387.15,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.03,
-      "p3-01": 34.28,
-      "p3-02": 46.68,
-      "p3-03": 62.63,
-      "p3-04": 73.13,
-      "p3-05": 89.25,
-      "p3-06": 100.63,
-      "p3-07": 113.63,
-      "p3-08": 122.6,
-      "p3-09": 146.72,
-      "p3-10": 158.82,
-      "p3-11": 179.4,
-      "p3-n3": 185.7,
-      "p3-n4": 204.22,
-      "p3-12": 210.3,
-      "p3-13": 219.84,
-      "p3-14": 226.24,
-      "p3-15": 242.04,
-      "p3-16": 250.19,
-      "p3-17": 264.45,
-      "p3-18": 272.5,
-      "p3-19": 286.75,
-      "p3-20": 294.22,
-      "p3-21": 310.9,
-      "p3-22": 319.15,
-      "p3-23": 335.32,
-      "p3-24": 343.97,
-      "p3-25": 361.05,
-      "p3-n5": 367.2
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO main causes of high water usage were identified in the freshmen halls?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Running half-empty washing machines"
-       },
-       {
-        "key": "B",
-        "text": "Leaving taps running while brushing teeth"
-       },
-       {
-        "key": "C",
-        "text": "Dripping kitchen faucets"
-       },
-       {
-        "key": "D",
-        "text": "Taking excessively long showers"
-       },
-       {
-        "key": "E",
-        "text": "Operating dishwashers continuously"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p3-04",
-      "explanation": "Lauren notes that leaving taps running while brushing teeth was one of the top two culprits (B), and Colton adds that taking excessively long showers was the second biggest source of waste (D). Option A, C, and E were mentioned as minor factors or less significant.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 23–24",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO challenges did the students face while gathering data from the residents?",
-      "select": 2,
-      "numbers": [
-       23,
-       24
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Low response rates from off-campus housing"
-       },
-       {
-        "key": "B",
-        "text": "Inaccurate estimates of daily usage from residents"
-       },
-       {
-        "key": "C",
-        "text": "Administrative delays in accessing utility records"
-       },
-       {
-        "key": "D",
-        "text": "Difficulty arranging face-to-face interviews"
-       },
-       {
-        "key": "E",
-        "text": "Technical glitches with the survey software"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-08",
-      "explanation": "Lauren states that residents provided inaccurate estimates (B), and Colton mentions that administrative delays in obtaining utility records held them up (C). Off-campus housing (A) was excluded, face-to-face interviews (D) were avoided by using online forms, and software glitches (E) were minor.",
-      "questions": []
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 25–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 25,
-        "prompt": "What is the primary benefit of installing low-flow showerheads according to Lauren?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Improving water pressure consistency"
-         },
-         {
-          "key": "B",
-          "text": "Lowering heating energy expenses"
-         },
-         {
-          "key": "C",
-          "text": "Reducing plumbing maintenance needs"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-14",
-        "explanation": "Lauren states that the main advantage is reducing overall heating energy costs significantly. Water pressure complaints were mentioned as a potential downside, not a benefit."
-       },
-       {
-        "number": 26,
-        "prompt": "What is the main goal of introducing digital water meters in bathrooms?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Increasing real-time resident awareness"
-         },
-         {
-          "key": "B",
-          "text": "Helping staff detect hidden pipe leaks"
-         },
-         {
-          "key": "C",
-          "text": "Automatically shutting off excess water flow"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-16",
-        "explanation": "Lauren explicitly mentions that the primary purpose is to raise real-time awareness among residents, though detecting leaks was considered initially."
-       },
-       {
-        "number": 27,
-        "prompt": "Which method do the students agree would make the awareness campaign most effective?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Hosting interactive educational workshops"
-         },
-         {
-          "key": "B",
-          "text": "Displaying student-designed posters"
-         },
-         {
-          "key": "C",
-          "text": "Offering monthly incentives for low usage"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-18",
-        "explanation": "Lauren suggests that offering a monthly incentive like a rebate or prize will be far more effective than poster competitions or workshops."
-       },
-       {
-        "number": 28,
-        "prompt": "What is identified as the biggest obstacle to implementing a graywater recycling system?",
-        "options": [
-         {
-          "key": "A",
-          "text": "High upfront installation costs"
-         },
-         {
-          "key": "B",
-          "text": "Resistance from maintenance personnel"
-         },
-         {
-          "key": "C",
-          "text": "Strict local government regulations"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-20",
-        "explanation": "Lauren explains that the primary obstacle is the high initial installation cost for older buildings, despite maintenance staff voicing concerns."
-       },
-       {
-        "number": 29,
-        "prompt": "What will be the main role of student volunteers in the initiative?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Conducting peer educational sessions"
-         },
-         {
-          "key": "B",
-          "text": "Inspecting bathroom hardware for leaks"
-         },
-         {
-          "key": "C",
-          "text": "Distributing weekly survey questionnaires"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-22",
-        "explanation": "Lauren specifies that the volunteers' main responsibility should be conducting peer educational sessions, rather than inspecting equipment or collecting surveys."
-       },
-       {
-        "number": 30,
-        "prompt": "What approach should the final project report emphasize during the presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Comparisons with neighboring universities"
-         },
-         {
-          "key": "B",
-          "text": "Practical long-term financial savings"
-         },
-         {
-          "key": "C",
-          "text": "Theoretical models of urban water conservation"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-24",
-        "explanation": "Lauren states that they must highlight practical, long-term financial savings, explicitly rejecting focusing on theoretical models or comparing with other universities."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about the invention of the printing press and its historical effects.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-16-2/part4-efgP64eIR5Vgy1WE4Ehju9tEcezppZ.mp3",
-     "duration": 368.15,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.38,
-      "p4-01": 41.45,
-      "p4-02": 85.79,
-      "p4-03": 124.79,
-      "p4-04": 163.13,
-      "p4-05": 191.44,
-      "p4-06": 222.87,
-      "p4-07": 247.86,
-      "p4-08": 277.93,
-      "p4-09": 306.89,
-      "p4-10": 330.76,
-      "p4-n3": 353.38
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 31–33",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 31,
-        "prompt": "What was Gutenberg's primary objective when developing the printing press?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To lower the overall cost of book production"
-         },
-         {
-          "key": "B",
-          "text": "To increase the rate at which texts were copied"
-         },
-         {
-          "key": "C",
-          "text": "To improve literacy rates among common people"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer explicitly states that Gutenberg's main goal was 'to accelerate the speed of text duplication', which corresponds to option B. Decreasing production costs (A) and promoting literacy (C) are mentioned as common misconceptions ('Contrary to popular belief')."
-       },
-       {
-        "number": 32,
-        "prompt": "How long did it typically take to produce a hand-copied Bible before the press?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A few months"
-         },
-         {
-          "key": "B",
-          "text": "Up to one year"
-         },
-         {
-          "key": "C",
-          "text": "Up to three years"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer mentions that a single Bible could take an entire team up to three years to complete before Gutenberg's press, whereas after the press, texts could be finished in months (distractor)."
-       },
-       {
-        "number": 33,
-        "prompt": "What happened to Gutenberg financially after completing his Bible?",
-        "options": [
-         {
-          "key": "A",
-          "text": "He became extremely wealthy from book sales."
-         },
-         {
-          "key": "B",
-          "text": "He lost control of his workshop to an investor."
-         },
-         {
-          "key": "C",
-          "text": "He opened new printing shops across Europe."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer states that Johann Fust foreclosed on the loans and took control of the workshop before Gutenberg could profit, meaning he never gained vast wealth."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 34–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Technical Innovations and Societal Impact of the Press",
-      "lines": [
-       "## Technical Features",
-       "Gutenberg developed a special {34} ink that would stick properly to metal type.",
-       "The metal alloy consisted of lead, tin, and {35} to ensure durability.",
-       "The press design was adapted from machines used in {36} making and oil extraction.",
-       "## Societal Effects",
-       "Books began to be printed in local {37} languages rather than Latin.",
-       "Printing prevented errors in scientific text and eliminated mistakes in {38} and diagrams.",
-       "The rise of printed {39} helped disseminate news and political debate quickly.",
-       "The press enabled readers to become active participants in global {40} debates."
-      ],
-      "questions": [
-       {
-        "number": 34,
-        "answer": [
-         "oil-based"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer explains that Gutenberg synthesized a thick, durable 'oil-based' ink to replace traditional water-based ink."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "antimony"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer states that the alloy was made of lead, tin, and antimony to achieve strength and flexibility."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "wine"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer mentions that Gutenberg modified wooden screw presses used in 'wine' making and olive oil extraction."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "vernacular"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer notes that printed works expanded into local 'vernacular' languages like German, English, and French."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "numbers"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer mentions that older manuscripts suffered from human error in 'numbers', diagrams, and descriptions, which printing fixed."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "pamphlets"
-        ],
-        "ref": "p4-09",
-        "explanation": "The lecturer states that small 'pamphlets' and broadsides were printed quickly to share current events and political arguments."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "intellectual"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer concludes by stating that access to information transformed readers into active participants in global 'intellectual' debates."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-16",
   "slot": 2
  }
 ]
