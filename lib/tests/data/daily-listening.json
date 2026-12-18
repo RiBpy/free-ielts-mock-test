@@ -1583,6 +1583,1666 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-19-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 19 December 2026",
+  "summary": "Booking a Pottery Course · Hospital Volunteer Program · Recycled Materials in Fashion Project · Glass Manufacturing and Recycling",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1A",
+   "2D",
+   "3C",
+   "4B"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-19-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer and a studio administrator about booking a pottery course for beginners. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Good morning, Clayworks Pottery Studio. Derek speaking. How can I help you?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Hi Derek, I'd like to sign up for your beginner pottery course starting next month.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Wonderful. I just need to take down some details for the registration form. Could I have your full name, please?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Sure, it's Jordan Valenzuela. That's V-A-L-E-N-Z-U-E-L-A.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Thank you, Jordan. And what is the best contact phone number for you?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "You can reach me on my cell phone at 555-0149. Oh, wait, that's my old number. My current cell phone is 555-0194.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Got it, 555-0194. And your home address?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "It's 428 Crestview Drive, Apartment 4B.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Great. Now, we have two different beginner options available next month. Are you interested in the weekend workshop or the evening class?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "I prefer the evening class, please.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Perfect. That one starts on October twelfth. We also have a session starting on October nineteenth, but that one is already full.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "October twelfth works great for me.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "The class starts promptly at seven o'clock in the evening, so we ask everyone to arrive by six forty-five.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Okay, so quarter to seven arrival.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "That's right. As for the tuition fee, the full price is one hundred and eighty dollars, but if you pay today, we offer an early registration rate of one hundred and fifty dollars.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "That sounds good, I'll pay today to get the discount.",
+       "voice": "af_kore"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Now, let me give you some quick details about what you need to bring and what to expect on the first day.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Great, I was wondering about that.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "All clay and tools are provided in the studio, so you don't need to purchase any equipment. However, clay can get quite messy, so we ask all students to bring an apron.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Okay, I'll make sure to bring one.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Also, please wear sturdy shoes. Open-toed footwear like sandals is not allowed in the workshop area for safety reasons.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Understood. Is there anything specific we'll be making during the course?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "During the first few sessions, you'll practice basic techniques by shaping a bowl. Later in the term, you can move on to making items like mugs and vases.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Sounds fun! Where is the studio located exactly?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "We're located on the ground floor. When you arrive, please use the side entrance near the parking lot rather than the main front door.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Jordan",
+       "gender": "female",
+       "text": "Okay, side entrance by the parking lot. Thanks for all your help!",
+       "voice": "af_kore"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a volunteer coordinator named Kevin giving an orientation talk about a new hospital volunteer program. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Hello, everyone, and welcome to Fairview Medical Center. My name is Kevin, and I coordinate our volunteer services. Before we tour the facility, I want to outline several distinct roles currently available across our different hospital departments.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Let us start with the Welcome Desk near the main entrance. We previously had volunteers simply handing out site maps, but now your primary duty will be showing visitors directly to treatment wards so they do not get lost in our corridors.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Next up is the Mobile Book Cart, which circles through the inpatient floors every weekday. Many people assume volunteers choose the reading materials, but staff librarians handle cataloging; your job is purely about chatting with patients and offering some friendly company while they browse.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Then we have the Outpatient Pharmacy, which can get extremely hectic during peak afternoon hours. While licensed technicians dispense medications, volunteers are tasked with organizing and updating patient prescription files to keep things running efficiently.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Another area is the Pediatric Activity Room in the south wing. People often ask whether volunteers prepare art materials or clean toys, but actually, the hospital has assigned volunteers here to keep an eye on safety and monitor behavior while kids play.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Finally, we have the Discharge Lounge, where patients wait for their rides home after being formally released. Although nurses take care of medical checkouts, volunteers are responsible for packaging up personal possessions that were stored during a patient's stay.",
+       "voice": "am_puck"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Now, let us discuss some key requirements and scheduling rules for joining the team. Regarding time commitments, while we used to ask for eight hours weekly, we now require everyone to complete a minimum of four hours each week for at least six consecutive months.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "As for your clothing, the hospital provides a burgundy polo shirt with our center's emblem, free of charge. You will need to wear your own beige or black trousers, and we strictly require closed-toe footwear with rubber soles rather than casual leather shoes or sandals.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Before you begin your first shift, there is a mandatory health screening. Although an annual influenza shot is recommended, the only non-negotiable immunization step is a two-step tuberculosis skin test, which our staff clinic performs at no cost to you.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Finally, we like to ensure our volunteers feel appreciated, so we offer a range of perks. You might have heard rumors about free parking in the main garage, but unfortunately, we can only offer a discounted monthly pass for that area.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-11",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "However, whenever you complete a shift of four hours or more, you receive a voucher for a complimentary meal in the staff cafeteria. In addition, all active volunteers are eligible for free admission to wellness workshops held in our fitness center.",
+       "voice": "am_puck"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Taylor and Nolan, discussing their research project on how fashion brands use recycled materials. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Hi Nolan, let's review our presentation slides on how modern clothing brands are incorporating recycled textiles.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Sounds good, Taylor. I think we should start by focusing on what surprised us most during our initial background research.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Right. I expected consumer demand to be the main factor, but actually, corporate public relations strategies didn't seem to drive real innovation either.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Yeah, what really stood out was how strict new federal waste regulations forced companies to change their production methods. That shifted everything.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Exactly. And another major element was the recent sharp rise in raw fabric prices, which made using discarded garments much more cost-effective.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "True. People often assume celebrity endorsements or retail discounts played a role, but the data showed those had almost no long-term effect.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Now, regarding the case study on EcoThread's new denim line, what key findings should we present?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Well, they initially claimed their supply chain transparency was revolutionary, but our analysis proved that was pretty standard across the industry.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "That's true. However, their technique for standardizing fiber strength from mixed garments was impressive. It dramatically reduced fabric tearing during weaving.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Also, their innovative water purification system cut total processing water consumption by over forty percent compared to traditional methods.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Right. We should mention their overall production costs didn't decrease as expected, nor did their shipping speed improve, but those technical breakthroughs were remarkable.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Agreed. Let's make sure those two points are highlighted in our summary slide.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Let's plan the remaining tasks for finishing our project report.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Great. What about the section comparing synthetic polyester and organic cotton recycling?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "I can handle writing that whole section myself tonight so you don't have to worry about it.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Thanks! Next is analyzing the consumer survey data from the mall study.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Since we both collected half the responses, let's clean the dataset together in the campus library tomorrow morning.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Perfect. Now, what should we do about the interview transcript with the supply manager?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "I listened to the recording, but the technical jargon is tricky. Could you take care of summarizing his key points?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Sure, I'll extract the main quotes and write up a concise summary by Thursday.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Awesome. Then there's the infographic showing the life cycle of recycled nylon.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "I attempted to sketch it out, but my graphic software skills are pretty basic.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Don't worry, I'm comfortable using design tools, so I'll create the final diagram.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Great. What about editing the literature review section?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "We've both added notes to it, so we should sit down together after class to refine the final draft.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Sounds good. Lastly, who is going to draft the final slides for our oral presentation?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "I can format the layout, but maybe you should outline the main bullet points first?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Nolan",
+       "gender": "male",
+       "text": "Actually, why don't we do the slide deck side by side so we make sure we agree on every slide?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "That makes sense. We'll work on the presentation slides together right after reviewing the literature draft.",
+       "voice": "af_bella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture about the manufacturing and recycling of glass. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today, we are going to look at one of the most versatile materials in human history: glass. Naturally occurring glass, such as obsidian, was used by early humans for tools, but manufactured glass appeared much later. While ancient legends suggest Phoenician sailors accidentally invented glass on a beach, archaeological evidence indicates that genuine glassmaking actually originated in Mesopotamia around four thousand years ago, before rapidly spreading westward to Egypt.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Early manufactured glass vessels were luxury items reserved for royalty because the crafting process was so laborious. That changed radically in the first century BCE with the invention of the blowpipe by craftsmen along the Syrian coast. Rather than carving or casting solid blocks, artisans could now expand molten glass into delicate, hollow vessels in minutes. This breakthrough dramatically lowered production costs and transformed glass into an everyday household item throughout the Roman world.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Moving ahead to the modern industrial era, manufacturing methods evolved to produce flat glass for architectural windows. For centuries, sheet glass was made by spinning or rolling, which resulted in uneven surfaces and optical distortion. In the nineteen fifties, a British engineer devised the revolutionary float glass process. By pouring molten glass onto a bath of molten tin, manufacturers achieved a perfectly flat ribbon with uniform thickness and pristine clarity, eliminating the need for grinding and polishing.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Now, let us examine how commercial soda-lime glass is actually made today. The main raw ingredient is silica, which is ordinary sand, making up about seventy percent of the batch. However, pure silica has an exceptionally high melting point of over seventeen hundred degrees Celsius. To make commercial processing economically feasible, soda ash is added to act as a flux. This significantly reduces the melting point to around twelve hundred degrees, saving a vast amount of energy.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "While soda ash lowers the melting temperature, it creates a serious problem: the resulting substance is soluble in water. To counteract this, manufacturers introduce limestone into the mixture. The limestone acts as a stabilizer, ensuring the finished container will not deteriorate when exposed to moisture or liquid contents. In addition, chemical additives such as selenium or iron may be mixed in to impart a specific color to bottles, or eliminated entirely to preserve clarity.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "After thorough blending, the dry mixture enters a high-temperature furnace fueled by natural gas or electricity. Here, the ingredients liquefy at roughly fifteen hundred degrees Celsius. As the raw materials react, microscopic bubbles form within the molten batch. To prevent structural weakness and visible blemishes, manufacturers must ensure thorough refining. The furnace temperature is raised, causing the gaseous bubbles to expand, rise to the surface, and escape before the molten glass is shaped.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Once shaped by molds or rollers, the hot items face one more critical manufacturing phase: cooling. If glass cools unevenly or too quickly, internal stress builds up, causing the material to shatter spontaneously. To avoid this, objects pass through a long, temperature-controlled annealing oven called a lehr. Here, controlled heating and gradual cooling allow the molecular structure to settle evenly, providing the finished product with high strength and durability.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Let us turn now to the vital topic of sustainability and the recycling of glass containers. Unlike paper or plastic, glass can be recycled indefinitely without any loss in purity or quality. When containers arrive at a processing facility, they are first cleaned and sorted. Optical sorters remove contaminants like ceramics, porcelain, and metals, which can ruin a batch. The sorted containers are then crushed into small, uniform pieces known in the industry as cullet.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Utilizing cullet provides tremendous environmental benefits. Because crushed recycled glass melts at a much lower temperature than raw minerals, every ten percent of cullet added to the furnace reduces energy consumption by about three percent. Furthermore, this decreased thermal requirement results in lower greenhouse gas emissions from burning fuels. In modern bottling plants, cullet can constitute up to ninety-five percent of the total recipe, drastically cutting reliance on mined sand.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Despite these benefits, recycling facilities still face substantial challenges, primarily contamination from consumer collection streams. Items like windowpanes or Pyrex cookware contain different chemical compounds and melt at much higher temperatures, meaning even a small fragment can ruin an entire furnace batch. Furthermore, while container glass is readily reused, fine crushed glass that cannot be melted is often repurposed as an abrasive powder or incorporated into road construction as aggregate.",
+       "voice": "af_heart"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A phone call between a customer and a studio administrator about booking a pottery course.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part1-FpD9STrNNHVKDbh9HUnVPQqAXDqOsx.mp3",
+     "duration": 256.98,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 27.7,
+      "p1-01": 33.23,
+      "p1-02": 39.1,
+      "p1-03": 45.25,
+      "p1-04": 53.33,
+      "p1-05": 58.7,
+      "p1-06": 63.8,
+      "p1-07": 78.1,
+      "p1-08": 84.12,
+      "p1-09": 89.27,
+      "p1-10": 98.65,
+      "p1-11": 101.87,
+      "p1-12": 111.07,
+      "p1-13": 114.37,
+      "p1-14": 122.35,
+      "p1-15": 125.82,
+      "p1-16": 137.57,
+      "p1-n3": 143.07,
+      "p1-n4": 161.32,
+      "p1-17": 166.95,
+      "p1-18": 173.92,
+      "p1-19": 177,
+      "p1-20": 188.35,
+      "p1-21": 191.45,
+      "p1-22": 200.55,
+      "p1-23": 205.87,
+      "p1-24": 216.8,
+      "p1-25": 221.27,
+      "p1-26": 230.22,
+      "p1-n5": 237.1
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Beginner Pottery Course Registration Form",
+      "lines": [
+       "Last name: {1}",
+       "Cell phone number: {2}",
+       "Street address: 428 {3} Drive",
+       "Start date: October {4}",
+       "Arrival time: {5} p.m.",
+       "Discounted course fee: $ {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Valenzuela"
+        ],
+        "ref": "p1-04",
+        "explanation": "Jordan spells her surname letter by letter as V-A-L-E-N-Z-U-E-L-A."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "555-0194",
+         "5550194"
+        ],
+        "ref": "p1-06",
+        "explanation": "Jordan first gives her old number (555-0149) before correcting herself to 555-0194."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "Crestview"
+        ],
+        "ref": "p1-08",
+        "explanation": "Jordan gives her full address as 428 Crestview Drive, Apartment 4B."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "12",
+         "12th",
+         "twelfth"
+        ],
+        "ref": "p1-12",
+        "explanation": "Derek mentions that the October 19th class is full, so Jordan registers for the class starting on October 12th."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "6.45",
+         "6:45"
+        ],
+        "ref": "p1-14",
+        "spokenDifferently": true,
+        "explanation": "While the class begins at seven o'clock, Derek states that students need to arrive by six forty-five."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "150"
+        ],
+        "ref": "p1-16",
+        "spokenDifferently": true,
+        "explanation": "Derek states that the standard rate is $180, but the early registration rate paid today is $150."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Course Information and Preparation",
+      "lines": [
+       "## What to bring",
+       "Must bring an {7} for practical work",
+       "Must wear proper footwear (no {8} permitted)",
+       "## Course projects",
+       "First project will involve making a {9}",
+       "## Studio access",
+       "Access the studio via the {10} entrance"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "apron"
+        ],
+        "ref": "p1-19",
+        "explanation": "Derek explains that tools and clay are provided, but students must bring an apron because clay gets messy."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "sandals"
+        ],
+        "ref": "p1-21",
+        "explanation": "Derek specifies that open-toed shoes such as sandals are not allowed in the workshop."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "bowl"
+        ],
+        "ref": "p1-23",
+        "explanation": "Derek notes that students begin by shaping a bowl, while mugs and vases are made later."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "side"
+        ],
+        "ref": "p1-25",
+        "explanation": "Derek instructs Jordan to use the side entrance rather than the main front door."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A volunteer coordinator gives an orientation talk about opportunities at a community medical center.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part2-AvlmXyDzzWZwAKIBRKnjmzTPMemgf5.mp3",
+     "duration": 272.54,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 27.88,
+      "p2-01": 33.78,
+      "p2-02": 51.44,
+      "p2-03": 67.01,
+      "p2-04": 86.23,
+      "p2-05": 104.13,
+      "p2-06": 122.27,
+      "p2-n3": 141.44,
+      "p2-n4": 159.37,
+      "p2-07": 165.32,
+      "p2-08": 182.64,
+      "p2-09": 200.76,
+      "p2-10": 218.15,
+      "p2-11": 234.2,
+      "p2-n5": 252.77
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "What responsibility does the speaker mention for each of the following volunteer roles? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
+      "optionsTitle": "Responsibilities",
+      "options": [
+       {
+        "key": "A",
+        "text": "guiding visitors to clinical areas"
+       },
+       {
+        "key": "B",
+        "text": "sorting donations of magazines"
+       },
+       {
+        "key": "C",
+        "text": "supervising children at play"
+       },
+       {
+        "key": "D",
+        "text": "keeping medical files in order"
+       },
+       {
+        "key": "E",
+        "text": "providing social interaction"
+       },
+       {
+        "key": "F",
+        "text": "preparing light refreshments"
+       },
+       {
+        "key": "G",
+        "text": "packing belongings for patients"
+       }
+      ],
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Welcome Desk",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "Kevin explains that instead of just handing out maps, the primary role is 'showing visitors directly to treatment wards'."
+       },
+       {
+        "number": 12,
+        "prompt": "Mobile Book Cart",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-03",
+        "explanation": "Kevin says librarians manage books, while the volunteer's duty is 'chatting with patients and offering some friendly company'."
+       },
+       {
+        "number": 13,
+        "prompt": "Outpatient Pharmacy",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-04",
+        "explanation": "Kevin mentions that volunteers handle 'organizing and updating patient prescription files'."
+       },
+       {
+        "number": 14,
+        "prompt": "Pediatric Activity Room",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-05",
+        "explanation": "Kevin notes that rather than preparing craft items, volunteers are assigned to 'keep an eye on safety and monitor behavior while kids play'."
+       },
+       {
+        "number": 15,
+        "prompt": "Discharge Lounge",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-06",
+        "explanation": "Kevin explains that volunteers are responsible for 'packaging up personal possessions that were stored during a patient's stay'."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 16–18",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 16,
+        "prompt": "What is the minimum time commitment required for volunteers?",
+        "options": [
+         {
+          "key": "A",
+          "text": "four hours per week for six months"
+         },
+         {
+          "key": "B",
+          "text": "six hours per week for four months"
+         },
+         {
+          "key": "C",
+          "text": "eight hours per week for six months"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-07",
+        "explanation": "Kevin states that they used to require eight hours, but now need 'a minimum of four hours each week for at least six consecutive months'."
+       },
+       {
+        "number": 17,
+        "prompt": "Which item of clothing must volunteers provide themselves?",
+        "options": [
+         {
+          "key": "A",
+          "text": "a burgundy polo shirt"
+         },
+         {
+          "key": "B",
+          "text": "closed-toe rubber-soled shoes"
+         },
+         {
+          "key": "C",
+          "text": "a center identification badge"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "The polo shirt is provided by the hospital, while volunteers must supply their own trousers and 'strictly require closed-toe footwear with rubber soles'."
+       },
+       {
+        "number": 18,
+        "prompt": "What medical requirement is mandatory before starting?",
+        "options": [
+         {
+          "key": "A",
+          "text": "an annual influenza vaccine"
+         },
+         {
+          "key": "B",
+          "text": "a complete physical examination"
+         },
+         {
+          "key": "C",
+          "text": "a tuberculosis skin screening"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-09",
+        "explanation": "Kevin says the flu shot is merely recommended, whereas the 'two-step tuberculosis skin test' is the non-negotiable requirement."
+       }
+      ]
+     },
+     {
+      "id": "g2-3",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 19–20",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO benefits are provided free of charge to active volunteers?",
+      "select": 2,
+      "numbers": [
+       19,
+       20
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "parking in the main facility garage"
+       },
+       {
+        "key": "B",
+        "text": "a meal voucher for shifts over four hours"
+       },
+       {
+        "key": "C",
+        "text": "access to hospital wellness workshops"
+       },
+       {
+        "key": "D",
+        "text": "specialized medical training certificates"
+       },
+       {
+        "key": "E",
+        "text": "prescription discounts at the pharmacy"
+       }
+      ],
+      "answer": [
+       "B",
+       "C"
+      ],
+      "ref": "p2-11",
+      "explanation": "Kevin mentions in line 5 that volunteers get 'a voucher for a complimentary meal' (B) and 'free admission to wellness workshops' (C). In line 4, garage parking is only discounted, not free (ruling out A). Medical training certificates (D) and pharmacy discounts (E) are not offered as volunteer perks.",
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Taylor and Nolan, discussing their research project on how fashion brands use recycled materials.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part3-vHfprRQHHSRoKpT7nmbf0PrYRNPseJ.mp3",
+     "duration": 305.35,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 29.13,
+      "p3-01": 35.38,
+      "p3-02": 44.63,
+      "p3-03": 52.35,
+      "p3-04": 64.38,
+      "p3-05": 73.6,
+      "p3-06": 84.85,
+      "p3-07": 94.07,
+      "p3-08": 101.67,
+      "p3-09": 110.95,
+      "p3-10": 122.55,
+      "p3-11": 132.12,
+      "p3-12": 144.02,
+      "p3-n3": 150.55,
+      "p3-n4": 169.08,
+      "p3-13": 175.15,
+      "p3-14": 180.3,
+      "p3-15": 186.83,
+      "p3-16": 193.33,
+      "p3-17": 198.65,
+      "p3-18": 207.07,
+      "p3-19": 212.8,
+      "p3-20": 221.12,
+      "p3-21": 226.5,
+      "p3-22": 233.22,
+      "p3-23": 238.97,
+      "p3-24": 245.82,
+      "p3-25": 249.82,
+      "p3-26": 257.22,
+      "p3-27": 263.63,
+      "p3-28": 269.68,
+      "p3-29": 276.08,
+      "p3-n5": 285.4
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO factors surprised the students most regarding why fashion brands started using recycled materials?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Increase in raw material costs"
+       },
+       {
+        "key": "B",
+        "text": "Pressure from public relations firms"
+       },
+       {
+        "key": "C",
+        "text": "Introduction of government regulations"
+       },
+       {
+        "key": "D",
+        "text": "Growing consumer demand"
+       },
+       {
+        "key": "E",
+        "text": "Support from famous endorsements"
+       }
+      ],
+      "answer": [
+       "A",
+       "C"
+      ],
+      "ref": "p3-04",
+      "explanation": "In line 4, Nolan highlights strict federal waste regulations (C), and in line 5, Taylor mentions the sharp rise in raw fabric prices (A). Consumer demand (D) and PR strategies (B) are dismissed by Taylor in line 3 as not being the primary drivers, while celebrity endorsements (E) are noted by Nolan in line 6 as having almost no long-term effect.",
+      "questions": []
+     },
+     {
+      "id": "g3-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 23–24",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO achievements of the company EcoThread do the students highlight in their case study?",
+      "select": 2,
+      "numbers": [
+       23,
+       24
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Faster shipping times"
+       },
+       {
+        "key": "B",
+        "text": "Lower total manufacturing costs"
+       },
+       {
+        "key": "C",
+        "text": "Improved durability of recycled fibers"
+       },
+       {
+        "key": "D",
+        "text": "Greater supply chain transparency"
+       },
+       {
+        "key": "E",
+        "text": "Significant reductions in water usage"
+       }
+      ],
+      "answer": [
+       "C",
+       "E"
+      ],
+      "ref": "p3-09",
+      "explanation": "In line 9, Taylor points out that standardizing fiber strength reduced tearing during weaving, which improves durability (C). In line 10, Nolan notes that water consumption was cut by over 40 percent (E). Supply chain transparency (D) is dismissed in line 8 as standard, while production costs (B) and shipping speed (A) did not improve, as stated in line 11.",
+      "questions": []
+     },
+     {
+      "id": "g3-3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "Who will write the comparison of synthetic polyester and organic cotton recycling?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Taylor"
+         },
+         {
+          "key": "B",
+          "text": "Nolan"
+         },
+         {
+          "key": "C",
+          "text": "Both Taylor and Nolan"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-15",
+        "explanation": "In line 3, Taylor explicitly offers to write the entire section comparing polyester and organic cotton recycling by herself."
+       },
+       {
+        "number": 26,
+        "prompt": "How will the students analyze the consumer survey data?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Nolan will complete it alone"
+         },
+         {
+          "key": "B",
+          "text": "Taylor will complete it alone"
+         },
+         {
+          "key": "C",
+          "text": "They will complete it together"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-17",
+        "explanation": "In line 5, Taylor suggests cleaning and analyzing the survey dataset together at the library, which Nolan agrees to."
+       },
+       {
+        "number": 27,
+        "prompt": "Who will summarize the interview with the supply manager?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Taylor"
+         },
+         {
+          "key": "B",
+          "text": "Nolan"
+         },
+         {
+          "key": "C",
+          "text": "Both Taylor and Nolan"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-20",
+        "explanation": "In line 7, Taylor asks Nolan to summarize the interview due to technical jargon, and Nolan agrees in line 8 to do it."
+       },
+       {
+        "number": 28,
+        "prompt": "Who will design the life cycle infographic for recycled nylon?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Taylor"
+         },
+         {
+          "key": "B",
+          "text": "Nolan"
+         },
+         {
+          "key": "C",
+          "text": "Both Taylor and Nolan"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-23",
+        "explanation": "In line 10, Nolan says his design skills are basic, and in line 11, Taylor states she will create the final diagram."
+       },
+       {
+        "number": 29,
+        "prompt": "How will the literature review section be finalized?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Taylor will rewrite it"
+         },
+         {
+          "key": "B",
+          "text": "Nolan will rewrite it"
+         },
+         {
+          "key": "C",
+          "text": "They will refine it together"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-25",
+        "explanation": "In line 13, Taylor states that they should sit down together after class to refine the literature review draft."
+       },
+       {
+        "number": 30,
+        "prompt": "Who will create the slides for the oral presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Taylor"
+         },
+         {
+          "key": "B",
+          "text": "Nolan"
+         },
+         {
+          "key": "C",
+          "text": "Both Taylor and Nolan"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-29",
+        "explanation": "In line 16, Nolan suggests doing the slide deck side by side, and Taylor confirms in line 17 that they will work on the presentation slides together."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the history, manufacturing process, and recycling of glass.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part4-u1D0hTGbJ55zFI0nb4jkafModCC3pQ.mp3",
+     "duration": 409.29,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.45,
+      "p4-01": 41.53,
+      "p4-02": 77.69,
+      "p4-03": 112.97,
+      "p4-04": 150.13,
+      "p4-05": 184.54,
+      "p4-06": 219.55,
+      "p4-07": 255.52,
+      "p4-08": 288.44,
+      "p4-09": 322.22,
+      "p4-10": 356.88,
+      "p4-n3": 394.52
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 31–33",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 31,
+        "prompt": "According to the lecturer, where did the earliest manufactured glass originate?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Phoenicia"
+         },
+         {
+          "key": "B",
+          "text": "Mesopotamia"
+         },
+         {
+          "key": "C",
+          "text": "Egypt"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer notes that while legends mention Phoenician sailors, archaeological evidence shows glassmaking originated in Mesopotamia, later spreading to Egypt."
+       },
+       {
+        "number": 32,
+        "prompt": "What main advantage did the invention of the blowpipe bring?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It made glass objects much cheaper to produce."
+         },
+         {
+          "key": "B",
+          "text": "It allowed glass to be cast into solid blocks."
+         },
+         {
+          "key": "C",
+          "text": "It made glass articles exclusive to royalty."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker explains that glassblowing allowed hollow vessels to be created quickly, which dramatically lowered production costs and made glass an everyday item, rather than a luxury reserved for royalty."
+       },
+       {
+        "number": 33,
+        "prompt": "The float glass process was developed to produce glass that",
+        "options": [
+         {
+          "key": "A",
+          "text": "could be easily rolled without shattering."
+         },
+         {
+          "key": "B",
+          "text": "was completely flat without needing polishing."
+         },
+         {
+          "key": "C",
+          "text": "had a higher heat resistance than earlier types."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer states that pouring molten glass on liquid tin yielded a perfectly flat ribbon with uniform thickness and clarity, eliminating the need for grinding and polishing."
+       }
+      ]
+     },
+     {
+      "id": "g4-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 34–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Glass Production and Recycling Process",
+      "lines": [
+       "## Raw Materials",
+       "Soda ash is added to lower the {34} point of the mixture.",
+       "Limestone acts as a stabilizer to stop the glass being damaged by {35}",
+       "## Melting and Forming",
+       "During heating, gas {36} must escape to prevent defects.",
+       "Gradual cooling inside an annealing oven gives the glass greater {37}",
+       "## Recycling Glass",
+       "Crushed recycled glass pieces are known as {38}",
+       "Adding recycled glass to the furnace decreases {39} consumption.",
+       "Unusable fine glass is frequently used in {40} construction."
+      ],
+      "questions": [
+       {
+        "number": 34,
+        "answer": [
+         "melting"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer states that soda ash acts as a flux to significantly reduce the melting point."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "moisture"
+        ],
+        "ref": "p4-05",
+        "explanation": "Limestone ensures the finished container will not deteriorate when exposed to moisture."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "bubbles"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker mentions that microscopic bubbles form and must expand, rise, and escape to avoid flaws."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "strength"
+        ],
+        "ref": "p4-07",
+        "explanation": "Controlled heating and gradual cooling settle the molecular structure, providing high strength and durability."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "cullet"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker explains that sorted containers are crushed into uniform pieces known as cullet."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "energy"
+        ],
+        "ref": "p4-09",
+        "explanation": "The lecturer explains that adding cullet reduces energy consumption by about three percent for every ten percent added."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "road"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer states that crushed glass that cannot be melted is often incorporated into road construction as aggregate."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-19",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-18-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 18 December 2026",
@@ -4861,1601 +6521,6 @@
    }
   ],
   "daily": "2026-12-18",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-17-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 17 December 2026",
-  "summary": "Volunteering at a Community Garden · Introduction to the University Library Services · Researching lighting and productivity · The History of the Umbrella",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1A",
-   "2D",
-   "3B",
-   "4A"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-17-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between Mitchell, who wants to volunteer, and Scott, a community garden coordinator. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Hello, Oakridge Community Garden. Scott speaking. How can I help you?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "Hi Scott, my name is Mitchell. I saw your flyer about volunteer opportunities and wanted to sign up.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Great! I just need to take down some of your details. Could I have your full name, please?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "Sure, it's Mitchell Castellano. That's spelled C-A-S-T-E-L-L-A-N-O.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Thanks. And what is the best phone number to reach you at?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "My cell phone is five five five, three eight two, nine one seven zero.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Got it. What about your street address?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "I live at four twelve Pine Street, Apartment 4B.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Is that four twenty Pine Street?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "No, four twelve, Apartment 4B.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Okay. And what preferred day of the week would you like to volunteer?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "I thought about coming on Saturday, but my weekends are quite busy. Thursday would actually work much better for me.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Thursday works well for us too. Our morning session begins at nine thirty, or we have an afternoon group starting at two.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "The morning works best. So nine thirty AM then.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Perfect. Now, do you have any specific area of interest, like composting or tool repair?",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "I'm really keen on learning more about irrigation and setting up watering systems.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Wonderful, we definitely need help with our irrigation project.",
-       "voice": "am_michael"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Before your first day, there are just a few items you should bring and remember.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "Sure, should I buy special footwear like rubber boots?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "Boots aren't necessary unless it rains heavily. Sturdy boots are fine, but ordinary sneakers are perfectly suitable for everyday garden tasks.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "Great. What about safety equipment?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "We supply heavy-duty gloves, but everyone must bring their own safety goggles to protect their eyes when pruning.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "Understood. Is there a fee for joining the volunteer association?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "It used to be fifteen dollars, but starting this season, the annual membership fee is twenty dollars.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "That's very reasonable. And where should I check in when I arrive?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "When you enter through the main gate, pass the greenhouse and report directly to the shed near the back fence.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Mitchell",
-       "gender": "male",
-       "text": "Got it. Thanks so much for all the information, Scott!",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Scott",
-       "gender": "male",
-       "text": "You're very welcome, Mitchell. See you on Thursday!",
-       "voice": "am_michael"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a university librarian named Kevin giving an orientation talk to new students about the university library. First, you have some time to look at questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Welcome everyone to the university library orientation. I want to start by introducing several key areas on our main floor. First, the Reference Desk near the entrance used to be where students paid late fees, but that is now handled online, so currently it is dedicated solely to giving research advice to help you find academic sources.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Moving on to the Media Lab, many students think it requires advance reservations like our private study rooms. However, it operates entirely on a first-come, first-served basis, so you can just drop in whenever a workstation is open.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Next is the Silent Study Zone on the east side. Last semester there were complaints about poor lighting, but we recently upgraded all the desk lamps, so it now has extra lighting fixtures for long reading sessions.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "As for the Periodicals Room, we used to display physical newspapers there, but those have moved to the basement archive. Instead, it features comfortable armchairs and relaxed seating for casual leisure reading between classes.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Finally, the IT Support Hub is located next to the main printers. Although it previously offered laptop loaner services, that program moved to the student center, so the hub's main role today is helping students with software installation and technical troubleshooting.",
-       "voice": "am_eric"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Now let us discuss the borrowing policies. Undergraduates can check out up to fifteen books at a time for three weeks, while graduate students are permitted twenty-five books for an entire semester.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Regarding interlibrary loans, if our library does not own a book you need, we can request it from a partner institution. The service takes about five business days, and while international requests cost ten dollars, standard domestic requests are completely free for registered students.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "If you ever lose a book, please notify us immediately. You will not be charged the fixed replacement penalty fee of fifty dollars if you bring in a brand new replacement copy of the exact same edition yourself.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Before we finish, I want to highlight two updated features on our library web portal that were launched this term. We added a live chat assistant so you can message a librarian instantly, and we introduced automated SMS notifications to remind you before borrowed items are due.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Some of you asked about the online room booking calendar and the digital thesis archive, but those were introduced last year. Also, the mobile catalog app is currently offline for maintenance and will not launch its new interface until next semester.",
-       "voice": "am_eric"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Heather and Nolan, discussing a research project on the effects of lighting on worker productivity. First, you have some time to look at questions 21 to 25.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 25.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Hi Nolan. Have you had a chance to look over the background reading for our project on office lighting and productivity?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "I have. I was surprised to learn that earlier studies mostly focused on factory assembly lines rather than modern office settings.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "That's true, but what really amazed me was how much impact artificial bright light has on cognitive speed. I had assumed it only influenced subjective mood.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Right, the test results showed faster processing times for complex tasks under high-intensity bulbs.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Now, about our methodology. Initially, I thought about handing out digital questionnaires to company employees, but self-reporting can be unreliable.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "And monitoring their work logs directly would take too much time to analyze. So conducting controlled laboratory experiments with standardized tasks seems like our best option.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Agreed. Let's make sure we set up the lab environment properly.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "For the pilot study, who should we recruit? Some researchers suggest using administrative office staff, and others suggest hiring professional data entry clerks.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Since we have a tight budget, undergraduate students are readily available on campus and won't require compensation beyond extra course credit.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Good point. That will keep things manageable.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "What about the variable we want to isolate first? Glare reduction is important, as is overall room brightness.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "True, but color temperature-specifically comparing cool blue-enriched light to warm yellow light-is what current industry leaders are asking about most.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Okay, let's focus specifically on color temperature for the first phase.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Finally, we need to consider potential flaws in our research design. I was worried about sample size, but our supervisor said fifty participants is sufficient.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "My main concern is the Hawthorne effect, where participants improve performance simply because they know they are being observed.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Ah, yes. If they know we are watching their output, that could distort the findings.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 26 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Now let's review the five test locations we selected for our field observations next month.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Sure. First is the Tech Hub Innovation Center downtown.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "That site has floor-to-ceiling glass paneling, so workers there receive high amounts of natural daylight throughout the afternoon.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Right. Next is the Westside Call Center. They recently upgraded to smart LED fixtures.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Yes, but several staff members mentioned that the light fixtures emit a noticeable high-pitched hum, which causes frequent distractions.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "That's an important factor to note. What about the Municipal Archive Office in the basement?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Because it has no windows, the artificial lighting stays at an unvarying level all day, which makes it ideal for evaluating constant light exposure.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Then we have the Apex Accounting Suite on the top floor.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "They installed motion sensors that adjust lighting based on movement, but employees complain that lights keep shutting off unexpectedly when people are typing quietly.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "That definitely sounds like a system that suffers from technical glitches.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Finally, there's the Crestview Design Studio.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Heather",
-       "gender": "female",
-       "text": "Oh, their management allows every individual worker to adjust their own desk lamp brightness and color setting using a smartphone app.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "That will give us great data on personalized preferences.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about the history and development of the umbrella. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Welcome everyone. Today we are going to explore the history of the umbrella, an object so common nowadays that we rarely give it a second thought. Archaeologists have discovered evidence that early parasols were used in ancient Mesopotamia over three thousand years ago. Interestingly, while modern umbrellas are primarily associated with keeping off rain, these early artifacts were designed exclusively to offer shade from the sun. In ancient Egyptian carvings, we often see figures of royalty accompanied by attendants holding parasols over them as a visible display of power and social status rather than practical weather protection.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "It was in ancient China around the fourth century that a major technological breakthrough occurred. While earlier parasols relied on silk fabric, Chinese craftsmen began using paper to construct lightweight canopy tops. To make these delicate structures waterproof, they treated the paper surface with oil, creating the very first functional rain umbrellas. Although leather was briefly experimented with, it proved far too heavy for practical daily handling, making oiled paper the standard material for centuries across East Asia.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "As trading routes expanded, umbrellas eventually reached Greece and Rome. However, their reception in Mediterranean antiquity was somewhat mixed. In ancient Rome, carrying a sunshade was viewed as a symbol of elegance for women, but it was generally seen as a sign of weakness if used by men. Men who sought shelter from heat or rain were expected to wear heavy wool cloaks instead. This gendered perception meant that men who carried parasols faced social disapproval and mockery.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "During the Middle Ages in Europe, the use of the umbrella largely faded from public life. It was not until the sixteenth century that parasols re-emerged, particularly in Italy and France, as luxury items favored by noble ladies. By the mid-eighteenth century, however, a notable shift took place in Britain. An eccentric traveler named Jonas Hanway made it his personal mission to popularize the umbrella among men. Despite facing intense ridicule from coachmen who feared losing business on rainy days, Hanway walked everywhere with his umbrella until the public gradually adopted the habit.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The nineteenth century brought industrial innovation that reshaped umbrella manufacturing forever. Early European models had used whalebone or wood for their internal ribs, which made them bulky and prone to snapping in strong winds. In eighteen fifty-two, an English inventor named Samuel Fox revolutionized the industry by introducing ribs made of steel. This innovation allowed umbrellas to become significantly lighter, stronger, and much cheaper to mass-produce, turning a luxury accessory into an affordable everyday item for the general public.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In addition to structural improvements, the shape of the umbrella canopy also underwent refined design changes. Manufacturers experimented with various dome shapes to improve wind resistance. They discovered that an arched structure could withstand heavy gusts without flipping inside out. This curved profile helped channel rainwater downward more efficiently while maintaining structural integrity, establishing the classic silhouette we still recognize today in modern umbrellas around the world.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Beyond practical utility, umbrellas have long held deep symbolic meaning across different cultures. In many West African kingdoms, such as the Ashanti Empire, ceremonial umbrellas served as key indicators of political authority. The size, color, and elaborate patterns on a ruler's umbrella reflected their hierarchical position. During public grand processions, a chief's presence was marked by a massive, colorful umbrella held high by designated attendants to signal his supreme leadership.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Similarly, in Buddhist traditions across Asia, the umbrella or parasol is one of the eight sacred symbols representing spiritual protection. Specifically, the canopy is seen as a shield against the heat of worldly suffering and harmful desires. Over time, artistic depictions of the umbrella came to symbolize wisdom and compassion, reminding believers of the spiritual refuge offered by religious teachings against life's tribulations.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In modern times, advances in material science have continued to transform umbrella design. In the mid-twentieth century, traditional canvas and cotton canopies were rapidly replaced by synthetic fabrics such as nylon. This modern material allowed for vibrant colors, quick drying times, and complete water resistance. Today, researchers are even developing umbrellas coated with nanostructured surfaces that repel water droplets instantly, ensuring the umbrella stays completely dry after a heavy downpour.",
-       "voice": "af_aoede"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Finally, the umbrella has secured a prominent place in popular culture and art. From famous Impressionist paintings depicting stylish figures strolling through city streets to classic film musicals where dancers spin with umbrellas in the rain, the object has become an enduring cultural motif. Today, whether seen as a stylish fashion accessory or a simple tool against bad weather, the umbrella remains an essential item in everyday life.",
-       "voice": "af_aoede"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man named Mitchell is inquiring about volunteering at a local community garden with a coordinator named Scott.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-2/part1-BXbx73riaC4bbRS3sqpulqXdKaHo9p.mp3",
-     "duration": 243.78,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 27.43,
-      "p1-01": 32.95,
-      "p1-02": 39.15,
-      "p1-03": 46.2,
-      "p1-04": 53.48,
-      "p1-05": 58.83,
-      "p1-06": 63.28,
-      "p1-07": 68.85,
-      "p1-08": 72.4,
-      "p1-09": 76.75,
-      "p1-10": 80.07,
-      "p1-11": 83.57,
-      "p1-12": 89,
-      "p1-13": 96.35,
-      "p1-14": 106.1,
-      "p1-15": 110.42,
-      "p1-16": 117.97,
-      "p1-17": 123.55,
-      "p1-n3": 130.42,
-      "p1-n4": 148.62,
-      "p1-18": 154.25,
-      "p1-19": 160.35,
-      "p1-20": 164.45,
-      "p1-21": 176.1,
-      "p1-22": 179.27,
-      "p1-23": 188.02,
-      "p1-24": 193.05,
-      "p1-25": 201.15,
-      "p1-26": 205.82,
-      "p1-27": 213.97,
-      "p1-28": 218.05,
-      "p1-n5": 223.92
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Volunteer Registration Form",
-      "lines": [
-       "Last name: {1}",
-       "Contact number: {2}",
-       "Apartment number: {3}",
-       "Preferred day: {4}",
-       "Start time: {5} AM",
-       "Area of interest: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Castellano"
-        ],
-        "ref": "p1-04",
-        "explanation": "Mitchell spells his last name aloud as C-A-S-T-E-L-L-A-N-O."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "555-382-9170",
-         "5553829170"
-        ],
-        "ref": "p1-06",
-        "spokenDifferently": true,
-        "explanation": "Mitchell provides his cell phone number as 555-382-9170."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "4B"
-        ],
-        "ref": "p1-10",
-        "explanation": "Scott asks if the address is 420, but Mitchell corrects him, confirming 412 Pine Street, Apartment 4B."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "Thursday"
-        ],
-        "ref": "p1-12",
-        "explanation": "Mitchell considers Saturday first, but decides Thursday is much better."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "9.30",
-         "9:30"
-        ],
-        "ref": "p1-14",
-        "spokenDifferently": true,
-        "explanation": "Scott offers morning at 9:30 or afternoon at 2:00, and Mitchell selects the morning start time of 9:30."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "irrigation"
-        ],
-        "ref": "p1-16",
-        "explanation": "Scott mentions composting and tool repair, but Mitchell states he is keen on learning about irrigation."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Volunteer Orientation Notes",
-      "lines": [
-       "## What to Bring",
-       "Must wear comfortable {7} for routine tasks",
-       "Volunteers must provide their own safety {8}",
-       "## General Details",
-       "Annual membership fee is $ {9}",
-       "Check-in location is at the {10} behind the greenhouse"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "sneakers"
-        ],
-        "ref": "p1-20",
-        "explanation": "Scott explains that boots are not needed and that sneakers are perfectly suitable."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "goggles"
-        ],
-        "ref": "p1-22",
-        "explanation": "Scott notes that heavy-duty gloves are supplied, but volunteers must bring their own safety goggles."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "20",
-         "twenty"
-        ],
-        "ref": "p1-24",
-        "explanation": "Scott mentions that the fee used to be $15, but it is now $20 for the season."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "shed"
-        ],
-        "ref": "p1-26",
-        "explanation": "Scott directs volunteers past the greenhouse to report directly to the shed."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A librarian is explaining services and facilities to new university students.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-2/part2-nvecuSRwdC5A9tydlGNeiT9KQgioWS.mp3",
-     "duration": 234.66,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 27.78,
-      "p2-01": 33.73,
-      "p2-02": 55.54,
-      "p2-03": 70.41,
-      "p2-04": 82.96,
-      "p2-05": 96.85,
-      "p2-n3": 115.25,
-      "p2-n4": 133.17,
-      "p2-06": 139.12,
-      "p2-07": 150.57,
-      "p2-08": 168.29,
-      "p2-09": 180.52,
-      "p2-10": 197.81,
-      "p2-n5": 214.88
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 11–15",
-      "instructions": "What does the speaker say about each of the following library areas? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
-      "optionsTitle": "Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "It requires advance booking."
-       },
-       {
-        "key": "B",
-        "text": "It is dedicated solely to giving research advice."
-       },
-       {
-        "key": "C",
-        "text": "It operates entirely on a first-come, first-served basis."
-       },
-       {
-        "key": "D",
-        "text": "It now has extra lighting fixtures."
-       },
-       {
-        "key": "E",
-        "text": "It features comfortable armchairs and relaxed seating."
-       },
-       {
-        "key": "F",
-        "text": "It handles late fee payments."
-       },
-       {
-        "key": "G",
-        "text": "It assists with software installation and troubleshooting."
-       }
-      ],
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Reference Desk",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Kevin notes that while late fees were once paid here, the desk is currently dedicated solely to giving research advice."
-       },
-       {
-        "number": 12,
-        "prompt": "Media Lab",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Kevin states that unlike rooms needing reservations, the Media Lab operates entirely on a first-come, first-served basis."
-       },
-       {
-        "number": 13,
-        "prompt": "Silent Study Zone",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-03",
-        "explanation": "Kevin mentions that after upgrading desk lamps, the room now has extra lighting fixtures."
-       },
-       {
-        "number": 14,
-        "prompt": "Periodicals Room",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-04",
-        "explanation": "Kevin explains that instead of physical newspapers, the room features comfortable armchairs and relaxed seating."
-       },
-       {
-        "number": 15,
-        "prompt": "IT Support Hub",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-05",
-        "explanation": "Kevin clarifies that laptop loans moved elsewhere, so its main role now is assisting with software installation and troubleshooting."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 16–18",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 16,
-        "prompt": "How many books can undergraduate students borrow at one time?",
-        "options": [
-         {
-          "key": "A",
-          "text": "ten"
-         },
-         {
-          "key": "B",
-          "text": "fifteen"
-         },
-         {
-          "key": "C",
-          "text": "twenty-five"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-06",
-        "explanation": "Kevin explicitly mentions that undergraduates can check out up to fifteen books at a time, whereas twenty-five books is the allowance for graduate students."
-       },
-       {
-        "number": 17,
-        "prompt": "What is true about standard domestic interlibrary loans?",
-        "options": [
-         {
-          "key": "A",
-          "text": "They cost ten dollars per request."
-         },
-         {
-          "key": "B",
-          "text": "They take two weeks to arrive."
-         },
-         {
-          "key": "C",
-          "text": "They are free for registered students."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-07",
-        "explanation": "Kevin explains that international requests cost ten dollars, but standard domestic requests are completely free for registered students."
-       },
-       {
-        "number": 18,
-        "prompt": "How can a student avoid paying the fifty-dollar lost book fee?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By providing an identical new copy of the book"
-         },
-         {
-          "key": "B",
-          "text": "By filling out an official waiver form"
-         },
-         {
-          "key": "C",
-          "text": "By extending the due date online"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-08",
-        "explanation": "Kevin states that the fixed penalty fee is waived if the student brings in a brand new replacement copy of the exact same edition."
-       }
-      ]
-     },
-     {
-      "id": "g2-3",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 19–20",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO new features were added to the library website this term?",
-      "select": 2,
-      "numbers": [
-       19,
-       20
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "live chat assistant"
-       },
-       {
-        "key": "B",
-        "text": "online room booking calendar"
-       },
-       {
-        "key": "C",
-        "text": "automated SMS notifications"
-       },
-       {
-        "key": "D",
-        "text": "digital thesis archive"
-       },
-       {
-        "key": "E",
-        "text": "mobile catalog app"
-       }
-      ],
-      "answer": [
-       "A",
-       "C"
-      ],
-      "ref": "p2-09",
-      "explanation": "Kevin explicitly states that the live chat assistant (A) and automated SMS notifications (C) were launched this term. The online room booking calendar (B) and digital thesis archive (D) were introduced last year, while the mobile catalog app (E) is offline and will launch its new interface next semester.",
-      "questions": []
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Heather and Nolan, are discussing their research project on how lighting affects worker productivity.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-2/part3-TXlaohEXB56nuHyEs32uZbXasqM8z3.mp3",
-     "duration": 312.98,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.95,
-      "p3-01": 35.3,
-      "p3-02": 43.68,
-      "p3-03": 52.23,
-      "p3-04": 64.38,
-      "p3-05": 71.22,
-      "p3-06": 82.5,
-      "p3-07": 93.55,
-      "p3-08": 98.92,
-      "p3-09": 109.22,
-      "p3-10": 119.75,
-      "p3-11": 123.37,
-      "p3-12": 131.9,
-      "p3-13": 141.47,
-      "p3-14": 147.37,
-      "p3-15": 157.82,
-      "p3-16": 167.15,
-      "p3-n3": 173.92,
-      "p3-n4": 192.32,
-      "p3-17": 198.35,
-      "p3-18": 205.02,
-      "p3-19": 210.25,
-      "p3-20": 218.45,
-      "p3-21": 226.22,
-      "p3-22": 234.75,
-      "p3-23": 241.52,
-      "p3-24": 251.37,
-      "p3-25": 256.25,
-      "p3-26": 267.08,
-      "p3-27": 273,
-      "p3-28": 276.88,
-      "p3-29": 287.15,
-      "p3-n5": 293.08
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 21–25",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 21,
-        "prompt": "What aspect of previous literature surprised Heather the most?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The focus on industrial manufacturing settings."
-         },
-         {
-          "key": "B",
-          "text": "The significant effect of bright light on mental speed."
-         },
-         {
-          "key": "C",
-          "text": "The link between light exposure and worker mood."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-03",
-        "explanation": "Heather mentions that while factory studies were common, what really amazed her was how much impact artificial bright light has on cognitive speed, having previously assumed it only influenced mood."
-       },
-       {
-        "number": 22,
-        "prompt": "Which data collection method do the students decide to use?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Online surveys completed by employees."
-         },
-         {
-          "key": "B",
-          "text": "Direct observation of routine work logs."
-         },
-         {
-          "key": "C",
-          "text": "Controlled testing in a laboratory setup."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-06",
-        "explanation": "Nolan points out that work logs take too long to analyze and Heather noted questionnaires are unreliable, so Nolan concludes that controlled laboratory experiments with standardized tasks are their best option, which Heather agrees to."
-       },
-       {
-        "number": 23,
-        "prompt": "Who will be recruited as participants for the initial trial?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Administrative personnel."
-         },
-         {
-          "key": "B",
-          "text": "Professional data clerks."
-         },
-         {
-          "key": "C",
-          "text": "University undergraduates."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-09",
-        "explanation": "Heather suggests using undergraduate students on campus due to budget limits and course credit incentives, after Nolan mentions office staff and data entry clerks."
-       },
-       {
-        "number": 24,
-        "prompt": "What primary lighting variable will the students test first?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Color temperature."
-         },
-         {
-          "key": "B",
-          "text": "Glare intensity."
-         },
-         {
-          "key": "C",
-          "text": "Overall illuminance."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-12",
-        "explanation": "Nolan explains that color temperature (cool vs. warm light) is what industry leaders want to know about most, and Heather agrees to focus on it for the first phase."
-       },
-       {
-        "number": 25,
-        "prompt": "What potential issue in their design is Heather most concerned about?",
-        "options": [
-         {
-          "key": "A",
-          "text": "An inadequate sample size."
-         },
-         {
-          "key": "B",
-          "text": "The behavioral changes caused by observation."
-         },
-         {
-          "key": "C",
-          "text": "Inaccurate baseline productivity measurements."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-15",
-        "explanation": "Heather highlights her concern about the Hawthorne effect, where subjects perform differently because they know they are being observed."
-       }
-      ]
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 26–30",
-      "instructions": "What comment do the students make about each of the following test locations? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "It benefits from abundant natural light."
-       },
-       {
-        "key": "B",
-        "text": "It experiences unwanted noise from fixtures."
-       },
-       {
-        "key": "C",
-        "text": "It provides completely consistent illumination."
-       },
-       {
-        "key": "D",
-        "text": "It has systems prone to technical glitches."
-       },
-       {
-        "key": "E",
-        "text": "It features worker-controlled lighting settings."
-       },
-       {
-        "key": "F",
-        "text": "It lacks adequate emergency lighting."
-       },
-       {
-        "key": "G",
-        "text": "It causes excessive glare on computer screens."
-       }
-      ],
-      "questions": [
-       {
-        "number": 26,
-        "prompt": "Tech Hub Innovation Center",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-19",
-        "explanation": "Nolan notes that floor-to-ceiling glass paneling provides high amounts of natural daylight."
-       },
-       {
-        "number": 27,
-        "prompt": "Westside Call Center",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-21",
-        "explanation": "Nolan mentions a high-pitched hum from the LED fixtures causing distractions, which corresponds to unwanted noise."
-       },
-       {
-        "number": 28,
-        "prompt": "Municipal Archive Office",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-23",
-        "explanation": "Nolan states that without windows, artificial lighting stays at an unvarying level all day (consistent illumination)."
-       },
-       {
-        "number": 29,
-        "prompt": "Apex Accounting Suite",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-25",
-        "explanation": "Heather and Nolan discuss how motion sensor lights shut off unexpectedly, which Heather summarizes as technical glitches."
-       },
-       {
-        "number": 30,
-        "prompt": "Crestview Design Studio",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-28",
-        "explanation": "Heather notes that individual workers can adjust their own desk lamps via an app (worker-controlled lighting settings)."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture on the historical development and cultural importance of the umbrella.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-2/part4-PRofl5HEBKIn4GUVqcXXXk7NS3Kop6.mp3",
-     "duration": 417.75,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 34.42,
-      "p4-01": 40.5,
-      "p4-02": 85.01,
-      "p4-03": 121.36,
-      "p4-04": 155.24,
-      "p4-05": 196.4,
-      "p4-06": 234.91,
-      "p4-07": 268.27,
-      "p4-08": 303.23,
-      "p4-09": 334.22,
-      "p4-10": 370.83,
-      "p4-n3": 402.97
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "History and Development of the Umbrella",
-      "lines": [
-       "## Ancient Beginnings",
-       "Early umbrellas in Mesopotamia provided protection from the {31} rather than rain.",
-       "Chinese inventors used paper coated with {32} to make parasols waterproof.",
-       "In ancient Rome, carrying a sunshade was viewed as a sign of {33} for men.",
-       "## European Adoption",
-       "Jonas Hanway faced opposition from {34} when introducing umbrellas for men in Britain.",
-       "In 1852, Samuel Fox introduced umbrella ribs made of {35}.",
-       "## Design Innovations",
-       "A canopy with an {36} shape helped prevent umbrellas from turning inside out.",
-       "## Cultural Significance",
-       "In West Africa, large umbrellas were used during public {37} to signal a leader's status.",
-       "In Buddhist symbolism, the umbrella represents protection from worldly {38}.",
-       "## Modern Era",
-       "Mid-20th century umbrellas began using {39} instead of traditional fabrics.",
-       "Today, umbrellas are frequently featured in art, including Impressionist {40} and films."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "sun"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that early artifacts were designed exclusively to offer shade from the 'sun'."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "oil"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker mentions that craftsmen treated the paper surface with 'oil' to create waterproof rain umbrellas. Leather is mentioned as a distractor that was too heavy."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "weakness"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer explains that in Rome, carrying a sunshade was seen as elegance for women, but a sign of 'weakness' for men."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "coachmen"
-        ],
-        "ref": "p4-04",
-        "explanation": "The speaker notes that Hanway faced intense ridicule from 'coachmen' who feared losing business on rainy days."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "steel"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer states that Fox introduced ribs made of 'steel'. Whalebone and wood are mentioned as earlier, bulky materials."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "arched"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker explains that an 'arched' structure could withstand heavy gusts without flipping inside out."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "processions"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer states that umbrellas were used during public grand 'processions' to signal supreme leadership."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "suffering"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer explains that the canopy is seen as a shield against the heat of worldly 'suffering'."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "nylon"
-        ],
-        "ref": "p4-09",
-        "explanation": "The speaker notes that canvas and cotton were replaced by synthetic fabrics such as 'nylon'."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "paintings"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer mentions famous Impressionist 'paintings' depicting figures with umbrellas."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-17",
   "slot": 2
  }
 ]
