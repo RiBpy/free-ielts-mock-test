@@ -1,5 +1,1588 @@
 [
  {
+  "id": "daily-listening-2026-12-19-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 19 December 2026",
+  "summary": "Application for a job at a garden centre · History and Features of St Jude's Railway Station · Discussion on History of Department Stores Assignment · History of Lighthouses",
+  "questionCount": 40,
+  "durationMinutes": 24,
+  "durationLabel": "About 22 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1E",
+   "2C",
+   "3B",
+   "4A"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-19-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a young man called Stuart inquiring about a part-time job at an independent garden centre. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Good morning, Highfield Garden Centre. Paul speaking, how can I help?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "Hello. I saw your advert on the local community board for a weekend assistant, and I was wondering if the position is still open?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Yes, it is. We're looking for someone to help out in our outdoor section, mainly taking care of plants and assisting customers.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "That sounds ideal. I really enjoy gardening. How many hours a week would it involve?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "We initially considered offering twelve hours, but we've settled on fourteen hours across Saturday and Sunday.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "Fourteen hours would suit my college timetable brilliantly. Could you tell me what the starting pay is?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "For weekend staff, the rate begins at eleven pounds fifty an hour, though it rises after a probationary period.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "That's very fair. What specific duties would I be handling during shifts?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Aside from carrying compost bags for customers, your main responsibility will be watering every morning before the gates open.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "Right, I can certainly manage that. Do you provide a uniform or protective clothing?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "We issue staff aprons and gloves, but you'll need to wear your own boots on site.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "No problem, I already have a pair. Are there any particular requirements or qualifications needed?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "A horticultural certificate isn't necessary, but having a valid licence is essential because staff occasionally drive the small utility vehicle.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "Yes, I passed my driving test last year, so that's fine. When would the job actually begin?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "We'd like someone in place by the start of May, ideally around the third, rather than waiting until summer.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "That matches my term dates perfectly.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Splendid. Let's take down some personal details so I can invite you for a short interview.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "Great, thank you.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "First of all, what is your full name?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "It's Stuart Pickering. That's P-I-C-K-E-R-I-N-G.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Got it, Pickering. And what's the best contact number for you?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "My mobile is zero seven seven zero zero, nine zero zero three four one.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Thank you. Could you give me your current home address?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "I live at flat four, twenty-eight Orchard Road in town.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Lovely, twenty-eight Orchard Road. Now, could you come in for an interview this week? We have slots on Thursday and Friday.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "Friday would be much better for me.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Shall we say ten o'clock in the morning?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "I have a lecture then, but I could make ten thirty if that's not too late?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "Ten thirty is fine. When you arrive, please ask at the desk for the manager, Mr Henderson.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-30",
+       "speaker": "Stuart",
+       "gender": "male",
+       "text": "Mr Henderson, understood. Thanks very much for your time, Paul.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-31",
+       "speaker": "Paul",
+       "gender": "male",
+       "text": "You're welcome, Stuart. See you on Friday.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a guide named Tara talking about the history and modern layout of St Jude's Railway Station. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "Good morning, everyone, and welcome to St Jude's Railway Station. Before we explore the platforms, I'd like to share a bit of history. The station was originally designed by a local architect named Thomas Wood in the late 1840s, though many visitors mistakenly attribute the grand roof to Sir George Gilbert. Construction actually started in 1851, but due to severe winter weather, the official opening was delayed until 1854.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "Over the decades, the station building has served several different functions. In the early twentieth century, it was converted into a busy parcel sorting facility, and during the 1970s, there were plans to turn it into a shopping arcade. However, the local council eventually decided to open a heritage museum in the main hall, which remained there for over twenty years before train operations expanded again.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "If you look closely at the central clock tower, you might notice something unusual. While many people think the original brass hands were stolen, they were actually damaged during a storm and replaced with lightweight aluminum ones in 1920. However, the unique feature is that the clock face was painted directly onto glass rather than traditional stone.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "During the major renovation project five years ago, the focus was on improving passenger experience. Many residents asked for a larger car park, and environmental groups lobbied for solar panels on the roof. However, the engineers prioritised constructing a glass canopy over the concourse to shield commuters from rainfall while letting in natural light.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "For those interested in taking one of our guided historic tours today, tickets are available at the information desk. The standard adult ticket usually costs twelve pounds, but today it has been reduced to nine pounds. There is also a family pass for twenty-five pounds, which covers two adults and up to three children.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "Now, let me give you some quick practical information for navigating the station facilities today. If you need to store heavy luggage, automated lockers are available on Platform 1. Access to the locker room requires a special passcode which will be sent directly to your phone.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "Next to the main waiting room, we have recently installed a modern quiet space. This zone is dedicated exclusively to reading, so please ensure your mobile devices are switched to silent while inside.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "For passengers traveling with young children, the family lounge is located near the eastern exit. Inside, you will find comfortable seating, play areas, and a dedicated kitchen equipped with a microwave for heating food.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "If you require bicycle maintenance before setting off, head to the cycle hub adjacent to Platform 4. Mechanics are available for major repairs, but anyone can use the free pump located outside the entrance.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Tara",
+       "gender": "female",
+       "text": "Finally, if you lose any personal items while at the station, please report to the lost property office in the south concourse. Please note that all unclaimed items are held for a maximum period of one month before being donated to charity.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Owen and Fiona, discussing an assignment on the history of department stores. First, you have some time to look at questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Hi Fiona, we really need to get started on our presentation about nineteenth-century retail history.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "I know, Owen. I was reading about early department stores in London. Initially I thought they emerged because urban populations expanded, but the research shows it was actually the rise of reliable public transport that allowed shoppers from outside city centres to travel in easily.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "That makes sense. What surprised me about early store managers was their attitude to window displays. You'd think they wanted to show off luxury goods, but they actually prioritised maximising natural lighting indoors over visual advertising.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Really? I thought they just wanted to draw in passing pedestrians with decorative arrangements.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "They did later on, but early glass technology was mainly used to brighten deep shop floors. Now, what about the main source material for our project?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "I found some archived newspaper advertisements from the 1880s, but diary entries by shop assistants give much richer insights into daily operations.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "I agree, customer receipts are interesting too, but personal diaries provide that authentic human experience we need.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Great. What do you think was the biggest innovation introduced by these stores back then?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Many historians highlight home delivery services, but fixing set prices on items completely revolutionized retail. Before that, customers had to haggle for every single purchase.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Definitely. It made shopping far less intimidating for ordinary people.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "So, how should we structure the opening five minutes of our presentation?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "We could start with biographical details of famous store owners, but outlining the socio-economic backdrop of the era will set a much better context for the audience.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Fair point. Comparing regional retail growth sounds useful too, but establishing the historical context first works best.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Now let's review the case studies of specific historical department stores for the second part of our presentation.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Right. First is Bainbridge's in Newcastle. What stood out about them?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "They were pioneers in record-keeping. They recorded precise sales figures by department, making them the first store to track profit margins systematically.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Ah, so they introduced advanced accounting practices. That's a great point.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "What about Harrods in London?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Well, they started small as a grocer, but they gained fame by catering exclusively to wealthy aristocrats and high-society clients.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Yes, targeting affluent customers was definitely their key strategy. Next on our list is Kendal Milne in Manchester.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "They were famous for providing luxurious tearooms and lounges, turning a shopping trip into a day out.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "Indeed, they really pioneered offering leisure amenities alongside retail. Then there's Whiteleys.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Whiteleys was massive. They expanded relentlessly until they stocked almost every imaginable product under one roof, from food to furniture.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "So their main feature was providing an unprecedented variety of goods. Finally, what about Bon Marché in Paris?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Fiona",
+       "gender": "female",
+       "text": "Although it was in France, its model inspired British stores. They were famous for launching massive seasonal clearance sales to clear old inventory.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Owen",
+       "gender": "male",
+       "text": "That's right, promotional discount events originated with them. This gives us a solid structure for the case studies.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecturer giving a talk about the history of lighthouses. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. In today's session on maritime architecture, we will be examining the historical development of lighthouses. For thousands of years, these structures have played a critical role in safeguarding seafarers along treacherous coastlines. The earliest known navigational beacons were simple bonfires lit on headlands to guide fishermen home, but the transition to formal architecture began in the ancient Mediterranean. While the colossal Pharos of Alexandria was celebrated for its immense height, archaeological surveys suggest that its primary functional purpose was to serve as a reliable landmark by day, before fires were maintained routinely overnight.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In ancient times, burning materials at such heights presented massive logistics problems. Although dried timber was occasionally used when readily available, the preferred fuel in classical Mediterranean beacons was actually coal, which provided a more intense and prolonged heat. However, hauling tons of combustible material up steep towers demanded immense labour. Consequently, many secondary stations simply settled for torches or small resin pots, though these lacked the radiance required to cut through dense sea fog and heavy squalls.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Moving forward into the medieval era, coastal illumination in Northern Europe was frequently maintained by religious orders rather than governments. Hermits and monks lived in isolated towers, tending lanterns as an act of Christian charity. The structure at Hook Head in Ireland, for instance, was built by a Norman knight, but a local monastery took charge of the light. During this era, instead of relying on solid masonry alone, several experimental beacons were constructed from oak because of its exceptional resilience against salt water, though fire risks remained catastrophic.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "By the late seventeenth century, rapid expansion in commercial shipping forced nations to build lighthouses in far more exposed, offshore locations. A famous early endeavour was the first Eddystone lighthouse, designed by Henry Winstanley and completed in 1698 off the coast of Devon. Winstanley was an eccentric showman and inventor who adorned his ornate tower with elaborate balconies and open galleries. Unfortunately, this elaborate exterior offered too much resistance to Atlantic storms, and a violent gale destroyed the entire structure in 1703.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The great breakthrough in offshore construction arrived in the mid-eighteenth century with civil engineer John Smeaton. Tasked with rebuilding the Eddystone tower, Smeaton sought inspiration from the natural world. He closely observed how an English oak tree withstands ferocious winds, noting how its trunk tapers gracefully as it rises from a broad base. Adopting this profile, he fashioned blocks of Cornish granite that were interlocked using dovetail joints, creating a structure that behaved as a single monolith.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Equally important was Smeaton's discovery of a resilient binding agent. Standard mortar dissolved rapidly when exposed to constant seawater wash. Through extensive experimentation, Smeaton formulated a specialised hydraulic mortar containing quicklime, pozzolana, and fine gravel. Crucially, this mixture set completely hard underwater, a property that had been forgotten since Roman times. This technological advance transformed marine engineering, enabling towers to be erected directly upon wave-swept reefs that had previously been considered inaccessible.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Of course, a sturdy tower is useless without an effective light source. Through the eighteenth century, candles made of tallow or spermaceti were standard, but they produced weak illumination and terrible soot. The late eighteenth century saw the invention of the Argand lamp, which burned oil using a cylindrical hollow wick enclosed in a glass chimney. To focus this brighter beam, designers installed parabolic reflectors, but a huge proportion of the generated beam was still scattered and lost across the sky.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The revolutionary leap in optical engineering occurred in 1822, thanks to French physicist Augustin-Jean Fresnel. He realised that a single, massive glass lens would be far too heavy and would absorb too much light. Instead, he devised a stepped lens comprising concentric rings of glass surrounding a central bullseye. This design dramatically concentrated the beam horizontally into an intense, parallel plane. By capturing almost eighty-five per cent of the light output, the Fresnel lens made coastal beacons visible up to twenty nautical miles away.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To distinguish one station from another at night, engineers needed the lights to flash at distinct intervals rather than showing a continuous glow. Because the bulky Fresnel optic assemblies weighed several tonnes, rotating them smoothly presented a major mechanical hurdle. The answer came in the late nineteenth century: rather than resting the heavy apparatus on metal ball bearings, which wore out quickly under friction, engineers floated the entire lens mechanism in a circular trough of liquid mercury, allowing a tiny clockwork motor to spin it effortlessly.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Throughout the twentieth century, human keepers were gradually replaced by technology. Electrification and remote monitoring led to the automation of almost every major installation worldwide. The final staffed station in the United Kingdom, North Foreland Lighthouse in Kent, was automated in November 1998. Today, solar arrays power ultra-bright LED lamps that require minimal maintenance, while satellite navigation systems provide modern ships with continuous positioning data, though lighthouses remain indispensable visual safeguards for maritime navigation.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A man inquiring about a part-time job at a local garden centre.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-1/part1-Gs4frbaXdLNbYH4869wO7WZfYiz7Ud.mp3",
+     "duration": 275.38,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 26.35,
+      "p1-01": 31.88,
+      "p1-02": 37.88,
+      "p1-03": 46.4,
+      "p1-04": 55.85,
+      "p1-05": 62.18,
+      "p1-06": 70.78,
+      "p1-07": 77.65,
+      "p1-08": 86.7,
+      "p1-09": 92.13,
+      "p1-10": 102.1,
+      "p1-11": 108.17,
+      "p1-12": 114.92,
+      "p1-13": 121.87,
+      "p1-14": 133.47,
+      "p1-15": 140.15,
+      "p1-16": 148.62,
+      "p1-n3": 153.77,
+      "p1-n4": 171.97,
+      "p1-17": 177.6,
+      "p1-18": 184.75,
+      "p1-19": 187.05,
+      "p1-20": 190.8,
+      "p1-21": 195.22,
+      "p1-22": 200.45,
+      "p1-23": 207.02,
+      "p1-24": 211.27,
+      "p1-25": 215.87,
+      "p1-26": 224.92,
+      "p1-27": 228.17,
+      "p1-28": 232.15,
+      "p1-29": 237.32,
+      "p1-30": 244.85,
+      "p1-31": 250,
+      "p1-n5": 255.52
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 1–6",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Highfield Garden Centre - Weekend Assistant",
+      "lines": [
+       "## Job details",
+       "Role is based in the {1} department",
+       "Total working time: {2} hours per weekend",
+       "Hourly pay: £ {3}",
+       "## Responsibilities and gear",
+       "Primary daily task is {4} plants in the morning",
+       "Worker must provide their own {5}",
+       "## Requirements",
+       "Must hold a current driving {6}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "outdoor"
+        ],
+        "ref": "p1-03",
+        "explanation": "Paul mentions that the role involves working in the 'outdoor section'."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "14",
+         "fourteen"
+        ],
+        "ref": "p1-05",
+        "explanation": "Paul mentions they thought about twelve hours, but settled on fourteen."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "11.50",
+         "11.5"
+        ],
+        "ref": "p1-07",
+        "spokenDifferently": true,
+        "explanation": "Paul states the rate begins at 'eleven pounds fifty an hour'."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "watering"
+        ],
+        "ref": "p1-09",
+        "explanation": "Paul explains that besides carrying bags, the main responsibility is 'watering'."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "boots"
+        ],
+        "ref": "p1-11",
+        "explanation": "Paul notes that aprons and gloves are issued, but employees must supply their own boots."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "licence",
+         "license"
+        ],
+        "ref": "p1-13",
+        "explanation": "Paul mentions that having a valid licence is essential, while certificates are not needed."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 7–10",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Applicant Details Form",
+      "lines": [
+       "Applicant surname: {7}",
+       "Address: 28 {8} Road",
+       "Interview time: {9} am",
+       "Person to ask for: {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "Pickering"
+        ],
+        "ref": "p1-20",
+        "explanation": "Stuart spells out his surname: 'P-I-C-K-E-R-I-N-G'."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "Orchard"
+        ],
+        "ref": "p1-24",
+        "explanation": "Stuart states his address as 'twenty-eight Orchard Road'."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "10.30",
+         "10:30"
+        ],
+        "ref": "p1-28",
+        "spokenDifferently": true,
+        "explanation": "Paul proposes ten o'clock, but Stuart asks for ten thirty due to a lecture, which Paul accepts."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "Henderson"
+        ],
+        "ref": "p1-29",
+        "explanation": "Paul instructs Stuart to ask for the manager, Mr Henderson."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a local guide about the history and modern layout of St Jude's Railway Station.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-1/part2-klyNDbDeiFpudbw2gvj3Ph0N32BsKK.mp3",
+     "duration": 289.68,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.63,
+      "p2-01": 32.58,
+      "p2-02": 64.19,
+      "p2-03": 92.23,
+      "p2-04": 116.81,
+      "p2-05": 141.58,
+      "p2-n3": 164.95,
+      "p2-n4": 182.87,
+      "p2-06": 188.82,
+      "p2-07": 208.16,
+      "p2-08": 221.94,
+      "p2-09": 237.41,
+      "p2-10": 251.61,
+      "p2-n5": 269.9
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "When was St Jude's Railway Station officially opened?",
+        "options": [
+         {
+          "key": "A",
+          "text": "1848"
+         },
+         {
+          "key": "B",
+          "text": "1851"
+         },
+         {
+          "key": "C",
+          "text": "1854"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "1840s was when it was designed and construction started in 1851, but the official opening was delayed until 1854."
+       },
+       {
+        "number": 12,
+        "prompt": "What was the main hall of the station used for in the late twentieth century?",
+        "options": [
+         {
+          "key": "A",
+          "text": "A parcel sorting office"
+         },
+         {
+          "key": "B",
+          "text": "A heritage museum"
+         },
+         {
+          "key": "C",
+          "text": "A shopping arcade"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Parcel sorting was in the early 20th century and a shopping arcade was only planned; the hall was actually used as a heritage museum for over twenty years."
+       },
+       {
+        "number": 13,
+        "prompt": "What is unique about the central clock tower?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The material used for the clock face"
+         },
+         {
+          "key": "B",
+          "text": "The aluminum hands installed in 1920"
+         },
+         {
+          "key": "C",
+          "text": "The decorative brass details on the frame"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-03",
+        "explanation": "Tara states the unique feature is that the clock face was painted directly onto glass rather than stone."
+       },
+       {
+        "number": 14,
+        "prompt": "What was built during the station's renovation five years ago?",
+        "options": [
+         {
+          "key": "A",
+          "text": "An expanded car park"
+         },
+         {
+          "key": "B",
+          "text": "A rooftop solar panel system"
+         },
+         {
+          "key": "C",
+          "text": "A glass canopy over the concourse"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-04",
+        "explanation": "Although a car park and solar panels were requested/lobbied for, engineers prioritised constructing a glass canopy over the concourse."
+       },
+       {
+        "number": 15,
+        "prompt": "How much is an adult ticket for the guided tour today?",
+        "options": [
+         {
+          "key": "A",
+          "text": "£9"
+         },
+         {
+          "key": "B",
+          "text": "£12"
+         },
+         {
+          "key": "C",
+          "text": "£25"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-05",
+        "explanation": "The standard price is twelve pounds, but today it is reduced to nine pounds. Twenty-five pounds is the family pass."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 16–20",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "St Jude's Station Facilities",
+      "lines": [
+       "## Station Amenities",
+       "Luggage Storage: require a {16} sent to a mobile phone to open lockers.",
+       "Quiet Zone: designed specifically for {17}.",
+       "## Services for Families and Cyclists",
+       "Family Lounge: includes a {18} to warm up food.",
+       "Cycle Hub: offers a free {19} outside the hub.",
+       "Lost Property: items are kept for one {20} before donation."
+      ],
+      "questions": [
+       {
+        "number": 16,
+        "answer": [
+         "passcode"
+        ],
+        "ref": "p2-06",
+        "explanation": "Tara notes that accessing the locker room requires a passcode sent to your phone."
+       },
+       {
+        "number": 17,
+        "answer": [
+         "reading"
+        ],
+        "ref": "p2-07",
+        "explanation": "Tara states that the quiet zone is dedicated exclusively to reading."
+       },
+       {
+        "number": 18,
+        "answer": [
+         "microwave"
+        ],
+        "ref": "p2-08",
+        "explanation": "Tara mentions a dedicated kitchen equipped with a microwave for heating food."
+       },
+       {
+        "number": 19,
+        "answer": [
+         "pump"
+        ],
+        "ref": "p2-09",
+        "explanation": "Tara says anyone can use the free pump outside the entrance of the cycle hub."
+       },
+       {
+        "number": 20,
+        "answer": [
+         "month"
+        ],
+        "ref": "p2-10",
+        "explanation": "Tara explains that unclaimed items are kept for a maximum of one month."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Owen and Fiona, are discussing their upcoming assignment on the history of department stores.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-1/part3-2ELhy3W6zt9k0bg99gMupDb4pX6UY9.mp3",
+     "duration": 331.86,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.68,
+      "p3-01": 34.03,
+      "p3-02": 42.65,
+      "p3-03": 63.69,
+      "p3-04": 83.18,
+      "p3-05": 89.73,
+      "p3-06": 101.43,
+      "p3-07": 112.9,
+      "p3-08": 122.55,
+      "p3-09": 128.63,
+      "p3-10": 142.75,
+      "p3-11": 148.45,
+      "p3-12": 154.1,
+      "p3-13": 165.65,
+      "p3-n3": 177.38,
+      "p3-n4": 195.78,
+      "p3-14": 201.8,
+      "p3-15": 210.55,
+      "p3-16": 215.88,
+      "p3-17": 227.38,
+      "p3-18": 233.3,
+      "p3-19": 236.65,
+      "p3-20": 246.33,
+      "p3-21": 256.18,
+      "p3-22": 263.53,
+      "p3-23": 271.7,
+      "p3-24": 281.65,
+      "p3-25": 291.28,
+      "p3-26": 301.43,
+      "p3-n5": 311.96
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–25",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "Fiona says that department stores first developed mainly due to",
+        "options": [
+         {
+          "key": "A",
+          "text": "growth in city populations."
+         },
+         {
+          "key": "B",
+          "text": "improvements in transport links."
+         },
+         {
+          "key": "C",
+          "text": "changes in manufacturing methods."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-02",
+        "explanation": "Fiona notes that although she initially thought urban population growth was responsible, research shows the rise of reliable public transport was the real cause."
+       },
+       {
+        "number": 22,
+        "prompt": "What reason does Owen give for the design of early display windows?",
+        "options": [
+         {
+          "key": "A",
+          "text": "to showcase luxury items"
+         },
+         {
+          "key": "B",
+          "text": "to attract passing pedestrians"
+         },
+         {
+          "key": "C",
+          "text": "to increase internal light levels"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-03",
+        "explanation": "Owen explains that store managers prioritised maximising natural lighting indoors rather than displaying luxury goods or drawing in pedestrians."
+       },
+       {
+        "number": 23,
+        "prompt": "Which source material do both students agree is most useful for their assignment?",
+        "options": [
+         {
+          "key": "A",
+          "text": "contemporary newspaper adverts"
+         },
+         {
+          "key": "B",
+          "text": "personal journals of store staff"
+         },
+         {
+          "key": "C",
+          "text": "sales records and receipts"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-07",
+        "explanation": "Owen agrees with Fiona that diary entries by shop assistants (personal journals) provide richer insights than adverts or receipts."
+       },
+       {
+        "number": 24,
+        "prompt": "According to Owen, what was the most significant retail innovation of the era?",
+        "options": [
+         {
+          "key": "A",
+          "text": "the introduction of fixed pricing"
+         },
+         {
+          "key": "B",
+          "text": "the provision of home delivery"
+         },
+         {
+          "key": "C",
+          "text": "the creation of customer loyalty schemes"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-09",
+        "explanation": "Owen states that fixing set prices on items completely revolutionized retail, despite historians often highlighting home delivery."
+       },
+       {
+        "number": 25,
+        "prompt": "How do the students decide to begin their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "by introducing key store founders"
+         },
+         {
+          "key": "B",
+          "text": "by detailing the socio-economic background"
+         },
+         {
+          "key": "C",
+          "text": "by comparing different regional markets"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-12",
+        "explanation": "Fiona suggests outlining the socio-economic backdrop of the era to set the context, which Owen agrees works best over biographies or regional comparisons."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 26–30",
+      "instructions": "What comment do the students make about each of the following department stores? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "It pioneered advanced accounting practices."
+       },
+       {
+        "key": "B",
+        "text": "It targeted affluent customers."
+       },
+       {
+        "key": "C",
+        "text": "It offered leisure amenities."
+       },
+       {
+        "key": "D",
+        "text": "It provided an unprecedented variety of goods."
+       },
+       {
+        "key": "E",
+        "text": "It introduced promotional discount events."
+       },
+       {
+        "key": "F",
+        "text": "It relied heavily on mail-order catalogues."
+       },
+       {
+        "key": "G",
+        "text": "It used innovative staff training schemes."
+       }
+      ],
+      "questions": [
+       {
+        "number": 26,
+        "prompt": "Bainbridge's",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-16",
+        "explanation": "Owen notes Bainbridge's recorded sales figures by department to track profit margins systematically, which Fiona summarizes as advanced accounting practices."
+       },
+       {
+        "number": 27,
+        "prompt": "Harrods",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-19",
+        "explanation": "Fiona explains Harrods gained fame by catering exclusively to wealthy aristocrats and high-society clients, which matches targeting affluent customers."
+       },
+       {
+        "number": 28,
+        "prompt": "Kendal Milne",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-22",
+        "explanation": "Owen confirms that providing tearooms and lounges meant Kendal Milne pioneered offering leisure amenities."
+       },
+       {
+        "number": 29,
+        "prompt": "Whiteleys",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-23",
+        "explanation": "Fiona explains Whiteleys stocked almost every imaginable product under one roof, which Owen summarizes as an unprecedented variety of goods."
+       },
+       {
+        "number": 30,
+        "prompt": "Bon Marché",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-25",
+        "explanation": "Fiona states Bon Marché was famous for launching massive seasonal clearance sales, which Owen identifies as promotional discount events."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture on the architectural and technological history of lighthouses.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-1/part4-FYNr69z1wbj1rbNyNXIqwei0lBobe4.mp3",
+     "duration": 449.07,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.35,
+      "p4-01": 41.43,
+      "p4-02": 87.68,
+      "p4-03": 124.89,
+      "p4-04": 164.58,
+      "p4-05": 204.91,
+      "p4-06": 239.67,
+      "p4-07": 280.13,
+      "p4-08": 315.04,
+      "p4-09": 354.87,
+      "p4-10": 392.66,
+      "p4-n3": 434.29
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "The Evolution of Lighthouses",
+      "lines": [
+       "## Early and Ancient Beacons",
+       "The Pharos of Alexandria was initially designed to function as a daylight {31} for mariners.",
+       "In classical times, {32} was the favoured fuel because it burned with greater intensity.",
+       "## Medieval and Early Modern Structures",
+       "Certain medieval beacons in Northern Europe were constructed from {33} owing to its resistance to seawater.",
+       "Winstanley's Eddystone lighthouse collapsed during a severe {34} due to poor design.",
+       "## The Eddystone Breakthrough",
+       "Smeaton used interlocking blocks of Cornish {35} to make the tower act as a single piece.",
+       "Smeaton invented a special mortar that could set properly {36} without dissolving.",
+       "## Optical and Lighting Improvements",
+       "Before better optics were invented, parabolic {37} wasted a great amount of light.",
+       "Fresnel's revolutionary stepped lens featured a central {38} ringed by glass prisms.",
+       "## Automation and Modern Operations",
+       "Heavy lens assemblies were rotated smoothly by floating them in liquid {39} inside a trough.",
+       "Modern automated beacons often rely on {40} panels to supply their electricity."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "landmark"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that archaeological surveys suggest the Pharos tower's primary functional purpose was to serve as a reliable 'landmark' by day."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "coal"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer mentions that although dried timber was used at times, the preferred fuel in the Mediterranean beacons was 'coal'."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "oak"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer notes that experimental medieval beacons were built using 'oak' due to its resilience against salt water."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "gale"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker mentions that Atlantic storms threatened the building, and a violent 'gale' destroyed the entire structure in 1703."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "granite"
+        ],
+        "ref": "p4-05",
+        "explanation": "Smeaton created interlocking blocks of Cornish 'granite' with dovetail joints."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "underwater"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer points out that the crucial property of Smeaton's hydraulic mortar was that it set completely hard 'underwater'."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "reflectors"
+        ],
+        "ref": "p4-07",
+        "explanation": "The speaker states that designers installed parabolic 'reflectors', but much of the light was still scattered and lost."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "bullseye",
+         "bull's-eye",
+         "bulls-eye"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer describes the lens as concentric rings of glass surrounding a central 'bullseye'."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "mercury"
+        ],
+        "ref": "p4-09",
+        "explanation": "Metal bearings caused friction, so engineers floated the lens mechanism in a circular trough of liquid 'mercury'."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "solar"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer explains that today, 'solar' arrays power ultra-bright LED lamps."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-19",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-18-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 18 December 2026",
@@ -3279,1576 +4862,6 @@
   ],
   "daily": "2026-12-18",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-17-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 17 December 2026",
-  "summary": "Registering at a New Doctor's Surgery · City Coach Tour Briefing · Feedback on a Business Plan for a Café · Psychology of Colour in Product Design",
-  "questionCount": 40,
-  "durationMinutes": 21,
-  "durationLabel": "About 19 minutes of audio, plus 2 minutes to review",
-  "difficulty": "British English · written and checked by AI (not calibrated)",
-  "accent": "british",
-  "layouts": [
-   "1E",
-   "2C",
-   "3A",
-   "4D"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-17-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a man telephoning a medical centre to register as a new patient. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Good morning, Oakfield Medical Centre. Rhys speaking. How can I help you?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "Hello. I've recently moved to the area and I'd like to register with your doctor's surgery, please.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Certainly. I just need to take a few details for your initial registration record. First of all, which practice area do you live in?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "I live near the central park, so I believe I'm in the eastern district.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Actually, anything around the park comes under our northern catchment area, so that's fine.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "Oh, right, northern. Good to know.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Now, we require one document for proof of identity and one for proof of address. What will you be bringing in for identity?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "I don't have a driving licence, so I'll bring my passport.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "That's perfect. And for proof of address, a recent utility bill or bank statement is fine.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "I haven't set up my bank account here yet, but I have a gas bill from last week.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Great, a gas bill works well. Next, we ask all new patients to attend a brief health check with a nurse. Is morning or afternoon better for you?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "I work in the mornings, so an afternoon slot would suit me best.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Let's see... we have an opening on Tuesday afternoon at two o'clock, or Thursday at four o'clock.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "Thursday at four o'clock would be ideal for me.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Right, I'll book you in for four o'clock on Thursday. Before that appointment, you'll need to complete a medical questionnaire online. Where would you like us to send the confirmation and link?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "Could you send it by text message to my mobile? My signal is a bit unreliable at home, so please email it to me instead.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "No problem, we'll email the details over to you today.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Now I just need to record your personal details on the registration form. Could I have your full name, please?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "Yes, it's Sanjay Pemberton. That's spelled P. E. M. B. E. R. T. O. N.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Thank you, Mr Pemberton. And your current address?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "I'm staying at Flat 3, number 42 High Street.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Got it. Flat 3, number 42 High Street. What is your contact phone number?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "My mobile number is 07700 900341.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "07700 900341. Excellent. And lastly, what is your date of birth?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Sanjay",
-       "gender": "male",
-       "text": "It's the seventeenth of August, 1994.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "17th of August, 1994. That's all saved. We look forward to seeing you on Thursday!",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a tour leader named Katie giving a briefing to a group before a city coach tour. First, you have some time to look at questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "Good morning, everyone, and welcome to our morning coach tour of the city. My name is Katie, and I'll be your guide today. Before we board the bus, I need to remind you about our meeting point for the end of the tour. We initially planned to finish near the central station, and some of your itineraries might still mention the riverside park, but we have had to change it due to roadworks. We will actually drop you off right outside the city hall, which is very convenient for central shopping.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "Now, regarding the duration of the trip, usually these city tours take around two hours, or even two and a half hours on busy weekends. However, because traffic is particularly light today, we expect to complete the whole route in exactly ninety minutes.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "During our first stop at the historic cathedral, you will have some free time. Please note that while taking pictures of the exterior is completely fine, taking photos inside the main building is strictly forbidden to protect the artwork. You don't need to show a special voucher at the entrance, as your bus ticket includes full admission.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "We'll also be stopping for refreshments about halfway through the tour. There is a lovely cafe inside the botanical gardens where we stop. They offer a great selection of fresh pastries and tea, and all passengers on our tour receive a complimentary cold drink upon arrival. Coffee is available too, but you will need to pay extra for hot beverages.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "Finally, a quick note on safety while we are moving. We ask that everyone remains seated whenever the coach is in motion. Although we have storage bins above your head, please keep all large bags on the floor under your seat rather than on the seat beside you or in the aisle.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "Before we set off, I'd like to share some details about the specific landmarks we will visit today. Our first main stop is the Old Port, which was established in the eighteenth century. It played a crucial role in local trade, particularly for shipping timber across the country.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "Next, we will drive past the Maritime Museum. The museum building itself is quite famous because its design was inspired by a massive sail, making it easily recognisable on the skyline.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "After that, we'll head towards the Castle District. In the central courtyard of the fortress, visitors can admire a impressive brass statue of the city's founder, which was erected over a century ago.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "Our fourth highlight will be the Grand Market. It is renowned for its vibrant atmosphere, and local vendors are especially famous for selling hand-crafted jewellery, which makes a fantastic souvenir.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Katie",
-       "gender": "female",
-       "text": "Lastly, we will visit Victoria Park. At the center of the park lies a peaceful lake, where visitors can rent small boats to relax on the water before we head back.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students, Ruby and Jasmine, discussing feedback on their business plan for a new café. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Hi Jasmine. Have you had a chance to look over the tutor's feedback on our business plan for the student café?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Yes, I read it this morning. Overall, she liked the concept, but she pointed out a couple of areas where we fell short.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "I noticed that too. I was worried she'd criticize our financial forecasts, but she actually thought our profit projections were realistic.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "That was a relief! However, she mentioned that our competitor analysis lacked depth because we completely overlooked local chain coffee shops.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "True, and she also noted that our marketing strategy was too vague, especially regarding how we plan to attract customers during off-peak hours.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Exactly. At least she thought our pricing schedule was reasonable and matched student budgets, so we don't need to change that.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Right. And she approved of our staff recruitment plan, so we got that part right as well.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Okay, so we definitely need to rework the competitor section and the marketing strategy. Now, what about the feedback on the operational sections?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Well, starting with the opening hours, she suggested extending them into the late evening to cater to students studying late, which makes complete sense.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "I agree, we should update that schedule. How about the supplier list?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "She said it was impressively detailed and well-researched, so no changes are needed there.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Great. What did she think of our menu choices? I was worried we offered too many options.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Actually, she felt the variety was far too limited for dietary preferences and advised us to add more vegan and gluten-free items.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Ah, good point. And what about the seating layout?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "She thought it was currently impractical for group study sessions, so we need to rethink the arrangement of tables.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Got it. Let's start making those adjustments.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Before we rewrite those sections, should we decide on the primary theme for the interior decor?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Yes. We initially talked about an industrial look, but I think a rustic wooden theme would create a much warmer and more welcoming environment for students.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "I agree, a rustic feel will definitely make people want to stay longer.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "What should we do about the loyalty scheme? I thought about offering free food items, but points for discounts on future coffee purchases would encourage repeat visits far more effectively.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "That's a smart idea, let's go with the points discount system.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Now, regarding our launch event, we need to choose a date. Should we hold it during fresher's week?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Fresher's week is too crowded with events. A mid-term launch might be quiet. I think hosting it right at the start of the autumn term is ideal.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Perfect, early autumn term it is. Finally, how are we dividing the workload for the final presentation?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "We could split the slides equally, but it might be better if we present the sections we each wrote.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Ruby",
-       "gender": "female",
-       "text": "Actually, to make it seamless, I suggest one of us delivers the introduction and conclusion while the other presents the main business strategy.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "That sounds much more professional and structured. Let's do that.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about how colour psychology influences product design. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are exploring colour psychology in product design. When designers select hues for packaging or electronics, they must think beyond simple aesthetic preference. Colour significantly influences consumer emotions and purchasing decisions. Historically, researchers believed that human reactions to colour were entirely universal, rooted in biology. However, contemporary studies demonstrate that cultural tradition plays a far more decisive role in how specific colours are interpreted globally.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Let us begin with red. Red is frequently associated with urgency, passion, and excitement. In commercial settings, red packaging is often deployed to draw immediate attention to sale items. Interestingly, early marketing trials suggested that red primarily induced anger in shoppers, but subsequent empirical research proved that its main physiological effect is actually to boost appetite, which is why fast-food chains routinely feature it.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Moving on to blue, this colour is widely favoured by corporate brands, financial institutions, and technology manufacturers. While green is commonly used to convey sustainability, blue is chosen when a company wants to establish trust. Consumers often view blue products as reliable and secure, making it an ideal choice for digital banking applications and healthcare items where stability is paramount.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Yellow presents a fascinating challenge for product designers. On one hand, it is bright, energetic, and associated with optimism. On the other hand, excessive use of bright yellow can trigger feelings of anxiety in consumers. Therefore, designers rarely use yellow as a dominant background, preferring to employ it sparingly as an accent colour to highlight key features or buttons.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Now, let us turn to the practical application of colour choices across different market sectors. The first consideration for any design team is target demographics, particularly age and gender. Younger consumers tend to respond positively to vibrant, saturated tones, whereas older demographics generally show a strong preference for muted shades that evoke sophistication and calm.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Secondly, the physical texture of a product surface drastically alters how a colour is perceived. A glossy finish can make a colour appear more intense, while a matte finish softens the visual impact. Designers must test colours under various lighting conditions and across different materials, such as metal, plastic, or fabric, to ensure consistency.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "When launching a product globally, local cultural symbolism must be thoroughly evaluated. For instance, while white signifies purity and weddings in many Western nations, it is traditionally tied to mourning in several Asian countries. Failing to research these nuances can lead to major commercial blunders when introducing new items to international consumers.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another critical aspect is contrast. High contrast between text and background improves legibility and accessibility, which is vital for digital user interfaces. However, if the contrast is too harsh, it can cause severe eye fatigue. Design guidelines recommend subtle background shifts to maintain comfort during prolonged use.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Furthermore, colour trends are constantly shifting, influenced by fashion, interior design, and technology. Brands often update their palette every few years to remain contemporary. However, altering a signature colour carries a risk of reducing brand recognition among loyal customers who rely on visual cues.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In conclusion, effective colour selection requires a careful balance between artistic intuition and scientific research. Successful designers conduct extensive user testing to measure subconscious responses before finalizing a product's appearance. Next week, we will examine how sound design complements visual aesthetics in consumer products.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man is telephoning a medical centre to register as a new patient.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-1/part1-0KSsTWO5bJ6vUnn9Qt5DeSIYBYkDdw.mp3",
-     "duration": 245.33,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 24.73,
-      "p1-01": 30.25,
-      "p1-02": 35.75,
-      "p1-03": 42.88,
-      "p1-04": 51.43,
-      "p1-05": 56.88,
-      "p1-06": 62.93,
-      "p1-07": 66.75,
-      "p1-08": 75.02,
-      "p1-09": 79.77,
-      "p1-10": 86.4,
-      "p1-11": 92.25,
-      "p1-12": 101.55,
-      "p1-13": 106.8,
-      "p1-14": 113.2,
-      "p1-15": 117.55,
-      "p1-16": 128.47,
-      "p1-17": 137.22,
-      "p1-n3": 143.3,
-      "p1-n4": 161.5,
-      "p1-18": 167.12,
-      "p1-19": 174.82,
-      "p1-20": 181.1,
-      "p1-21": 185.22,
-      "p1-22": 189.85,
-      "p1-23": 195.52,
-      "p1-24": 203.6,
-      "p1-25": 212.57,
-      "p1-26": 217.12,
-      "p1-n5": 225.47
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 1–6",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "New Patient Registration Notes",
-      "lines": [
-       "## Practice Details",
-       "Catchment area: {1} district",
-       "## Documents Required",
-       "Proof of identity: {2}",
-       "Proof of address: {3} bill",
-       "## Appointment Information",
-       "Initial health check day: {4}",
-       "Initial health check time: {5} pm",
-       "Preferred contact method: {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "northern"
-        ],
-        "ref": "p1-05",
-        "explanation": "Sanjay thinks he is in the eastern district, but Rhys corrects him, stating that his address falls under the northern area."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "passport"
-        ],
-        "ref": "p1-08",
-        "explanation": "Sanjay mentions he does not have a driving licence and will bring his passport."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "gas"
-        ],
-        "ref": "p1-10",
-        "explanation": "Sanjay notes he has not set up a bank account yet, but can provide a gas bill."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "Thursday"
-        ],
-        "ref": "p1-14",
-        "explanation": "Rhys offers Tuesday or Thursday; Sanjay chooses Thursday."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "4",
-         "4.00",
-         "4:00",
-         "four"
-        ],
-        "ref": "p1-14",
-        "explanation": "Sanjay confirms he wants the four o'clock appointment."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "email",
-         "e-mail"
-        ],
-        "ref": "p1-16",
-        "explanation": "Sanjay initially asks for a text message, but changes his mind due to poor mobile signal and requests an email."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 7–10",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Patient Registration Form",
-      "lines": [
-       "Surname: {7}",
-       "Flat number: {8}, 42 High Street",
-       "Contact number: {9}",
-       "Date of birth: {10} August 1994"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "Pemberton"
-        ],
-        "ref": "p1-19",
-        "explanation": "Sanjay states his surname and spells it out loud as P-E-M-B-E-R-T-O-N."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "3",
-         "three"
-        ],
-        "ref": "p1-21",
-        "explanation": "Sanjay gives his address as Flat 3, 42 High Street."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "07700 900341",
-         "07700900341"
-        ],
-        "ref": "p1-23",
-        "explanation": "Sanjay states his mobile telephone number clearly as 07700 900341."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "17th",
-         "17",
-         "seventeenth"
-        ],
-        "ref": "p1-25",
-        "explanation": "Sanjay gives his date of birth as the seventeenth of August, 1994."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "You will hear a tour leader briefing a group of tourists before a coach tour of the city.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-1/part2-OBdGtpH3Wq0hSjubk9UPmf1JseUKgI.mp3",
-     "duration": 263.53,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 25.65,
-      "p2-01": 31.6,
-      "p2-02": 63.98,
-      "p2-03": 81.47,
-      "p2-04": 103.94,
-      "p2-05": 128.35,
-      "p2-n3": 148.97,
-      "p2-n4": 166.89,
-      "p2-06": 172.84,
-      "p2-07": 191.71,
-      "p2-08": 204.86,
-      "p2-09": 218.08,
-      "p2-10": 231.26,
-      "p2-n5": 243.76
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–15",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Where will the coach tour finish today?",
-        "options": [
-         {
-          "key": "A",
-          "text": "near the central station"
-         },
-         {
-          "key": "B",
-          "text": "outside the city hall"
-         },
-         {
-          "key": "C",
-          "text": "at the riverside park"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Katie mentions that the original plan was the central station and itineraries might list the riverside park, but the actual drop-off location today is outside the city hall."
-       },
-       {
-        "number": 12,
-        "prompt": "How long is today's tour expected to last?",
-        "options": [
-         {
-          "key": "A",
-          "text": "90 minutes"
-         },
-         {
-          "key": "B",
-          "text": "2 hours"
-         },
-         {
-          "key": "C",
-          "text": "2.5 hours"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-02",
-        "explanation": "Katie notes that tours usually take two hours or two and a half hours on weekends, but today's tour will take exactly ninety minutes."
-       },
-       {
-        "number": 13,
-        "prompt": "What is prohibited inside the cathedral?",
-        "options": [
-         {
-          "key": "A",
-          "text": "using vouchers"
-         },
-         {
-          "key": "B",
-          "text": "taking photos"
-         },
-         {
-          "key": "C",
-          "text": "entering without a guide"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-03",
-        "explanation": "Katie states that taking photos inside the main building is strictly forbidden, though exterior photography is allowed."
-       },
-       {
-        "number": 14,
-        "prompt": "What is included free for passengers at the cafe stop?",
-        "options": [
-         {
-          "key": "A",
-          "text": "a cold drink"
-         },
-         {
-          "key": "B",
-          "text": "hot coffee"
-         },
-         {
-          "key": "C",
-          "text": "fresh pastries"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-04",
-        "explanation": "Passengers receive a complimentary cold drink upon arrival. Pastries are available and coffee costs extra."
-       },
-       {
-        "number": 15,
-        "prompt": "Where should passengers store their large bags during the journey?",
-        "options": [
-         {
-          "key": "A",
-          "text": "in the overhead bins"
-         },
-         {
-          "key": "B",
-          "text": "on empty seats"
-         },
-         {
-          "key": "C",
-          "text": "under their seats"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Katie asks passengers to keep large bags on the floor under their seat."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 16–20",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "City Highlights Tour Notes",
-      "lines": [
-       "## Historical Sites",
-       "Old Port: main centre for trading {16} in the 18th century.",
-       "Maritime Museum: modern building shaped like a {17}.",
-       "Castle District: features a prominent brass {18} in the main courtyard.",
-       "## Shopping & Culture",
-       "Grand Market: recommended place to buy handmade {19}.",
-       "Victoria Park: contains a beautiful {20} where boats can be hired."
-      ],
-      "questions": [
-       {
-        "number": 16,
-        "answer": [
-         "timber"
-        ],
-        "ref": "p2-06",
-        "explanation": "Katie mentions that the Old Port played a crucial role in trade, particularly for shipping timber."
-       },
-       {
-        "number": 17,
-        "answer": [
-         "sail"
-        ],
-        "ref": "p2-07",
-        "explanation": "The architecture of the museum was inspired by a massive sail."
-       },
-       {
-        "number": 18,
-        "answer": [
-         "statue"
-        ],
-        "ref": "p2-08",
-        "explanation": "In the courtyard, visitors can admire a brass statue of the city's founder."
-       },
-       {
-        "number": 19,
-        "answer": [
-         "jewellery",
-         "jewelry"
-        ],
-        "ref": "p2-09",
-        "explanation": "Katie mentions vendors are famous for selling hand-crafted jewellery."
-       },
-       {
-        "number": 20,
-        "answer": [
-         "lake"
-        ],
-        "ref": "p2-10",
-        "explanation": "The park features a lake in the center where visitors can rent small boats."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Ruby and Jasmine, are discussing feedback they received on their business plan for a new café.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-1/part3-8jXqUm1dXKuZE8DWjBGvgepkeXdE4G.mp3",
-     "duration": 288.6,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 26.7,
-      "p3-01": 32.92,
-      "p3-02": 40.3,
-      "p3-03": 48.6,
-      "p3-04": 58.2,
-      "p3-05": 67.93,
-      "p3-06": 77.82,
-      "p3-07": 86.25,
-      "p3-08": 92.75,
-      "p3-09": 103.07,
-      "p3-10": 113.17,
-      "p3-11": 118.27,
-      "p3-12": 124.65,
-      "p3-13": 130.9,
-      "p3-14": 140.15,
-      "p3-15": 144.2,
-      "p3-16": 151.67,
-      "p3-n3": 157,
-      "p3-n4": 175.45,
-      "p3-17": 181.62,
-      "p3-18": 188.5,
-      "p3-19": 198.9,
-      "p3-20": 204.62,
-      "p3-21": 216.92,
-      "p3-22": 221.87,
-      "p3-23": 228.45,
-      "p3-24": 238.35,
-      "p3-25": 246.05,
-      "p3-26": 252.87,
-      "p3-27": 262.32,
-      "p3-n5": 268.7
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO weaknesses did the tutor identify in the students' business plan?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "financial forecasts"
-       },
-       {
-        "key": "B",
-        "text": "competitor analysis"
-       },
-       {
-        "key": "C",
-        "text": "marketing strategy"
-       },
-       {
-        "key": "D",
-        "text": "pricing schedule"
-       },
-       {
-        "key": "E",
-        "text": "staff recruitment plan"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-05",
-      "explanation": "In line 4, Jasmine states the competitor analysis lacked depth (B). In line 5, Ruby points out that the tutor noted their marketing strategy was too vague (C). Option A is incorrect as profit projections were realistic (line 3). Option D is incorrect as pricing was reasonable (line 6). Option E is incorrect as staff recruitment was approved (line 7).",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What comment does the tutor make about each of the following aspects of the café plan? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "It requires more variety."
-       },
-       {
-        "key": "B",
-        "text": "It needs to be extended."
-       },
-       {
-        "key": "C",
-        "text": "It is too complex."
-       },
-       {
-        "key": "D",
-        "text": "It is thoroughly prepared."
-       },
-       {
-        "key": "E",
-        "text": "It is not suitable for groups."
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Opening hours",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-09",
-        "explanation": "In line 9, Ruby says the tutor suggested extending the opening hours into the late evening, matching option B."
-       },
-       {
-        "number": 24,
-        "prompt": "Supplier list",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-11",
-        "explanation": "In line 11, Ruby mentions the tutor described the supplier list as impressively detailed and well-researched, matching option D."
-       },
-       {
-        "number": 25,
-        "prompt": "Menu choices",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-13",
-        "explanation": "In line 13, Ruby explains that the tutor felt the menu variety was far too limited and advised adding more items, matching option A."
-       },
-       {
-        "number": 26,
-        "prompt": "Seating layout",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-15",
-        "explanation": "In line 15, Ruby states that the tutor thought the seating layout was impractical for group study sessions, matching option E."
-       }
-      ]
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What theme have the students chosen for the café interior?",
-        "options": [
-         {
-          "key": "A",
-          "text": "industrial"
-         },
-         {
-          "key": "B",
-          "text": "minimalist"
-         },
-         {
-          "key": "C",
-          "text": "rustic"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-18",
-        "explanation": "Ruby mentions they initially talked about an industrial look, but decides on a rustic wooden theme to create a warmer environment, which Jasmine agrees with."
-       },
-       {
-        "number": 28,
-        "prompt": "Which loyalty scheme do the students decide to implement?",
-        "options": [
-         {
-          "key": "A",
-          "text": "free food items"
-         },
-         {
-          "key": "B",
-          "text": "points for drinks discounts"
-         },
-         {
-          "key": "C",
-          "text": "cash rebates"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-20",
-        "explanation": "Ruby considers free food items but selects points for discounts on future coffee purchases because it encourages repeat visits, which Jasmine approves."
-       },
-       {
-        "number": 29,
-        "prompt": "When do they plan to hold the launch event?",
-        "options": [
-         {
-          "key": "A",
-          "text": "during fresher's week"
-         },
-         {
-          "key": "B",
-          "text": "at the start of the autumn term"
-         },
-         {
-          "key": "C",
-          "text": "in the middle of term"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-23",
-        "explanation": "Jasmine rejects fresher's week and mid-term, choosing right at the start of the autumn term instead, which Ruby agrees to."
-       },
-       {
-        "number": 30,
-        "prompt": "How will the students divide the presentation tasks?",
-        "options": [
-         {
-          "key": "A",
-          "text": "by dividing the slides equally"
-         },
-         {
-          "key": "B",
-          "text": "by presenting the sections they individual wrote"
-         },
-         {
-          "key": "C",
-          "text": "by separating the core strategy from the intro and conclusion"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-26",
-        "explanation": "Although splitting slides (A) and presenting individual sections (B) are mentioned, Ruby suggests one person doing the introduction and conclusion while the other presents the main strategy (C), which Jasmine accepts."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "You will hear a lecture about the psychology of colour in product design.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-17-1/part4-7UXIjFPb1xxsXyv1GZSFjIJdjMfF2D.mp3",
-     "duration": 332.32,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.15,
-      "p4-01": 41.23,
-      "p4-02": 80.13,
-      "p4-03": 111.54,
-      "p4-04": 139.63,
-      "p4-05": 166.99,
-      "p4-06": 193.95,
-      "p4-07": 218.39,
-      "p4-08": 243.8,
-      "p4-09": 268.71,
-      "p4-10": 291.33,
-      "p4-n3": 317.54
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 31–34",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Introduction to Colour Psychology",
-      "lines": [
-       "Modern research shows that cultural {31} has a major impact on colour interpretation.",
-       "Studies revealed that red packaging is effective because it stimulates {32} in consumers.",
-       "Blue is predominantly used by financial and tech firms to create a sense of {33} among customers.",
-       "Using too much yellow can lead to {34} in potential buyers."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "tradition"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer contrasts early beliefs about universal biology with modern research showing that cultural tradition plays a decisive role."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "appetite"
-        ],
-        "ref": "p4-02",
-        "explanation": "Although anger was suggested initially in early trials, research proved the main effect is to boost appetite."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "trust"
-        ],
-        "ref": "p4-03",
-        "explanation": "Green conveys sustainability, but blue is chosen specifically when a company wants to establish trust."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "anxiety"
-        ],
-        "ref": "p4-04",
-        "explanation": "Yellow is associated with optimism, but excessive use can trigger feelings of anxiety."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 35–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Factors Influencing Product Colour Selection",
-      "lines": [
-       "## Demographics and Perception",
-       "Older buyers usually prefer {35} colours over bright tones.",
-       "Surface {36} changes how a colour looks on different materials.",
-       "## Global Considerations",
-       "In some Asian nations, white is associated with {37} rather than purity.",
-       "Excessive contrast between text and background can cause eye {38} during screen use.",
-       "## Commercial Strategy",
-       "Changing a established colour scheme can lower brand {39} among long-term customers.",
-       "Design teams use {40} to evaluate consumer reactions before launch."
-      ],
-      "questions": [
-       {
-        "number": 35,
-        "answer": [
-         "muted"
-        ],
-        "ref": "p4-05",
-        "explanation": "Younger consumers like vibrant, saturated tones, whereas older demographics prefer muted shades."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "texture"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker explicitly mentions that physical texture drastically alters how a colour is perceived."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "mourning"
-        ],
-        "ref": "p4-07",
-        "explanation": "White signifies purity/weddings in the West, but in several Asian countries it is tied to mourning."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "fatigue"
-        ],
-        "ref": "p4-08",
-        "explanation": "High contrast aids legibility, but if too harsh it causes eye fatigue."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "recognition"
-        ],
-        "ref": "p4-09",
-        "explanation": "Updating palettes keeps brands modern, but altering signature colours risks reducing brand recognition."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "testing"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer mentions that successful designers conduct extensive user testing to measure subconscious responses."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-17",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-17-2",
