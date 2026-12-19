@@ -1,5 +1,1677 @@
 [
  {
+  "id": "daily-listening-2026-12-20-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 20 December 2026",
+  "summary": "Travel Insurance Enquiry · Oakridge Food and Farming Show · Discussion on Food Packaging Language Presentation · History of Maps and Map-Making",
+  "questionCount": 40,
+  "durationMinutes": 24,
+  "durationLabel": "About 22 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1B",
+   "2E",
+   "3D",
+   "4C"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-20-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer, Laura, and an insurance advisor called Poppy. First, you have some time to look at questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Good morning, Shield Travel Insurance. My name is Poppy. How can I help you today?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Hello. I am going on holiday soon and I'd like to get a quote for travel insurance, please.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Certainly, I can help with that. Could I start with your name, please?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Yes, it's Laura Brennan.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Could you spell your surname for me, Laura?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Of course. It's B-R-E-N-N-A-N.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Thank you. And where will you be travelling to?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "We were thinking of going to Portugal initially, but we decided on Italy instead.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "A lovely choice. And what date are you scheduled to depart?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "We fly out on the nineteenth of June, though we don't return until the third of July.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Right, so nineteen June. Is it just cover for yourself, or are there other travellers?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "It will be for three of us: myself, my husband and our son.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "That's fine, we can look at a family policy. And what kind of trip is it? For example, is it a package holiday or a city break?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "We've rented a villa in the countryside, so it's a self-catering holiday.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Lovely. I will just pull up the available options for you now.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Now, we offer two main tiers of cover: Standard and Comprehensive. Most customers travelling to Europe choose Comprehensive because it covers medical expenses up to ten million pounds.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "That sounds very reassuring. Does that include cancellation cover?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Yes, Comprehensive covers cancellation up to five thousand pounds. It also covers baggage loss up to two thousand pounds, compared to just eight hundred on the Standard plan.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "I think Comprehensive is definitely the better option. Are there any activities planned that might need an add-on?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Well, we aren't doing anything extreme, but we do plan to hire a boat for a day along the coast.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Coastal boating is included automatically under our standard sports cover, so you don't need an extra rider for that. What about valuable possessions?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "I will be carrying a professional camera with me. It is worth about nine hundred pounds.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "In that case, you should specify it under our single item clause. The standard limit per item is only two hundred and fifty pounds, but adding gadget protection ensures full cover.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Let's add that, please. What would the policy excess be if we had to make a claim?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Is it a hundred pounds?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "On the Standard policy it is one hundred, but on Comprehensive it's only fifty pounds per person per claim.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "That's very reasonable. And what is the total price for the family for those two weeks?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "With the extra item cover included, the total premium comes to seventy-four pounds.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Great. Can you email me the documents to read over before I make the payment?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-30",
+       "speaker": "Poppy",
+       "gender": "female",
+       "text": "Certainly, I'll send the quote across right away.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear an organiser giving information about the upcoming Oakridge Food and Farming Show. First, you have some time to look at questions 11 to 16.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 16.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Good morning, everyone, and welcome to this briefing about the Oakridge Food and Farming Show. This year marks our tenth anniversary, and while we originally thought about setting up near the river, space was too tight. We also looked at the town hall grounds, but ultimately decided to host it at Greenfields Farm, which gives us plenty of room for all our stalls and displays.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "For those driving to the venue, please note the change in parking arrangements. Parking used to be free for everyone, but due to high traffic, we now charge a small fee of five pounds per vehicle, though exhibitors get a discounted rate of three pounds. If you are an official volunteer, however, you can park completely free of charge upon showing your badge at the gate.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Moving on to the opening ceremony on Saturday morning, we are delighted to announce our special guest. We had initially hoped a local chef would do the honours, and we also considered a well-known radio presenter. In the end, a famous regional farmer agreed to cut the ribbon and kick off the weekend.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "The main arena will feature a range of entertainment throughout both days. The traditional sheepdog trial was slated for Sunday, but due to scheduling conflicts, it has been moved. Instead, visitors can look forward to a spectacular tractor display on Saturday afternoon, followed by a horseback riding demonstration on Sunday.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "We also have a workshop pavilion offering hands-on activities for all ages. Last year, the bread-making class was a huge hit, and while butter churning was suggested for this time, we have chosen to focus on cheese making, where participants can craft their own fresh soft cheese to take home.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Finally, I should mention our evening event on Saturday night. Tickets are selling fast for the ceilidh dance and barbecue. While full-price adult tickets are fifteen pounds and children's tickets are eight pounds, all registered stallholders can purchase tickets at a discounted price of ten pounds.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 17 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Now, let me share some details about safety regulations for exhibitors. First of all, every stall must be equipped with a certified fire extinguisher, as safety inspectors will be checking these before opening. Also, while first aid kits are provided at central information points, each stall owner is required to keep their own first aid kit on site.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Please note that plastic carrier bags are strictly banned this year to support our eco-friendly initiative, though paper bags are permitted. Additionally, high-visibility jackets are optional during setup, and explicit food safety certificates are only needed for hot food stalls, not general produce stalls.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Looking ahead to Sunday afternoon's awards ceremony, we have introduced several new prize categories. We are bringing back the Best Craft Display and Most Innovative Product awards from previous years. However, brand new for this year are the Eco-Friendly Stall Award and the Young Farmer Prize.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "We had hoped to introduce a People's Choice Award as well, but that has been postponed until next year's event due to voting logistics. We hope everyone takes part in making these awards a celebration of excellence!",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Beth and Harry, discussing a presentation on the language of food packaging. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Hi Beth, we really need to get our presentation sorted out for next week's marketing seminar.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "I know Harry. I was reading through our initial notes, and I think we should narrow down our focus on food packaging.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Right. Initially I thought we could look at the nutritional labels or the visual graphics, but focusing specifically on persuasive language sounds much better.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Exactly, the words chosen by companies to make processed food sound healthy are fascinating.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "So, how should we structure the introductory section of the talk?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Well, we could start by defining key marketing terms, but the tutor suggested avoiding heavy theory at the beginning. Or we could give a quick historical overview of packaging regulations.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Actually, showing a real photograph of a misleading label from a supermarket would grab everyone's attention instantly, don't you think?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Definitely, that will engage the audience straight away.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Great. Now, what about our main research source for the consumer survey section?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "I checked the university repository. Dr Jones published a paper on consumer perception last month, but it mostly covers advertising on television. I also found an industry report from five years ago, but the data is quite outdated.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "What about that journal article by Professor Miller? It specifically analyses how shoppers interpret words like 'natural' and 'artisan'.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Oh, perfect! That aligns directly with our topic.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "What surprised you most when you were reviewing Miller's study?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "I expected people to be swayed by claims about low calorie content, but surprisingly most shoppers ignored those. And I thought eco-friendly packaging claims would be the main selling point.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Wasn't that the case?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "No, it turned out that buyers consistently trusted products marked as 'traditionally made' far more than any other description, regardless of actual ingredients.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Now let's go through the six key terms we plan to discuss in detail during the main body of our presentation.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Right. The first one on our list is 'Artisan'.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Yes, manufacturers use 'Artisan' to imply hand-made goods, but legally it has no strict definition, so companies apply it to mass-produced bread and cheese without penalty.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "It completely misleads people about the scale of production!",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "What about the second term, 'Pure'?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Consumers usually think 'Pure' means completely unprocessed. However, manufacturers often use it for items like fruit juice that have undergone intense heat treatment.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Ah, so it gives a false impression of minimal processing.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Exactly. Next is 'Farmhouse'.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "That's a classic phrase. People picture a rural family farm, but in reality, it's just a style description that tells you nothing about where the food originated.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "Yes, so shoppers are mistaken about the place of origin.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Then we have 'Superfood'.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "That term is pure marketing genius! It makes people believe the product offers extraordinary health benefits, even though there's no scientific evidence to support such claims.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Right, it exaggerates the health value.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "What's the fifth term? 'Light'?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-31",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "Yes, 'Light' or 'Lite'. People assume it means reduced fat, but often manufacturers just reduce the portion size or add extra sugar to maintain flavor, which actually lowers overall nutrition.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-32",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "So it masks a lower nutritional quality. And finally, 'Natural'.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p3-33",
+       "speaker": "Harry",
+       "gender": "male",
+       "text": "That's the most common one. Buyers assume it means zero artificial additives, but legally it can still include synthesized chemicals derived from organic sources.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p3-34",
+       "speaker": "Beth",
+       "gender": "female",
+       "text": "So people are confused about the presence of synthetic ingredients. Perfect, we have clear points for all six terms.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture on the history of maps and map-making. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. Today we shall be looking at the history of cartography. Early map-makers did not simply record geographic features like rivers or mountains; their primary goal was often political or administrative. In ancient Babylonian clay tablets, mapmakers primarily recorded property boundaries rather than natural terrain. While modern observers often assume these early charts served to trace transport routes or highlight natural hazards, their principal role was to clarify ownership for tax collection.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Moving on to classical antiquity, the ancient Greeks made remarkable strides in understanding spatial geometry. Eratosthenes famously calculated the Earth's circumference, but it was Ptolemy who introduced a structured grid system using lines of latitude and longitude. However, Ptolemy relies heavily on mathematical estimates rather than direct measurement. Consequently, the greatest limitation of his world map was its inaccurate scale, which led later navigators, including Columbus, to underestimate global distances significantly.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "During the medieval period in Europe, maps shifted from scientific representations to spiritual tools. The famous Mappa Mundi, created around 1300, is a prime example. These maps placed Jerusalem at the very centre of the world. Rather than offering guidance for travel, medieval maps served primarily as an aid to devotion. They visually reinforced biblical narrative, encouraging visual contemplation rather than practical navigation across land or sea.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "At the same time, practical navigation was advancing rapidly in the Mediterranean basin. Mariners developed portolan charts, which were pragmatic sea maps drawn on vellum. Unlike religious maps, portolan charts featured detailed coastlines and criss-crossing rhumb lines, which corresponded to compass directions. These charts allowed sailors to maintain a steady course. The main material used to produce these resilient charts was leather, made from processed animal skins, which could withstand damp sea air much better than paper.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "These sea charts were essential because early sailors faced treacherous conditions. While high winds and rocky shoals presented obvious dangers, navigator journals reveal that shifts in sandbanks posed the most unpredictable hazard along coastal routes. Ships could easily run aground in areas thought to be deep water, prompting cartographers to update sea charts regularly as shallow areas shifted over time.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To navigate successfully using portolan charts, sailors depended on precise directional lines radiating from compass roses. Mariners would align their instruments with these visual guides to keep their ships on correct headings. These lines allowed captains to plot straight courses between ports without straying into open ocean waters without reference points.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In 1569, Flemish cartographer Gerardus Mercator revolutionized navigation by inventing the Mercator projection. His map solved a major problem for mariners: it allowed them to draw a straight line between two points to find a constant bearing. To achieve this mathematical breakthrough, Mercator had to distort the size of landmasses, particularly near the polar regions. Therefore, the shape of continents was preserved, but their size was noticeably stretched.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "By the eighteenth century, map-making transitioned into a rigorous scientific endeavour backed by state funding. Governments realised that accurate maps were vital for national defense and economic planning. In Britain, this led to the creation of the Ordnance Survey in 1791. The immediate catalyst for establishing this national mapping agency was the fear of invasion, particularly from France, necessitating detailed military maps of the southern coastline.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "The Ordnance Survey pioneered high-precision land surveying techniques across the British Isles. Surveyors set up base stations on high hilltops and constructed elaborate networks of triangles across the countryside. The foundational step of this entire mapping project involved measuring an exceptionally accurate baseline. Once this single line on Salisbury Plain was established using steel chains, all subsequent distance calculations across the nation could be determined.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In the modern era, technology has transformed how spatial data is gathered and displayed. Satellite imagery and digital mapping software allow instant updates to global navigation systems. Today, computer software generates aerial models with extraordinary clarity, replacing traditional hand-drawn charts. The integration of modern technology has made mapping accessible to everyone, changing cartography from an elite craft into an everyday tool.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman called Laura enquiring about travel insurance for a holiday abroad.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-1/part1-QjCbKk87QCfx81d0lJB2jS4fFOkAFN.mp3",
+     "duration": 268.43,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 26.25,
+      "p1-01": 31.8,
+      "p1-02": 38.15,
+      "p1-03": 44.6,
+      "p1-04": 49.75,
+      "p1-05": 52.75,
+      "p1-06": 56.38,
+      "p1-07": 59.98,
+      "p1-08": 63.63,
+      "p1-09": 69.85,
+      "p1-10": 74.57,
+      "p1-11": 80.7,
+      "p1-12": 87.02,
+      "p1-13": 92.02,
+      "p1-14": 100.82,
+      "p1-15": 106.55,
+      "p1-n3": 112.77,
+      "p1-n4": 130.82,
+      "p1-16": 136.35,
+      "p1-17": 149.07,
+      "p1-18": 154.65,
+      "p1-19": 166.35,
+      "p1-20": 173.42,
+      "p1-21": 179.97,
+      "p1-22": 190.25,
+      "p1-23": 196.55,
+      "p1-24": 208.4,
+      "p1-25": 214,
+      "p1-26": 217.05,
+      "p1-27": 224.72,
+      "p1-28": 230.92,
+      "p1-29": 237.55,
+      "p1-30": 243.1,
+      "p1-n5": 248.57
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 1–5",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Travel Insurance Application Form",
+      "lines": [
+       "## Personal Details",
+       "Customer surname: {1}",
+       "## Trip Information",
+       "Destination: {2}",
+       "Departure date: {3} June",
+       "Total number of people insured: {4}",
+       "Accommodation type: a {5}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Brennan"
+        ],
+        "ref": "p1-04",
+        "explanation": "Laura explicitly spells her surname as B-R-E-N-N-A-N."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "Italy"
+        ],
+        "ref": "p1-08",
+        "explanation": "She mentions Portugal first as an initial idea, but confirms Italy is where they are going."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "19",
+         "nineteenth",
+         "19th"
+        ],
+        "ref": "p1-10",
+        "explanation": "Laura confirms they fly out on the nineteenth of June; the third of July is the return date."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "3",
+         "three"
+        ],
+        "ref": "p1-12",
+        "explanation": "Laura says the cover will be for three of them: herself, her husband, and her son."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "villa"
+        ],
+        "ref": "p1-14",
+        "explanation": "Laura explains that they have rented a villa in the countryside."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 6–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Policy Details (Comprehensive Cover)",
+      "lines": [
+       "## Cover Limits",
+       "Cancellation cover included up to: £ {6}",
+       "Activity included without extra fee: hiring a {7}",
+       "## Extra Items",
+       "Additional cover needed for: a {8}",
+       "## Costs",
+       "Policy excess: £ {9}",
+       "Total quote: £ {10}"
+      ],
+      "questions": [
+       {
+        "number": 6,
+        "answer": [
+         "5000"
+        ],
+        "ref": "p1-18",
+        "spokenDifferently": true,
+        "explanation": "Poppy explains that Comprehensive covers cancellation up to five thousand pounds (two thousand is for baggage)."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "boat"
+        ],
+        "ref": "p1-21",
+        "explanation": "Laura asks about hiring a boat, and Poppy confirms that coastal boating is included without extra charge."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "camera"
+        ],
+        "ref": "p1-22",
+        "explanation": "Laura mentions she is taking a professional camera worth about nine hundred pounds, which needs extra cover."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "50",
+         "fifty"
+        ],
+        "ref": "p1-26",
+        "explanation": "Laura guesses £100 (which is the Standard excess), but Poppy clarifies that Comprehensive is only £50."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "74",
+         "seventy-four"
+        ],
+        "ref": "p1-28",
+        "explanation": "Poppy states that the total premium with the add-on comes to seventy-four pounds."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by an organiser introducing the Oakridge Food and Farming Show.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-1/part2-PDO5Cxlr1dknBVnhvIm3LDdNY688G7.mp3",
+     "duration": 312.6,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 25.95,
+      "p2-01": 31.9,
+      "p2-02": 59.37,
+      "p2-03": 86.28,
+      "p2-04": 108.95,
+      "p2-05": 133.58,
+      "p2-06": 155.1,
+      "p2-n3": 179.87,
+      "p2-n4": 197.95,
+      "p2-07": 204.1,
+      "p2-08": 231.31,
+      "p2-09": 253.63,
+      "p2-10": 275.55,
+      "p2-n5": 292.82
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–16",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Where is the Oakridge Food and Farming Show taking place this year?",
+        "options": [
+         {
+          "key": "A",
+          "text": "near the river"
+         },
+         {
+          "key": "B",
+          "text": "at the town hall grounds"
+         },
+         {
+          "key": "C",
+          "text": "at Greenfields Farm"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "Mark explains that they thought about setting up near the river and looked at the town hall grounds, but ultimately decided to host it at Greenfields Farm."
+       },
+       {
+        "number": 12,
+        "prompt": "Who can park for free at the venue?",
+        "options": [
+         {
+          "key": "A",
+          "text": "general visitors"
+         },
+         {
+          "key": "B",
+          "text": "stall exhibitors"
+         },
+         {
+          "key": "C",
+          "text": "show volunteers"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-02",
+        "explanation": "General visitors pay five pounds and exhibitors pay three pounds, but official volunteers can park completely free of charge."
+       },
+       {
+        "number": 13,
+        "prompt": "Who will perform the opening ceremony on Saturday?",
+        "options": [
+         {
+          "key": "A",
+          "text": "a local chef"
+         },
+         {
+          "key": "B",
+          "text": "a famous regional farmer"
+         },
+         {
+          "key": "C",
+          "text": "a well-known radio presenter"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "They hoped for a local chef and considered a radio presenter, but a famous regional farmer agreed to cut the ribbon."
+       },
+       {
+        "number": 14,
+        "prompt": "What is the main arena attraction scheduled for Saturday afternoon?",
+        "options": [
+         {
+          "key": "A",
+          "text": "a sheepdog trial"
+         },
+         {
+          "key": "B",
+          "text": "a tractor display"
+         },
+         {
+          "key": "C",
+          "text": "a horseback riding demonstration"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "The sheepdog trial was moved, horseback riding is on Sunday, so visitors can look forward to a spectacular tractor display on Saturday afternoon."
+       },
+       {
+        "number": 15,
+        "prompt": "What will be taught in this year's workshop pavilion?",
+        "options": [
+         {
+          "key": "A",
+          "text": "bread making"
+         },
+         {
+          "key": "B",
+          "text": "butter churning"
+         },
+         {
+          "key": "C",
+          "text": "cheese making"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-05",
+        "explanation": "Bread making was last year, butter churning was suggested, but they chose to focus on cheese making this year."
+       },
+       {
+        "number": 16,
+        "prompt": "How much are Saturday evening event tickets for stallholders?",
+        "options": [
+         {
+          "key": "A",
+          "text": "£8"
+         },
+         {
+          "key": "B",
+          "text": "£10"
+         },
+         {
+          "key": "C",
+          "text": "£15"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "Adult tickets are £15 and children's tickets are £8, but registered stallholders can buy tickets for £10."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 17–18",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO safety items or measures are mandatory for ALL stall exhibitors?",
+      "select": 2,
+      "numbers": [
+       17,
+       18
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "fire extinguisher"
+       },
+       {
+        "key": "B",
+        "text": "first aid kit"
+       },
+       {
+        "key": "C",
+        "text": "high-visibility jacket"
+       },
+       {
+        "key": "D",
+        "text": "food safety certificate"
+       },
+       {
+        "key": "E",
+        "text": "plastic carrier bags"
+       }
+      ],
+      "answer": [
+       "A",
+       "B"
+      ],
+      "ref": "p2-07",
+      "explanation": "In line 1, Mark states every stall must have a certified fire extinguisher (A) and keep their own first aid kit on site (B). High-visibility jackets (C) are optional, food safety certificates (D) are only required for hot food stalls, and plastic carrier bags (E) are banned altogether.",
+      "questions": []
+     },
+     {
+      "id": "g2-3",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 19–20",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO award categories are new at this year's show?",
+      "select": 2,
+      "numbers": [
+       19,
+       20
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Best Craft Display"
+       },
+       {
+        "key": "B",
+        "text": "Eco-Friendly Stall Award"
+       },
+       {
+        "key": "C",
+        "text": "Most Innovative Product"
+       },
+       {
+        "key": "D",
+        "text": "Young Farmer Prize"
+       },
+       {
+        "key": "E",
+        "text": "People's Choice Award"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p2-09",
+      "explanation": "In line 3, Mark mentions Best Craft Display (A) and Most Innovative Product (C) are returning from previous years. Brand new for this year are the Eco-Friendly Stall Award (B) and the Young Farmer Prize (D). The People's Choice Award (E) was postponed until next year.",
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Beth and Harry, discuss their upcoming presentation about the language used on food packaging.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-1/part3-lk5FkqBaZpzKg8RyZZ2o5HMjnV0M8u.mp3",
+     "duration": 341.14,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.3,
+      "p3-01": 33.58,
+      "p3-02": 40.4,
+      "p3-03": 48.48,
+      "p3-04": 58.53,
+      "p3-05": 65.68,
+      "p3-06": 70.65,
+      "p3-07": 83.28,
+      "p3-08": 92.5,
+      "p3-09": 96.9,
+      "p3-10": 102.75,
+      "p3-11": 120.89,
+      "p3-12": 130.19,
+      "p3-13": 134.64,
+      "p3-14": 139.21,
+      "p3-15": 152.29,
+      "p3-16": 155.34,
+      "p3-n3": 167.74,
+      "p3-n4": 186.26,
+      "p3-17": 192.34,
+      "p3-18": 200.24,
+      "p3-19": 204.19,
+      "p3-20": 215.84,
+      "p3-21": 220.54,
+      "p3-22": 223.94,
+      "p3-23": 236.04,
+      "p3-24": 240.91,
+      "p3-25": 244.24,
+      "p3-26": 255.01,
+      "p3-27": 259.79,
+      "p3-28": 262.79,
+      "p3-29": 275.09,
+      "p3-30": 279.06,
+      "p3-31": 282.16,
+      "p3-32": 295.02,
+      "p3-33": 300.52,
+      "p3-34": 311.49,
+      "p3-n5": 321.24
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–24",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What have Beth and Harry decided to focus on for their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "the visual design of packaging"
+         },
+         {
+          "key": "B",
+          "text": "the choice of words on packaging"
+         },
+         {
+          "key": "C",
+          "text": "the accuracy of nutritional details"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-03",
+        "explanation": "Harry mentions looking at nutritional labels or visual graphics initially, but confirms that focusing specifically on persuasive language is much better."
+       },
+       {
+        "number": 22,
+        "prompt": "How do the students plan to start their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "by explaining relevant marketing definitions"
+         },
+         {
+          "key": "B",
+          "text": "by displaying an image of an actual product label"
+         },
+         {
+          "key": "C",
+          "text": "by outlining the history of packaging regulations"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-07",
+        "explanation": "Harry suggests showing a real photograph of a misleading label from a supermarket to grab attention, and Beth agrees."
+       },
+       {
+        "number": 23,
+        "prompt": "Which source will the students rely on for their research on consumers?",
+        "options": [
+         {
+          "key": "A",
+          "text": "a journal article by an academic"
+         },
+         {
+          "key": "B",
+          "text": "a recent university study on TV adverts"
+         },
+         {
+          "key": "C",
+          "text": "an old report published by the food industry"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-11",
+        "explanation": "Beth rules out Dr Jones's paper on TV advertising and the outdated industry report, agreeing to use Professor Miller's journal article."
+       },
+       {
+        "number": 24,
+        "prompt": "What did Beth find most surprising about the survey results?",
+        "options": [
+         {
+          "key": "A",
+          "text": "the lack of interest in low-calorie options"
+         },
+         {
+          "key": "B",
+          "text": "the indifference towards eco-friendly claims"
+         },
+         {
+          "key": "C",
+          "text": "the high level of trust in traditional descriptors"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-16",
+        "explanation": "Beth states that it turned out buyers consistently trusted products marked as 'traditionally made' far more than any other description, which surprised her."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "What issue does Harry or Beth highlight regarding each of the following packaging terms? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionsTitle": "Issues highlighted by the students",
+      "options": [
+       {
+        "key": "A",
+        "text": "It hides the poor nutritional value."
+       },
+       {
+        "key": "B",
+        "text": "It gives a false impression of minimal processing."
+       },
+       {
+        "key": "C",
+        "text": "It exaggerates the health value of the item."
+       },
+       {
+        "key": "D",
+        "text": "It misleads consumers about the scale of production."
+       },
+       {
+        "key": "E",
+        "text": "It causes confusion over synthetic ingredients."
+       },
+       {
+        "key": "F",
+        "text": "It disguises the presence of allergens."
+       },
+       {
+        "key": "G",
+        "text": "It leads to wrong assumptions about the place of origin."
+       },
+       {
+        "key": "H",
+        "text": "It implies an unreasonably long shelf life."
+       }
+      ],
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "Artisan",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-20",
+        "explanation": "Beth notes that using 'Artisan' on mass-produced goods misleads people about the scale of production."
+       },
+       {
+        "number": 26,
+        "prompt": "Pure",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-23",
+        "explanation": "Harry points out that using 'Pure' for heat-treated juice gives a false impression of minimal processing."
+       },
+       {
+        "number": 27,
+        "prompt": "Farmhouse",
+        "answer": [
+         "G"
+        ],
+        "ref": "p3-26",
+        "explanation": "Beth states that shoppers are mistaken about the place of origin when buying products labelled 'Farmhouse'."
+       },
+       {
+        "number": 28,
+        "prompt": "Superfood",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-29",
+        "explanation": "Harry summarizes that 'Superfood' exaggerates the health value without scientific proof."
+       },
+       {
+        "number": 29,
+        "prompt": "Light",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-32",
+        "explanation": "Beth notes that 'Light' masks a lower nutritional quality because of added sugar or reduced portions."
+       },
+       {
+        "number": 30,
+        "prompt": "Natural",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-34",
+        "explanation": "Beth mentions that people are confused about the presence of synthetic ingredients when products are labelled 'Natural'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture on the historical development of cartography and map-making techniques.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-1/part4-ogXkCmR7Pxbty2UhV5N41cSelCCTpe.mp3",
+     "duration": 376.95,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 33.88,
+      "p4-01": 39.95,
+      "p4-02": 75.6,
+      "p4-03": 112.06,
+      "p4-04": 145.64,
+      "p4-05": 181.87,
+      "p4-06": 208.81,
+      "p4-07": 233.08,
+      "p4-08": 265.16,
+      "p4-09": 297.13,
+      "p4-10": 329.09,
+      "p4-n3": 362.17
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "History of Maps and Map-Making",
+      "lines": [
+       "## Early Maps",
+       "Early Babylonian maps recorded property {31} for tax purposes.",
+       "Ptolemy's world map suffered from an inaccurate {32}.",
+       "## Medieval Cartography",
+       "Medieval European maps (Mappa Mundi) served as an aid to {33}.",
+       "Portolan charts were commonly made from durable {34}.",
+       "## Navigation and Sea Charts",
+       "Charts needed frequent updates due to shifting {35} along coasts.",
+       "Radiating lines helped mariners keep ships on correct {36}.",
+       "## The Age of Discovery",
+       "Mercator's projection distorted the {37} of landmasses near the poles.",
+       "## Scientific Surveying",
+       "The Ordnance Survey was formed due to the threat of {38}.",
+       "Surveyors established a precise {39} on Salisbury Plain to begin mapping.",
+       "## Modern Era",
+       "Modern cartography relies heavily on computer {40} to produce detailed maps."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "boundaries"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker explains that early Babylonian tablets recorded property boundaries to clarify ownership for tax collection, distractor features like routes or hazards were not the main purpose."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "scale"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer states that Ptolemy introduced grid systems but the main limitation of his map was its inaccurate scale."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "devotion"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker mentions medieval maps were spiritual tools that served as an aid to devotion rather than practical guidance for travel."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "leather"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer states the main material used to produce these charts was leather, which resisted damp sea air better than paper."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "sandbanks"
+        ],
+        "ref": "p4-05",
+        "explanation": "The speaker notes that shifts in sandbanks were the most unpredictable hazard along coastal routes, requiring regular map updates."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "headings"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer explains mariners aligned instruments with radiating lines to keep ships on correct headings."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "size"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer states that Mercator preserved continent shapes but distorted their size near the polar regions."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "invasion"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker explicitly mentions the catalyst for creating the Ordnance Survey was the fear of invasion."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "baseline"
+        ],
+        "ref": "p4-09",
+        "explanation": "The foundational step involved measuring an accurate baseline on Salisbury Plain."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "software"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer explains that today computer software generates aerial models with extraordinary clarity."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-20",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-19-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 19 December 2026",
@@ -3241,1747 +4913,6 @@
   ],
   "daily": "2026-12-19",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-18-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 18 December 2026",
-  "summary": "Reporting a Problem with a Hotel Booking · Hotel Staff Induction · Study on Children's Television Advertising · Coral Reef Formation",
-  "questionCount": 40,
-  "durationMinutes": 23,
-  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
-  "difficulty": "British English · written and checked by AI (not calibrated)",
-  "accent": "british",
-  "layouts": [
-   "1C",
-   "2A",
-   "3C",
-   "4B"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-18-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a woman called Poppy contacting customer services about a problem with her hotel booking. First, you have some time to look at questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Good morning, Highfield Hotel Group customer support. My name is Caitlin. How can I help you today?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Hello, I am calling because there seems to be a mistake with a reservation I made online yesterday evening.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "I am sorry to hear that. Let me open your file on the system. May I have your surname, please?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Yes, it is Sedgwick. That is spelled S. E. D. G. W. I. C. K.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Thank you, Ms Sedgwick. And could you give me the reference code from your confirmation email?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "I wrote down two numbers on my notepad. One is the transaction code, but the booking reference itself is BR8402.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "BR8402... yes, that has brought up your details. Could you confirm which of our branches this is for?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "It was originally meant to be the Parkside branch, but my colleague suggested the Riverside one because it has better transport links, so I chose that.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Yes, that matches Riverside. And the check-in date is listed as the fifteenth of June?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Oh, that is the departure day. The arrival date on the reservation should be the twelfth of June.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Right, I can see that now: arriving on the twelfth for three nights. And what exactly went wrong?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Well, I requested a double bed, but the confirmation states a twin room. However, my main concern is the view. I paid extra for a balcony, but the invoice specifies a standard room without one.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "I see. Let me make a note about the missing balcony. And did you order any additional services?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Yes, I need to leave my car securely during the stay. I ticked the box for parking, but I cannot see it included in the breakdown of costs.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Understood. I will also check your contact information. Is your mobile phone number still 07700 900341?",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "That is my old work number, actually. My current personal mobile is 07825 419630.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Thank you. Let me update that right away.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Now, about the price adjustment. I can see the online system charged you a total of three hundred and twenty pounds.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Yes, but with the balcony room and car space, will there be an extra fee?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Because this was a technical glitch on our website, we will waive the standard upgrade fee of forty pounds, and we will only bill you an additional twenty pounds to cover the parking bay.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "That is very fair of you. How will the updated confirmation be sent?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "We usually send an automated text to your phone, or you can download it via the app, but since you need the full itemised tax invoice, I will forward the amended document straight to your email.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Perfect. What time can I collect the keys on the twelfth?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "Our standard check-in time begins at three in the afternoon, although early check-in is sometimes available from one o'clock for loyalty members. Housekeeping finishes cleaning all the rooms by two.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Poppy",
-       "gender": "female",
-       "text": "Three o'clock suits my travel plans perfectly. Thank you so much for your assistance, Caitlin.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Caitlin",
-       "gender": "female",
-       "text": "You are very welcome, Ms Sedgwick. Have a lovely stay with us.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a hotel manager called Liam giving an induction talk to new staff. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "Good morning, everyone, and welcome to your first day at the Riverside Hotel. Before we take a tour of the building, I'd like to share a brief background about our history. Although many guests assume this grand property was built as a private mansion, it actually opened as a coaching inn back in 1840 to accommodate travellers, before later serving as a local grammar school during the twentieth century.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "Now, regarding staff parking, we've recently updated our policy. While senior management still have reserved bays near the main entrance, general staff are no longer permitted to use the rear courtyard parking due to deliveries. Instead, all new employees must park in the designated council car park across the bridge, which is free of charge for hotel staff.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "As for your work uniforms, we provide the main pieces, but you need to supply your own shoes. Please ensure you wear plain black leather shoes that are sturdy and non-slip. Trainers are strictly forbidden, and Canvas shoes are also not permitted on shift for safety reasons.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "Finally, concerning lunch breaks, the hotel provides a daily meal allowance for everyone. You can collect your food from the main kitchen counter between noon and two o'clock. We used to allow staff to eat in the public cafe, but now you must consume your meals in the basement staff room.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "Now, let me explain where you will find key facilities around the hotel grounds. First, the laundry room is situated in the west wing. It underwent a complete overhaul last winter, so it now contains state-of-the-art washing technology and drying machines.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "Next is the main store cupboard, which is located just off the reception foyer. Because it holds valuable spare linen, cutlery, and electronic equipment, it is kept locked around the clock and requires keycard access from a supervisor.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "Moving on to the fitness suite on the ground floor. It has become extremely popular with guests during early mornings, so please be aware that it gets very crowded between six and eight in the morning.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "The manager's office is right next to the accounting department. It has recently been relocated to the top floor, offering a fantastic panoramic view across the river valley.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "As for the maintenance workshop, you'll find it behind the old stables. It can be quite tricky to locate for newcomers because the entrance is hidden behind a tall beech hedge.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Liam",
-       "gender": "male",
-       "text": "Lastly, the staff rest garden is located outside the conservatory. Maintenance staff have spent the last month replanting the flowerbeds, so it is currently closed for refurbishment until next week.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Oliver and Megan, discussing their research project on children's television advertising. First, you have some time to look at questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Hi Megan, we really need to finalize the setup for our media study on television adverts aimed at children.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Yes, Oliver. First, we need to decide which criteria we'll use to select the specific adverts we're going to analyse.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Well, I thought about focusing on the duration of each advert, but that doesn't really tell us much about content.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "I agree. And although looking at the time of day they are broadcast might seem useful, most children's programmes air in the same late afternoon slot anyway.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "That's true. However, we should definitely look at the target age group indicated by the advert, as well as the main product category, such as toys or sugary snacks.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Spot on. Those two factors will give us clear categories. What about the visual style or colour schemes?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "We could consider visual style, but it's too subjective for our initial filter, so let's stick to product category and target age group.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Great. Now, regarding the previous research paper by Dr Harrison that we reviewed, what were the main limitations?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Well, some critics mentioned the statistical methods were outdated, but I thought his calculations were actually very sound.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "I thought so too. But his sample size was definitely far too small to draw general conclusions from.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Absolutely, fifty children isn't enough. Also, the study was completed over ten years ago, so the data is completely out of date now.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Exactly. Some people claimed his research focus was narrow, but I felt he covered a good range of advert types.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "And although the geographical area was restricted to one city, that wasn't a major flaw compared to the outdated data and small sample size.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Now let's plan the methodology for our own primary research with the children.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Right. How should we recruit the child participants for the viewing sessions?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "We could put posters in local supermarkets, but we might get an unreliable response rate.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "I think contacting local primary schools directly is our best option, as teachers can send consent forms home to parents.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Yes, that will ensure a properly structured participant group. What about using online social media adverts?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "No, that's too unpredictable. Let's definitely go through the schools.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Where should we conduct the viewing sessions and interviews?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "We could rent a room at the local community centre, but it's quite expensive.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "And doing it at the university campus might intimidate the younger children.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "So holding the sessions in the school library after classes finish would be ideal and familiar for them.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Perfect. Now, what technique should we use to record their reactions while watching the adverts?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Writing manual observation notes during the screening might mean we miss subtle facial expressions.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "True. And asking them to fill in written questionnaires immediately afterwards would be difficult for the younger kids.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Then video recording their responses during the viewing will give us the most accurate data to review later.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Agreed. How long should the selection of adverts be in total?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "If we show ten minutes of adverts, they might lose concentration.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "On the other hand, two minutes isn't long enough to evaluate multiple techniques.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-31",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "So a five-minute reel of adverts should strike the right balance.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-32",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "What is our primary goal when analysing the children's responses?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-33",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "We want to see whether fast-paced editing or catchy jingles have a stronger impact on their recall.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-34",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Exactly-identifying which persuasive techniques are most effective on that age group.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-35",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Finally, when must we submit our final draft of the research proposal?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-36",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "The tutor originally mentioned the fourteenth of November, but extended it to the twenty-first of November.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-37",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Oh, actually, I checked the course portal yesterday, and the deadline has been brought forward to the eighteenth of November.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-38",
-       "speaker": "Megan",
-       "gender": "female",
-       "text": "Ah, thanks for letting me know! We'd better get started then.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about how coral reefs form. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are going to explore the fascinating process of how coral reefs develop over vast geological timescales. When people first look at a coral reef, they often assume they are viewing plants or even complex rock formations. However, corals are actually colonies of tiny living animals called polyps. What makes reef-building corals particularly unique is that they rely on a symbiotic relationship with microscopic algae living inside their tissues. These algae produce energy through photosynthesis, which supplies the polyps with essential nutrients.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The foundation of any reef begins when tiny free-swimming coral larvae settle onto a hard substrate, such as submerged volcanic rock. Once anchored, each polyp secretes a tough outer skeleton made of calcium carbonate. While some marine organisms build shells out of silica or aragonite, reef-building corals specifically rely on calcium carbonate to form their rigid base. Over generations, millions of polyps build upon the hard skeletons left behind by their ancestors, gradually constructing the colossal natural structures we see today.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Historically, oceanographers were fascinated by how different types of coral reefs form in open ocean settings. The nineteenth-century naturalist Charles Darwin was the first to propose a comprehensive theory explaining reef evolution. He suggested that reef growth begins with a fringing reef, transforms into a barrier reef, and ultimately forms an atoll. While earlier researchers had argued that sea levels simply rose around stationary landmasses, Darwin correctly recognised that the gradual sinking of oceanic islands was the primary driving force behind this sequence.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Let us examine this process step by step. The initial stage is the formation of a fringing reef. This type of reef develops directly along the coastline of a newly formed volcanic island. At this early point, there is no significant body of water separating the reef from the land. The corals grow upwards and outwards into the shallow water, creating a narrow shelf that hugs the shore closely.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "As millions of years pass, the heavy volcanic island begins to subside into the earth's crust due to tectonic forces. As the island sinks, the coral continues to grow upward towards the sunlight at roughly the same rate. This creates a spatial gap between the receding shoreline and the outer edge of the living coral structure. This growing expanse of water forms a lagoon, which becomes a key feature defining a barrier reef.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Eventually, the original island sinks entirely beneath the ocean surface, disappearing from view completely. However, the coral reef at the perimeter keeps growing upwards, maintaining its position near the sea surface. What remains is a ring-shaped reef structure surrounding a central expanse of water. This final stage of reef evolution is known as an atoll.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "For coral polyps to thrive and build these expansive structures, very specific environmental conditions must be met. Temperature is one of the most critical factors. Coral reefs are primarily found in tropical oceans where the water remains consistently warm throughout the year. If the ocean water drops below eighteen degrees Celsius, coral growth slows dramatically or halts altogether.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In addition to temperature, light availability plays a crucial role due to the photosynthesising algae housed within the polyps. As a result, reef-building corals are generally restricted to clear, shallow waters where sunlight can easily penetrate. They are rarely found at depths exceeding fifty metres, as deeper waters absorb too much sunlight for the algae to generate sufficient energy.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Water clarity is another essential requirement for healthy reef development. Corals require clear water free from excessive sediment. High levels of suspended particles, such as mud washed out from river estuaries, can block sunlight and smother the delicate polyps. Sedimentation also prevents young coral larvae from successfully attaching to solid surfaces on the sea floor.",
-       "voice": "bf_emma"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Finally, moderate wave action is beneficial for reef ecosystems. Waves bring a continuous supply of oxygen and essential nutrients to the colony while carrying away metabolic waste products. However, extremely violent storms can cause severe structural damage, breaking off large sections of fragile coral branches.",
-       "voice": "bf_emma"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A customer calls a hotel customer service desk to report an issue with her accommodation booking.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-1/part1-sldJatNHi3sNGSqBlwL6CZfUJKlRhZ.mp3",
-     "duration": 287.83,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 26.25,
-      "p1-01": 31.78,
-      "p1-02": 39.25,
-      "p1-03": 47.05,
-      "p1-04": 53.98,
-      "p1-05": 59.6,
-      "p1-06": 66.45,
-      "p1-07": 76.22,
-      "p1-08": 85.2,
-      "p1-09": 95.02,
-      "p1-10": 101.32,
-      "p1-11": 108.15,
-      "p1-12": 115,
-      "p1-13": 127.97,
-      "p1-14": 134.87,
-      "p1-15": 144.3,
-      "p1-16": 155.72,
-      "p1-17": 166.25,
-      "p1-n3": 171.3,
-      "p1-n4": 189.4,
-      "p1-18": 194.92,
-      "p1-19": 202.87,
-      "p1-20": 208.17,
-      "p1-21": 219.65,
-      "p1-22": 224.95,
-      "p1-23": 237.35,
-      "p1-24": 241.82,
-      "p1-25": 254.2,
-      "p1-26": 261.1,
-      "p1-n5": 267.97
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–7",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Hotel Booking Enquiry Form",
-      "lines": [
-       "Customer surname: {1}",
-       "Booking reference: {2}",
-       "Hotel branch: {3}",
-       "Arrival date: {4} June",
-       "Missing room feature: {5}",
-       "Additional service required: {6}",
-       "Contact telephone number: {7}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Sedgwick"
-        ],
-        "ref": "p1-04",
-        "explanation": "Poppy clearly states her surname is Sedgwick and spells it aloud as S. E. D. G. W. I. C. K."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "BR8402"
-        ],
-        "ref": "p1-06",
-        "explanation": "Poppy mentions having two numbers written down, but clarifies the booking reference itself is BR8402."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "Riverside"
-        ],
-        "ref": "p1-08",
-        "explanation": "Poppy mentions she initially considered Parkside, but decided on the Riverside branch."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "12th",
-         "12",
-         "twelfth"
-        ],
-        "ref": "p1-10",
-        "explanation": "Caitlin asks if the check-in is the 15th, but Poppy clarifies that is the departure day and arrival is the 12th."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "balcony"
-        ],
-        "ref": "p1-12",
-        "explanation": "Poppy mentions double vs twin bed, but explains her main concern is that she paid extra for a balcony which was left off the invoice."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "parking"
-        ],
-        "ref": "p1-14",
-        "explanation": "Poppy states she ticked the box for parking to leave her car securely, but it was not included."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "07825 419630",
-         "07825419630"
-        ],
-        "ref": "p1-16",
-        "explanation": "Caitlin reads out 07700 900341, which Poppy corrects, giving her current mobile number 07825 419630."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 8–10",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 8,
-        "prompt": "How much extra will Poppy have to pay?",
-        "options": [
-         {
-          "key": "A",
-          "text": "£20"
-         },
-         {
-          "key": "B",
-          "text": "£40"
-         },
-         {
-          "key": "C",
-          "text": "£60"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p1-20",
-        "explanation": "Caitlin states the £40 upgrade fee will be waived and Poppy will only be charged £20 for the parking."
-       },
-       {
-        "number": 9,
-        "prompt": "How will Poppy receive her amended confirmation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "by text message"
-         },
-         {
-          "key": "B",
-          "text": "via the mobile app"
-         },
-         {
-          "key": "C",
-          "text": "by email"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p1-22",
-        "explanation": "Caitlin explains they usually text or use the app, but because Poppy needs the itemised invoice, she will send it straight to her email."
-       },
-       {
-        "number": 10,
-        "prompt": "What time does standard check-in begin?",
-        "options": [
-         {
-          "key": "A",
-          "text": "1.00 pm"
-         },
-         {
-          "key": "B",
-          "text": "2.00 pm"
-         },
-         {
-          "key": "C",
-          "text": "3.00 pm"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p1-24",
-        "explanation": "Caitlin explains that loyalty members can sometimes check in early at one o'clock and housekeeping finishes by two, but standard check-in begins at three."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a hotel manager welcoming new staff members to the Riverside Hotel.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-1/part2-ewbC64kEWR2BuEj3m7oYLTVd8BTwHt.mp3",
-     "duration": 244.02,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 25.2,
-      "p2-01": 31.17,
-      "p2-02": 56.94,
-      "p2-03": 80.55,
-      "p2-04": 99.02,
-      "p2-n3": 120.01,
-      "p2-n4": 137.91,
-      "p2-05": 143.81,
-      "p2-06": 162.02,
-      "p2-07": 177.52,
-      "p2-08": 189.05,
-      "p2-09": 199.99,
-      "p2-10": 210.54,
-      "p2-n5": 224.24
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What was the hotel building originally constructed to be?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A private residence"
-         },
-         {
-          "key": "B",
-          "text": "A coaching inn"
-         },
-         {
-          "key": "C",
-          "text": "A grammar school"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Liam states that although guests assume it was built as a private mansion, it actually opened as a coaching inn in 1840 before later becoming a grammar school."
-       },
-       {
-        "number": 12,
-        "prompt": "Where are new staff members expected to park their vehicles?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In the rear courtyard"
-         },
-         {
-          "key": "B",
-          "text": "Near the main entrance"
-         },
-         {
-          "key": "C",
-          "text": "In the council car park"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Liam explains that general staff can no longer use the rear courtyard and that senior management use the main entrance bays, so all new employees must park in the council car park across the bridge."
-       },
-       {
-        "number": 13,
-        "prompt": "What footwear is required as part of the staff uniform?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Black leather shoes"
-         },
-         {
-          "key": "B",
-          "text": "Plain trainers"
-         },
-         {
-          "key": "C",
-          "text": "Canvas shoes"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Liam notes that staff must supply their own plain black leather shoes, while trainers and canvas shoes are strictly forbidden."
-       },
-       {
-        "number": 14,
-        "prompt": "Where should staff members eat their lunch?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In the public cafe"
-         },
-         {
-          "key": "B",
-          "text": "In the basement staff room"
-         },
-         {
-          "key": "C",
-          "text": "At the main kitchen counter"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-04",
-        "explanation": "Liam mentions that food is collected from the main kitchen counter and that staff used to eat in the public cafe, but they must now eat in the basement staff room."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What does the speaker say about each of the following hotel facilities? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Facilities features",
-      "options": [
-       {
-        "key": "A",
-        "text": "It requires keycard access."
-       },
-       {
-        "key": "B",
-        "text": "It offers impressive views."
-       },
-       {
-        "key": "C",
-        "text": "It features brand new equipment."
-       },
-       {
-        "key": "D",
-        "text": "It is currently closed for refurbishment."
-       },
-       {
-        "key": "E",
-        "text": "It is difficult to locate."
-       },
-       {
-        "key": "F",
-        "text": "It gets very crowded in the morning."
-       },
-       {
-        "key": "G",
-        "text": "It has restricted opening hours."
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Laundry room",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Liam mentions the laundry room underwent an overhaul and now contains state-of-the-art washing technology."
-       },
-       {
-        "number": 16,
-        "prompt": "Main store cupboard",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-06",
-        "explanation": "Liam explains that the main store cupboard is kept locked and requires keycard access from a supervisor."
-       },
-       {
-        "number": 17,
-        "prompt": "Fitness suite",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-07",
-        "explanation": "Liam states that the fitness suite gets very crowded between six and eight in the morning."
-       },
-       {
-        "number": 18,
-        "prompt": "Manager's office",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-08",
-        "explanation": "Liam notes that the manager's office is on the top floor and offers a fantastic panoramic view across the valley."
-       },
-       {
-        "number": 19,
-        "prompt": "Maintenance workshop",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-09",
-        "explanation": "Liam mentions that the maintenance workshop can be tricky to locate because its entrance is hidden behind a tall hedge."
-       },
-       {
-        "number": 20,
-        "prompt": "Staff rest garden",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-10",
-        "explanation": "Liam states that the staff rest garden is currently closed for refurbishment until next week while flowerbeds are replanted."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Oliver and Megan, discussing their research project on children's television advertising.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-1/part3-zYpK2ea4YIK3iNaEFyQI8cgmZ9sfAm.mp3",
-     "duration": 371.25,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.55,
-      "p3-01": 34.83,
-      "p3-02": 43.9,
-      "p3-03": 52.05,
-      "p3-04": 60.45,
-      "p3-05": 70.55,
-      "p3-06": 83.48,
-      "p3-07": 90.98,
-      "p3-08": 101.2,
-      "p3-09": 109.42,
-      "p3-10": 119.17,
-      "p3-11": 126.85,
-      "p3-12": 137.6,
-      "p3-13": 145.87,
-      "p3-n3": 158.55,
-      "p3-n4": 177.08,
-      "p3-14": 183.15,
-      "p3-15": 188.9,
-      "p3-16": 194.55,
-      "p3-17": 201.3,
-      "p3-18": 211.37,
-      "p3-19": 219.25,
-      "p3-20": 224.97,
-      "p3-21": 229.3,
-      "p3-22": 235.42,
-      "p3-23": 241.37,
-      "p3-24": 249.92,
-      "p3-25": 256.67,
-      "p3-26": 264.75,
-      "p3-27": 272.3,
-      "p3-28": 280.78,
-      "p3-29": 285.65,
-      "p3-30": 291.48,
-      "p3-31": 297.5,
-      "p3-32": 303.03,
-      "p3-33": 308.38,
-      "p3-34": 316.53,
-      "p3-35": 322.95,
-      "p3-36": 328.9,
-      "p3-37": 336.13,
-      "p3-38": 345.1,
-      "p3-n5": 351.35
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO criteria have the students chosen for selecting adverts to analyse?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Duration of the advert"
-       },
-       {
-        "key": "B",
-        "text": "Time of day broadcast"
-       },
-       {
-        "key": "C",
-        "text": "Target age group"
-       },
-       {
-        "key": "D",
-        "text": "Product category"
-       },
-       {
-        "key": "E",
-        "text": "Visual style"
-       }
-      ],
-      "answer": [
-       "C",
-       "D"
-      ],
-      "ref": "p3-05",
-      "explanation": "In line 5, Oliver suggests focusing on 'the target age group' (C) and 'the main product category' (D), which Megan agrees to in line 6 and Oliver confirms in line 7. Duration (A) and broadcasting time (B) are dismissed in lines 3 and 4, while visual style (E) is rejected as too subjective in line 7.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 23–24",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO weaknesses of Dr Harrison's previous research do the students agree on?",
-      "select": 2,
-      "numbers": [
-       23,
-       24
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Outdated statistical methods"
-       },
-       {
-        "key": "B",
-        "text": "Insufficient sample size"
-       },
-       {
-        "key": "C",
-        "text": "Out of date data"
-       },
-       {
-        "key": "D",
-        "text": "Narrow research focus"
-       },
-       {
-        "key": "E",
-        "text": "Restricted geographical area"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-11",
-      "explanation": "In line 10, Megan notes the 'sample size was definitely far too small' (B). In line 11, Oliver agrees and adds that 'the data is completely out of date now' (C), which Megan confirms in line 12. Outdated statistical methods (A) is dismissed in line 9, narrow research focus (D) is rejected by Megan in line 12, and restricted geographical area (E) is dismissed as a major flaw by Oliver in line 13.",
-      "questions": []
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 25–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 25,
-        "prompt": "How do the students plan to recruit participants for their study?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By placing adverts on social media"
-         },
-         {
-          "key": "B",
-          "text": "By putting up posters in supermarkets"
-         },
-         {
-          "key": "C",
-          "text": "By contacting primary schools directly"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-17",
-        "explanation": "Oliver suggests contacting local primary schools directly in line 4, which Megan agrees to in line 5. Supermarket posters (B) are dismissed in line 3 as unreliable, and social media adverts (A) are rejected as unpredictable in line 6."
-       },
-       {
-        "number": 26,
-        "prompt": "Where will the viewing sessions take place?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In a school library"
-         },
-         {
-          "key": "B",
-          "text": "At a local community centre"
-         },
-         {
-          "key": "C",
-          "text": "On the university campus"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-23",
-        "explanation": "Oliver suggests holding sessions in the school library in line 10, which Megan approves. Community centre (B) is rejected due to cost in line 8, and the university campus (C) is rejected because it might intimidate children in line 9."
-       },
-       {
-        "number": 27,
-        "prompt": "Which method will be used to collect data during the adverts?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Manual observation notes"
-         },
-         {
-          "key": "B",
-          "text": "Video recordings of reactions"
-         },
-         {
-          "key": "C",
-          "text": "Written questionnaires"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-27",
-        "explanation": "Oliver suggests video recording their responses during the viewing in line 14, which Megan agrees with in line 15. Manual notes (A) and questionnaires (C) are ruled out in lines 12 and 13."
-       },
-       {
-        "number": 28,
-        "prompt": "What total duration have they agreed on for the advert reel?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Two minutes"
-         },
-         {
-          "key": "B",
-          "text": "Five minutes"
-         },
-         {
-          "key": "C",
-          "text": "Ten minutes"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-31",
-        "explanation": "In line 18, Oliver proposes a five-minute reel as the right balance. Ten minutes (C) is rejected in line 16 for causing loss of concentration, and two minutes (A) is rejected in line 17 as too short."
-       },
-       {
-        "number": 29,
-        "prompt": "What is the main objective of analysing the children's responses?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To measure how long children can pay attention"
-         },
-         {
-          "key": "B",
-          "text": "To determine which persuasive techniques work best"
-         },
-         {
-          "key": "C",
-          "text": "To compare responses of boys and girls"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-34",
-        "explanation": "In line 21, Megan states the goal is identifying which persuasive techniques are most effective. Attention span (A) and gender comparison (C) are not chosen goals."
-       },
-       {
-        "number": 30,
-        "prompt": "What is the final deadline for submitting the research proposal?",
-        "options": [
-         {
-          "key": "A",
-          "text": "14th November"
-         },
-         {
-          "key": "B",
-          "text": "18th November"
-         },
-         {
-          "key": "C",
-          "text": "21st November"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-37",
-        "explanation": "In line 24, Oliver clarifies that the updated deadline on the portal is the 18th of November. 14th November (A) was the original date mentioned, and 21st November (C) was an earlier extension that was changed."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about the formation and structure of coral reefs.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-18-1/part4-wdh1dcUb95LIGREVhISweogCpKyKrv.mp3",
-     "duration": 350.95,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 33.25,
-      "p4-01": 39.33,
-      "p4-02": 79.13,
-      "p4-03": 115.31,
-      "p4-04": 152.27,
-      "p4-05": 180,
-      "p4-06": 208.39,
-      "p4-07": 233.49,
-      "p4-08": 260.38,
-      "p4-09": 286.1,
-      "p4-10": 312.66,
-      "p4-n3": 336.17
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 31–33",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 31,
-        "prompt": "What are corals primarily composed of?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Marine plants that undergo photosynthesis."
-         },
-         {
-          "key": "B",
-          "text": "Colonies of small living creatures called polyps."
-         },
-         {
-          "key": "C",
-          "text": "Inanimate rock structures formed by mineral deposits."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that although people assume corals are plants or rocks, they 'are actually colonies of tiny living animals called polyps'."
-       },
-       {
-        "number": 32,
-        "prompt": "Which material forms the hard skeleton of reef-building corals?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Calcium carbonate"
-         },
-         {
-          "key": "B",
-          "text": "Silica"
-         },
-         {
-          "key": "C",
-          "text": "Aragonite"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer explicitly mentions that 'each polyp secretes a tough outer skeleton made of calcium carbonate', while silica and aragonite are mentioned as materials used by other marine organisms."
-       },
-       {
-        "number": 33,
-        "prompt": "According to Darwin's theory, what causes the transition from fringing reefs to atolls?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A global rise in sea levels."
-         },
-         {
-          "key": "B",
-          "text": "The gradual sinking of volcanic islands."
-         },
-         {
-          "key": "C",
-          "text": "Changes in oceanic temperature."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer explains that while earlier researchers believed sea levels rose, Darwin recognised that 'the gradual sinking of oceanic islands was the primary driving force behind this sequence'."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 34–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Stages and Conditions of Coral Reef Formation",
-      "lines": [
-       "## Stages of Reef Evolution",
-       "A fringing reef forms directly along the {34} of an island.",
-       "As the island subsides, a {35} is formed between the reef and the land.",
-       "An atoll is created when the island is completely submerged, leaving a {36} reef.",
-       "## Environmental Requirements",
-       "Corals require water temperatures that do not drop below 18°C, making {37} oceans ideal.",
-       "Corals are seldom found at depths below 50 metres because of a lack of {38}",
-       "Excessive {39} can block light and smother coral polyps.",
-       "Moderate waves supply polyps with essential nutrients and {40}"
-      ],
-      "questions": [
-       {
-        "number": 34,
-        "answer": [
-         "coastline"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer states that a fringing reef 'develops directly along the coastline of a newly formed volcanic island'."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "lagoon"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer notes that as the island sinks, the growing expanse of water 'forms a lagoon, which becomes a key feature defining a barrier reef'."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "ring-shaped"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker mentions that after the island sinks completely, 'What remains is a ring-shaped reef structure surrounding a central expanse of water.'"
-       },
-       {
-        "number": 37,
-        "answer": [
-         "tropical"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer says reef corals are primarily found in 'tropical oceans where the water remains consistently warm'."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "sunlight",
-         "light"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer explains that corals are rarely found deeper than 50 metres because deeper waters absorb too much 'sunlight' for algae to generate energy."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "sediment"
-        ],
-        "ref": "p4-09",
-        "explanation": "The speaker notes that clear water free from excessive 'sediment' is required, as high levels of particles block light and smother polyps."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "oxygen"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer states that waves bring 'a continuous supply of oxygen and essential nutrients to the colony'."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-18",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-18-2",
