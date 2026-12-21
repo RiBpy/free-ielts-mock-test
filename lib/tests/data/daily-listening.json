@@ -1626,6 +1626,1608 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-21-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 21 December 2026",
+  "summary": "Booking a Minibus for a School Trip · City Cycle-Hire Scheme · Presentation on the History of Public Parks · Volcanic Soils and Agriculture",
+  "questionCount": 40,
+  "durationMinutes": 24,
+  "durationLabel": "About 22 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1A",
+   "2D",
+   "3D",
+   "4C"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-21-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a woman calling a rental company to book a minibus for a school trip. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Good morning, Lakeside Bus Rentals. Caleb speaking. How can I help you today?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Hi Caleb. I'd like to book a minibus for a high school trip coming up next month.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Certainly! I can take your booking right now. May I have your full name first?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Yes, it's Allison Valenzuela. That's V-A-L-E-N-Z-U-E-L-A.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Great, thank you Allison. And what is your cell phone number, just in case we need to text you updates?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Sure, my cell is 555-0149. Oh, wait, that's my old home phone! My cell phone is actually 555-0182.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Got it. 555-0182. Now, what date will you be needing the minibus?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We originally planned for October 12th, but the museum was fully booked, so we changed it to October 14th.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "October 14th, perfect. And how many passengers will be traveling in total?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We'll have 16 students and 2 teachers, so 18 people altogether.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Okay, we have a 20-seater minibus available for that date. Where will the vehicle be picked up?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Please pick us up at the school main entrance on Elm Street.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Is that E-L-M Street?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Yes, that's correct.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Great. And what time would you like the driver to arrive at Elm Street?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We need to leave by nine o'clock, so could the driver arrive at eight forty-five?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Not a problem at all. Eight forty-five it is.",
+       "voice": "am_eric"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Now, regarding the rate, the standard rental fee for that size bus is $350 per day.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Does that include insurance and fuel?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Insurance is included in the base rate, but fuel is extra. We also offer an optional GPS unit for $15.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "We won't need the GPS, but we definitely need a child booster seat for a staff member's child who is coming along.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "No problem, we can provide a seat for an extra $10.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "That sounds good. What about the deposit?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "We require a $50 deposit at the time of booking, which is refundable if canceled up to 48 hours in advance.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Okay. Can I pay the deposit using a credit card?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Caleb",
+       "gender": "male",
+       "text": "Yes, we accept all major credit cards. You can also pay the remaining balance in cash on the morning of the trip.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Allison",
+       "gender": "female",
+       "text": "Perfect. I'll pay the deposit by card right now.",
+       "voice": "af_kore"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a manager explaining a new city cycle-hire scheme. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Good morning, everyone, and welcome to the city center transportation update. Today I'm excited to introduce our new public cycle-hire scheme, designed to make traveling around downtown easier and more sustainable. Let's start with our hub at Central Station. While we initially considered placing it inside the main concourse, it's actually located directly next to the taxi stand just outside the east exit, making transfers seamless.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Moving on to the Riverside Park hub, many commuters expected this to be situated by the north gate. However, to help park visitors access the river trails immediately, we've installed the bike racks right beside the main entrance on Fifth Street.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Next up is the University Campus hub. Although the student union building was suggested as a primary spot, the site chosen is right behind the main library, where there is ample space for expansion in the future.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "For those heading to the Shopping Mall, please note that the bike docking station isn't near the food court as originally printed in our draft flyers. It has been set up adjacent to the underground parking garage entrance for safety reasons.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Finally, the hub at the Financial District is often assumed to be right by the subway station, but space was restricted there. Instead, you'll find the dock positioned opposite the city hall plaza.",
+       "voice": "af_aoede"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Now, let's talk about pricing and memberships for the new scheme. If you plan to use the bikes regularly, our annual pass is the most economical choice. While a single ride costs three dollars and a daily pass is eight dollars, the yearly membership costs just seventy-five dollars.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "To register for a membership, you will need to download our smartphone app. During registration, you will be prompted to enter your local home postal details, specifically your zip code, to verify residency and unlock local discount rates.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "In terms of safety requirements, every bike is equipped with front and rear lights, as well as an electronic bell. While wearing a helmet is strongly recommended for all riders, state law only mandates them for riders under eighteen years of age.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "We are also introducing several special features for members this season. Members can unlock a bike using a contactless cell phone payment system or a smart card. Additionally, members receive thirty minutes of free riding time per trip and can reserve a bike up to fifteen minutes in advance through the app.",
+       "voice": "af_aoede"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two students, Justin and Spencer, talking about a presentation on the history of public parks. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Hey Spencer, have you had a chance to look over our notes for the presentation on urban green spaces?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "I have, Justin. I was thinking we should start by discussing why municipal leaders in the nineteenth century felt so strongly about building public parks.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Right. A lot of historians argue it was primarily about improving public health during rapid industrialization, while others focus on urban aesthetics.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "True, but when you look at city council records from that period, the main driver was actually to provide a safe space that would encourage social harmony across different social classes.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "That makes sense. Now, regarding Central Park in New York, what key aspect should we highlight?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Well, most people know about Frederick Law Olmsted's design aesthetic, and many talk about the massive engineering involved in moving millions of tons of soil.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Yeah, but the really groundbreaking feature was the traffic circulation system, which separated pedestrians, horse carriages, and commercial delivery vehicles onto different road levels.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Good point. Let's make that our main takeaway for Central Park. Next, what about the nineteenth-century trend of converting private estates into public grounds?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "I noticed that initially, working-class residents were reluctant to use them because the former aristocratic rules of conduct were still strictly enforced by guards.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Exactly. They weren't deterred by high admission charges or long travel distances, but rather by the rigid decorum expected of visitors.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Finally, for the slide on park maintenance costs, how should we summarize the economic research?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Well, some early reports claimed parks reduced municipal revenue by taking land off the tax rolls, but later data proved that nearby property values surged so much that city property tax collections actually increased overall.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Great, so proximity to green space ended up generating net tax income for the local government.",
+       "voice": "am_fenrir"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Now let's go over the specific historical park projects we need to cover in the second half of our presentation.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Sure. First on the list is Birkenhead Park near Liverpool.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Ah, the world's first publicly funded civic park. What stands out about it?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Well, it directly inspired the design standards for major public parks built across North America later that century.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Right, so its influence on overseas city developments was huge.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Next is Mount Royal Park in Montreal. What should we mention there?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "That project was remarkable for how citizens actively campaigned to prevent real estate developers from clearing the forest on the mountain top.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Ah yes, early civic activism saved the natural woodland.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Then there's the Emerald Necklace park system in Boston.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "That was brilliant because it linked several distinct neighborhoods together through a continuous green corridor.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Exactly, connecting fragmented urban communities was its defining achievement.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "What about Golden Gate Park in San Francisco?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Engineers had to overcome extreme environmental challenges by planting specialized grasses to stabilize the shifting sand dunes before trees could grow.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Right, transforming barren sandy terrain into lush woodland was an incredible feat.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "Next is Parc des Buttes-Chaumont in Paris.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Oh, that's a classic example of converting an industrial wasteland-it was built on an abandoned gypsum quarry and landfill site.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "It completely redeveloped heavily polluted industrial ground into scenic landscape.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-31",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "And finally, modern Minneapolis park system.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-32",
+       "speaker": "Spencer",
+       "gender": "male",
+       "text": "The key feature there was the early city ordinance ensuring that every resident lived within a short ten-minute walk of green space.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-33",
+       "speaker": "Justin",
+       "gender": "male",
+       "text": "Yes, guaranteeing equal geographical access for the entire population was revolutionary.",
+       "voice": "am_fenrir"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about volcanoes and the nutrient-rich soils they create. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are exploring the relationship between volcanic activity and agriculture. When people think of volcanoes, they often imagine destructive lava flows and hazardous ash clouds. However, volcanic eruptions also generate some of the world's most fertile environments. Over thousands of years, weathering processes transform solid volcanic deposits into extremely rich agricultural soil. In classification systems, these unique earth formations are formally referred to as andisols, a term derived from Japanese terminology for dark soil. They cover roughly one percent of the planet's surface, yet support a significantly larger percentage of global crop production.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Let us examine the key mineral components that make these soils so beneficial. Volcanic ash contains high levels of phosphorus, potassium, and magnesium. However, the most vital element provided by basaltic rock is iron, which essential plant enzymes require for growth. While nitrogen is also present in mature soils through organic matter accumulation, it is the immediate release of metallic minerals from disintegrating volcanic glass that accelerates plant development.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Another physical advantage of volcanic soil is its distinct structural quality. Unlike heavy clay soils that become easily waterlogged, volcanic soil retains moisture while maintaining exceptional drainage. Water travels efficiently through its tiny spaces, or pores, which prevents roots from rotting. Farmers in drier regions value this property because it reduces the need for constant artificial irrigation during long summer droughts.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Now, let us turn to specific geographic examples around the world. In Southern Europe, Mount Vesuvius has shaped the farming tradition of the surrounding region for millennia. While many tourist guides emphasize the famous grape vineyards of the slopes, the lowland plains enriched by historical ash deposits are globally famous for growing high-quality tomatoes. The mineral content of the soil gives these vegetables a distinct sweetness that cannot be easily replicated elsewhere.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Moving to Central America, the volcanic highlands of Guatemala offer ideal conditions for specialty agriculture. Farmers initially tried growing standard grain crops on the terraced hillsides, but found that coffee plants thrived far better in the cool, elevated environment. The porous volcanic earth retains essential nutrients, producing beans that are highly prized in international markets.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In Southeast Asia, the island of Java in Indonesia relies heavily on its active volcanic landscape to support an extremely dense population. The continuous deposition of fresh ash provides an ongoing supply of minerals. This enables farmers to harvest crops of rice up to three times a year on the same plot, a yield that would quickly exhaust standard agricultural lands in other tropical areas.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "However, farming in volcanic regions comes with severe challenges. The most immediate risk to farmers is not necessarily flowing lava, which usually moves slowly enough for evacuation. Instead, explosive eruptions frequently generate dense clouds of ash that block sunlight for weeks. This sudden lack of light can cause widespread damage to crops before any physical burial even occurs.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Furthermore, the chemical composition of volcanic deposits can pose long-term hazards. While small amounts of mineral dust enrich the ground, thick layers of fresh ash often contain excessive amounts of sulfur. This makes the earth temporarily toxic by drastically raising the acidity of the topsoil, requiring years of natural rain leaching before regular planting can resume safely.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To mitigate these hazards, modern agricultural researchers use advanced technology to monitor land conditions. Satellite monitoring helps track vegetation health, but ground-based sensors are crucial for measuring soil gas emissions. Rising levels of carbon dioxide released through the earth can signal impending underground activity long before physical tremors are registered.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Finally, sustainable management of volcanic agricultural zones relies on traditional community knowledge combined with science. Soil conservationists encourage local farmers to construct terraced fields along steep volcanic slopes. This technique prevents severe erosion during heavy tropical rainstorms, preserving the precious upper layer of nutrient-rich earth for future generations of growers.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A phone call between a customer and a vehicle rental company employee regarding a minibus booking for a school outing.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-21-2/part1-2ghn7b5NzID3aIXuWukb65vB6mn1wT.mp3",
+     "duration": 236.08,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 24.43,
+      "p1-01": 29.95,
+      "p1-02": 35.28,
+      "p1-03": 41.43,
+      "p1-04": 46.38,
+      "p1-05": 51.75,
+      "p1-06": 58.2,
+      "p1-07": 71.48,
+      "p1-08": 77.9,
+      "p1-09": 86.43,
+      "p1-10": 92.25,
+      "p1-11": 98.07,
+      "p1-12": 104.4,
+      "p1-13": 109.22,
+      "p1-14": 111.97,
+      "p1-15": 114.32,
+      "p1-16": 119.05,
+      "p1-17": 125.25,
+      "p1-n3": 130.55,
+      "p1-n4": 148.75,
+      "p1-18": 154.37,
+      "p1-19": 161.37,
+      "p1-20": 164.75,
+      "p1-21": 172.95,
+      "p1-22": 181.77,
+      "p1-23": 186.6,
+      "p1-24": 190.07,
+      "p1-25": 198.4,
+      "p1-26": 202.82,
+      "p1-27": 210.4,
+      "p1-n5": 216.22
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Minibus Booking Form",
+      "lines": [
+       "Customer surname: {1}",
+       "Cell phone number: {2}",
+       "Date of trip: October {3}",
+       "Number of passengers: {4}",
+       "Pickup location: {5} Street",
+       "Pickup time: {6} a.m."
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Valenzuela"
+        ],
+        "ref": "p1-04",
+        "explanation": "Allison spells her surname V-A-L-E-N-Z-U-E-L-A after stating her first name."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "555-0182"
+        ],
+        "ref": "p1-06",
+        "explanation": "Allison initially gives 555-0149 (her old home phone) before correcting herself to 555-0182."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "14",
+         "14th",
+         "fourteenth"
+        ],
+        "ref": "p1-08",
+        "explanation": "The trip was originally planned for October 12th, but was moved to October 14th due to museum availability."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "18",
+         "eighteen"
+        ],
+        "ref": "p1-10",
+        "explanation": "There are 16 students and 2 teachers, making 18 passengers total (the 20-seater is the bus size)."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "Elm"
+        ],
+        "ref": "p1-12",
+        "explanation": "Allison specifies the school main entrance on Elm Street."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "8.45",
+         "8:45"
+        ],
+        "ref": "p1-16",
+        "spokenDifferently": true,
+        "explanation": "They leave at nine o'clock, so the pickup driver should arrive at eight forty-five."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Payment and Rental Details",
+      "lines": [
+       "## Cost breakdown",
+       "Base rental rate includes standard {7}",
+       "Additional requested item: booster {8}",
+       "## Terms and conditions",
+       "Deposit required upon booking: $ {9}",
+       "Deposit payment method: credit {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "insurance"
+        ],
+        "ref": "p1-20",
+        "explanation": "Caleb mentions insurance is included in the daily rate, while fuel is extra."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "seat"
+        ],
+        "ref": "p1-21",
+        "explanation": "Allison declines the GPS ($15) and requests a child booster seat ($10)."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "50",
+         "fifty"
+        ],
+        "ref": "p1-18",
+        "explanation": "Caleb states that a $50 deposit is required upon booking."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "card"
+        ],
+        "ref": "p1-25",
+        "explanation": "Allison asks if she can pay the deposit by credit card, and Caleb confirms they accept credit cards, while cash is for the remaining balance."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a manager explaining a new city cycle-hire scheme.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-21-2/part2-e5oeARfneb6jbPLr16edlVuRVWB3Qo.mp3",
+     "duration": 242.4,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 24.33,
+      "p2-01": 30.28,
+      "p2-02": 61.24,
+      "p2-03": 78.01,
+      "p2-04": 92.38,
+      "p2-05": 107.98,
+      "p2-n3": 123.1,
+      "p2-n4": 141.03,
+      "p2-06": 146.98,
+      "p2-07": 166.22,
+      "p2-08": 182.94,
+      "p2-09": 199.91,
+      "p2-n5": 222.62
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "What is the location of each bike hub? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
+      "optionsTitle": "Locations",
+      "options": [
+       {
+        "key": "A",
+        "text": "next to the taxi stand"
+       },
+       {
+        "key": "B",
+        "text": "beside the main entrance"
+       },
+       {
+        "key": "C",
+        "text": "near the food court"
+       },
+       {
+        "key": "D",
+        "text": "behind the main library"
+       },
+       {
+        "key": "E",
+        "text": "adjacent to the underground parking garage entrance"
+       },
+       {
+        "key": "F",
+        "text": "inside the main concourse"
+       },
+       {
+        "key": "G",
+        "text": "opposite the city hall plaza"
+       }
+      ],
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Central Station hub",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-01",
+        "explanation": "Kaitlyn states that while they initially considered inside the main concourse (F distractor), the hub is actually located directly next to the taxi stand (A)."
+       },
+       {
+        "number": 12,
+        "prompt": "Riverside Park hub",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Kaitlyn mentions people expected it by the north gate, but the bike racks are installed right beside the main entrance (B)."
+       },
+       {
+        "number": 13,
+        "prompt": "University Campus hub",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-03",
+        "explanation": "The student union was suggested, but the chosen site is right behind the main library (D)."
+       },
+       {
+        "number": 14,
+        "prompt": "Shopping Mall hub",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-04",
+        "explanation": "It is not near the food court (C distractor) as printed in draft flyers; it is adjacent to the underground parking garage entrance (E)."
+       },
+       {
+        "number": 15,
+        "prompt": "Financial District hub",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-05",
+        "explanation": "It is not by the subway station due to space, but positioned opposite the city hall plaza (G)."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 16–18",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 16,
+        "prompt": "How much does the annual membership cost?",
+        "options": [
+         {
+          "key": "A",
+          "text": "$3"
+         },
+         {
+          "key": "B",
+          "text": "$8"
+         },
+         {
+          "key": "C",
+          "text": "$75"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-06",
+        "explanation": "Single rides are $3 and daily passes are $8, but the yearly membership is $75."
+       },
+       {
+        "number": 17,
+        "prompt": "What information must users provide when registering on the app?",
+        "options": [
+         {
+          "key": "A",
+          "text": "their zip code"
+         },
+         {
+          "key": "B",
+          "text": "their driver's license number"
+         },
+         {
+          "key": "C",
+          "text": "their credit card security code"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-07",
+        "explanation": "The speaker explicitly states that users must enter their local home postal details, specifically their zip code."
+       },
+       {
+        "number": 18,
+        "prompt": "Who is required by law to wear a helmet while riding?",
+        "options": [
+         {
+          "key": "A",
+          "text": "all cyclists"
+         },
+         {
+          "key": "B",
+          "text": "cyclists under 18 years old"
+         },
+         {
+          "key": "C",
+          "text": "first-time users only"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "Helmets are recommended for all, but state law only mandates them for riders under eighteen years of age."
+       }
+      ]
+     },
+     {
+      "id": "g2-3",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 19–20",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO special benefits are offered to scheme members?",
+      "select": 2,
+      "numbers": [
+       19,
+       20
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Free helmet rental with every ride"
+       },
+       {
+        "key": "B",
+        "text": "30 minutes of free ride time per trip"
+       },
+       {
+        "key": "C",
+        "text": "Free repairs at any partner bike shop"
+       },
+       {
+        "key": "D",
+        "text": "Reserving a bike up to 15 minutes in advance"
+       },
+       {
+        "key": "E",
+        "text": "Unlimited free rides on weekends"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p2-09",
+      "explanation": "Kaitlyn explicitly mentions that members receive thirty minutes of free riding time per trip (B) and can reserve a bike up to fifteen minutes in advance through the app (D). Free helmet rental, bike repairs, and free weekend rides are not mentioned as member benefits.",
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two students, Justin and Spencer, are discussing their upcoming presentation on the history of public parks.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-21-2/part3-zdu3o8P2fUW7YGdG8vxcEC81mUMJ9Y.mp3",
+     "duration": 336.35,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 26.9,
+      "p3-01": 33.17,
+      "p3-02": 40.13,
+      "p3-03": 49.6,
+      "p3-04": 60.73,
+      "p3-05": 71.88,
+      "p3-06": 78.77,
+      "p3-07": 88.82,
+      "p3-08": 101.17,
+      "p3-09": 111.12,
+      "p3-10": 122.5,
+      "p3-11": 131.8,
+      "p3-12": 139.1,
+      "p3-13": 152.97,
+      "p3-n3": 161.92,
+      "p3-n4": 180.45,
+      "p3-14": 186.52,
+      "p3-15": 194.25,
+      "p3-16": 198.9,
+      "p3-17": 204.35,
+      "p3-18": 212.9,
+      "p3-19": 217.97,
+      "p3-20": 223.52,
+      "p3-21": 233.02,
+      "p3-22": 237.95,
+      "p3-23": 242.32,
+      "p3-24": 249.85,
+      "p3-25": 255.57,
+      "p3-26": 259.57,
+      "p3-27": 269.97,
+      "p3-28": 276.52,
+      "p3-29": 280.37,
+      "p3-30": 289.62,
+      "p3-31": 295.58,
+      "p3-32": 299.55,
+      "p3-33": 307.73,
+      "p3-n5": 316.45
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–24",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What primary motivation for creating early public parks do the students agree on?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Enhancing physical health among factory workers"
+         },
+         {
+          "key": "B",
+          "text": "Fostering social cohesion among urban residents"
+         },
+         {
+          "key": "C",
+          "text": "Beautifying overcrowded industrial neighborhoods"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-04",
+        "explanation": "Spencer points out that city council records show the main driver was to provide a safe space that would encourage social harmony across different social classes, which Justin agrees with."
+       },
+       {
+        "number": 22,
+        "prompt": "What aspect of New York's Central Park do the students decide to focus on?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The innovative layout of its transportation pathways"
+         },
+         {
+          "key": "B",
+          "text": "The artistic style of its chief designer"
+         },
+         {
+          "key": "C",
+          "text": "The extensive earth-moving work required for construction"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-07",
+        "explanation": "Justin emphasizes that the groundbreaking feature was the traffic circulation system separating pedestrians, carriages, and commercial vehicles, which Spencer agrees to make their main takeaway."
+       },
+       {
+        "number": 23,
+        "prompt": "According to the students, why did working-class people hesitate to visit converted private estates?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The entrance fees were unaffordable."
+         },
+         {
+          "key": "B",
+          "text": "The parks were located too far from city centers."
+         },
+         {
+          "key": "C",
+          "text": "The strict standards of behavior made them uncomfortable."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-10",
+        "explanation": "Spencer states that visitors were deterred by the rigid decorum expected of them, rather than high admission charges or long travel distances."
+       },
+       {
+        "number": 24,
+        "prompt": "What economic effect of urban parks do the students plan to highlight?",
+        "options": [
+         {
+          "key": "A",
+          "text": "They raised overall local property tax revenues."
+         },
+         {
+          "key": "B",
+          "text": "They reduced municipal spending on infrastructure."
+         },
+         {
+          "key": "C",
+          "text": "They decreased real estate values in adjacent areas."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-12",
+        "explanation": "Spencer explains that nearby property values surged so much that city property tax collections actually increased overall."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "What key feature do the students identify for each of the following public park projects? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionsTitle": "Key Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "It served as a prototype for international urban design."
+       },
+       {
+        "key": "B",
+        "text": "It was preserved through widespread public campaigning."
+       },
+       {
+        "key": "C",
+        "text": "It united several separated residential areas."
+       },
+       {
+        "key": "D",
+        "text": "It required techniques to overcome difficult soil conditions."
+       },
+       {
+        "key": "E",
+        "text": "It reclaimed a former industrial dumping ground."
+       },
+       {
+        "key": "F",
+        "text": "It guaranteed walking-distance access for all citizens."
+       },
+       {
+        "key": "G",
+        "text": "It relied entirely on private financial donations."
+       },
+       {
+        "key": "H",
+        "text": "It focused on preserving historic architectural ruins."
+       }
+      ],
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "Birkenhead Park",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-17",
+        "explanation": "Justin mentions that Birkenhead Park directly inspired design standards across North America, which Spencer summarizes as its influence on overseas developments."
+       },
+       {
+        "number": 26,
+        "prompt": "Mount Royal Park",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-20",
+        "explanation": "Spencer notes that citizens actively campaigned to stop real estate developers from clearing the forest."
+       },
+       {
+        "number": 27,
+        "prompt": "Emerald Necklace",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-23",
+        "explanation": "Justin points out that it linked several distinct neighborhoods together through a continuous green corridor."
+       },
+       {
+        "number": 28,
+        "prompt": "Golden Gate Park",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-26",
+        "explanation": "Spencer explains that engineers had to stabilize shifting sand dunes, overcoming extreme environmental/soil challenges."
+       },
+       {
+        "number": 29,
+        "prompt": "Parc des Buttes-Chaumont",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-28",
+        "explanation": "Justin notes it was built on an abandoned gypsum quarry and landfill site, converting an industrial wasteland."
+       },
+       {
+        "number": 30,
+        "prompt": "Minneapolis park system",
+        "answer": [
+         "F"
+        ],
+        "ref": "p3-31",
+        "explanation": "Spencer mentions a city ordinance ensuring every resident lived within a ten-minute walk of green space."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about volcanic soils and their agricultural benefits.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-21-2/part4-di6T92InUc2evCXlRV9ZH30uapDg4j.mp3",
+     "duration": 532.49,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 35.15,
+      "p4-01": 41.23,
+      "p4-02": 115.45,
+      "p4-03": 166.48,
+      "p4-04": 214.69,
+      "p4-05": 262.65,
+      "p4-06": 304.22,
+      "p4-07": 348.88,
+      "p4-08": 391.02,
+      "p4-09": 432.21,
+      "p4-10": 472.8,
+      "p4-n3": 517.71
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Volcanic Soils and Agriculture Notes",
+      "lines": [
+       "## General Characteristics",
+       "Volcanic soils are scientifically known as {31}.",
+       "Basaltic rocks release key minerals, especially {32}, which aids plant enzyme growth.",
+       "The structure of the soil provides excellent moisture retention and {33}.",
+       "## Global Examples",
+       "The volcanic region near Mount Vesuvius is famous for growing {34}.",
+       "In Guatemala, volcanic highlands are particularly suitable for cultivation of {35}.",
+       "Frequent ash deposits in Java allow farmers to harvest {36} multiple times per year.",
+       "## Agricultural Hazards",
+       "Eruptions create heavy ash clouds that restrict {37}, harming plants.",
+       "High concentrations of {38} in fresh ash can make the soil overly acidic.",
+       "## Management and Monitoring",
+       "Ground sensors measure volcanic {39} to detect early volcanic activity.",
+       "Building {40} fields on slopes helps prevent soil erosion."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "andisols"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that these soils are formally referred to as 'andisols'."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "iron"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker notes that while phosphorus and potassium are present, the most vital element provided by basaltic rock is 'iron'."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "drainage"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker mentions that volcanic soil retains moisture while maintaining exceptional 'drainage'."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "tomatoes"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer contrasts vineyards with the lowland plains famous for growing 'tomatoes'."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "coffee"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer notes that farmers tried standard grains but found 'coffee' plants thrived far better."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "rice"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker explains that fresh ash allows farmers to harvest 'rice' up to three times a year."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "sunlight"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer points out that explosive eruptions generate ash clouds that block 'sunlight'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "sulfur",
+         "sulphur"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer explains that fresh ash contains excessive amounts of 'sulfur' (or sulphur), increasing topsoil acidity."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "gas"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker mentions ground-based sensors are used for measuring soil 'gas' emissions."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "terraced"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer describes how local farmers are encouraged to construct 'terraced' fields along steep slopes."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-21",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-20-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 20 December 2026",
@@ -4916,1666 +6518,6 @@
    }
   ],
   "daily": "2026-12-20",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-19-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 19 December 2026",
-  "summary": "Booking a Pottery Course · Hospital Volunteer Program · Recycled Materials in Fashion Project · Glass Manufacturing and Recycling",
-  "questionCount": 40,
-  "durationMinutes": 23,
-  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1A",
-   "2D",
-   "3C",
-   "4B"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-19-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between a customer and a studio administrator about booking a pottery course for beginners. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Good morning, Clayworks Pottery Studio. Derek speaking. How can I help you?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Hi Derek, I'd like to sign up for your beginner pottery course starting next month.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Wonderful. I just need to take down some details for the registration form. Could I have your full name, please?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Sure, it's Jordan Valenzuela. That's V-A-L-E-N-Z-U-E-L-A.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Thank you, Jordan. And what is the best contact phone number for you?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "You can reach me on my cell phone at 555-0149. Oh, wait, that's my old number. My current cell phone is 555-0194.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Got it, 555-0194. And your home address?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "It's 428 Crestview Drive, Apartment 4B.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Great. Now, we have two different beginner options available next month. Are you interested in the weekend workshop or the evening class?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "I prefer the evening class, please.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Perfect. That one starts on October twelfth. We also have a session starting on October nineteenth, but that one is already full.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "October twelfth works great for me.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "The class starts promptly at seven o'clock in the evening, so we ask everyone to arrive by six forty-five.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Okay, so quarter to seven arrival.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "That's right. As for the tuition fee, the full price is one hundred and eighty dollars, but if you pay today, we offer an early registration rate of one hundred and fifty dollars.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "That sounds good, I'll pay today to get the discount.",
-       "voice": "af_kore"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Now, let me give you some quick details about what you need to bring and what to expect on the first day.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Great, I was wondering about that.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "All clay and tools are provided in the studio, so you don't need to purchase any equipment. However, clay can get quite messy, so we ask all students to bring an apron.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Okay, I'll make sure to bring one.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "Also, please wear sturdy shoes. Open-toed footwear like sandals is not allowed in the workshop area for safety reasons.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Understood. Is there anything specific we'll be making during the course?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "During the first few sessions, you'll practice basic techniques by shaping a bowl. Later in the term, you can move on to making items like mugs and vases.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Sounds fun! Where is the studio located exactly?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Derek",
-       "gender": "male",
-       "text": "We're located on the ground floor. When you arrive, please use the side entrance near the parking lot rather than the main front door.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Jordan",
-       "gender": "female",
-       "text": "Okay, side entrance by the parking lot. Thanks for all your help!",
-       "voice": "af_kore"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a volunteer coordinator named Kevin giving an orientation talk about a new hospital volunteer program. First, you have some time to look at questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Hello, everyone, and welcome to Fairview Medical Center. My name is Kevin, and I coordinate our volunteer services. Before we tour the facility, I want to outline several distinct roles currently available across our different hospital departments.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Let us start with the Welcome Desk near the main entrance. We previously had volunteers simply handing out site maps, but now your primary duty will be showing visitors directly to treatment wards so they do not get lost in our corridors.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Next up is the Mobile Book Cart, which circles through the inpatient floors every weekday. Many people assume volunteers choose the reading materials, but staff librarians handle cataloging; your job is purely about chatting with patients and offering some friendly company while they browse.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Then we have the Outpatient Pharmacy, which can get extremely hectic during peak afternoon hours. While licensed technicians dispense medications, volunteers are tasked with organizing and updating patient prescription files to keep things running efficiently.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Another area is the Pediatric Activity Room in the south wing. People often ask whether volunteers prepare art materials or clean toys, but actually, the hospital has assigned volunteers here to keep an eye on safety and monitor behavior while kids play.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Finally, we have the Discharge Lounge, where patients wait for their rides home after being formally released. Although nurses take care of medical checkouts, volunteers are responsible for packaging up personal possessions that were stored during a patient's stay.",
-       "voice": "am_puck"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Now, let us discuss some key requirements and scheduling rules for joining the team. Regarding time commitments, while we used to ask for eight hours weekly, we now require everyone to complete a minimum of four hours each week for at least six consecutive months.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "As for your clothing, the hospital provides a burgundy polo shirt with our center's emblem, free of charge. You will need to wear your own beige or black trousers, and we strictly require closed-toe footwear with rubber soles rather than casual leather shoes or sandals.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Before you begin your first shift, there is a mandatory health screening. Although an annual influenza shot is recommended, the only non-negotiable immunization step is a two-step tuberculosis skin test, which our staff clinic performs at no cost to you.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "Finally, we like to ensure our volunteers feel appreciated, so we offer a range of perks. You might have heard rumors about free parking in the main garage, but unfortunately, we can only offer a discounted monthly pass for that area.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p2-11",
-       "speaker": "Kevin",
-       "gender": "male",
-       "text": "However, whenever you complete a shift of four hours or more, you receive a voucher for a complimentary meal in the staff cafeteria. In addition, all active volunteers are eligible for free admission to wellness workshops held in our fitness center.",
-       "voice": "am_puck"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Taylor and Nolan, discussing their research project on how fashion brands use recycled materials. First, you have some time to look at questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Hi Nolan, let's review our presentation slides on how modern clothing brands are incorporating recycled textiles.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Sounds good, Taylor. I think we should start by focusing on what surprised us most during our initial background research.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Right. I expected consumer demand to be the main factor, but actually, corporate public relations strategies didn't seem to drive real innovation either.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Yeah, what really stood out was how strict new federal waste regulations forced companies to change their production methods. That shifted everything.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Exactly. And another major element was the recent sharp rise in raw fabric prices, which made using discarded garments much more cost-effective.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "True. People often assume celebrity endorsements or retail discounts played a role, but the data showed those had almost no long-term effect.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Now, regarding the case study on EcoThread's new denim line, what key findings should we present?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Well, they initially claimed their supply chain transparency was revolutionary, but our analysis proved that was pretty standard across the industry.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "That's true. However, their technique for standardizing fiber strength from mixed garments was impressive. It dramatically reduced fabric tearing during weaving.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Also, their innovative water purification system cut total processing water consumption by over forty percent compared to traditional methods.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Right. We should mention their overall production costs didn't decrease as expected, nor did their shipping speed improve, but those technical breakthroughs were remarkable.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Agreed. Let's make sure those two points are highlighted in our summary slide.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Let's plan the remaining tasks for finishing our project report.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Great. What about the section comparing synthetic polyester and organic cotton recycling?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "I can handle writing that whole section myself tonight so you don't have to worry about it.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Thanks! Next is analyzing the consumer survey data from the mall study.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Since we both collected half the responses, let's clean the dataset together in the campus library tomorrow morning.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Perfect. Now, what should we do about the interview transcript with the supply manager?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "I listened to the recording, but the technical jargon is tricky. Could you take care of summarizing his key points?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Sure, I'll extract the main quotes and write up a concise summary by Thursday.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Awesome. Then there's the infographic showing the life cycle of recycled nylon.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "I attempted to sketch it out, but my graphic software skills are pretty basic.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Don't worry, I'm comfortable using design tools, so I'll create the final diagram.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Great. What about editing the literature review section?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "We've both added notes to it, so we should sit down together after class to refine the final draft.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Sounds good. Lastly, who is going to draft the final slides for our oral presentation?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "I can format the layout, but maybe you should outline the main bullet points first?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Nolan",
-       "gender": "male",
-       "text": "Actually, why don't we do the slide deck side by side so we make sure we agree on every slide?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "That makes sense. We'll work on the presentation slides together right after reviewing the literature draft.",
-       "voice": "af_bella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture about the manufacturing and recycling of glass. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today, we are going to look at one of the most versatile materials in human history: glass. Naturally occurring glass, such as obsidian, was used by early humans for tools, but manufactured glass appeared much later. While ancient legends suggest Phoenician sailors accidentally invented glass on a beach, archaeological evidence indicates that genuine glassmaking actually originated in Mesopotamia around four thousand years ago, before rapidly spreading westward to Egypt.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Early manufactured glass vessels were luxury items reserved for royalty because the crafting process was so laborious. That changed radically in the first century BCE with the invention of the blowpipe by craftsmen along the Syrian coast. Rather than carving or casting solid blocks, artisans could now expand molten glass into delicate, hollow vessels in minutes. This breakthrough dramatically lowered production costs and transformed glass into an everyday household item throughout the Roman world.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Moving ahead to the modern industrial era, manufacturing methods evolved to produce flat glass for architectural windows. For centuries, sheet glass was made by spinning or rolling, which resulted in uneven surfaces and optical distortion. In the nineteen fifties, a British engineer devised the revolutionary float glass process. By pouring molten glass onto a bath of molten tin, manufacturers achieved a perfectly flat ribbon with uniform thickness and pristine clarity, eliminating the need for grinding and polishing.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Now, let us examine how commercial soda-lime glass is actually made today. The main raw ingredient is silica, which is ordinary sand, making up about seventy percent of the batch. However, pure silica has an exceptionally high melting point of over seventeen hundred degrees Celsius. To make commercial processing economically feasible, soda ash is added to act as a flux. This significantly reduces the melting point to around twelve hundred degrees, saving a vast amount of energy.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "While soda ash lowers the melting temperature, it creates a serious problem: the resulting substance is soluble in water. To counteract this, manufacturers introduce limestone into the mixture. The limestone acts as a stabilizer, ensuring the finished container will not deteriorate when exposed to moisture or liquid contents. In addition, chemical additives such as selenium or iron may be mixed in to impart a specific color to bottles, or eliminated entirely to preserve clarity.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "After thorough blending, the dry mixture enters a high-temperature furnace fueled by natural gas or electricity. Here, the ingredients liquefy at roughly fifteen hundred degrees Celsius. As the raw materials react, microscopic bubbles form within the molten batch. To prevent structural weakness and visible blemishes, manufacturers must ensure thorough refining. The furnace temperature is raised, causing the gaseous bubbles to expand, rise to the surface, and escape before the molten glass is shaped.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Once shaped by molds or rollers, the hot items face one more critical manufacturing phase: cooling. If glass cools unevenly or too quickly, internal stress builds up, causing the material to shatter spontaneously. To avoid this, objects pass through a long, temperature-controlled annealing oven called a lehr. Here, controlled heating and gradual cooling allow the molecular structure to settle evenly, providing the finished product with high strength and durability.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Let us turn now to the vital topic of sustainability and the recycling of glass containers. Unlike paper or plastic, glass can be recycled indefinitely without any loss in purity or quality. When containers arrive at a processing facility, they are first cleaned and sorted. Optical sorters remove contaminants like ceramics, porcelain, and metals, which can ruin a batch. The sorted containers are then crushed into small, uniform pieces known in the industry as cullet.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Utilizing cullet provides tremendous environmental benefits. Because crushed recycled glass melts at a much lower temperature than raw minerals, every ten percent of cullet added to the furnace reduces energy consumption by about three percent. Furthermore, this decreased thermal requirement results in lower greenhouse gas emissions from burning fuels. In modern bottling plants, cullet can constitute up to ninety-five percent of the total recipe, drastically cutting reliance on mined sand.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Despite these benefits, recycling facilities still face substantial challenges, primarily contamination from consumer collection streams. Items like windowpanes or Pyrex cookware contain different chemical compounds and melt at much higher temperatures, meaning even a small fragment can ruin an entire furnace batch. Furthermore, while container glass is readily reused, fine crushed glass that cannot be melted is often repurposed as an abrasive powder or incorporated into road construction as aggregate.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A phone call between a customer and a studio administrator about booking a pottery course.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part1-FpD9STrNNHVKDbh9HUnVPQqAXDqOsx.mp3",
-     "duration": 256.98,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 27.7,
-      "p1-01": 33.23,
-      "p1-02": 39.1,
-      "p1-03": 45.25,
-      "p1-04": 53.33,
-      "p1-05": 58.7,
-      "p1-06": 63.8,
-      "p1-07": 78.1,
-      "p1-08": 84.12,
-      "p1-09": 89.27,
-      "p1-10": 98.65,
-      "p1-11": 101.87,
-      "p1-12": 111.07,
-      "p1-13": 114.37,
-      "p1-14": 122.35,
-      "p1-15": 125.82,
-      "p1-16": 137.57,
-      "p1-n3": 143.07,
-      "p1-n4": 161.32,
-      "p1-17": 166.95,
-      "p1-18": 173.92,
-      "p1-19": 177,
-      "p1-20": 188.35,
-      "p1-21": 191.45,
-      "p1-22": 200.55,
-      "p1-23": 205.87,
-      "p1-24": 216.8,
-      "p1-25": 221.27,
-      "p1-26": 230.22,
-      "p1-n5": 237.1
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Beginner Pottery Course Registration Form",
-      "lines": [
-       "Last name: {1}",
-       "Cell phone number: {2}",
-       "Street address: 428 {3} Drive",
-       "Start date: October {4}",
-       "Arrival time: {5} p.m.",
-       "Discounted course fee: $ {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Valenzuela"
-        ],
-        "ref": "p1-04",
-        "explanation": "Jordan spells her surname letter by letter as V-A-L-E-N-Z-U-E-L-A."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "555-0194",
-         "5550194"
-        ],
-        "ref": "p1-06",
-        "explanation": "Jordan first gives her old number (555-0149) before correcting herself to 555-0194."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "Crestview"
-        ],
-        "ref": "p1-08",
-        "explanation": "Jordan gives her full address as 428 Crestview Drive, Apartment 4B."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "12",
-         "12th",
-         "twelfth"
-        ],
-        "ref": "p1-12",
-        "explanation": "Derek mentions that the October 19th class is full, so Jordan registers for the class starting on October 12th."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "6.45",
-         "6:45"
-        ],
-        "ref": "p1-14",
-        "spokenDifferently": true,
-        "explanation": "While the class begins at seven o'clock, Derek states that students need to arrive by six forty-five."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "150"
-        ],
-        "ref": "p1-16",
-        "spokenDifferently": true,
-        "explanation": "Derek states that the standard rate is $180, but the early registration rate paid today is $150."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Course Information and Preparation",
-      "lines": [
-       "## What to bring",
-       "Must bring an {7} for practical work",
-       "Must wear proper footwear (no {8} permitted)",
-       "## Course projects",
-       "First project will involve making a {9}",
-       "## Studio access",
-       "Access the studio via the {10} entrance"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "apron"
-        ],
-        "ref": "p1-19",
-        "explanation": "Derek explains that tools and clay are provided, but students must bring an apron because clay gets messy."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "sandals"
-        ],
-        "ref": "p1-21",
-        "explanation": "Derek specifies that open-toed shoes such as sandals are not allowed in the workshop."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "bowl"
-        ],
-        "ref": "p1-23",
-        "explanation": "Derek notes that students begin by shaping a bowl, while mugs and vases are made later."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "side"
-        ],
-        "ref": "p1-25",
-        "explanation": "Derek instructs Jordan to use the side entrance rather than the main front door."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A volunteer coordinator gives an orientation talk about opportunities at a community medical center.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part2-AvlmXyDzzWZwAKIBRKnjmzTPMemgf5.mp3",
-     "duration": 272.54,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 27.88,
-      "p2-01": 33.78,
-      "p2-02": 51.44,
-      "p2-03": 67.01,
-      "p2-04": 86.23,
-      "p2-05": 104.13,
-      "p2-06": 122.27,
-      "p2-n3": 141.44,
-      "p2-n4": 159.37,
-      "p2-07": 165.32,
-      "p2-08": 182.64,
-      "p2-09": 200.76,
-      "p2-10": 218.15,
-      "p2-11": 234.2,
-      "p2-n5": 252.77
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 11–15",
-      "instructions": "What responsibility does the speaker mention for each of the following volunteer roles? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
-      "optionsTitle": "Responsibilities",
-      "options": [
-       {
-        "key": "A",
-        "text": "guiding visitors to clinical areas"
-       },
-       {
-        "key": "B",
-        "text": "sorting donations of magazines"
-       },
-       {
-        "key": "C",
-        "text": "supervising children at play"
-       },
-       {
-        "key": "D",
-        "text": "keeping medical files in order"
-       },
-       {
-        "key": "E",
-        "text": "providing social interaction"
-       },
-       {
-        "key": "F",
-        "text": "preparing light refreshments"
-       },
-       {
-        "key": "G",
-        "text": "packing belongings for patients"
-       }
-      ],
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Welcome Desk",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-02",
-        "explanation": "Kevin explains that instead of just handing out maps, the primary role is 'showing visitors directly to treatment wards'."
-       },
-       {
-        "number": 12,
-        "prompt": "Mobile Book Cart",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-03",
-        "explanation": "Kevin says librarians manage books, while the volunteer's duty is 'chatting with patients and offering some friendly company'."
-       },
-       {
-        "number": 13,
-        "prompt": "Outpatient Pharmacy",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-04",
-        "explanation": "Kevin mentions that volunteers handle 'organizing and updating patient prescription files'."
-       },
-       {
-        "number": 14,
-        "prompt": "Pediatric Activity Room",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Kevin notes that rather than preparing craft items, volunteers are assigned to 'keep an eye on safety and monitor behavior while kids play'."
-       },
-       {
-        "number": 15,
-        "prompt": "Discharge Lounge",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-06",
-        "explanation": "Kevin explains that volunteers are responsible for 'packaging up personal possessions that were stored during a patient's stay'."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 16–18",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 16,
-        "prompt": "What is the minimum time commitment required for volunteers?",
-        "options": [
-         {
-          "key": "A",
-          "text": "four hours per week for six months"
-         },
-         {
-          "key": "B",
-          "text": "six hours per week for four months"
-         },
-         {
-          "key": "C",
-          "text": "eight hours per week for six months"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-07",
-        "explanation": "Kevin states that they used to require eight hours, but now need 'a minimum of four hours each week for at least six consecutive months'."
-       },
-       {
-        "number": 17,
-        "prompt": "Which item of clothing must volunteers provide themselves?",
-        "options": [
-         {
-          "key": "A",
-          "text": "a burgundy polo shirt"
-         },
-         {
-          "key": "B",
-          "text": "closed-toe rubber-soled shoes"
-         },
-         {
-          "key": "C",
-          "text": "a center identification badge"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-08",
-        "explanation": "The polo shirt is provided by the hospital, while volunteers must supply their own trousers and 'strictly require closed-toe footwear with rubber soles'."
-       },
-       {
-        "number": 18,
-        "prompt": "What medical requirement is mandatory before starting?",
-        "options": [
-         {
-          "key": "A",
-          "text": "an annual influenza vaccine"
-         },
-         {
-          "key": "B",
-          "text": "a complete physical examination"
-         },
-         {
-          "key": "C",
-          "text": "a tuberculosis skin screening"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-09",
-        "explanation": "Kevin says the flu shot is merely recommended, whereas the 'two-step tuberculosis skin test' is the non-negotiable requirement."
-       }
-      ]
-     },
-     {
-      "id": "g2-3",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 19–20",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO benefits are provided free of charge to active volunteers?",
-      "select": 2,
-      "numbers": [
-       19,
-       20
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "parking in the main facility garage"
-       },
-       {
-        "key": "B",
-        "text": "a meal voucher for shifts over four hours"
-       },
-       {
-        "key": "C",
-        "text": "access to hospital wellness workshops"
-       },
-       {
-        "key": "D",
-        "text": "specialized medical training certificates"
-       },
-       {
-        "key": "E",
-        "text": "prescription discounts at the pharmacy"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p2-11",
-      "explanation": "Kevin mentions in line 5 that volunteers get 'a voucher for a complimentary meal' (B) and 'free admission to wellness workshops' (C). In line 4, garage parking is only discounted, not free (ruling out A). Medical training certificates (D) and pharmacy discounts (E) are not offered as volunteer perks.",
-      "questions": []
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Taylor and Nolan, discussing their research project on how fashion brands use recycled materials.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part3-vHfprRQHHSRoKpT7nmbf0PrYRNPseJ.mp3",
-     "duration": 305.35,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 29.13,
-      "p3-01": 35.38,
-      "p3-02": 44.63,
-      "p3-03": 52.35,
-      "p3-04": 64.38,
-      "p3-05": 73.6,
-      "p3-06": 84.85,
-      "p3-07": 94.07,
-      "p3-08": 101.67,
-      "p3-09": 110.95,
-      "p3-10": 122.55,
-      "p3-11": 132.12,
-      "p3-12": 144.02,
-      "p3-n3": 150.55,
-      "p3-n4": 169.08,
-      "p3-13": 175.15,
-      "p3-14": 180.3,
-      "p3-15": 186.83,
-      "p3-16": 193.33,
-      "p3-17": 198.65,
-      "p3-18": 207.07,
-      "p3-19": 212.8,
-      "p3-20": 221.12,
-      "p3-21": 226.5,
-      "p3-22": 233.22,
-      "p3-23": 238.97,
-      "p3-24": 245.82,
-      "p3-25": 249.82,
-      "p3-26": 257.22,
-      "p3-27": 263.63,
-      "p3-28": 269.68,
-      "p3-29": 276.08,
-      "p3-n5": 285.4
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO factors surprised the students most regarding why fashion brands started using recycled materials?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Increase in raw material costs"
-       },
-       {
-        "key": "B",
-        "text": "Pressure from public relations firms"
-       },
-       {
-        "key": "C",
-        "text": "Introduction of government regulations"
-       },
-       {
-        "key": "D",
-        "text": "Growing consumer demand"
-       },
-       {
-        "key": "E",
-        "text": "Support from famous endorsements"
-       }
-      ],
-      "answer": [
-       "A",
-       "C"
-      ],
-      "ref": "p3-04",
-      "explanation": "In line 4, Nolan highlights strict federal waste regulations (C), and in line 5, Taylor mentions the sharp rise in raw fabric prices (A). Consumer demand (D) and PR strategies (B) are dismissed by Taylor in line 3 as not being the primary drivers, while celebrity endorsements (E) are noted by Nolan in line 6 as having almost no long-term effect.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 23–24",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO achievements of the company EcoThread do the students highlight in their case study?",
-      "select": 2,
-      "numbers": [
-       23,
-       24
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Faster shipping times"
-       },
-       {
-        "key": "B",
-        "text": "Lower total manufacturing costs"
-       },
-       {
-        "key": "C",
-        "text": "Improved durability of recycled fibers"
-       },
-       {
-        "key": "D",
-        "text": "Greater supply chain transparency"
-       },
-       {
-        "key": "E",
-        "text": "Significant reductions in water usage"
-       }
-      ],
-      "answer": [
-       "C",
-       "E"
-      ],
-      "ref": "p3-09",
-      "explanation": "In line 9, Taylor points out that standardizing fiber strength reduced tearing during weaving, which improves durability (C). In line 10, Nolan notes that water consumption was cut by over 40 percent (E). Supply chain transparency (D) is dismissed in line 8 as standard, while production costs (B) and shipping speed (A) did not improve, as stated in line 11.",
-      "questions": []
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 25–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 25,
-        "prompt": "Who will write the comparison of synthetic polyester and organic cotton recycling?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Taylor"
-         },
-         {
-          "key": "B",
-          "text": "Nolan"
-         },
-         {
-          "key": "C",
-          "text": "Both Taylor and Nolan"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-15",
-        "explanation": "In line 3, Taylor explicitly offers to write the entire section comparing polyester and organic cotton recycling by herself."
-       },
-       {
-        "number": 26,
-        "prompt": "How will the students analyze the consumer survey data?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Nolan will complete it alone"
-         },
-         {
-          "key": "B",
-          "text": "Taylor will complete it alone"
-         },
-         {
-          "key": "C",
-          "text": "They will complete it together"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-17",
-        "explanation": "In line 5, Taylor suggests cleaning and analyzing the survey dataset together at the library, which Nolan agrees to."
-       },
-       {
-        "number": 27,
-        "prompt": "Who will summarize the interview with the supply manager?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Taylor"
-         },
-         {
-          "key": "B",
-          "text": "Nolan"
-         },
-         {
-          "key": "C",
-          "text": "Both Taylor and Nolan"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-20",
-        "explanation": "In line 7, Taylor asks Nolan to summarize the interview due to technical jargon, and Nolan agrees in line 8 to do it."
-       },
-       {
-        "number": 28,
-        "prompt": "Who will design the life cycle infographic for recycled nylon?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Taylor"
-         },
-         {
-          "key": "B",
-          "text": "Nolan"
-         },
-         {
-          "key": "C",
-          "text": "Both Taylor and Nolan"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-23",
-        "explanation": "In line 10, Nolan says his design skills are basic, and in line 11, Taylor states she will create the final diagram."
-       },
-       {
-        "number": 29,
-        "prompt": "How will the literature review section be finalized?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Taylor will rewrite it"
-         },
-         {
-          "key": "B",
-          "text": "Nolan will rewrite it"
-         },
-         {
-          "key": "C",
-          "text": "They will refine it together"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-25",
-        "explanation": "In line 13, Taylor states that they should sit down together after class to refine the literature review draft."
-       },
-       {
-        "number": 30,
-        "prompt": "Who will create the slides for the oral presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Taylor"
-         },
-         {
-          "key": "B",
-          "text": "Nolan"
-         },
-         {
-          "key": "C",
-          "text": "Both Taylor and Nolan"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-29",
-        "explanation": "In line 16, Nolan suggests doing the slide deck side by side, and Taylor confirms in line 17 that they will work on the presentation slides together."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about the history, manufacturing process, and recycling of glass.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-19-2/part4-u1D0hTGbJ55zFI0nb4jkafModCC3pQ.mp3",
-     "duration": 409.29,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.45,
-      "p4-01": 41.53,
-      "p4-02": 77.69,
-      "p4-03": 112.97,
-      "p4-04": 150.13,
-      "p4-05": 184.54,
-      "p4-06": 219.55,
-      "p4-07": 255.52,
-      "p4-08": 288.44,
-      "p4-09": 322.22,
-      "p4-10": 356.88,
-      "p4-n3": 394.52
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 31–33",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 31,
-        "prompt": "According to the lecturer, where did the earliest manufactured glass originate?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Phoenicia"
-         },
-         {
-          "key": "B",
-          "text": "Mesopotamia"
-         },
-         {
-          "key": "C",
-          "text": "Egypt"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that while legends mention Phoenician sailors, archaeological evidence shows glassmaking originated in Mesopotamia, later spreading to Egypt."
-       },
-       {
-        "number": 32,
-        "prompt": "What main advantage did the invention of the blowpipe bring?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It made glass objects much cheaper to produce."
-         },
-         {
-          "key": "B",
-          "text": "It allowed glass to be cast into solid blocks."
-         },
-         {
-          "key": "C",
-          "text": "It made glass articles exclusive to royalty."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker explains that glassblowing allowed hollow vessels to be created quickly, which dramatically lowered production costs and made glass an everyday item, rather than a luxury reserved for royalty."
-       },
-       {
-        "number": 33,
-        "prompt": "The float glass process was developed to produce glass that",
-        "options": [
-         {
-          "key": "A",
-          "text": "could be easily rolled without shattering."
-         },
-         {
-          "key": "B",
-          "text": "was completely flat without needing polishing."
-         },
-         {
-          "key": "C",
-          "text": "had a higher heat resistance than earlier types."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer states that pouring molten glass on liquid tin yielded a perfectly flat ribbon with uniform thickness and clarity, eliminating the need for grinding and polishing."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 34–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Glass Production and Recycling Process",
-      "lines": [
-       "## Raw Materials",
-       "Soda ash is added to lower the {34} point of the mixture.",
-       "Limestone acts as a stabilizer to stop the glass being damaged by {35}",
-       "## Melting and Forming",
-       "During heating, gas {36} must escape to prevent defects.",
-       "Gradual cooling inside an annealing oven gives the glass greater {37}",
-       "## Recycling Glass",
-       "Crushed recycled glass pieces are known as {38}",
-       "Adding recycled glass to the furnace decreases {39} consumption.",
-       "Unusable fine glass is frequently used in {40} construction."
-      ],
-      "questions": [
-       {
-        "number": 34,
-        "answer": [
-         "melting"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer states that soda ash acts as a flux to significantly reduce the melting point."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "moisture"
-        ],
-        "ref": "p4-05",
-        "explanation": "Limestone ensures the finished container will not deteriorate when exposed to moisture."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "bubbles"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker mentions that microscopic bubbles form and must expand, rise, and escape to avoid flaws."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "strength"
-        ],
-        "ref": "p4-07",
-        "explanation": "Controlled heating and gradual cooling settle the molecular structure, providing high strength and durability."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "cullet"
-        ],
-        "ref": "p4-08",
-        "explanation": "The speaker explains that sorted containers are crushed into uniform pieces known as cullet."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "energy"
-        ],
-        "ref": "p4-09",
-        "explanation": "The lecturer explains that adding cullet reduces energy consumption by about three percent for every ten percent added."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "road"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer states that crushed glass that cannot be melted is often incorporated into road construction as aggregate."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-19",
   "slot": 2
  }
 ]
