@@ -1679,6 +1679,1595 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-22-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 22 December 2026",
+  "summary": "Booking a Children's Birthday Party · Beach Clean-up Briefing · Marketing Case Study: CocoaCraft Chocolates · The Impact of Urban Noise on Wildlife",
+  "questionCount": 40,
+  "durationMinutes": 24,
+  "durationLabel": "About 22 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1C",
+   "2A",
+   "3B",
+   "4A"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-22-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a man called Cody booking a children's birthday party with Dylan, an employee at a leisure center. First, you have some time to look at questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Good morning, Westside Leisure Center. My name is Dylan. How can I help you today?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Hi Dylan. I'm calling to inquire about booking a birthday party for my daughter next month.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Certainly! I can take down your details and help you set that up. First, could I take your full name, please?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Yes, it's Cody Valenzuela.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Could you spell your last name for me?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Sure, it's V-A-L-E-N-Z-U-E-L-A.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Thank you, Cody. And what is the best daytime contact number for you?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "You can try my cell phone, but reception is terrible there during work hours. You'd better use my direct office line, which is 555-0147.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Got it. What date were you thinking of having the party?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Her birthday is actually on the twelfth of October, but we want to hold the party that weekend, on October fourteenth.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Let me check our calendar for October fourteenth. Yes, we have availability. How many children will be attending?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "We initially considered twenty kids, but we decided to keep it smaller, so there will be fifteen altogether.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Fifteen is a great size for our party rooms. Now, we offer different package options. Which activity would your daughter prefer?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "We were thinking about roller skating, but she specifically asked for climbing, so let's book that.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "The climbing wall is very popular. And we provide lunch options for the children. Do you want pizza, burgers, or sandwiches?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "A lot of kids can be picky, but sandwiches seem the easiest and healthiest choice.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "No problem. Are there any dietary restrictions we should note on the file?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Yes, one of the guests has a severe allergy to nuts, so nothing with peanuts or tree nuts, please.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Noted. Our kitchen is completely nut-free, so that won't be an issue.",
+       "voice": "am_michael"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Now, regarding the party schedule, our standard afternoon session starts at two thirty, but on weekends we recommend arriving by two o'clock so the kids have time to put away their coats and shoes.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Two o'clock works nicely. What about the cake? Can we bring our own?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "You are welcome to bring your own birthday cake and candles, but for safety reasons, we do not permit parents to bring their own knife or sparklers. Our party host will provide a sanitized knife and supervise the cutting.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "That's good to know. And what kind of decorations do you provide?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "We supply colored paper plates and cups, and you can pick a theme color for the balloons. We do not allow banners taped to walls or confetti on the tables because cleanup takes too long.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Understood. That sounds very reasonable. What about the deposit?",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "The total cost for fifteen children is three hundred dollars, and we require a fifty-dollar deposit today to hold the slot. The remaining two hundred and fifty dollars can be paid on the day of the party.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Cody",
+       "gender": "male",
+       "text": "Great, let's pay that right now with my credit card.",
+       "voice": "am_puck"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a volunteer coordinator named Derek giving a briefing before an annual beach clean-up event. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Good morning, everyone, and thanks for turning out for the annual Seaview Bay clean-up. We had hoped to break our previous record of ninety volunteers, but unfortunately a local sports tournament clashed with today's date, keeping our numbers at around seventy. Even so, that's far better than the forty-five who joined us during our very first effort three years ago.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Before we head down to the shoreline, let's go over the safety rules. You will all be issued heavy-duty gloves, and though sturdy boots were recommended, running shoes are fine. The most important precaution is to avoid picking up broken glass or rusty metal directly with your hands; please flag down a supervisor with tongs rather than using the plastic grabbers, which can easily snap.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "I should also mention parking arrangements for those who drove here. The main lot beside the community center usually charges eight dollars for the morning, and the beachfront bays are permit-only today. However, the municipal harbor authority has kindly opened their overflow parking completely free of charge for anyone wearing our official volunteer badge.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "When your trash bags are full, please do not carry them back up the steep boardwalk to our registration tent. Instead, tie them securely and leave them beside the colored marker flags placed along the high-tide line. The parks department has arranged for quad bikes with trailers to haul them up to the dumpsters on the main road.",
+       "voice": "am_fenrir"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Now, we have divided the bay into six distinct zones, and each zone presents a slightly different situation. Zone One covers North Pier. This area gets heavy foot traffic from anglers, so you will need to keep a sharp eye out for discarded fishing lines and hooks snagged around the wooden pilings.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Moving along, Zone Two is the Dunes Reserve. This is a protected nesting site for shorebirds, so you must stay strictly on the wooden paths and avoid disturbing any wildlife or trampling the delicate grass root systems.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Next is Zone Three, the Boardwalk Promenade. Because of the outdoor cafés and snack stalls nearby, this section generates huge amounts of food wrappers and drink containers, but the smooth pavement means it's straightforward walking and very suitable for family groups with young children.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Zone Four takes us out to Rocky Point. It's a gorgeous stretch of coast, but the rocks become covered in algae and sea spray, making them dangerously slippery underfoot, so please take extra care with your footing.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Then we come to Zone Five, South Beach. Because the ocean currents deposit driftwood and marine debris here right up to the cliff face, you will definitely find heavy lifting is required to shift large waterlogged items.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Derek",
+       "gender": "male",
+       "text": "Finally, Zone Six is the Creek Estuary where freshwater enters the bay. The tide is currently out, but the water table rises very rapidly here around midday, meaning volunteers in this sector must keep track of the incoming tide and be ready to move back quickly.",
+       "voice": "am_fenrir"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Aaron and Mackenzie, discussing a business presentation on an artisanal chocolate company. First, you have some time to look at questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Hi Aaron! Thanks for meeting up to work on our marketing presentation about CocoaCraft Chocolates.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Sure thing, Mackenzie. Have you decided why CocoaCraft chose to launch in Seattle rather than larger hubs like Chicago or New York?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Well, some analysts thought it was due to lower commercial rent or access to sea freight, but the founder stated it was primarily because consumers there show a strong preference for sustainable, fair-trade goods.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "That makes complete sense for an ethical brand. Now, regarding their first year, what was their biggest setback?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "They had plenty of initial funding, and their cold-chain shipping was surprisingly reliable. The real issue was that local stores refused to allocate shelf space to an untested brand.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Right, which forced them to rely mostly on direct online sales. And what did you think about their initial packaging design?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "I read that customers loved the elegant gold foil, but environmental audits showed it wasn't biodegradable at all, which directly contradicted their green ethos.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "So they had to redesign the wrappers using compostable plant fibers. Next, we should look at their summer advertising campaign from two years ago.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "They spent a lot on magazine print ads and sponsored podcast episodes, but customer surveys showed that short interactive video clips on social media generated by far the highest engagement.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Yes, their conversion rates doubled after those clips went viral. Finally, what about their pricing adjustment last winter?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Instead of discounting seasonal gift boxes or matching grocery store prices, they raised the per-bar price by fifty cents to offset the rising cost of organic vanilla beans.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "And surprisingly, sales actually went up because consumers perceived the bars as even more premium.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Exactly. Let's make sure we highlight those financial results in our introduction.",
+       "voice": "af_bella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Now, let's divide the slides for the second half of our presentation on the current product line.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Great. What should we note about their Sea Salt Dark Chocolate bar?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "That's their flagship item. It has consistently generated their highest overall revenue since it first hit the market.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Perfect, top earner it is. What about the Chili Infusion bar?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Well, critics praised the smoky chipotle flavor, but general consumers found it polarizing; it received mixed reviews from focus groups.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Right, people either loved it or hated it. How about the Hazelnut Crunch bar?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "They had huge demand, but the distributor couldn't source enough certified organic hazelnuts from Oregon, so it suffered from frequent ingredient shortages.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Got it. Next is the Lavender Honey collection. How did that perform?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "It did reasonably well in boutique gift shops, but the delicate botanical extract tended to spoil quickly, meaning it suffered from an unusually short shelf life.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "I remember reading that in the quality control report. And what about the Vegan Oat Milk bar?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "That's the newest addition. The manufacturing costs were twice what they projected, so it exceeded its initial production budget.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Even though they considered reformulating the recipe, they decided to keep the premium ingredients.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Yes, and while they hoped to win an industry award for it, the financial balance sheet was the bigger story.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Mackenzie",
+       "gender": "female",
+       "text": "Excellent. We've got clear findings for all five products. Let's start putting the slide deck together.",
+       "voice": "af_bella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture about how human noise affects wildlife in urban environments. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. In today's environmental biology session, we're going to examine how urban noise affects various wildlife populations living in our cities. When people think about pollution in metropolitan areas, they generally picture smog or plastic waste. However, sonic disturbance from freeway traffic, construction machinery, and industrial plants creates an invisible barrier for fauna. For animals that rely on acoustic communication, city sounds can disrupt essential survival tasks. The most immediate challenge many species encounter is defending their territory, which normally depends on clear vocal signals that can travel over substantial distances.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To cope with this acoustic interference, several bird species have adjusted the timing of their vocalizations. While ornithologists initially thought birds simply sang louder in noisy areas, recent field work in cities like Chicago and Seattle reveals that many birds now choose to sing at night instead of the morning hours. By shifting their dawn chorus to the darker hours, robins and sparrows avoid the roar of daytime rush-hour traffic. This timing adjustment ensures that their songs can be heard clearly by potential rivals and mates without being drowned out by vehicle engines.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In addition to temporal shifts, birds are altering the acoustic structure of their vocal signals. In dense urban centers, heavy background traffic produces continuous, low-frequency sound. Consequently, birds that communicate using deeper tones find their calls completely obscured. Many songbird species have adapted by singing at a noticeably higher pitch. While this acoustic change allows their songs to pierce through low-frequency motor rumble, field recordings indicate it reduces the overall complexity of the notes, potentially making the singer less attractive to prospective partners.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Avian species are not the only animals feeling the strain of noisy city environments. Amphibians, particularly frogs, face comparable obstacles. Male tree frogs and bullfrogs rely on distinctive acoustic calls to locate and attract a suitable mate during the breeding season. In wetlands situated near busy interstate corridors, traffic noise masks these courtship croaks. Biologists have noted that female frogs frequently fail to distinguish the calls of males belonging to their own species, which leads to lower reproductive success and declining local populations.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Urban noise also severely compromises predator-prey dynamics, particularly among nocturnal hunters. Consider bats and owls, which rely primarily on passive acoustic cues rather than vision to locate their prey. An owl, for example, listens for the subtle rustle of dried leaves caused by a field mouse. High ambient noise levels effectively mask these faint sounds, meaning the owl must expend far more energy scanning open fields. Field studies demonstrate that hunting efficiency drops drastically, leaving these predatory birds malnourished even when food supplies are theoretically abundant.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Beyond interfering with immediate sensory tasks, sustained exposure to urban noise induces chronic physiological harm. Biologists measuring endocrine responses in small mammals, such as squirrels and chipmunks near downtown highways, have found elevated concentrations of stress hormones in their bloodstreams. Contrary to what researchers once believed, these animals do not simply become accustomed to constant traffic. This elevated physiological state weakens their immune system over time, making urban critters much more susceptible to common infections and parasite infestations.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Furthermore, elevated sound levels impair an animal's vigilance against natural dangers. In quiet rural habitats, mammals regularly use auditory cues to identify an approaching predator long before it comes into view. In contrast, in noisy municipal parks, small mammals cannot detect rustling underbrush or footsteps. To compensate for this lack of hearing, animals like gray squirrels must allocate much more time to vision, constantly looking around their surroundings. As a direct consequence, they spend significantly less time foraging for acorns and seeds.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Marine and freshwater species also experience sound disturbance, though this lecture focuses mainly on terrestrial systems. Still, it is worth observing that urban expansion alters entire ecosystems. Noise doesn't just affect individual animal behaviors; it causes large-scale habitat fragmentation. Many sensitive species abandon roadside territories entirely, leaving broad corridors of vacant land. This involuntary displacement isolates sub-populations, drastically reducing their genetic diversity because isolated groups cannot interbreed with animals on the other side of major roads.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Fortunately, urban planners and conservation biologists are developing practical mitigation strategies to alleviate noise pollution. One effective method involves installing specialized physical acoustic barriers along highway perimeters. While concrete sound walls are traditional, modern landscape engineers prefer earth mounds or dense vegetative screens. Living walls of evergreen trees and shrubs not only absorb engine roar but also offer valuable shelter and nesting sites for displaced wildlife, creating a double benefit for urban nature reserves.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Finally, civil engineers are targeting the actual source of transportation noise by redesigning road infrastructure. Standard highway surfaces generate immense tire noise at high driving speeds. Researchers have developed an innovative porous asphalt that absorbs acoustic energy instead of reflecting it into adjacent green spaces. Test installations in several North American cities have successfully reduced road noise by up to six decibels. Combined with reduced speed limits near ecological reserves, such technological advancements offer real hope for preserving wildlife within our growing urban centers.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A telephone conversation about booking a children's party at a leisure center.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-22-2/part1-yMWnUKm04JJWDDyAh5zzzKXtZX3N1b.mp3",
+     "duration": 289.35,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 26.43,
+      "p1-01": 31.95,
+      "p1-02": 39.03,
+      "p1-03": 45.75,
+      "p1-04": 54.4,
+      "p1-05": 57.23,
+      "p1-06": 60.7,
+      "p1-07": 63.8,
+      "p1-08": 69.75,
+      "p1-09": 81.95,
+      "p1-10": 86.48,
+      "p1-11": 94.67,
+      "p1-12": 103.65,
+      "p1-13": 111.35,
+      "p1-14": 121.57,
+      "p1-15": 128.17,
+      "p1-16": 138.2,
+      "p1-17": 144.1,
+      "p1-18": 150.35,
+      "p1-19": 157.5,
+      "p1-n3": 165,
+      "p1-n4": 183.1,
+      "p1-20": 188.62,
+      "p1-21": 203.12,
+      "p1-22": 208.2,
+      "p1-23": 225.34,
+      "p1-24": 230.02,
+      "p1-25": 243.82,
+      "p1-26": 248.77,
+      "p1-27": 263.97,
+      "p1-n5": 269.49
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–7",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Party Booking Form",
+      "lines": [
+       "Parent's last name: {1}",
+       "Daytime phone number: {2}",
+       "Party date: October {3}",
+       "Number of children attending: {4}",
+       "Chosen activity: {5}",
+       "Food selected: {6}",
+       "Special dietary requirement: allergy to {7}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Valenzuela"
+        ],
+        "ref": "p1-04",
+        "explanation": "Cody spells his last name aloud letter by letter as V-A-L-E-N-Z-U-E-L-A."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "555-0147"
+        ],
+        "ref": "p1-08",
+        "explanation": "Cody mentions his cell phone has terrible reception during work hours, so he gives his office number: 555-0147."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "14",
+         "14th",
+         "fourteenth"
+        ],
+        "ref": "p1-10",
+        "explanation": "Her birthday is on the twelfth, but the party itself will be held on October 14th."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "15",
+         "fifteen"
+        ],
+        "ref": "p1-12",
+        "explanation": "They initially thought of twenty kids, but decided on fifteen."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "climbing"
+        ],
+        "ref": "p1-14",
+        "explanation": "They considered roller skating, but his daughter specifically asked for climbing."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "sandwiches"
+        ],
+        "ref": "p1-16",
+        "explanation": "Dylan gives choices of pizza, burgers, or sandwiches, and Cody picks sandwiches."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "nuts"
+        ],
+        "ref": "p1-18",
+        "explanation": "Cody explains that one guest has a severe allergy to nuts."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 8–10",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 8,
+        "prompt": "What time are the guests advised to arrive at the leisure center?",
+        "options": [
+         {
+          "key": "A",
+          "text": "1:30 pm"
+         },
+         {
+          "key": "B",
+          "text": "2:00 pm"
+         },
+         {
+          "key": "C",
+          "text": "2:30 pm"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p1-20",
+        "explanation": "Dylan explains that while the session starts at 2:30, on weekends guests are recommended to arrive by 2:00."
+       },
+       {
+        "number": 9,
+        "prompt": "Which item are parents allowed to bring from home?",
+        "options": [
+         {
+          "key": "A",
+          "text": "birthday candles"
+         },
+         {
+          "key": "B",
+          "text": "sparklers"
+         },
+         {
+          "key": "C",
+          "text": "a cake knife"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p1-22",
+        "explanation": "Dylan states that parents may bring their own cake and candles, but sparklers and cake knives are strictly not permitted."
+       },
+       {
+        "number": 10,
+        "prompt": "How much deposit must Cody pay today to confirm the booking?",
+        "options": [
+         {
+          "key": "A",
+          "text": "$50"
+         },
+         {
+          "key": "B",
+          "text": "$250"
+         },
+         {
+          "key": "C",
+          "text": "$300"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p1-26",
+        "explanation": "The total cost is $300 and the remaining balance is $250, but the deposit required today is $50."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A coordinator briefing volunteers before an annual beach clean-up event.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-22-2/part2-4kVcHFpXUr4xhzgsANL1JOKxaLlOud.mp3",
+     "duration": 278.06,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.7,
+      "p2-01": 32.67,
+      "p2-02": 56.99,
+      "p2-03": 83.26,
+      "p2-04": 107.45,
+      "p2-n3": 130.66,
+      "p2-n4": 148.56,
+      "p2-05": 154.46,
+      "p2-06": 175,
+      "p2-07": 189.8,
+      "p2-08": 208.67,
+      "p2-09": 222.95,
+      "p2-10": 238.11,
+      "p2-n5": 258.28
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "How many volunteers are taking part in today's clean-up?",
+        "options": [
+         {
+          "key": "A",
+          "text": "45"
+         },
+         {
+          "key": "B",
+          "text": "70"
+         },
+         {
+          "key": "C",
+          "text": "90"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Derek states that attendance is 'around seventy', after hoping to beat the record of 90 and mentioning 45 took part in the first event."
+       },
+       {
+        "number": 12,
+        "prompt": "What should volunteers do if they find sharp objects?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Collect them using plastic grabbers."
+         },
+         {
+          "key": "B",
+          "text": "Wear heavy-duty gloves to lift them."
+         },
+         {
+          "key": "C",
+          "text": "Alert a supervisor to deal with them."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-02",
+        "explanation": "He instructs volunteers to 'flag down a supervisor with tongs rather than using the plastic grabbers' or picking them up directly with gloves."
+       },
+       {
+        "number": 13,
+        "prompt": "Where can volunteers park their vehicles free of charge?",
+        "options": [
+         {
+          "key": "A",
+          "text": "In the community center parking lot"
+         },
+         {
+          "key": "B",
+          "text": "In the harbor authority overflow lot"
+         },
+         {
+          "key": "C",
+          "text": "In the spaces along the beachfront"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Derek explains that the harbor authority has opened their overflow parking 'completely free of charge' for volunteers, while the community center charges $8 and beachfront bays require permits."
+       },
+       {
+        "number": 14,
+        "prompt": "Full trash bags should be left",
+        "options": [
+         {
+          "key": "A",
+          "text": "beside the registration tent."
+         },
+         {
+          "key": "B",
+          "text": "by the flags along the high-tide line."
+         },
+         {
+          "key": "C",
+          "text": "next to the main road dumpsters."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Derek specifically tells them to 'leave them beside the colored marker flags placed along the high-tide line' rather than hauling them to the tent or the road dumpsters themselves."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What special condition or hazard applies to each zone? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Special Conditions and Hazards",
+      "options": [
+       {
+        "key": "A",
+        "text": "Risk of rapidly rising water"
+       },
+       {
+        "key": "B",
+        "text": "Hazard of slippery surfaces"
+       },
+       {
+        "key": "C",
+        "text": "Presence of sharp fishing gear"
+       },
+       {
+        "key": "D",
+        "text": "Need for physical strength to move debris"
+       },
+       {
+        "key": "E",
+        "text": "Requirement to remain on marked paths"
+       },
+       {
+        "key": "F",
+        "text": "Best suited for families with kids"
+       },
+       {
+        "key": "G",
+        "text": "Closed off due to rough surf"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Zone One (North Pier)",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-05",
+        "explanation": "Derek points out that volunteers should look out for 'discarded fishing lines and hooks snagged around the wooden pilings'."
+       },
+       {
+        "number": 16,
+        "prompt": "Zone Two (Dunes Reserve)",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-06",
+        "explanation": "He mentions it is a protected bird nesting area, so volunteers 'must stay strictly on the wooden paths'."
+       },
+       {
+        "number": 17,
+        "prompt": "Zone Three (Boardwalk Promenade)",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-07",
+        "explanation": "Derek explains that because of the smooth pavement, this zone is 'very suitable for family groups with young children'."
+       },
+       {
+        "number": 18,
+        "prompt": "Zone Four (Rocky Point)",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "He states that rocks covered in algae and sea spray become 'dangerously slippery underfoot'."
+       },
+       {
+        "number": 19,
+        "prompt": "Zone Five (South Beach)",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-09",
+        "explanation": "He warns that 'heavy lifting is required to shift large waterlogged items' washed up by ocean currents."
+       },
+       {
+        "number": 20,
+        "prompt": "Zone Six (Creek Estuary)",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-10",
+        "explanation": "Derek notes that 'the water table rises very rapidly here around midday' and volunteers must watch for the incoming tide."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two business students discuss a marketing presentation on a boutique chocolate manufacturer.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-22-2/part3-vRfXGOo4poQerHAiwIqM3KnOU2QhiK.mp3",
+     "duration": 315.75,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.7,
+      "p3-01": 35.05,
+      "p3-02": 42.55,
+      "p3-03": 51.23,
+      "p3-04": 65.9,
+      "p3-05": 72.82,
+      "p3-06": 86.3,
+      "p3-07": 94.42,
+      "p3-08": 107.02,
+      "p3-09": 116.52,
+      "p3-10": 130.92,
+      "p3-11": 139.02,
+      "p3-12": 152.15,
+      "p3-13": 158.77,
+      "p3-n3": 166.55,
+      "p3-n4": 184.95,
+      "p3-14": 190.98,
+      "p3-15": 197.2,
+      "p3-16": 202.5,
+      "p3-17": 210.15,
+      "p3-18": 215.72,
+      "p3-19": 225.02,
+      "p3-20": 231.4,
+      "p3-21": 241.1,
+      "p3-22": 246.92,
+      "p3-23": 257.42,
+      "p3-24": 264.58,
+      "p3-25": 272.78,
+      "p3-26": 280.08,
+      "p3-27": 286.73,
+      "p3-n5": 295.85
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–25",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "Why did the founder choose to base CocoaCraft in Seattle?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Commercial rental rates were affordable."
+         },
+         {
+          "key": "B",
+          "text": "Local shoppers prioritized ethical products."
+         },
+         {
+          "key": "C",
+          "text": "Sea transport links were convenient."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-03",
+        "explanation": "Mackenzie clarifies that while analysts suggested low rent or freight links, the founder chose Seattle because consumers demonstrated a strong preference for sustainable, fair-trade goods."
+       },
+       {
+        "number": 22,
+        "prompt": "What major obstacle did CocoaCraft encounter in its first year?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Difficulty obtaining retail distribution"
+         },
+         {
+          "key": "B",
+          "text": "Unexpected delays in regional shipping"
+         },
+         {
+          "key": "C",
+          "text": "A lack of initial business capital"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-05",
+        "explanation": "Mackenzie explains that funding and shipping were sound, but local stores refused to allocate shelf space to an untested brand."
+       },
+       {
+        "number": 23,
+        "prompt": "What problem was discovered with the company's original packaging?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It did not sufficiently protect the product."
+         },
+         {
+          "key": "B",
+          "text": "It was not environmentally friendly."
+         },
+         {
+          "key": "C",
+          "text": "It proved too costly to manufacture."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-07",
+        "explanation": "Mackenzie states that the gold foil was not biodegradable, contradicting their green ethos."
+       },
+       {
+        "number": 24,
+        "prompt": "Which promotional channel produced the best results during the summer campaign?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Print advertisements in lifestyle magazines"
+         },
+         {
+          "key": "B",
+          "text": "Sponsorship of popular audio podcasts"
+         },
+         {
+          "key": "C",
+          "text": "Interactive video clips shared online"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-09",
+        "explanation": "Mackenzie notes that customer surveys proved short interactive video clips on social media generated the highest engagement."
+       },
+       {
+        "number": 25,
+        "prompt": "How did CocoaCraft alter its pricing strategy last winter?",
+        "options": [
+         {
+          "key": "A",
+          "text": "They increased unit prices due to ingredient expenses."
+         },
+         {
+          "key": "B",
+          "text": "They offered temporary discounts on gift selections."
+         },
+         {
+          "key": "C",
+          "text": "They reduced rates to undercut mainstream competitors."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-11",
+        "explanation": "Mackenzie explains that they raised the per-bar price by fifty cents to cover the increased cost of organic vanilla beans."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 26–30",
+      "instructions": "What statement applies to each of the following chocolate products? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionsTitle": "Characteristics",
+      "options": [
+       {
+        "key": "A",
+        "text": "It produced the largest volume of sales."
+       },
+       {
+        "key": "B",
+        "text": "It divided opinion among taste testers."
+       },
+       {
+        "key": "C",
+        "text": "It was disrupted by supply chain bottlenecks."
+       },
+       {
+        "key": "D",
+        "text": "It had a shorter storage duration than expected."
+       },
+       {
+        "key": "E",
+        "text": "It cost more to manufacture than anticipated."
+       },
+       {
+        "key": "F",
+        "text": "It was redesigned after customer complaints."
+       },
+       {
+        "key": "G",
+        "text": "It won a regional trade association award."
+       }
+      ],
+      "questions": [
+       {
+        "number": 26,
+        "prompt": "Sea Salt Dark Chocolate",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-16",
+        "explanation": "Aaron states that it has consistently generated their highest overall revenue, matching option A."
+       },
+       {
+        "number": 27,
+        "prompt": "Chili Infusion",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-18",
+        "explanation": "Aaron notes that it was polarizing and received mixed reviews from focus groups, matching option B."
+       },
+       {
+        "number": 28,
+        "prompt": "Hazelnut Crunch",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-20",
+        "explanation": "Aaron mentions that distributors could not source enough hazelnuts, leading to frequent ingredient shortages, matching option C."
+       },
+       {
+        "number": 29,
+        "prompt": "Lavender Honey",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-22",
+        "explanation": "Aaron explains that the extract spoiled quickly, giving it an unusually short shelf life, matching option D."
+       },
+       {
+        "number": 30,
+        "prompt": "Vegan Oat Milk",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-24",
+        "explanation": "Aaron states that manufacturing costs were double projections, exceeding its initial production budget, matching option E."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture on the effects of anthropogenic noise on urban wildlife species.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-22-2/part4-hz76IilQZrLCjomENal3WU3h7pB8oG.mp3",
+     "duration": 445.66,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 36.48,
+      "p4-01": 42.55,
+      "p4-02": 86.75,
+      "p4-03": 123.31,
+      "p4-04": 161.01,
+      "p4-05": 198.65,
+      "p4-06": 237.2,
+      "p4-07": 275.28,
+      "p4-08": 311.94,
+      "p4-09": 352.22,
+      "p4-10": 389.06,
+      "p4-n3": 430.89
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "The Effects of Noise on Urban Wildlife",
+      "lines": [
+       "## Vocal Communication Adjustments",
+       "High noise levels hinder animals when protecting their {31} from rivals.",
+       "Some urban birds now sing during the {32} to avoid daytime traffic.",
+       "Many songbirds increase the {33} of their calls to be heard over vehicle hum.",
+       "## Hunting and Reproduction",
+       "Female frogs struggle to locate a suitable {34} because mating calls are masked.",
+       "Owls and bats suffer reduced hunting {35} because they cannot hear subtle sounds.",
+       "## Physiological and Behavioral Consequences",
+       "Prolonged noise damages the {36} system of small urban mammals.",
+       "Squirrels spend less time on {37} because they must watch constantly for predators.",
+       "Habitat abandonment leads to lower genetic {38} among separated groups.",
+       "## Mitigation Solutions",
+       "Green barriers composed of trees and shrubs provide noise absorption and {39} for wildlife.",
+       "Using porous {40} on roadways can significantly cut down surface sound."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "territory"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer explains that city sounds disrupt essential tasks, specifically noting that 'The most immediate challenge many species encounter is defending their territory'."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "night"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer states that rather than the morning hours, many birds 'now choose to sing at night instead of the morning hours' to avoid vehicle noise."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "pitch"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer mentions that songbirds have adapted to traffic noise 'by singing at a noticeably higher pitch'."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "mate"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker notes that male frogs rely on acoustic calls 'to locate and attract a suitable mate during the breeding season', which becomes masked by traffic."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "efficiency"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer states that owls miss faint rustling sounds and 'hunting efficiency drops drastically'."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "immune"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer explains that elevated stress hormones from noise weaken the animal's 'immune system over time'."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "foraging"
+        ],
+        "ref": "p4-07",
+        "explanation": "Because they must rely more on vision to spot predators, squirrels 'spend significantly less time foraging for acorns and seeds'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "diversity"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer explains that isolating sub-populations drastically reduces 'their genetic diversity because isolated groups cannot interbreed'."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "shelter"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker explains that screens of evergreen trees and shrubs absorb noise and 'offer valuable shelter and nesting sites for displaced wildlife'."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "asphalt"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer highlights that engineers have created 'an innovative porous asphalt that absorbs acoustic energy'."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-22",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-21-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 21 December 2026",
@@ -4904,1627 +6493,6 @@
    }
   ],
   "daily": "2026-12-21",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-20-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 20 December 2026",
-  "summary": "Booking a House Move · Mountain Hut Guidelines and Routes · Research Plan on School Gardens · Use of Drones in Wildlife Conservation",
-  "questionCount": 40,
-  "durationMinutes": 29,
-  "durationLabel": "About 27 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1D",
-   "2B",
-   "3A",
-   "4D"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-20-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between a customer and an agent at a moving company. First, you have some time to look at questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Good morning, Swift Relocations. My name is Kaitlyn. How can I help you today?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "Hi, Kaitlyn. I need to book a crew for a house move next month, please.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "I can certainly help with that. Can I start with your full name, please?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "Yes, it's Riley Kaminski. That's spelled K A M I N S K I.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Thank you, Riley. And what date are you planning to move?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "We originally hoped for the twelfth of October, but the keys won't be ready until the fifteenth.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Got it, October fifteenth. And what is the address you are moving from?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "It's seventy-four Oak Street, apartment four.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Okay, seventy-four Oak Street. What is your contact phone number?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "My home phone is five-five-five, three-two-one, zero, but my cell phone is five-five-five, eight-nine-four, two.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Great, I'll put down the cell number: five-five-five, eight-nine-four, two. How many bedrooms does your current home have?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "It's a two-bedroom apartment, but one room is currently used as an office.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Understood, so two bedrooms in total. Let's look at the details for the actual move.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Now, do you have any large items that require special care or extra equipment?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "Yes, we have a heavy piano. I was worried about moving it down the stairs.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Don't worry, our team has ramps and straps specifically for moving a piano safely.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "That's a relief. Also, do you provide packing materials, like boxes and tape?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "We do! We can drop off eco-friendly crates a week before the move, or cardboard boxes.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "I think standard boxes will work fine for us. Will the movers bring mattress covers on the day?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Yes, protective covers for all mattresses are included free of charge.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "Excellent. What time will the crew arrive in the morning?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Our standard start time is eight o'clock, but we can arrange half past eight if you prefer.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "Let's stick with eight o'clock so we can finish early.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Sounds good. The total cost for the half-day service comes to four hundred dollars.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "Great. Do I need to pay a deposit today to lock in the date?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Kaitlyn",
-       "gender": "female",
-       "text": "Yes, we require a fifty dollar deposit to secure the reservation, and the balance is paid after the move.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Riley",
-       "gender": "female",
-       "text": "Perfect, let's go ahead and settle that now.",
-       "voice": "af_sarah"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a mountain warden called Cody giving information about staying at a network of mountain huts. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Hello everyone, welcome to the Pass Ridge Lodge! Before you hit the trails tomorrow, I'd like to share some important details about our overnight hut system. First, regarding garbage, we don't have trash collection up here, so every piece of trash must be packed out with you, including food scraps. Also, please keep in mind that quiet hours begin strictly at nine o'clock in the evening so everyone gets a good night's rest.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "You might hear that campfires are permitted near the lower shelters, but fire bans are currently in place across the entire trail network, so open flames are completely forbidden anywhere on the mountain. As for cooking inside, while some private cabins permit small gas stoves, our regulations state that all cooking gear must be used in the outdoors area behind the main hut, never indoors. Finally, pets are not allowed anywhere on the property to protect local wildlife, even on a leash.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Now, let's talk about the amenities included in your standard overnight fee. You'll get access to hot showers at no extra cost, which is a great luxury up here! Solar power is available to charge cell phones in the main lounge without any additional fee.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "We do have trail maps available at the desk, but there is a three-dollar fee for those unless you brought your own. Towels can be rented for five dollars if you forgot yours, though they aren't part of the basic package. Sleeping bag liners are mandatory for hygiene; you can buy one at the shop, but they aren't provided for free either.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Let me give you a quick summary of the six nearby trails you can take from this central hut. First is Pine Valley Trail. It's a flat, paved path near the visitor center, making it completely wheelchair accessible and easy for everyone.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Next up is Eagle Peak Trail. While the views are spectacular, the upper section has suffered severe soil erosion recently, so loose gravel makes it extremely slippery and hazardous.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "If you are looking for Copper Creek Path, please note that construction on the footbridge is ongoing, so the route is closed for maintenance until next month.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "For experienced hikers, Blue Lake Loop is a fantastic option. However, the upper ridge requires scrambling over boulders and steep rock faces, so specialized gear like helmets and sturdy climbing boots is mandatory.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Then we have Sunset Point Trail. It's quite popular because the route is very clearly marked with bright yellow flags every twenty feet, so you won't lose your way even in dense fog.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Finally, Bear Ridge Trail passes directly through a sensitive habitat area. As a result, park rangers limit access to thirty people per day, meaning advance booking is required.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Paige and Zachary, discussing their research plan on the benefits of school gardens. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Hi Zachary, thanks for meeting up to work on our research proposal. We need to decide which specific benefits of school gardens we're going to focus on for our fieldwork.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "Hey Paige. Right, there's so much literature out there. Some researchers emphasize how gardens improve children's nutritional knowledge or promote physical exercise.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "True, but our professor suggested we stick to academic and social outcomes rather than general health. I noticed several studies showing that working in a garden boosts students' enthusiasm for science topics.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "That's definitely a strong point to measure. What about math skills? Measuring plots and calculating growth rates could help.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "It could, but the existing evidence for math improvement is a bit mixed. However, I read that collaborative gardening noticeably enhances teamwork skills among elementary students.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "Oh, absolutely. Learning to share responsibilities and problem-solve together is a huge asset. So let's select science engagement and peer cooperation as our two core target areas.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Agreed. What about stress reduction? A lot of teachers claim outdoor activities calm students down.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "It's popular, but it's hard to measure quantitatively within our short timeframe, so let's leave that off.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Makes sense. Now, let's look at the tasks we need to complete before submitting the proposal to the ethics board.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "First is drafting the parent consent forms. Have you started those?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Yes, I uploaded a draft yesterday. Could you review the wording to ensure the terminology is clear for non-specialists?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "No problem, I'll revise the text tonight so parents fully understand what's involved.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Great. Next is the teacher questionnaire. We need to gather baseline data on how often classes currently use the garden.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "I can handle that. I'll distribute the online link directly to the elementary staff next Monday.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Perfect. Then there's the observational grid for recording student behavior during garden activities.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "I think we should test that out ourselves before the official data collection begins, just to see if the categories work.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Good idea, a trial run will help us refine the categories. Finally, the background literature review.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "I've already found around twenty articles, but we need to summarize them into thematic sections.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "I can synthesize those findings and organize them by key themes over the weekend.",
-       "voice": "af_sarah"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "Now, regarding the school site for our pilot study, I spoke with the principal at Oakridge Elementary.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Oh, nice! Did she agree to let us conduct our observation sessions there?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "She was very supportive, but she mentioned that their garden area is undergoing renovation until next semester.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Ah, that's unfortunate. So we won't be able to use Oakridge for our main data gathering this fall.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "Right. However, she offered to let us pilot our student interview questions with their garden club during their indoor meetings.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "That's great news! That will help us refine the interview protocol. What about Pinecrest Primary?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "I contacted them too. They have a fully operational vegetable garden, but their coordinator said they already have two other university projects running there this term.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "So they turned us down to avoid overwhelming the kids and staff?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "Exactly, they couldn't take on another research team right now.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "What about funding for our research materials, like seeds and clipboard supplies? Should we apply for the department grant?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "I checked the grant requirements. It requires a detailed financial audit report from previous years, which we don't have as undergraduate students.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-31",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Oh, I see. Is there an alternative?",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p3-32",
-       "speaker": "Zachary",
-       "gender": "male",
-       "text": "Yes, the Faculty Student Association offers small equipment stipends. We just need to submit an itemized expense list by Friday.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-33",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Awesome, let's work on that list today.",
-       "voice": "af_sarah"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about the application of drone technology in wildlife conservation. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are looking at how unmanned aerial vehicles, commonly known as drones, have revolutionized ecological research and wildlife monitoring. Traditionally, field researchers had to rely on ground surveys or piloted aircraft, both of which can be expensive, time-consuming, and hazardous. Drones provide a quieter, non-invasive alternative that allows scientists to collect high-resolution data from previously inaccessible areas. One of the most significant early successes came in forestry management, where researchers used low-cost drones to map dense canopy layers. This paved the way for wildlife biologists to adopt the technology for tracking animal populations across vast geographic ranges.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "When researchers initially began testing drones around wild species, there were concerns about potential disturbances. Scientists noted that while larger mammals like deer showed brief initial curiosity, birds were particularly sensitive to sound. It was actually the noise of the propellers, rather than the drone's visual presence, that caused the most stress among avian species. Designers responded by developing specialized light-weight frames with silent rotors. This technical modification substantially reduced stress responses, enabling biologists to fly drones within a few meters of nesting colonies without scaring the parent birds away from their eggs.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Another area where drones excel is in habitat mapping. Rather than just taking standard photographs, modern drones carry advanced multispectral cameras that record light outside the visible spectrum. Researchers use this data to measure vegetation health, water availability, and land cover changes over time. For example, in coastal ecosystems, drone imagery has helped scientists evaluate the degradation of salt marshes with unmatched precision. By comparing seasonal imagery, conservationists can identify specific patches of vegetation that are deteriorating due to rising sea levels long before ground observers notice any physical signs.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In tropical rainforests, researchers faced a unique challenge when trying to monitor tree-dwelling animals like orangutans. Because these animals nest high up in the canopy, ground counts often underestimate their true numbers. Researchers tested thermal imaging cameras mounted on drones to detect the body heat of orangutans through the dense leaves. Surprisingly, direct sun heat reflected off leaves created false readings during the day. Consequently, researchers switched to conducting flights strictly at dawn, when the temperature difference between the warm animals and the cool foliage was highest, resulting in extremely accurate population counts.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Now let us turn to specific case studies detailing how drones are deployed in marine environment surveys. Marine mammal monitoring used to depend almost entirely on boat trips, which frequently disrupted whale behavior. By flying drones at a fixed altitude above the water, marine biologists can capture clear aerial videos to assess whale body condition and measure growth. Furthermore, researchers have developed specialized sampling mechanisms attached to drones to collect exhaled spray from whale blowholes. Analyzing the genetics and hormones present in this biological sample gives researchers vital information about whale health without capturing or disturbing the animals.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Drones are also proving invaluable in anti-poaching operations across national parks in North America and Africa. Park rangers equipped with automated long-range drones can survey thousands of acres in a single night. Equipped with night-vision and infrared sensors, these drones detect unauthorized human activity and stream real-time coordinates to enforcement teams on the ground. Rangers who previously spent hours patrolling randomly can now target specific locations immediately. This technology has led to a dramatic drop in illegal hunting incidents in protected reserves over the past five years.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In coastal regions, researchers utilize drones to monitor sea turtle nesting grounds along extensive sandy beaches. Female turtles come ashore at night to lay eggs, leaving distinct tracks in the sand. Traditionally, volunteers walked miles of beach at sunrise to count these tracks manually, which took considerable time. Drones now complete these surveys in minutes, photographing entire stretches of coastline. Software algorithms then analyze the imagery to count the tracks automatically, achieving over ninety-five percent accuracy while saving hundreds of hours of manual field labor every season.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Despite these impressive benefits, wildlife drone monitoring presents several technical challenges. Battery life remains one of the primary limitations, as most commercial survey drones can only fly for around thirty to forty minutes before needing a recharge. Harsh weather conditions, particularly strong winds, can also disrupt pre-programmed flight paths or destabilize camera footage. Additionally, battery performance drops significantly in cold climate settings, forcing researchers to carry portable solar generators to keep spare batteries warm and charged during field expeditions in sub-zero temperatures.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Regulatory constraints also pose a challenge for scientific drone flights. In many countries, aviation authorities prohibit flying drones beyond the operator's line of sight without special permits, which can take months to secure. Researchers must also adhere to strict altitude limits to avoid interference with manned aircraft. Furthermore, operating near international borders requires extensive diplomatic approvals. Environmental ethics guidelines are currently being established globally to ensure researchers do not fly too close to sensitive breeding sites or disturb endangered species during critical mating seasons.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Looking to the future, artificial intelligence will play an increasingly central role in drone-based ecological studies. Currently, researchers spend countless hours sifting through thousands of aerial images to identify individual animals. Machine learning models are now being trained to process these images automatically, recognizing species based on shape, color pattern, and movement. Soon, drones will be able to perform real-time data analysis onboard, making instant decisions about flight routes to follow moving herds or investigate unusual environmental anomalies automatically.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A woman calls a moving company to arrange a house move.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-2/part1-6UqVUY9uId610uicoMDFydvPJygD0t.mp3",
-     "duration": 280.25,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 25.65,
-      "p1-01": 31.2,
-      "p1-02": 40.45,
-      "p1-03": 46.33,
-      "p1-04": 53.98,
-      "p1-05": 59.93,
-      "p1-06": 65.93,
-      "p1-07": 72.85,
-      "p1-08": 80.37,
-      "p1-09": 84.72,
-      "p1-10": 92.42,
-      "p1-11": 101.25,
-      "p1-12": 113.75,
-      "p1-13": 119.7,
-      "p1-n3": 130.42,
-      "p1-n4": 148.47,
-      "p1-14": 154,
-      "p1-15": 163,
-      "p1-16": 169.07,
-      "p1-17": 178.35,
-      "p1-18": 184.97,
-      "p1-19": 194.97,
-      "p1-20": 202.07,
-      "p1-21": 209.85,
-      "p1-22": 214.45,
-      "p1-23": 224.5,
-      "p1-24": 228.9,
-      "p1-25": 238,
-      "p1-26": 243.07,
-      "p1-27": 254.9,
-      "p1-n5": 260.4
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–5",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Moving Booking Form",
-      "lines": [
-       "Customer surname: {1}",
-       "Date of move: October {2}",
-       "Current address: 74 {3} Street",
-       "Contact cell phone: {4}",
-       "Number of bedrooms: {5}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Kaminski"
-        ],
-        "ref": "p1-04",
-        "explanation": "Riley spells out her surname explicitly as K A M I N S K I."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "15",
-         "15th",
-         "fifteenth"
-        ],
-        "ref": "p1-06",
-        "explanation": "Riley initially mentions the 12th of October, but clarifies that the move will happen on the 15th."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "Oak"
-        ],
-        "ref": "p1-08",
-        "explanation": "Riley states her address is 74 Oak Street."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "555-8942",
-         "5558942"
-        ],
-        "ref": "p1-10",
-        "spokenDifferently": true,
-        "explanation": "Riley gives her home number first (555-3210), but then gives her cell phone number as 555-8942, which Kaitlyn records."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "2",
-         "two"
-        ],
-        "ref": "p1-12",
-        "explanation": "Riley explains it is a two-bedroom apartment, though one room is used as an office."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 6–10",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 2,
-       "number": true
-      },
-      "wordLimitLabel": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
-      "heading": "Details of the Moving Service",
-      "lines": [
-       "Special equipment will be used to safely transport the customer's {6}.",
-       "The customer chooses to receive standard {7} for packing.",
-       "The company provides complimentary protective covers for each {8}.",
-       "The moving team is scheduled to arrive at {9} in the morning.",
-       "A deposit of {10} dollars must be paid to confirm the booking."
-      ],
-      "questions": [
-       {
-        "number": 6,
-        "answer": [
-         "piano"
-        ],
-        "ref": "p1-16",
-        "explanation": "Kaitlyn confirms that ramps and straps will be used to safely transport the piano."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "boxes",
-         "cardboard boxes"
-        ],
-        "ref": "p1-19",
-        "explanation": "Although eco-friendly crates are mentioned, Riley chooses standard boxes."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "mattress"
-        ],
-        "ref": "p1-20",
-        "explanation": "Kaitlyn states that mattress covers are included free of charge."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "8",
-         "8.00",
-         "8:00",
-         "eight",
-         "eight o'clock"
-        ],
-        "ref": "p1-23",
-        "explanation": "Kaitlyn mentions 8:30 as an alternative, but Riley decides to stick with eight o'clock."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "50",
-         "fifty"
-        ],
-        "ref": "p1-26",
-        "explanation": "While the total service cost is 400 dollars, Kaitlyn clarifies that a deposit of 50 dollars is required."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a mountain hut warden explaining rules, services, and local trails to hikers.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-2/part2-tQbJRUmFpgtCZ9EV53gmYKgwaW8jnz.mp3",
-     "duration": 244.77,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.53,
-      "p2-01": 32.5,
-      "p2-02": 58.56,
-      "p2-03": 89,
-      "p2-04": 105.92,
-      "p2-n3": 128.15,
-      "p2-n4": 146.05,
-      "p2-05": 151.95,
-      "p2-06": 167.17,
-      "p2-07": 178.34,
-      "p2-08": 187.34,
-      "p2-09": 200.69,
-      "p2-10": 211.54,
-      "p2-n5": 224.99
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 11–12",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO rules must all hut guests follow?",
-      "select": 2,
-      "numbers": [
-       11,
-       12
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Carry out all personal garbage"
-       },
-       {
-        "key": "B",
-        "text": "Keep campfires restricted to designated sites"
-       },
-       {
-        "key": "C",
-        "text": "Use cooking equipment outside the hut only"
-       },
-       {
-        "key": "D",
-        "text": "Keep pets on a short leash at night"
-       },
-       {
-        "key": "E",
-        "text": "Observe quiet hours starting at ten o'clock"
-       }
-      ],
-      "answer": [
-       "A",
-       "C"
-      ],
-      "ref": "p2-01",
-      "explanation": "A is correct because Cody states that every piece of trash must be packed out with you. C is correct because all cooking gear must be used in the outdoors area behind the main hut, never indoors. B is incorrect because open flames are completely forbidden anywhere (fire bans are in place). D is incorrect because pets are not allowed at all. E is incorrect because quiet hours start at nine o'clock, not ten.",
-      "questions": []
-     },
-     {
-      "id": "g2-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 13–14",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO services are included in the standard overnight hut fee?",
-      "select": 2,
-      "numbers": [
-       13,
-       14
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Hot shower facilities"
-       },
-       {
-        "key": "B",
-        "text": "Paper trail maps"
-       },
-       {
-        "key": "C",
-        "text": "Towel rental service"
-       },
-       {
-        "key": "D",
-        "text": "Cell phone charging"
-       },
-       {
-        "key": "E",
-        "text": "Sleeping bag liners"
-       }
-      ],
-      "answer": [
-       "A",
-       "D"
-      ],
-      "ref": "p2-03",
-      "explanation": "A is correct because guests get access to hot showers at no extra cost. D is correct because solar power to charge cell phones in the main lounge is available without any additional fee. B is incorrect because trail maps cost three dollars. C is incorrect because towels can be rented for five dollars. E is incorrect because sleeping bag liners are not provided for free.",
-      "questions": []
-     },
-     {
-      "id": "g2-3",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What comment does the warden make about each of the following trails? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "It is wheelchair accessible."
-       },
-       {
-        "key": "B",
-        "text": "Advance booking is required."
-       },
-       {
-        "key": "C",
-        "text": "Specialized gear is mandatory."
-       },
-       {
-        "key": "D",
-        "text": "It is closed for maintenance."
-       },
-       {
-        "key": "E",
-        "text": "Water supplies are unavailable."
-       },
-       {
-        "key": "F",
-        "text": "The trail surface is very slippery."
-       },
-       {
-        "key": "G",
-        "text": "It is clearly marked with signs."
-       },
-       {
-        "key": "H",
-        "text": "Camping is strictly prohibited."
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Pine Valley Trail",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-05",
-        "explanation": "Cody states that Pine Valley Trail is flat, paved, and 'completely wheelchair accessible'."
-       },
-       {
-        "number": 16,
-        "prompt": "Eagle Peak Trail",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-06",
-        "explanation": "Cody notes that loose gravel makes Eagle Peak Trail 'extremely slippery and hazardous'."
-       },
-       {
-        "number": 17,
-        "prompt": "Copper Creek Path",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-07",
-        "explanation": "Cody mentions footbridge construction, so Copper Creek Path 'is closed for maintenance until next month'."
-       },
-       {
-        "number": 18,
-        "prompt": "Blue Lake Loop",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-08",
-        "explanation": "Cody says that 'specialized gear like helmets and sturdy climbing boots is mandatory' on Blue Lake Loop."
-       },
-       {
-        "number": 19,
-        "prompt": "Sunset Point Trail",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-09",
-        "explanation": "Cody mentions the trail 'is very clearly marked with bright yellow flags every twenty feet'."
-       },
-       {
-        "number": 20,
-        "prompt": "Bear Ridge Trail",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-10",
-        "explanation": "Cody explains that daily visitors are limited, 'meaning advance booking is required'."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two students, Paige and Zachary, are discussing their university research proposal on the educational benefits of school gardens.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-2/part3-84t4oLXMMJNQ7imlo26IpOvPvjzsyN.mp3",
-     "duration": 356.05,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.93,
-      "p3-01": 34.15,
-      "p3-02": 45.6,
-      "p3-03": 57.43,
-      "p3-04": 71.5,
-      "p3-05": 80.27,
-      "p3-06": 93.15,
-      "p3-07": 106.78,
-      "p3-08": 114.67,
-      "p3-09": 121.77,
-      "p3-10": 129.97,
-      "p3-11": 135.3,
-      "p3-12": 144.17,
-      "p3-13": 150.75,
-      "p3-14": 159.67,
-      "p3-15": 166.85,
-      "p3-16": 174.75,
-      "p3-17": 183.35,
-      "p3-18": 191.5,
-      "p3-19": 198.32,
-      "p3-n3": 206.47,
-      "p3-n4": 224.92,
-      "p3-20": 231.1,
-      "p3-21": 238.5,
-      "p3-22": 244.42,
-      "p3-23": 252.25,
-      "p3-24": 259.72,
-      "p3-25": 268.12,
-      "p3-26": 275.6,
-      "p3-27": 287.38,
-      "p3-28": 292.65,
-      "p3-29": 297.38,
-      "p3-30": 306.03,
-      "p3-31": 316.73,
-      "p3-32": 320.68,
-      "p3-33": 330.83,
-      "p3-n5": 336.15
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO benefits of school gardens do the students decide to focus on in their research?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Increased enthusiasm for science"
-       },
-       {
-        "key": "B",
-        "text": "Improved mathematical ability"
-       },
-       {
-        "key": "C",
-        "text": "Better nutritional awareness"
-       },
-       {
-        "key": "D",
-        "text": "Enhanced teamwork skills"
-       },
-       {
-        "key": "E",
-        "text": "Reduction in student stress levels"
-       }
-      ],
-      "answer": [
-       "A",
-       "D"
-      ],
-      "ref": "p3-06",
-      "explanation": "In line 6, Zachary confirms selecting 'science engagement' (Option A, mentioned in line 3) and 'peer cooperation' (Option D, mentioned in line 5). Option C is dismissed as general health in line 3, Option B is rejected due to mixed evidence in line 5, and Option E is ruled out due to measurement difficulties in line 8.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What action will be taken for each of the following research components? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Actions",
-      "options": [
-       {
-        "key": "A",
-        "text": "simplify the written language"
-       },
-       {
-        "key": "B",
-        "text": "send out electronically"
-       },
-       {
-        "key": "C",
-        "text": "carry out a preliminary test"
-       },
-       {
-        "key": "D",
-        "text": "group information by themes"
-       },
-       {
-        "key": "E",
-        "text": "compare with previous study results"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Parent consent forms",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-12",
-        "explanation": "Zachary agrees to revise the text so that the wording/terminology is clear for non-specialists, matching 'simplify the written language'."
-       },
-       {
-        "number": 24,
-        "prompt": "Teacher questionnaire",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-14",
-        "explanation": "Zachary states he will distribute the online link directly to staff, matching 'send out electronically'."
-       },
-       {
-        "number": 25,
-        "prompt": "Observational grid",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-17",
-        "explanation": "Paige agrees that a 'trial run' will help refine the categories after Zachary suggests testing it out beforehand, matching 'carry out a preliminary test'."
-       },
-       {
-        "number": 26,
-        "prompt": "Literature review",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-19",
-        "explanation": "Paige says she will synthesize the findings and organize them by key themes, matching 'group information by themes'."
-       }
-      ]
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "Why is Oakridge Elementary unable to host the main data collection this fall?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The garden space is currently being upgraded."
-         },
-         {
-          "key": "B",
-          "text": "The school administration declined to participate."
-         },
-         {
-          "key": "C",
-          "text": "The garden club only meets during the winter semester."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-22",
-        "explanation": "Zachary explains that the principal was supportive (ruling out B), but their garden area is undergoing renovation until next semester (matching A). C is incorrect as indoor meetings are mentioned for piloting interviews, not as the reason for denying main data collection."
-       },
-       {
-        "number": 28,
-        "prompt": "What is the main reason Pinecrest Primary cannot participate in the study?",
-        "options": [
-         {
-          "key": "A",
-          "text": "They lack a functioning outdoor garden."
-         },
-         {
-          "key": "B",
-          "text": "They are involved in other research activities."
-         },
-         {
-          "key": "C",
-          "text": "Their garden coordinator is on leave."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-26",
-        "explanation": "Zachary notes that Pinecrest has a fully operational garden (ruling out A), but already has two other university projects running there this term (matching B). C is not mentioned."
-       },
-       {
-        "number": 29,
-        "prompt": "How do the students decide to fund their research supplies?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By applying for a university department grant"
-         },
-         {
-          "key": "B",
-          "text": "By requesting a stipend from a student association"
-         },
-         {
-          "key": "C",
-          "text": "By paying for the materials out of their own pocket"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-32",
-        "explanation": "Zachary notes that the department grant requires audit reports they don't have (ruling out A), but the Faculty Student Association offers small stipends if they submit an itemized list (matching B)."
-       },
-       {
-        "number": 30,
-        "prompt": "What task do Paige and Zachary plan to complete by the end of the day?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Submit their preliminary ethics application"
-         },
-         {
-          "key": "B",
-          "text": "Draft a list of required project expenses"
-         },
-         {
-          "key": "C",
-          "text": "Conduct pilot interviews with Oakridge students"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-33",
-        "explanation": "In line 14, Paige says 'let's work on that list today' referring to the itemized expense list mentioned in line 13 by Zachary (matching B)."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about how unmanned aerial vehicles, or drones, are used to monitor wildlife.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-20-2/part4-SUYGco0K7fLYpkABKOrHzJ4rBtS8xG.mp3",
-     "duration": 743.61,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 36.17,
-      "p4-01": 42.25,
-      "p4-02": 120.48,
-      "p4-03": 190.46,
-      "p4-04": 261.04,
-      "p4-05": 328.92,
-      "p4-06": 401.45,
-      "p4-07": 469.83,
-      "p4-08": 532.16,
-      "p4-09": 596.42,
-      "p4-10": 664.2,
-      "p4-n3": 728.83
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 31–34",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Early Drone Research and Development",
-      "lines": [
-       "Early adoption of drone technology occurred in the field of {31} management.",
-       "Studies revealed that birds were mainly disturbed by the drone's {32} rather than its appearance.",
-       "Drones equipped with multispectral cameras can detect early damage to salt {33} ecosystems.",
-       "Thermal imaging surveys of orangutans yielded the best results when conducted at {34} due to favorable temperature contrast."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "forestry"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that one of the earliest major successes was in 'forestry management', where low-cost drones mapped canopy layers."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "noise"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker explains that 'noise of the propellers, rather than the drone's visual presence' caused stress in birds."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "marshes",
-         "marsh"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker mentions that drone imagery helped scientists evaluate the degradation of 'salt marshes'."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "dawn"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer states that daytime flights created false readings, so researchers switched to conducting flights strictly at 'dawn'."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 35–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Applications and Challenges of Wildlife Drones",
-      "lines": [
-       "## Marine and Terrestrial Applications",
-       "Drones collect spray samples from whale {35} to test biological markers.",
-       "In national parks, drones send live coordinates of human activity to {36} teams.",
-       "Computer software is used to count sea turtle {37} left on sandy beaches.",
-       "## Technical and Practical Challenges",
-       "In extremely low temperatures, drone battery efficiency is reduced by the {38} climate.",
-       "Strict legal limits govern the maximum flight {39} for research drones.",
-       "## Future Developments",
-       "Future drones will use {40} learning algorithms to identify species automatically."
-      ],
-      "questions": [
-       {
-        "number": 35,
-        "answer": [
-         "blowholes",
-         "blowhole"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer explains that sampling mechanisms collect exhaled spray from whale 'blowholes'."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "enforcement"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker mentions that drones detect unauthorized activity and stream real-time coordinates to 'enforcement' teams."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "tracks",
-         "track"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecture states that software algorithms analyze imagery to automatically count sea turtle 'tracks'."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "cold"
-        ],
-        "ref": "p4-08",
-        "explanation": "The speaker highlights that battery performance drops significantly in 'cold' climate settings."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "altitude"
-        ],
-        "ref": "p4-09",
-        "explanation": "The lecturer mentions that researchers must adhere to strict 'altitude' limits to avoid manned aircraft."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "machine"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer notes that 'machine' learning models are being trained to process images and recognize species automatically."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-20",
   "slot": 2
  }
 ]
