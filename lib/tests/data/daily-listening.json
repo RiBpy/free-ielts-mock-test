@@ -1555,6 +1555,1600 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-25-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 25 December 2026",
+  "summary": "Reporting Lost Luggage at Airport · Welcome Week Orientation · Agricultural Robotics Research Project · How Birds Navigate",
+  "questionCount": 40,
+  "durationMinutes": 25,
+  "durationLabel": "About 23 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1A",
+   "2D",
+   "3B",
+   "4A"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-25-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a woman reporting lost luggage to an airport customer service agent. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Hello, welcome to Lost Luggage Services. How can I help you today?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Hi, my suitcase didn't come out on the baggage carousel. I just arrived on flight 408 from Chicago.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "I am sorry to hear that. Let me open a missing bag report for you. Could I have your last name, please?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Yes, it's Schaefer. That's S C H A E F E R.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Thank you, Ms. Schaefer. And what is your first name?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "It's Paige.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Got it. Can I have a contact phone number where we can reach you?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Sure, my cell phone is 555-0194. Oh wait, that's my work landline. My cell number is 555-0172.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Thanks. And what address will you be staying at while we locate your suitcase?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "I am staying at my sister's place. The street address is 42 Maple Avenue, apartment 3B.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Great. What zip code is that?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "It is 90210.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Perfect. Now, can you describe the bag? What size and style is it?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "It's a medium-sized hard-shell suitcase with four wheels.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "And what color is it?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "I used to have a dark blue one, but this new one is silver.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Okay, silver hard-shell suitcase. Does it have any distinguishing features or tags?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Yes, it has a bright green ribbon tied to the top handle.",
+       "voice": "af_heart"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "That's very helpful. Now, let me explain the next steps for retrieving your luggage.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Okay, how long does it usually take to track it down?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Most bags are located within twenty-four hours. Once we find it, courier delivery to your address is totally free.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "That's a relief. What if I need emergency items tonight like toiletries?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "You can purchase basic necessities and submit receipts for reimbursement. The maximum allowance for daily expenses is fifty dollars per day.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Good to know. Do I submit those online?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "You can submit them through our official website, or send them by email to our support center. Email is usually processed faster.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Okay, I will send them by email. How can I check the status of my claim?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "I will give you a claim reference number right now. You just enter it on our website homepage.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Great, what is the reference code?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Your reference code is TX99.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p1-30",
+       "speaker": "Paige",
+       "gender": "female",
+       "text": "Thank you so much for your help.",
+       "voice": "af_heart"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a university coordinator named Mallory giving an orientation talk to new students about Welcome Week. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "Hello, everyone, and welcome to Crestview University! My name is Mallory, and as the student activities coordinator, I want to walk you through some key events taking place around campus during Welcome Week. Let me begin with a few special gatherings scheduled over the next few days.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "First up, tomorrow morning we have the Campus Walking Tour. While in past years this was primarily aimed at showing freshmen around residential halls, this fall it focuses strictly on helping you locate essential academic resources like departmental advising offices and tutoring labs.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "On Tuesday afternoon, don't miss the International Food Fair on the main quad. We used to ask local restaurants to cater, but this time student volunteers will be cooking and serving dishes, so you will need to pay a small fee at the entrance to help cover their ingredient costs.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "Then Wednesday evening brings the Outdoor Movie Night by the campus lake. Seating is on the lawn, and because of strict safety caps on the grassy bank, we can only accommodate a fixed number of people, meaning you must reserve a ticket on the student portal in advance.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "Thursday features our annual Student Involvement Expo in the recreation center. It's often thought of as just a social mixer, but its real purpose is to let you meet campus club leaders and register for student organizations directly on the spot.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "Finally, on Friday night we have the Welcome Concert at the arts auditorium. Tickets are completely free, but please note that attendance is open exclusively to first-year undergraduates, so remember to bring your freshman student ID card to get through the door.",
+       "voice": "af_sarah"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "Now, let's talk about getting set up with essential campus services. Every student needs to pick up their university smart card from the central services desk before the end of the week.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "To receive your card, you will need to provide proof of identity. A driver's license or passport works fine, but don't bother bringing printed utility bills or apartment lease agreements, because staff won't accept those; you specifically need your official registration confirmation letter from the registrar alongside your photo ID.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "Regarding campus transportation, the university shuttle bus operates along three main routes connecting student housing to lecture halls. Although some older leaflets state that rides cost one dollar fifty, the service is currently fully funded through student activity fees, so you ride at no charge simply by scanning your card.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "If you plan on bringing a bicycle, you must register it with campus security. Many students assume they have to visit the security office near the north gate, but the entire process has actually moved online via the campus security portal, saving you an unnecessary trip across campus.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p2-11",
+       "speaker": "Mallory",
+       "gender": "female",
+       "text": "Lastly, I want to highlight two practical perks offered by our Student Union building. You might already know about the computer repair lab and the discounted movie tickets desk, which are great, but the union also provides free lockable day lockers in the basement where you can safely store books and gym bags between lectures, as well as an emergency loan service for short-term financial help if your stipend or pay check is delayed. Be sure to stop by and check those out.",
+       "voice": "af_sarah"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Dylan and Courtney, discussing a report on the use of robots in agriculture. First, you have some time to look at questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Hi Courtney, thanks for meeting up. Have you had a chance to look over Professor Mitchell's guidelines for our agriculture report?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Yes, I read through them yesterday. Initially, I assumed we should look into automated tractors across large grain farms, or maybe packing house systems, but the brief specifically requires us to focus on automated harvesting equipment in fruit orchards.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Right, that makes sense since fruit picking requires much more precision. Now, regarding our target audience, the syllabus mentioned writing either for agricultural investors or farm equipment manufacturers, but Professor Mitchell clarified in class that we should write primarily for regional farm owners who might actually adopt the technology.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Good, keeping commercial growers in mind will make our recommendations much more practical. Did you read that recent case study from the state university center on field trials?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "I did. What surprised me most was that although battery drainage is often cited as the top obstacle, the field trials showed the machines handled long work shifts really well. What really held them back was navigating uneven terrain between the trees.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Yeah, and I expected optical recognition to fail under changing sunlight, but the computer vision actually adapted fine; it was definitely the ground conditions that caused disruptions.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Exactly. Now, when we discuss economic impacts, a lot of growers worry that maintenance fees will eat up all their profits, and some labor groups emphasize job displacement. But the primary economic advantage highlighted in the report is lowering seasonal labor recruitment costs, which have gotten out of hand lately.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "That's true; finding temporary workers every harvest season is becoming nearly impossible in many rural counties.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "So for our introductory section, should we outline the history of farm mechanization, or should we include a full glossary of technical jargon?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Well, background history isn't really necessary, and technical terms can just be explained as they appear. I think our opening section ought to summarize current federal safety regulations governing autonomous field vehicles.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "I agree completely. Setting out legal standards right at the start gives the whole paper a solid framework.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Great, then let's move on to the company case studies we need to evaluate.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Sounds good. Let's look at the five companies we picked.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Okay, the first developer on our list is Agribotix. What should we note about their prototype?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Their system was very clever, but their trials were carried out exclusively on flat test tracks rather than actual commercial farms, so the data is unrealistic.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "True, artificial conditions make it hard to judge real performance. Next is TerraSystems. What was unique about them?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Well, unlike companies that rely entirely on private venture capital, they received substantial government grant funding to develop their prototypes.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Yes, public funding really helped them absorb early development risks. Then we have HarvestFlow.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "HarvestFlow stands out because they entered a formal joint venture with a major university research lab to refine their sensor arrays.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "That academic collaboration definitely gave their software an edge. What about OrchardWorks?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Their biggest selling point is that they designed their robotic arms to attach directly onto ordinary tractors that farmers already own.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Right, being compatible with existing machinery saves growers from having to buy entirely new vehicles. Finally, there's Verdant Robotics.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Their standout feature is their specialized gripper mechanism made of soft silicone, which prevents bruising delicate crops during harvesting.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "Yes, avoiding crop damage is critical for high-value soft fruit. That covers all five developers.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Courtney",
+       "gender": "female",
+       "text": "Perfect. Let's start organizing our notes into the slide deck.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Dylan",
+       "gender": "male",
+       "text": "I'll create the shared document right now.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about bird navigation. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. Today, we're going to explore how migratory birds navigate vast distances across continents with remarkable precision. Historically, researchers believed birds relied primarily on landmarks like rivers and mountain ranges. While physical terrain plays a role during the final stage of a flight, long-distance orientation actually depends heavily on cosmic cues. During daylight hours, many bird species determine their travel direction by assessing the position of the sun. They don't just look at where it is, but combine this visual information with an internal biological clock to maintain a constant heading as the sun moves across the sky.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Night-migrating species face a different challenge, as solar cues are unavailable. Experiments in planetariums have demonstrated that nocturnal migrants orient themselves using stars. Interestingly, young birds aren't born knowing specific constellations like Orion or the Big Dipper. Instead, they observe the night sky to identify the central point around which all the stars rotate. This fixed rotational axis provides them with a clear north-south reference. Furthermore, recent studies show that nocturnal species are especially sensitive to the moon, which helps calibrate their directional sense right before departure.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Weather conditions, however, pose a major obstacle. Cloud cover can completely obscure celestial bodies, forcing birds to rely on non-visual orientation mechanisms. Scientists discovered that birds can detect subtle variations in the earth's magnetic field. This geomagnetic sense functions as a natural compass. Initially, researchers assumed this ability depended entirely on tiny magnetic crystals located near the beak. While those sensors do exist, current evidence confirms that specialized proteins called cryptochromes, located inside the eye, are primary in sensing magnetic vectors.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "These eye proteins absorb light and trigger chemical reactions sensitive to magnetic field orientation. Biologists speculate that birds do not experience magnetism as a feeling or touch, but rather perceive field variations visually. Specifically, magnetic field lines overlay the bird's field of view, creating distinct patterns of light and shade. By detecting these subtle visual variations across their surroundings, the bird can maintain its course even in complete darkness or thick fog, effectively seeing the magnetic field as it flies.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In addition to visual and magnetic cues, birds utilize sensory input from their ears and nasal passages. Auditory navigation relies on low-frequency acoustic energy known as infrasound. Generated by ocean waves colliding with shorelines or wind blowing across mountain peaks, these low frequencies travel thousands of miles. By listening to infrasound, birds map out large geographical features. Although higher frequencies like bird calls or urban noise exist, they dissipate too quickly to serve as effective long-distance navigation markers.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Olfactory navigation is another fascinating area of study. Seabirds, such as albatrosses and petrels, wander across featureless oceans where visual landmarks are absent. Scientists found that these birds track environmental scent plumes to find food and locate isolated nesting islands. Rather than following a straight line, they crisscross the ocean until they catch a familiar odor, such as dimethyl sulfide produced by marine plankton, which guides them directly toward their destination.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Genetics also plays a vital role in migratory behavior, particularly for young birds undertaking their first migration without parents. This inherited programming is known as vector navigation. The bird is born with innate instructions regarding direction and flight duration. For instance, a juvenile songbird might inherit a genetic program to fly southwest for twenty days. It doesn't know the final location, but strictly following this genetic timing ensures it reaches its wintering grounds.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "While genetic programming guides young birds, older birds benefit from experience. Experienced migrants build a cognitive map of the world by integrating multiple sensory inputs over successive journeys. If an adult bird is displaced off course by strong storm winds, it recognizes the error and makes a course correction. In contrast, a juvenile bird lacks this mental map and will simply continue flying in its programmed direction, often ending up hundreds of miles off target.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Recent human activities have introduced significant disruption to these natural navigation systems. Light pollution from large cities attracts night-migrating birds, causing confusion and collisions with high-rise structures. Additionally, artificial electromagnetic noise generated by power lines and urban communications interferes with the delicate magnetic sense of songbirds. Studies indicate that urban magnetic noise disrupts their internal compass, delaying departure times and disorienting birds near densely populated regions.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Understanding bird navigation is essential for global conservation efforts. Creating protected migratory corridors along key flyways helps safeguard stopover sites where birds rest and refuel. Researchers are now using lightweight satellite transmitters to track individual birds in real time, gathering vital spatial data. By mapping these crucial transit zones, conservationists can advocate for regulations that limit urban sprawl and reduce light pollution during peak migration seasons.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A passenger is reporting a lost bag at an airport customer service desk.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part1-5WWJdPm18Mf1VoqEalxml5wnyHy5XS.mp3",
+     "duration": 243.3,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 24.75,
+      "p1-01": 30.28,
+      "p1-02": 35.75,
+      "p1-03": 44,
+      "p1-04": 51.43,
+      "p1-05": 55.75,
+      "p1-06": 59.6,
+      "p1-07": 61.85,
+      "p1-08": 66.43,
+      "p1-09": 78.95,
+      "p1-10": 84.12,
+      "p1-11": 91.75,
+      "p1-12": 94.52,
+      "p1-13": 97.87,
+      "p1-14": 102.97,
+      "p1-15": 107.5,
+      "p1-16": 109.8,
+      "p1-17": 114.35,
+      "p1-18": 120.9,
+      "p1-n3": 126.9,
+      "p1-n4": 145.15,
+      "p1-19": 150.77,
+      "p1-20": 156.72,
+      "p1-21": 161.22,
+      "p1-22": 170.15,
+      "p1-23": 175.85,
+      "p1-24": 186.32,
+      "p1-25": 189.92,
+      "p1-26": 199.87,
+      "p1-27": 205.62,
+      "p1-28": 212.45,
+      "p1-29": 215.52,
+      "p1-30": 219.15,
+      "p1-n5": 223.42
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Lost Luggage Report Form",
+      "lines": [
+       "Passenger Surname: {1}",
+       "Contact Cell Phone: {2}",
+       "Delivery Address: {3} Maple Avenue, Apt 3B",
+       "Zip Code: {4}",
+       "Main Color: {5}",
+       "Identifying Feature: {6} ribbon on top handle"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Schaefer"
+        ],
+        "ref": "p1-04",
+        "explanation": "Paige spells her surname out letter by letter as S C H A E F E R."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "555-0172",
+         "555 0172",
+         "5550172"
+        ],
+        "ref": "p1-08",
+        "explanation": "Paige initially gives 555-0194, but corrects herself, stating that it is her work landline and her cell number is 555-0172."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "42"
+        ],
+        "ref": "p1-10",
+        "explanation": "Paige gives the street address as 42 Maple Avenue."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "90210"
+        ],
+        "ref": "p1-12",
+        "explanation": "Paige states her zip code is 90210 when asked by Brandon."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "silver"
+        ],
+        "ref": "p1-16",
+        "explanation": "Paige mentions her old bag was dark blue, but confirms her current bag is silver."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "green"
+        ],
+        "ref": "p1-18",
+        "explanation": "Paige mentions the bag has a bright green ribbon tied to the top handle."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Lost Luggage Claim Process",
+      "lines": [
+       "## Delivery details",
+       "Delivery to passenger address is {7}",
+       "## Compensation",
+       "Maximum allowance for daily expenses is $ {8}",
+       "Receipts should be sent by {9} for faster processing",
+       "## Tracking status",
+       "Claim reference code: {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "free"
+        ],
+        "ref": "p1-21",
+        "explanation": "Brandon states that courier delivery to the address is totally free once located."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "50",
+         "fifty"
+        ],
+        "ref": "p1-23",
+        "explanation": "Brandon says the maximum daily expense allowance for necessities is fifty dollars."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "email"
+        ],
+        "ref": "p1-25",
+        "explanation": "Brandon mentions you can use the website or send them by email, noting email is processed faster."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "TX99"
+        ],
+        "ref": "p1-29",
+        "explanation": "Brandon states that the reference code to check online is TX99."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A university coordinator talking to incoming students about campus events and services during Welcome Week.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part2-dAqCDuMpoASJ51k3921whFIA5Am5R9.mp3",
+     "duration": 304.71,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 27.4,
+      "p2-01": 33.3,
+      "p2-02": 53.94,
+      "p2-03": 74.01,
+      "p2-04": 92.93,
+      "p2-05": 111.15,
+      "p2-06": 129.14,
+      "p2-n3": 149.11,
+      "p2-n4": 167.04,
+      "p2-07": 172.99,
+      "p2-08": 185.27,
+      "p2-09": 208.36,
+      "p2-10": 230.88,
+      "p2-11": 250.8,
+      "p2-n5": 284.94
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "What does the speaker say about each of the following events? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
+      "optionsTitle": "Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "It requires an admission charge."
+       },
+       {
+        "key": "B",
+        "text": "It is limited to first-year students."
+       },
+       {
+        "key": "C",
+        "text": "It provides free refreshments."
+       },
+       {
+        "key": "D",
+        "text": "It has a limited number of spaces."
+       },
+       {
+        "key": "E",
+        "text": "It is held off campus."
+       },
+       {
+        "key": "F",
+        "text": "It emphasizes academic support facilities."
+       },
+       {
+        "key": "G",
+        "text": "It gives opportunities to join clubs."
+       }
+      ],
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Campus Walking Tour",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-02",
+        "explanation": "Mallory states that this fall the tour 'focuses strictly on helping you locate essential academic resources like departmental advising offices and tutoring labs'."
+       },
+       {
+        "number": 12,
+        "prompt": "International Food Fair",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-03",
+        "explanation": "Mallory notes that attendees 'will need to pay a small fee at the entrance to help cover their ingredient costs'."
+       },
+       {
+        "number": 13,
+        "prompt": "Outdoor Movie Night",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-04",
+        "explanation": "Mallory explains that 'because of strict safety caps... we can only accommodate a fixed number of people, meaning you must reserve a ticket... in advance'."
+       },
+       {
+        "number": 14,
+        "prompt": "Student Involvement Expo",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-05",
+        "explanation": "Mallory mentions that the expo's real purpose is to 'let you meet campus club leaders and register for student organizations directly on the spot'."
+       },
+       {
+        "number": 15,
+        "prompt": "Welcome Concert",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-06",
+        "explanation": "Mallory highlights that 'attendance is open exclusively to first-year undergraduates, so remember to bring your freshman student ID'."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 16–18",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 16,
+        "prompt": "To collect a university smart card, students must show photo identification and",
+        "options": [
+         {
+          "key": "A",
+          "text": "an official course registration letter."
+         },
+         {
+          "key": "B",
+          "text": "a copy of an apartment lease."
+         },
+         {
+          "key": "C",
+          "text": "a recent residential utility bill."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-08",
+        "explanation": "Mallory states that staff will not accept utility bills or apartment lease agreements, but students 'specifically need your official registration confirmation letter from the registrar alongside your photo ID'."
+       },
+       {
+        "number": 17,
+        "prompt": "What does Mallory say about the campus shuttle bus?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It charges one dollar fifty per journey."
+         },
+         {
+          "key": "B",
+          "text": "It is free to use with a student card."
+         },
+         {
+          "key": "C",
+          "text": "It requires an extra transportation fee."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-09",
+        "explanation": "Mallory clarifies that although older leaflets mention a fare of one dollar fifty, 'the service is currently fully funded through student activity fees, so you ride at no charge simply by scanning your card'."
+       },
+       {
+        "number": 18,
+        "prompt": "How should students register their bicycles on campus?",
+        "options": [
+         {
+          "key": "A",
+          "text": "by visiting the campus security office"
+         },
+         {
+          "key": "B",
+          "text": "by speaking to staff at the north gate"
+         },
+         {
+          "key": "C",
+          "text": "by completing a form on a website"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-10",
+        "explanation": "Mallory points out that although students think they need to visit the office near the north gate, 'the entire process has actually moved online via the campus security portal'."
+       }
+      ]
+     },
+     {
+      "id": "g2-3",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 19–20",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO services provided by the Student Union does Mallory particularly recommend?",
+      "select": 2,
+      "numbers": [
+       19,
+       20
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "short-term emergency loans"
+       },
+       {
+        "key": "B",
+        "text": "discounted movie tickets"
+       },
+       {
+        "key": "C",
+        "text": "day-use storage lockers"
+       },
+       {
+        "key": "D",
+        "text": "a laptop repair facility"
+       },
+       {
+        "key": "E",
+        "text": "used textbook exchanges"
+       }
+      ],
+      "answer": [
+       "A",
+       "C"
+      ],
+      "ref": "p2-11",
+      "explanation": "Mallory specifically highlights 'free lockable day lockers in the basement' (C) and 'an emergency loan service for short-term financial help' (A). She mentions the computer repair lab (D) and discounted movie tickets (B) as things students might already know about rather than the highlighted perks, and used textbook exchanges (E) are not mentioned.",
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two students discussing a research project on the use of robots in agriculture.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part3-gT0v78ncrCltzlCZUqP91gDfG0MWA2.mp3",
+     "duration": 411.37,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.93,
+      "p3-01": 34.33,
+      "p3-02": 42.23,
+      "p3-03": 68.9,
+      "p3-04": 90.17,
+      "p3-05": 108.64,
+      "p3-06": 125.63,
+      "p3-07": 145.65,
+      "p3-08": 166.59,
+      "p3-09": 179.64,
+      "p3-10": 188.92,
+      "p3-11": 212.24,
+      "p3-12": 219.51,
+      "p3-13": 227.86,
+      "p3-n3": 233.41,
+      "p3-n4": 251.84,
+      "p3-14": 257.86,
+      "p3-15": 264.21,
+      "p3-16": 281.99,
+      "p3-17": 290.19,
+      "p3-18": 304.97,
+      "p3-19": 311.69,
+      "p3-20": 326.14,
+      "p3-21": 332.67,
+      "p3-22": 347.62,
+      "p3-23": 356.89,
+      "p3-24": 371.62,
+      "p3-25": 378.79,
+      "p3-26": 386.27,
+      "p3-n5": 391.42
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–25",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What is the specific focus of the students' report?",
+        "options": [
+         {
+          "key": "A",
+          "text": "automated tractors on grain farms"
+         },
+         {
+          "key": "B",
+          "text": "packing systems in distribution centers"
+         },
+         {
+          "key": "C",
+          "text": "fruit harvesting robotics in orchards"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-02",
+        "explanation": "Courtney notes that while she initially considered tractors or packing houses, the brief specifically requires them to focus on automated harvesting equipment in fruit orchards."
+       },
+       {
+        "number": 22,
+        "prompt": "The report is intended to be read mainly by",
+        "options": [
+         {
+          "key": "A",
+          "text": "agricultural technology investors."
+         },
+         {
+          "key": "B",
+          "text": "regional commercial farm owners."
+         },
+         {
+          "key": "C",
+          "text": "machinery manufacturing companies."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-03",
+        "explanation": "Dylan clarifies that Professor Mitchell instructed them to write primarily for regional farm owners who might adopt the technology."
+       },
+       {
+        "number": 23,
+        "prompt": "What unexpected problem occurred during the recent university field trials?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The robots struggled with uneven ground surfaces."
+         },
+         {
+          "key": "B",
+          "text": "The battery life was shorter than projected."
+         },
+         {
+          "key": "C",
+          "text": "The optical sensors malfunctioned in bright sunlight."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-05",
+        "explanation": "Dylan states that what surprised him was that navigating uneven terrain between trees held the machines back, which Courtney confirms."
+       },
+       {
+        "number": 24,
+        "prompt": "According to the students, what is the main financial benefit of using robotic harvesters?",
+        "options": [
+         {
+          "key": "A",
+          "text": "a decrease in ongoing machine maintenance"
+         },
+         {
+          "key": "B",
+          "text": "a reduction in seasonal worker recruitment costs"
+         },
+         {
+          "key": "C",
+          "text": "an increase in the market price of picked produce"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-07",
+        "explanation": "Dylan explains that the primary economic advantage highlighted in the report is lowering seasonal labor recruitment costs."
+       },
+       {
+        "number": 25,
+        "prompt": "What will Dylan and Courtney include in their introduction?",
+        "options": [
+         {
+          "key": "A",
+          "text": "an overview of existing federal safety standards"
+         },
+         {
+          "key": "B",
+          "text": "a historical summary of agricultural mechanization"
+         },
+         {
+          "key": "C",
+          "text": "a glossary defining specialized engineering terms"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-10",
+        "explanation": "Courtney suggests that their opening section ought to summarize current federal safety regulations governing autonomous field vehicles, and Dylan agrees."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 26–30",
+      "instructions": "What comment do the students make about each of the following robotics companies? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "tested only in artificial conditions"
+       },
+       {
+        "key": "B",
+        "text": "supported by government grant funding"
+       },
+       {
+        "key": "C",
+        "text": "offering 24-hour customer technical support"
+       },
+       {
+        "key": "D",
+        "text": "partnered with a university research lab"
+       },
+       {
+        "key": "E",
+        "text": "designed to work with existing farm machinery"
+       },
+       {
+        "key": "F",
+        "text": "specialized in avoiding physical damage to crops"
+       },
+       {
+        "key": "G",
+        "text": "priced lower than competing products"
+       }
+      ],
+      "questions": [
+       {
+        "number": 26,
+        "prompt": "Agribotix",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-15",
+        "explanation": "Courtney points out that their trials were carried out exclusively on flat test tracks rather than actual farms, so the data is unrealistic."
+       },
+       {
+        "number": 27,
+        "prompt": "TerraSystems",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-17",
+        "explanation": "Courtney notes that they received substantial government grant funding to develop their prototypes."
+       },
+       {
+        "number": 28,
+        "prompt": "HarvestFlow",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-19",
+        "explanation": "Courtney mentions that HarvestFlow entered a formal joint venture with a major university research lab."
+       },
+       {
+        "number": 29,
+        "prompt": "OrchardWorks",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-21",
+        "explanation": "Courtney states their arms attach directly onto ordinary tractors that farmers already own, meaning they work with existing machinery."
+       },
+       {
+        "number": 30,
+        "prompt": "Verdant Robotics",
+        "answer": [
+         "F"
+        ],
+        "ref": "p3-23",
+        "explanation": "Courtney highlights their soft silicone gripper that prevents bruising delicate crops during harvesting."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture about the mechanisms birds use for navigation during migration.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part4-52H6eWWAwGTSoVeaXv2DMWhwIsCE5Y.mp3",
+     "duration": 416.14,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 33.17,
+      "p4-01": 39.25,
+      "p4-02": 82.95,
+      "p4-03": 123.1,
+      "p4-04": 164.37,
+      "p4-05": 199.41,
+      "p4-06": 236.14,
+      "p4-07": 267.75,
+      "p4-08": 300.58,
+      "p4-09": 331.89,
+      "p4-10": 366.93,
+      "p4-n3": 401.36
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Bird Navigation Mechanisms",
+      "lines": [
+       "## Celestial Cues",
+       "Daytime migrants combine the position of the sun with an internal {31} clock.",
+       "Night migrants determine north and south by finding the sky's point of {32}.",
+       "## Magnetic Sensitivity",
+       "Proteins responsible for magnetic sensing are found inside the bird's {33}.",
+       "Birds may perceive magnetic fields as visual {34} of light and shade.",
+       "## Other Sensory Cues",
+       "Birds can hear low-frequency {35} produced by ocean waves and mountains.",
+       "Seabirds rely on their sense of smell to follow ocean {36} plumes.",
+       "## Learning and Experience",
+       "Young birds use innate genetic programming to determine flight direction and {37}.",
+       "Adult birds are capable of making a course {38} if blown off target by storms.",
+       "## Human Impact and Conservation",
+       "Urban electromagnetic {39} can interfere with a bird's internal magnetic compass.",
+       "Researchers gather location tracking data using lightweight satellite {40}."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "biological"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker mentions that birds combine visual information about the sun with an 'internal biological clock'."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "rotation"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker explains that birds look for the central point around which stars rotate (point of rotation), rather than knowing constellations."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "eye"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer notes that while crystals in the beak exist, cryptochrome proteins 'located inside the eye' are primary."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "patterns"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker explicitly states that magnetic field lines create distinct 'patterns of light and shade'."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "infrasound"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer mentions low-frequency acoustic energy called 'infrasound', while contrasting it with higher frequencies."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "scent"
+        ],
+        "ref": "p4-06",
+        "explanation": "The text states that seabirds track environmental 'scent plumes' across featureless ocean areas."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "duration"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer explains that innate instructions cover direction and flight 'duration'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "correction"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker notes that an adult bird displaced by wind makes a course 'correction', whereas a juvenile does not."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "noise"
+        ],
+        "ref": "p4-09",
+        "explanation": "The lecturer explains that artificial electromagnetic 'noise' disrupts the delicate magnetic sense of birds."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "transmitters"
+        ],
+        "ref": "p4-10",
+        "explanation": "The speaker mentions that researchers track birds in real time using lightweight satellite 'transmitters'."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-25",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-24-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 24 December 2026",
@@ -4895,1627 +6489,6 @@
    }
   ],
   "daily": "2026-12-24",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-23-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 23 December 2026",
-  "summary": "Booking a Craft Market Stall · Welcome to Meadowbrook Working Farm · Supermarket Plastic Packaging Project · Urban Heat Management",
-  "questionCount": 40,
-  "durationMinutes": 23,
-  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1A",
-   "2D",
-   "3A",
-   "4D"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-23-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a conversation between a craft market coordinator named Ashley and a caller named Alexis inquiring about booking a stall. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Good morning, Riverside Craft Market booking office. Ashley speaking. How can I help you today?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Hi Ashley. My name is Alexis Bancroft, and I'm interested in reserving a vendor stall for your upcoming weekend market.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Great! Let me just get your details down. Could you spell your last name for me?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Sure, it's Bancroft. That's B-A-N-C-R-O-F-T.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Got it. And what craft items are you planning to sell?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Well, I started out making candles, but recently I've switched entirely to selling handmade soap.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Wonderful. And what's the best phone number to reach you at?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "My cell phone number is five five five, three eight nine, seven one four zero.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Thank you. Now, which date were you looking to book?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "I was aiming for October eleventh at first, but then I realized I have a family event then. So I'd like to book October twenty-fourth instead.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Perfect, October twenty-fourth is available. We have standard open-air stalls and covered gazebo stalls. Which one would you prefer?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "I definitely want a outdoor covered stall so my products stay dry if it rains.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "All right. The fee for a covered stall is forty-five dollars for the day. A standard uncovered spot is thirty dollars, but covered is forty-five dollars.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Forty-five dollars sounds fair to me. Let's go with that.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Before I finalize your reservation, I need to go over a few rules and guidelines for stallholders.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Sure, go ahead.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "First, for setup, vendors must arrive by eight fifteen in the morning. Market gates open to the public at nine AM.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Okay, eight fifteen AM is clear.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Also, vendor parking is located behind the community center rather than the main public parking lot near the park.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Got it. Behind the center.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "Regarding equipment, we provide a wooden table, but you must supply your own banner to display your shop name.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "I already have one ready. Do I need to bring my own chair?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Ashley",
-       "gender": "female",
-       "text": "No, chairs are provided. Lastly, for payment methods, we accept cash at the office, but for online applications like yours, payment must be made by card within forty-eight hours.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "That works for me. I'll pay online with my credit card right away.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a farm manager named Alexis talking to visitors at an open day at Meadowbrook Farm. First, you have some time to look at questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Hello everyone, and welcome to Meadowbrook Farm's annual open day! My name is Alexis, and I'll give you a quick overview of what you can see across our main visitor zones today. First off, if you head past the entrance gate, you'll see the Dairy Barn. In the past, visitors were allowed to try milking the cows themselves, but to protect the health of our herd, it is now strictly for observing the automated milking machines in action.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Right next to the barn is the Apple Orchard. We planted dozens of new trees here last winter, but they won't bear harvestable fruit until next fall, so unfortunately, there is nothing to pick right now. Instead, you can walk through the paths and learn about sustainable pest control from our posted displays.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Moving along to the Poultry Coop, this is always a favorite spot for families. You're welcome to buy small bags of grain at the entrance kiosk so that you can feed the free-range hens directly from your hand, which the kids always love.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Over by the eastern pasture, you'll find the Sheep Paddock. Last month we welcomed twelve new lambs, so feel free to watch them play, though we ask that you stay outside the fence. We also have a shearing demonstration scheduled there at two o'clock.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Finally, don't miss the Vegetable Garden near the exit. All the produce grown here is collected daily, and you can buy freshly harvested tomatoes, carrots, and lettuce directly from the farm stand right inside the garden gate.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Now, let me share a few practical details about today's schedule and activities. If you are interested in joining our guided tractor tour around the perimeter fields, please note the change in timing. We previously ran it at eleven o'clock, but today it will start at half past eleven, right after the morning animal feeding.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Regarding lunch options, our outdoor grill area will be serving food from noon to two o'clock. A complete meal combo including a burger or veggie wrap, chips, and a beverage costs fifteen dollars per person. Children under five eat free, while individual drinks can be bought separately for three dollars.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "We also have a specialized workshop today on beginner beekeeping in the education center. The session is free for all attendees, but space is limited to twenty people, so you must sign up at the main office prior to one o'clock to secure a ticket.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Alexis",
-       "gender": "female",
-       "text": "Before you leave today, we encourage everyone to visit our farm gift shop. We've introduced several new items this season! While our beeswax candles and wool blankets remain very popular, this year we added local wildflower honey in custom jars and handmade herbal soaps, both crafted right here on the farm. Our wooden toys, however, are currently out of stock.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Mackenzie and Austin, discussing their research project on reducing plastic packaging in local supermarkets. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Hey Austin, we really need to finalize the outline for our business case study on supermarket plastic reduction.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "I agree. We've collected a lot of data, but we need to decide what surprised us most during the initial store survey phase.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Well, I thought the store managers would be defensive about how much single-use wrapping they use, but they were actually quite open about it.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "True, though what really caught me off guard was that consumers expressed a willingness to spend extra on eco-friendly packaging alternatives.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Right! I assumed shoppers would only prioritize low prices, but many said they'd pay more for biodegradable trays.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "I also didn't expect how drastically supplier transport schedules affected packaging choices; rigid plastic prevents damage during long delivery routes.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Exactly. We also asked about shelf life and worker safety, but those results aligned completely with existing industry reports.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Okay, so for questions twenty-one and twenty-two, those two findings on shopper price tolerance and supplier delivery logs are our main unexpected findings.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Now, let's look at the four retail chains we evaluated and assign our assessment categories.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "First is Fresh Market. What did we conclude about their loose produce section?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "They've completely eliminated plastic wrappings on all fruit and vegetables, which is impressive, but it has led to a noticeable amount of stock going bad early.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Right, increased perishable waste. That fits option B perfectly.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "What about Value Mart? They introduced those refill stations for grain and detergent.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Their initial setup costs were surprisingly low because they repurposed old display racks instead of buying high-tech dispensers.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Yes! So Value Mart matches option D, affordable implementation costs.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Next up is Green Grocer. They switched to compostable plant-based containers last year.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Customers found the labeling very confusing though; many kept throwing them into regular plastic recycling bins.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Good point. That led to customer misunderstanding, which is option A.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Finally, Metro Foods. They implemented a rewards point bonus for customers bringing reusable bags.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "And it worked remarkably well; participation rates doubled within two months, showing high customer adoption.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Definitely, option E is the correct match for Metro Foods.",
-       "voice": "af_kore"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Now let's talk about the next steps for our presentation slides.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "For the introductory section, should we focus on global plastic statistics or local legislation?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "I think we should emphasize the specific economic incentives for retailers, as our audience consists mostly of business students.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Good call. Focusing on financial motivations will keep the business majors engaged right from the start.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "What about the section analyzing consumer survey responses?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "I was thinking of creating pie charts for each age group, but that might look too cluttered.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Agreed. Let's combine all the demographic data into a single comparative bar graph so it's clean and easy to read.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Perfect. For the case study on bulk refilling stations, what main obstacle should we highlight?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Some sources mentioned sanitation regulations, but the biggest operational challenge reported by store managers was maintaining clean hygiene standards at customer taps.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-31",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "That makes sense. We'll stress hygiene maintenance as the primary bottleneck.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-32",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Lastly, how should we structure our final recommendations slide?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p3-33",
-       "speaker": "Austin",
-       "gender": "male",
-       "text": "Instead of proposing immediate total bans, we ought to outline a phased transition strategy that stores can realistic adopt over three years.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-34",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "That's a very practical approach. Let's organize the timeline into short-term and long-term milestones.",
-       "voice": "af_kore"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about how urban centers manage high heat during the summer months. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Good morning, everyone. Today we are going to look at how modern cities are adapting to rising summer temperatures, a phenomenon often described as the urban heat island effect. While people traditionally associate extreme heat with rural deserts, concrete buildings and asphalt roads actually store immense thermal energy during the day. This trapped heat is then gradually released back into the surrounding environment during the night, preventing urban areas from cooling down properly.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "One of the most effective strategies for countering this effect involves urban forestry. Planting trees might seem simple, but their foliage provides direct shade that cools down pavement surfaces significantly. More importantly, trees release moisture into the atmosphere through transpiration. Researchers initially believed that shading was the main factor, but recent studies show that evapotranspiration offers a far greater cooling benefit to the immediate neighborhood.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Another architectural approach gaining traction across American cities is the installation of reflective roofs. Standard dark asphalt roofs absorb up to ninety percent of solar radiation, transferred directly into the building below. By painting roofs white or using specialized membrane materials, sun rays are reflected back into the sky. Interestingly, while green garden roofs are popular, reflective surfaces are considerably cheaper to maintain over time.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Permeable pavements are also transforming street design. Traditional concrete prevents water from entering the ground, whereas porous materials allow rain to soak straight through into the soil beneath. As this underground water evaporates during warm days, it lowers the surface temperature of the roadway. While some engineers favored light-colored gravel, porous asphalt has proven far more durable under heavy vehicular traffic.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Now, let us turn to municipal policies aimed at protecting public health during severe heatwaves. Cities must ensure vulnerable residents have access to safe environments when household cooling systems fail or become unaffordable. While public swimming pools were once seen as the primary retreat, municipal leaders now prioritize setting up designated cooling centers in accessible public locations.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Libraries have emerged as ideal sites for these cooling facilities. Unlike recreational sports centers, libraries offer free entry, reliable air conditioning, and quiet indoor spaces where seniors and families can spend several hours safely. Many cities now extend operating hours at these locations when temperatures cross critical thresholds.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "City planners are also modifying public transportation networks to assist residents during heat emergencies. Transit authorities in several states offer free bus passes on days when extreme heat warnings are issued. This encourages people to avoid walking long distances outdoors and ensures equal access to air-conditioned facilities regardless of income.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Effective communication is equally vital during extreme weather events. While social media updates reach younger residents quickly, municipalities rely heavily on automated text messages to alert older adults and lower-income households. These alerts provide real-time advice on staying hydrated and identifying symptoms of heat illness.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Water features in public plazas are another valuable urban design tool. Interactive fountains and misters allow pedestrians to cool down directly while spending time outdoors. Urban planners note that while decorative ponds look attractive, open fountains with moving water provide much stronger localized cooling effects.",
-       "voice": "am_michael"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Finally, long-term urban planning requires updating local building codes. Cities are starting to mandate heat-resistant materials for new commercial structures. Furthermore, city councils are preserving natural corridors that allow breezes from rivers or lakes to flow freely through downtown districts, creating natural ventilation across the city grid.",
-       "voice": "am_michael"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "Alexis is calling Ashley to inquire about booking a stall at a weekend craft market.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-23-2/part1-7RDrLPQd9l4SJpSRurxNkYw7QNEidB.mp3",
-     "duration": 274.15,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 28.48,
-      "p1-01": 34,
-      "p1-02": 41.73,
-      "p1-03": 54.95,
-      "p1-04": 61.4,
-      "p1-05": 67.53,
-      "p1-06": 72.15,
-      "p1-07": 82.78,
-      "p1-08": 87.53,
-      "p1-09": 97.58,
-      "p1-10": 101.83,
-      "p1-11": 118.25,
-      "p1-12": 128.28,
-      "p1-13": 137.13,
-      "p1-14": 148.78,
-      "p1-n3": 157.15,
-      "p1-n4": 175.35,
-      "p1-15": 180.98,
-      "p1-16": 188.55,
-      "p1-17": 191.27,
-      "p1-18": 200.62,
-      "p1-19": 205.25,
-      "p1-20": 213.82,
-      "p1-21": 217.15,
-      "p1-22": 225.2,
-      "p1-23": 231.6,
-      "p1-24": 245.67,
-      "p1-n5": 254.3
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Craft Market Stall Application Form",
-      "lines": [
-       "Applicant's last name: {1}",
-       "Type of merchandise: {2}",
-       "Contact cell phone number: {3}",
-       "Requested date: {4}",
-       "Stall type: {5}",
-       "Stall fee: $ {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Bancroft"
-        ],
-        "ref": "p1-04",
-        "explanation": "Alexis explicitly spells her last name as B-A-N-C-R-O-F-T."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "soap"
-        ],
-        "ref": "p1-06",
-        "explanation": "Alexis mentions she started with candles, but currently sells soap."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "555-389-7140",
-         "5553897140"
-        ],
-        "ref": "p1-08",
-        "spokenDifferently": true,
-        "explanation": "Alexis provides her phone number as 555, 389, 7140."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "October 24",
-         "October 24th",
-         "24 October",
-         "24th October"
-        ],
-        "ref": "p1-10",
-        "spokenDifferently": true,
-        "explanation": "Alexis initially considered October 11th, but confirms she wants October 24th instead."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "covered"
-        ],
-        "ref": "p1-12",
-        "explanation": "Alexis chooses a covered stall rather than a standard open-air stall."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "45",
-         "forty-five"
-        ],
-        "ref": "p1-13",
-        "explanation": "Ashley explains that standard spots are $30, but covered stalls are $45."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Vendor Rules and Guidelines",
-      "lines": [
-       "## Setup and Parking",
-       "Vendor arrival time: {7} AM",
-       "Designated parking area: behind the {8}",
-       "## Equipment Provided",
-       "Vendors must bring their own {9}",
-       "## Payment Information",
-       "Online bookings must be paid by {10}"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "8:15",
-         "8.15"
-        ],
-        "ref": "p1-17",
-        "spokenDifferently": true,
-        "explanation": "Ashley states vendors must arrive by 8:15 AM, while 9:00 AM is when the market opens to the public."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "center",
-         "centre"
-        ],
-        "ref": "p1-19",
-        "explanation": "Ashley notes parking is behind the community center, not near the park."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "banner"
-        ],
-        "ref": "p1-21",
-        "explanation": "Ashley explains tables and chairs are provided, but vendors must bring their own banner."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "card"
-        ],
-        "ref": "p1-23",
-        "explanation": "Ashley mentions cash is accepted at the office, but online applicants must pay by card."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a farm manager to visitors at an annual open day.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-23-2/part2-Pg5OuWY7XpFQ0xBphaRGcoyFPO2GSd.mp3",
-     "duration": 262.62,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.4,
-      "p2-01": 32.35,
-      "p2-02": 61.18,
-      "p2-03": 82.17,
-      "p2-04": 98.12,
-      "p2-05": 114.78,
-      "p2-n3": 132.03,
-      "p2-n4": 149.95,
-      "p2-06": 155.9,
-      "p2-07": 177.72,
-      "p2-08": 198.56,
-      "p2-09": 215.83,
-      "p2-n5": 242.84
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 11–15",
-      "instructions": "What does the speaker say about each of the following farm areas? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
-      "optionsTitle": "Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "You can feed the animals here."
-       },
-       {
-        "key": "B",
-        "text": "It is closed for maintenance today."
-       },
-       {
-        "key": "C",
-        "text": "Produce can be purchased here."
-       },
-       {
-        "key": "D",
-        "text": "Hands-on activities were recently discontinued."
-       },
-       {
-        "key": "E",
-        "text": "You can see young animals here."
-       },
-       {
-        "key": "F",
-        "text": "No fruit is currently available here."
-       },
-       {
-        "key": "G",
-        "text": "It offers guided wagon rides."
-       }
-      ],
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Dairy Barn",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-01",
-        "explanation": "Alexis explains that visitors used to be allowed to milk cows themselves, but hands-on milking is no longer permitted (discontinued) to protect herd health."
-       },
-       {
-        "number": 12,
-        "prompt": "Apple Orchard",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-02",
-        "explanation": "The trees were planted last winter and won't bear fruit until next fall, so there is currently no fruit available to pick."
-       },
-       {
-        "number": 13,
-        "prompt": "Poultry Coop",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Visitors can buy grain to feed the hens directly from their hands."
-       },
-       {
-        "number": 14,
-        "prompt": "Sheep Paddock",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-04",
-        "explanation": "Twelve new lambs were born last month, so visitors can see young animals playing."
-       },
-       {
-        "number": 15,
-        "prompt": "Vegetable Garden",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Freshly harvested produce like tomatoes and carrots can be purchased at the farm stand located in the garden."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 16–18",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 16,
-        "prompt": "What time will the guided tractor tour start today?",
-        "options": [
-         {
-          "key": "A",
-          "text": "11:00 AM"
-         },
-         {
-          "key": "B",
-          "text": "11:30 AM"
-         },
-         {
-          "key": "C",
-          "text": "12:00 PM"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-06",
-        "explanation": "Alexis mentions it used to be at 11:00 AM, but today it starts at half past eleven (11:30 AM). Noon (12:00 PM) is when the outdoor grill opens."
-       },
-       {
-        "number": 17,
-        "prompt": "How much is a full lunch combo at the outdoor grill?",
-        "options": [
-         {
-          "key": "A",
-          "text": "$3"
-         },
-         {
-          "key": "B",
-          "text": "$5"
-         },
-         {
-          "key": "C",
-          "text": "$15"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-07",
-        "explanation": "The full meal combo costs fifteen dollars ($15). Three dollars ($3) is for separate drinks, and five refers to children under five eating free."
-       },
-       {
-        "number": 18,
-        "prompt": "What is required to attend the beekeeping workshop?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Register at the main office in advance"
-         },
-         {
-          "key": "B",
-          "text": "Pay a small entry fee"
-         },
-         {
-          "key": "C",
-          "text": "Bring your own protective gear"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-08",
-        "explanation": "The session is free (ruling out B), but space is limited, so visitors must sign up at the main office before 1:00 PM."
-       }
-      ]
-     },
-     {
-      "id": "g2-3",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 19–20",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO new items are available in the gift shop this year?",
-      "select": 2,
-      "numbers": [
-       19,
-       20
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Beeswax candles"
-       },
-       {
-        "key": "B",
-        "text": "Wildflower honey"
-       },
-       {
-        "key": "C",
-        "text": "Wool blankets"
-       },
-       {
-        "key": "D",
-        "text": "Herbal soaps"
-       },
-       {
-        "key": "E",
-        "text": "Wooden toys"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p2-09",
-      "explanation": "Alexis explicitly states that wildflower honey and herbal soaps were added this year as new items (B and D). Beeswax candles (A) and wool blankets (C) are existing popular items, not new ones, and wooden toys (E) are out of stock.",
-      "questions": []
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Mackenzie and Austin, are discussing their research project on reducing plastic packaging in local supermarkets.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-23-2/part3-VOGqkX94cx9DohYqL1X9qhF5N9XGDm.mp3",
-     "duration": 357.03,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 29.9,
-      "p3-01": 36.13,
-      "p3-02": 44.85,
-      "p3-03": 53.68,
-      "p3-04": 63.38,
-      "p3-05": 73.33,
-      "p3-06": 82.93,
-      "p3-07": 94.53,
-      "p3-08": 104.37,
-      "p3-09": 115.87,
-      "p3-10": 123.1,
-      "p3-11": 128.75,
-      "p3-12": 140.5,
-      "p3-13": 145.8,
-      "p3-14": 152.45,
-      "p3-15": 161.62,
-      "p3-16": 167.72,
-      "p3-17": 174.45,
-      "p3-18": 182.85,
-      "p3-19": 188.25,
-      "p3-20": 196.42,
-      "p3-21": 204.52,
-      "p3-n3": 211.07,
-      "p3-n4": 229.52,
-      "p3-22": 235.7,
-      "p3-23": 240.87,
-      "p3-24": 248.37,
-      "p3-25": 258.1,
-      "p3-26": 265.85,
-      "p3-27": 271,
-      "p3-28": 277.58,
-      "p3-29": 286.6,
-      "p3-30": 293.48,
-      "p3-31": 306.15,
-      "p3-32": 311.75,
-      "p3-33": 316.98,
-      "p3-34": 327.43,
-      "p3-n5": 337.13
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO findings during the initial survey surprised the students?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Store managers' willingness to participate"
-       },
-       {
-        "key": "B",
-        "text": "Customers' acceptance of higher prices for sustainable packaging"
-       },
-       {
-        "key": "C",
-        "text": "The influence of supplier transport schedules on packaging selection"
-       },
-       {
-        "key": "D",
-        "text": "The impact of packaging on product shelf life"
-       },
-       {
-        "key": "E",
-        "text": "Concerns regarding store employee safety"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-04",
-      "explanation": "In line 4, Austin notes that customers' willingness to pay extra for eco-friendly packaging caught him off guard (B), and in line 6 he mentions he did not expect how transport schedules affected packaging choices (C). Store managers being open was noted by Mackenzie in line 3, but not as a main shared surprise; shelf life and employee safety (D and E) were mentioned in line 7 as being completely aligned with expectations.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What comment do the students make about each of the following supermarket chains? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "It caused confusion among consumers."
-       },
-       {
-        "key": "B",
-        "text": "It resulted in higher product spoilage rates."
-       },
-       {
-        "key": "C",
-        "text": "It required extensive staff retraining."
-       },
-       {
-        "key": "D",
-        "text": "It involved unexpectedly low setup costs."
-       },
-       {
-        "key": "E",
-        "text": "It led to strong customer uptake."
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Fresh Market",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-11",
-        "explanation": "Mackenzie states that eliminating plastic wrapping led to stock going bad early (increased perishable waste), which matches option B."
-       },
-       {
-        "number": 24,
-        "prompt": "Value Mart",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-14",
-        "explanation": "Austin notes that setup costs were surprisingly low due to repurposing old display racks, matching option D."
-       },
-       {
-        "number": 25,
-        "prompt": "Green Grocer",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-17",
-        "explanation": "Mackenzie explains that customers found the labeling confusing and disposed of containers incorrectly, matching option A."
-       },
-       {
-        "number": 26,
-        "prompt": "Metro Foods",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-20",
-        "explanation": "Austin mentions that participation rates doubled rapidly, showing high customer adoption, matching option E."
-       }
-      ]
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What do the students decide to focus on in the introduction of their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Global statistics on plastic waste"
-         },
-         {
-          "key": "B",
-          "text": "Financial incentives for grocery retailers"
-         },
-         {
-          "key": "C",
-          "text": "Recent changes in local environmental laws"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-24",
-        "explanation": "Mackenzie suggests emphasizing specific economic incentives for retailers because the audience is business students, and Austin agrees in line 4."
-       },
-       {
-        "number": 28,
-        "prompt": "How will the students present the consumer survey data?",
-        "options": [
-         {
-          "key": "A",
-          "text": "As a series of separate pie charts"
-         },
-         {
-          "key": "B",
-          "text": "As a written summary in bullet points"
-         },
-         {
-          "key": "C",
-          "text": "As a single comparative bar graph"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-28",
-        "explanation": "Mackenzie suggests combining demographic data into a single comparative bar graph (line 7), rejecting pie charts as too cluttered."
-       },
-       {
-        "number": 29,
-        "prompt": "What is identified as the main challenge for bulk refilling stations?",
-        "options": [
-         {
-          "key": "A",
-          "text": "High equipment purchasing costs"
-         },
-         {
-          "key": "B",
-          "text": "Strict local government compliance"
-         },
-         {
-          "key": "C",
-          "text": "Maintaining hygienic conditions"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-29",
-        "explanation": "Mackenzie states the biggest operational challenge was maintaining clean hygiene standards at customer taps, which Austin confirms in line 9."
-       },
-       {
-        "number": 30,
-        "prompt": "What approach do the students agree to take for their recommendations slide?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Proposing an immediate ban on plastic wrappings"
-         },
-         {
-          "key": "B",
-          "text": "Outlining a step-by-step gradual transition plan"
-         },
-         {
-          "key": "C",
-          "text": "Recommending third-party auditing for stores"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-32",
-        "explanation": "Austin suggests outlining a phased transition strategy over three years rather than immediate bans, which Mackenzie calls a practical timeline approach (line 12)."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about strategies used by cities to manage high summer temperatures.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-23-2/part4-51dhWek5G5Bxa6RZxrCIAjRzPHyEFA.mp3",
-     "duration": 367.98,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.48,
-      "p4-01": 41.55,
-      "p4-02": 78.16,
-      "p4-03": 114.29,
-      "p4-04": 150.95,
-      "p4-05": 183.36,
-      "p4-06": 214.5,
-      "p4-07": 242.34,
-      "p4-08": 271.19,
-      "p4-09": 298.85,
-      "p4-10": 324.52,
-      "p4-n3": 353.21
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 31–34",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "The Urban Heat Island Effect and Solutions",
-      "lines": [
-       "Urban heat is maintained because heat captured during daylight hours is released at {31}.",
-       "Studies show that tree moisture loss through transpiration provides more {32} than direct shade.",
-       "Reflective roofs cost less to maintain than {33} roofs.",
-       "Porous asphalt is more {34} than gravel for permeable roadways."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "night"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that trapped heat is gradually released into the environment 'during the night', preventing cooling."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "cooling"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer notes that while shading was thought primary, evapotranspiration offers a far greater 'cooling' benefit."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "garden",
-         "green"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker mentions that while green garden roofs are popular, reflective surfaces are considerably cheaper to maintain over time."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "durable"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer mentions light-colored gravel as an option, but points out that porous asphalt is far more 'durable' under traffic."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 35–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Municipal Heat Response Strategies",
-      "lines": [
-       "## Emergency Facilities",
-       "City authorities now focus on establishing public {35} for safety.",
-       "Public {36} are preferred over sports centers due to free entry and calm environments.",
-       "## Transportation and Outreach",
-       "Free {37} passes are provided during extreme heat alerts.",
-       "Automated {38} messages are used to reach vulnerable demographics.",
-       "## Urban Features",
-       "Moving water in {39} is more effective than calm ponds.",
-       "Preserving natural {40} helps direct wind currents from water bodies into downtown areas."
-      ],
-      "questions": [
-       {
-        "number": 35,
-        "answer": [
-         "centers",
-         "centres"
-        ],
-        "ref": "p4-05",
-        "explanation": "The speaker contrasts public swimming pools with designated cooling 'centers' established by municipal leaders."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "libraries"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer explains that libraries are ideal compared to sports centers because they offer free entry and quiet indoor spaces."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "bus"
-        ],
-        "ref": "p4-07",
-        "explanation": "Transit authorities offer free 'bus' passes on extreme heat days to reduce outdoor walking."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "text"
-        ],
-        "ref": "p4-08",
-        "explanation": "Although social media is mentioned for younger people, automated 'text' messages are relied upon for older or lower-income residents."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "fountains"
-        ],
-        "ref": "p4-09",
-        "explanation": "The lecturer notes decorative ponds look nice, but open 'fountains' with moving water provide better cooling."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "corridors"
-        ],
-        "ref": "p4-10",
-        "explanation": "City councils are preserving natural 'corridors' so breezes from lakes or rivers can flow into downtown districts."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-23",
   "slot": 2
  }
 ]
