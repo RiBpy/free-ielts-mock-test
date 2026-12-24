@@ -28,7 +28,7 @@ const MODES = [
   {
     id: "practice",
     title: "Practice mode",
-    points: ["Pause, rewind and replay any part", "Choose which part to listen to", "Submit whenever you are ready"],
+    points: ["Pause, rewind and replay any part", "The recording follows the part you are viewing", "Submit whenever you are ready"],
   },
 ];
 
@@ -107,6 +107,8 @@ function ListeningExam({ test, a }) {
   const [volume, setVolume] = useState(1);
   const [audioError, setAudioError] = useState(null);
   const initialised = useRef(false);
+  // Set when the next part should start playing as soon as it is loaded (practice mode).
+  const playOnLoad = useRef(false);
 
   // AI-generated tests have no recording: the browser speaks the script through
   // a SpeechPlayer, which stands in for the <audio> element below.
@@ -141,8 +143,11 @@ function ListeningExam({ test, a }) {
     else el.src = part.audio.src;
     el.currentTime = startAt;
     setTime(startAt);
-    // Exam mode plays continuously. Practice mode plays automatically only when the test starts.
-    if (exam || firstLoad) tryPlay();
+    // Exam mode plays continuously. Practice mode plays automatically when the test
+    // starts, when one part runs on into the next, and when the candidate switches
+    // part while the recording is playing.
+    if (exam || firstLoad || playOnLoad.current) tryPlay();
+    playOnLoad.current = false;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [partIndex]);
 
@@ -156,6 +161,24 @@ function ListeningExam({ test, a }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [partIndex, exam]);
 
+  // In practice mode the recording follows the visible part, however the candidate
+  // got there (tabs or the question numbers), so Play never plays another part's
+  // recording. Not on first mount: a resumed test keeps its saved audio position.
+  const sectionSeen = useRef(false);
+  useEffect(() => {
+    if (!sectionSeen.current) {
+      sectionSeen.current = true;
+      return;
+    }
+    if (exam || audioEnded) return;
+    const idx = test.sections.findIndex((s) => s.id === section.id);
+    if (idx < 0 || idx === partIndex) return;
+    playOnLoad.current = playing;
+    audioRef.current?.pause();
+    a.setExtra({ audioPart: idx, audioTime: 0 });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [section.id]);
+
   function onTimeUpdate() {
     const t = audioRef.current?.currentTime ?? 0;
     setTime(t);
@@ -168,9 +191,15 @@ function ListeningExam({ test, a }) {
   function onEnded() {
     setPlaying(false);
     if (partIndex < test.sections.length - 1) {
-      if (exam) a.setExtra({ audioPart: partIndex + 1, audioTime: 0 });
-      else a.setExtra({ audioTime: 0 });
-    } else if (exam) {
+      // Run on into the next part, as the real recording does, and show its questions.
+      if (!exam) {
+        playOnLoad.current = true;
+        a.setSection(test.sections[partIndex + 1].id);
+      }
+      a.setExtra({ audioPart: partIndex + 1, audioTime: 0 });
+    } else if (!exam) {
+      a.setExtra({ audioTime: 0 });
+    } else {
       a.setExtra({ audioEnded: true, reviewStartedAt: Date.now(), audioTime: part.audio.duration });
     }
   }
@@ -212,16 +241,8 @@ function ListeningExam({ test, a }) {
       : { seconds: remainingAudio + test.reviewSeconds, label: "Time left" }
     : { seconds: elapsed, label: "Elapsed", countUp: true };
 
-  function selectSection(id) {
-    a.setSection(id);
-    if (!exam) {
-      const idx = test.sections.findIndex((s) => s.id === id);
-      if (idx !== partIndex) {
-        audioRef.current?.pause();
-        a.setExtra({ audioPart: idx, audioTime: 0 });
-      }
-    }
-  }
+  // Practice mode: the effect above moves the recording to the selected part.
+  const selectSection = (id) => a.setSection(id);
 
   function jump(n) {
     const info = a.index[n];
@@ -299,7 +320,7 @@ function ListeningExam({ test, a }) {
           {exam && audioEnded && (
             <Alert tone="info">The recording has finished. Check your answers. They will be submitted automatically when the review time ends.</Alert>
           )}
-          {section.id !== part.id && !audioEnded && (
+          {exam && section.id !== part.id && !audioEnded && (
             <Alert tone="info">
               You are viewing the questions for {section.title}. The recording is on {part.title}.
             </Alert>
