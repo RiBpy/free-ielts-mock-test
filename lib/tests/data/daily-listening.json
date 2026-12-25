@@ -1,5 +1,1739 @@
 [
  {
+  "id": "daily-listening-2026-12-26-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 26 December 2026",
+  "summary": "Joining a Car-Sharing Scheme · Old Mining Trail Walking Tour · Research project on print and digital news · The Science of Earthquakes",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1B",
+   "2E",
+   "3C",
+   "4B"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-26-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between Alice Barlow and an officer named Laura about registering for a car-sharing scheme. First, you have some time to look at questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Good morning, Westbury Car-Share Association. My name is Laura. How can I help you today?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "Hello. I'd like to apply to join your car-sharing scheme, please.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Certainly! I just need to take down some details for the registration form. May I have your full name, please?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "Yes, it's Alice Barlow. That's B-A-R-L-O-W.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Thank you, Alice. And what is your current address?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "I live at 14 Station Road in Westbury.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Great. Do you have a contact phone number?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "My home phone is 01632 960144, but my mobile is usually better. That's 07700 900321.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Got it. Now, what type of membership are you looking for? We have standard and premium.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "I think the standard membership will suit me best.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Fine. The fee for standard membership is thirty pounds annually, though there is currently a discount making it twenty-five pounds.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "Oh, excellent! Twenty-five pounds sounds very reasonable.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "And where would you like your main pick-up location to be? We have collection points at the train station, the central library, and the leisure centre.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "The station would be convenient, but actually the library is much closer to my house, so let's go with that.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "No problem. I've noted the library as your main pick-up point.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Now I just need a few details about your typical driving requirements.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "Of course.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "What is the primary reason you'll be using the vehicle?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "I mostly need it for commuting to work, though I might occasionally use it for shopping on weekends.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Okay, I'll record 'commuting' as the main reason.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "That's right.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "And what category of car do you prefer to drive? We offer compact cars, sedans, and electric vehicles.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "I'd prefer an electric car if one is available.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Certainly, we have several electric models in our fleet.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "What about booking flexibility? How far in advance do I need to reserve a car?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "You can reserve up to two weeks in advance, but we also allow short-notice bookings up to two hours before you need the car.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "Two hours is great for spontaneous trips.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Finally, how would you like to receive your keycard for unlocking the cars?",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "Could you send it by post? I won't have time to pick it up in person.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p1-30",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Yes, post is fine. It usually arrives within three working days.",
+       "voice": "bf_alice"
+      },
+      {
+       "id": "p1-31",
+       "speaker": "Alice",
+       "gender": "female",
+       "text": "That sounds perfect. Thank you for your help!",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a guide named Daisy giving information about a walking trail through an old mining area. First, you have some time to look at questions 11 to 16.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 16.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "Welcome everyone to the High Peak Mining Trail. Before we set off on our walk today, I'd like to share a quick background about the area's rich history. Coal was extracted here for centuries, but the main reason this particular valley flourished during the Victorian era was the discovery of rich copper veins, although many visitors mistakenly assume iron was the primary resource.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "The entire trail covers roughly eight kilometres, but because of recent maintenance on the final bridge, we will only be completing six kilometres today. Don't worry, though, as this reduced route still takes in all the major heritage highlights without feeling overly strenuous.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "When we reach the engine house halfway along the route, you will notice a large wooden building adjacent to it. Local volunteers originally hoped to convert it into a souvenir shop, and the parish council suggested using it as a tourist information kiosk. However, the historic trust ultimately decided to equip it as a exhibition room displaying traditional mining tools.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "Regarding refreshment stops, the Old Forge Cafe near the mid-point is currently closed for renovation. Fortunately, a mobile coffee cart has been set up at the miners' rest area, so you can grab hot drinks there, though the pub at the end of the trail won't be open until five o'clock.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "For those of you who have brought dogs along today, please note that they aren't permitted inside the main museum building. While they are welcome on most of the open path, they must be kept on a lead at all times to protect local wildlife.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "Finally, before we head out, please make sure you check your footwear. Although the track was once very muddy, it has been paved with crushed stone recently, so while waterproof boots aren't essential, sturdy walking shoes with good grip are strongly recommended.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 17 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "Now, for your safety and comfort while on the trail, there are two mandatory safety rules everyone must follow today. First, you must remain on the designated marked paths at all times, as unmapped mine shafts exist off-track. Second, you are required to wear a high-visibility vest whenever we cross the access roads, which we will provide.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "You might hear advice about taking litter home or avoiding touching old metalwork; while those are good general habits, they are not official compulsory rules for our group today, and climbing the historic structures is prohibited only in the inner quarry zone, not along our general trail.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "Lastly, I'd like to highlight two features of the trail that have been newly restored this year for visitors. We are very proud to reopen the stone arch bridge, which had been closed for structural repairs for over three years. Additionally, the waterwheel feature at the old mill has been fully restored to working order.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Daisy",
+       "gender": "female",
+       "text": "As for other sites, the underground tunnels remain sealed for safety, the quarry view point was renovated five years ago, and the blacksmith's forge is scheduled for restoration next winter.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Anna and Leah, discussing a research project comparing traditional and online newspapers. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Hi Leah. Have you had a chance to look at the preliminary notes for our media project comparing print and digital news?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "Yes, I have, Anna. I think we need to decide which specific advantages of digital news sites we should focus on first.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Well, some people say online papers are better because they offer constant updates throughout the day, but print papers also issue evening editions, so I don't think that's unique. However, reader interactivity is a key factor; online readers can comment directly on articles, which creates a real dialogue.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "I agree completely. Also, while photo quality used to be better in print, digital platforms now allow embedded video clips, giving users a much richer visual experience.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "That's true. Lower subscription costs and customisable homepage layouts are often mentioned, but I think interactivity and multimedia content are the two main strengths we should highlight.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "Definitely. Now, what about the difficulties traditional print newspapers are currently facing?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "I initially thought falling advertising revenue was their primary threat, but actually print papers still attract high-value niche ads. The biggest issue seems to be the rising cost of paper production and physical distribution.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "That's so true. Transporting physical copies nationwide every single morning is becoming financially unviable. Another major hurdle is the decline in younger readers purchasing physical copies, as they prefer getting headlines on their phones.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Yes, whereas issues like journalist retention or competition from podcasts are secondary problems by comparison.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "Right, so high distribution costs and shifting reader demographics are the key challenges to present for print media.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Great. Let's make sure those two points are clearly highlighted in our intro.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "So, how should we organize our methodology section for collecting reader data?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "We could post a link to a questionnaire on social media groups.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "The problem with that is we'll only reach people who are already digitally savvy, which would skew our data. I think distributing paper questionnaires outside local libraries and newsagents will give us a more balanced cross-section of respondents.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Good point. Let's do paper surveys in public locations then.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "What sample size should we aim for?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Our tutor suggested fifty people, but that feels a bit too small for statistical validity. I was thinking of aiming for two hundred, but realistically, given our deadline next week, one hundred completed surveys is achievable.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "One hundred sounds like the right balance.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Now, about the case study on regional newspapers. Which publication should we choose?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "We could look at the City Gazette, but its online transition was quite typical. The Gazette Herald, on the other hand, completely ceased its daily print run last year and went digital-only, which makes it a really interesting subject.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "That sounds ideal for our project.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "How are we going to split the workload for the presentation slides?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "I can analyze the financial data if you want to write up the reader interview summaries.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "Actually, I'm quite keen to tackle the data analysis this time to practice my spreadsheet skills, so if you're happy to synthesize the qualitative survey feedback, that would be great.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Sure, I'm fine with doing the feedback synthesis.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "When should we meet to practice our talk?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Thursday afternoon would work for me, but the seminar room is booked then. We could meet Friday morning, but our presentation is early Friday afternoon, so that's cutting it fine. Let's book a study room on Wednesday afternoon instead.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "Wednesday afternoon is perfect.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Finally, what feedback did Dr Reynolds give on our project outline?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Leah",
+       "gender": "female",
+       "text": "She said our research questions were very clear, but she felt our overall scope was too broad. She advised us to narrow our focus specifically to local news reporting rather than national outlets.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-31",
+       "speaker": "Anna",
+       "gender": "female",
+       "text": "Okay, let's adjust our target focus to local reporting right away.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture on the science behind earthquakes. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. In today's lecture, we're going to explore the scientific principles behind seismic activity. Historically, early civilizations attributed tremors to angry gods or subsurface monsters, but modern geology shows that earthquakes are driven by tectonic motion. The Earth's crust is fragmented into massive tectonic plates that float continuously over the semi-fluid mantle beneath. While many people believe that these plates move rapidly to create violent shocks, they actually creep along at an extraordinarily slow pace, typically moving just a few centimetres every single year.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Because these tectonic plates have jagged edges, they do not slide past one another smoothly. Instead, friction causes them to become stuck while the rest of the plate continues moving. Over extended periods, immense pressure builds up at these locked boundaries. This accumulated energy is stored as elastic strain within the solid rock. Eventually, the force exceeds the rock's strength, causing it to snap suddenly and release the stored power in a split second.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "When this rupture occurs deep underground, the exact point where the rock fractures is known to seismologists as the hypocentre, or focus. It is important not to confuse this with the epicentre, which refers specifically to the location on the Earth's surface situated directly above that subterranean rupture point. Energy radiates outward from the focus in all directions, traveling through the Earth in the form of powerful seismic waves that cause the ground shaking we experience.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Now, let us examine the different types of seismic waves generated during an event. The first to reach monitoring instruments are primary waves, commonly called P-waves. These are compressional waves that travel by pushing and pulling the ground in the same direction the wave is moving. Interestingly, P-waves can move through both solid rock and liquid layers, which allows them to pass completely through the Earth's molten outer core.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Following P-waves are secondary waves, or S-waves. These travel more slowly and move the ground from side to side in a perpendicular motion. Unlike primary waves, S-waves are strictly confined to solid material and cannot propagate through liquid. This key characteristic provided geologists with early evidence that the Earth's outer core is in fact liquid, as S-waves are completely blocked by it, creating a distinct shadow zone on seismic readings.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In addition to body waves, there are surface waves, which travel along the Earth's crust rather than through its interior. Although they arrive after body waves, surface waves possess a much higher amplitude. As a consequence, they are primarily responsible for the structural damage inflicted on buildings and infrastructure during a major quake. Engineers must study these surface oscillations carefully when designing earthquake-resistant architecture.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To measure and analyze these vibrations, scientists rely on sophisticated instruments known as seismometers. A traditional seismometer consists of a heavy mass suspended on a spring attached to a frame anchored securely into bedrock. When an earthquake strikes, the frame moves with the surrounding ground, but the suspended weight remains still due to inertia. The relative motion between the stationary mass and the moving frame is recorded as a line trace called a seismogram.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "When quantifying an earthquake's strength, scientists distinguish between magnitude and intensity. Magnitude measures the total amount of energy released at the source, calculated using logarithmic scales like the Moment Magnitude Scale. Intensity, on the other hand, describes the observed effects of ground shaking on people and structures at a specific location. It is influenced heavily by distance from the epicentre and local soil conditions.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Despite major technological advancements in monitoring technology, predicting the precise time and location of an earthquake remains impossible. However, geologists can calculate long-term probability by studying historical seismic patterns along fault lines. Modern hazard maps highlight high-risk regions, allowing local governments to enforce strict building codes and implement public safety protocols that significantly reduce loss of life.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Finally, modern research focuses on early warning systems that detect the fast-moving P-waves seconds before the more destructive surface waves arrive. These critical seconds provide enough time to automatically shut down high-speed trains, isolate gas pipelines, and send instant notifications to smartphones. Next week, we will look in detail at how urban planning in high-risk zones incorporates these real-time alerting systems.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman named Alice Barlow is calling a customer service officer, Laura, to register for a local car-sharing scheme.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-1/part1-nVXepJhFHgKO8JNIcXRs6jj5cyocnh.mp3",
+     "duration": 257.83,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 27.83,
+      "p1-01": 33.38,
+      "p1-02": 40.25,
+      "p1-03": 45.15,
+      "p1-04": 52.95,
+      "p1-05": 57.6,
+      "p1-06": 61.5,
+      "p1-07": 65.6,
+      "p1-08": 69.25,
+      "p1-09": 83.72,
+      "p1-10": 89.55,
+      "p1-11": 93.62,
+      "p1-12": 102.52,
+      "p1-13": 107.4,
+      "p1-14": 117.1,
+      "p1-15": 124.87,
+      "p1-n3": 131.45,
+      "p1-n4": 149.5,
+      "p1-16": 155.02,
+      "p1-17": 160.87,
+      "p1-18": 162.95,
+      "p1-19": 167.35,
+      "p1-20": 174.17,
+      "p1-21": 178.67,
+      "p1-22": 180.92,
+      "p1-23": 188.7,
+      "p1-24": 193.02,
+      "p1-25": 197.52,
+      "p1-26": 203.65,
+      "p1-27": 212.35,
+      "p1-28": 216.35,
+      "p1-29": 221.87,
+      "p1-30": 227.2,
+      "p1-31": 232.72,
+      "p1-n5": 237.97
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 1–5",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Westbury Car-Share Scheme Registration",
+      "lines": [
+       "## Personal Details",
+       "Applicant surname: {1}",
+       "Mobile number: {2}",
+       "## Membership Options",
+       "Membership type chosen: {3}",
+       "Annual cost: £ {4}",
+       "Main pick-up point: the {5}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Barlow"
+        ],
+        "ref": "p1-04",
+        "explanation": "Alice gives her surname as Barlow and spells it out as B-A-R-L-O-W."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "07700 900321",
+         "07700900321"
+        ],
+        "ref": "p1-08",
+        "explanation": "Alice mentions her landline first, but specifies that her mobile number is 07700 900321."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "standard"
+        ],
+        "ref": "p1-10",
+        "explanation": "Alice confirms that standard membership suits her best after Laura mentions standard and premium."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "25",
+         "twenty-five"
+        ],
+        "ref": "p1-12",
+        "explanation": "Laura mentions thirty pounds first, but states there is a discount bringing it to twenty-five pounds, which Alice accepts."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "library"
+        ],
+        "ref": "p1-14",
+        "explanation": "Alice mentions the station first, but chooses the library because it is closer to her house."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 6–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Car Usage Details",
+      "lines": [
+       "## Driving Preferences",
+       "Primary purpose of hire: {6}",
+       "Preferred vehicle type: {7}",
+       "## Booking Information",
+       "Minimum advance notice for booking: {8}",
+       "## Keycard Details",
+       "Keycard delivery method: by {9}",
+       "Estimated delivery time: {10} working days"
+      ],
+      "questions": [
+       {
+        "number": 6,
+        "answer": [
+         "commuting"
+        ],
+        "ref": "p1-19",
+        "explanation": "Alice mentions shopping for weekends, but clarifies that commuting to work is her main reason."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "electric"
+        ],
+        "ref": "p1-23",
+        "explanation": "Laura lists compact cars, sedans, and electric vehicles; Alice specifies she prefers an electric car."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "2",
+         "two"
+        ],
+        "ref": "p1-26",
+        "explanation": "Laura mentions booking up to two weeks ahead, but notes the minimum notice required is two hours."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "post"
+        ],
+        "ref": "p1-29",
+        "explanation": "Alice asks if the keycard can be sent by post because she cannot collect it in person, which Laura confirms."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "3",
+         "three"
+        ],
+        "ref": "p1-30",
+        "explanation": "Laura states that delivery by post usually takes three working days."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a local guide describing a walking trail through a former mining village.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-1/part2-JqQM7gIMNBRD6sUjIAGU6EV7PQleiM.mp3",
+     "duration": 267.79,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.4,
+      "p2-01": 32.35,
+      "p2-02": 57.01,
+      "p2-03": 74.86,
+      "p2-04": 99.72,
+      "p2-05": 117.74,
+      "p2-06": 132.16,
+      "p2-n3": 149.93,
+      "p2-n4": 168.01,
+      "p2-07": 174.16,
+      "p2-08": 196.82,
+      "p2-09": 214.32,
+      "p2-10": 234.39,
+      "p2-n5": 248.01
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–16",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What was the main resource mined in the valley during the Victorian era?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Coal"
+         },
+         {
+          "key": "B",
+          "text": "Copper"
+         },
+         {
+          "key": "C",
+          "text": "Iron"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Daisy notes that coal was extracted for centuries and visitors mistakenly assume iron was key, but the valley flourished during the Victorian era due to copper."
+       },
+       {
+        "number": 12,
+        "prompt": "How long is the walk scheduled for today's group?",
+        "options": [
+         {
+          "key": "A",
+          "text": "6 km"
+         },
+         {
+          "key": "B",
+          "text": "8 km"
+         },
+         {
+          "key": "C",
+          "text": "10 km"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "The full trail covers 8 km, but due to bridge maintenance, today's walk is shortened to 6 km."
+       },
+       {
+        "number": 13,
+        "prompt": "The wooden building near the engine house is currently used as",
+        "options": [
+         {
+          "key": "A",
+          "text": "a souvenir shop."
+         },
+         {
+          "key": "B",
+          "text": "an information kiosk."
+         },
+         {
+          "key": "C",
+          "text": "an exhibition room."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "Volunteers wanted a souvenir shop and the council suggested an information kiosk, but the trust decided to use it as an exhibition room."
+       },
+       {
+        "number": 14,
+        "prompt": "Where can walkers buy hot drinks during today's tour?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The Old Forge Cafe"
+         },
+         {
+          "key": "B",
+          "text": "A mobile coffee cart"
+         },
+         {
+          "key": "C",
+          "text": "The village pub"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "The cafe is closed for renovation and the pub opens later at 5 o'clock, so hot drinks are available from the mobile coffee cart."
+       },
+       {
+        "number": 15,
+        "prompt": "What rule applies to dogs on the walking trail?",
+        "options": [
+         {
+          "key": "A",
+          "text": "They are not allowed on the path."
+         },
+         {
+          "key": "B",
+          "text": "They must be kept on a lead."
+         },
+         {
+          "key": "C",
+          "text": "They can enter all indoor facilities."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-05",
+        "explanation": "Dogs are welcome on the path but must be kept on a lead at all times; they are banned from the museum building."
+       },
+       {
+        "number": 16,
+        "prompt": "What advice is given regarding footwear for the walk?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Waterproof boots are mandatory."
+         },
+         {
+          "key": "B",
+          "text": "Light trainers are ideal."
+         },
+         {
+          "key": "C",
+          "text": "Sturdy walking shoes are recommended."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-06",
+        "explanation": "Waterproof boots are no longer essential because the track was paved, but sturdy walking shoes are strongly recommended."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 17–18",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO safety rules are mandatory for all walkers on today's tour?",
+      "select": 2,
+      "numbers": [
+       17,
+       18
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Stay on marked paths"
+       },
+       {
+        "key": "B",
+        "text": "Take all litter home"
+       },
+       {
+        "key": "C",
+        "text": "Wear a high-visibility vest on roads"
+       },
+       {
+        "key": "D",
+        "text": "Avoid touching metal structures"
+       },
+       {
+        "key": "E",
+        "text": "Do not take photographs near shafts"
+       }
+      ],
+      "answer": [
+       "A",
+       "C"
+      ],
+      "ref": "p2-07",
+      "explanation": "Daisy explicitly states that remaining on designated marked paths (A) and wearing a high-visibility vest on roads (C) are the two mandatory rules. Taking litter home (B) and avoiding metalwork (D) are good habits rather than compulsory rules, and photographs (E) are not restricted.",
+      "questions": []
+     },
+     {
+      "id": "g2-3",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 19–20",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO trail features have been newly restored this year?",
+      "select": 2,
+      "numbers": [
+       19,
+       20
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "The stone arch bridge"
+       },
+       {
+        "key": "B",
+        "text": "The underground tunnels"
+       },
+       {
+        "key": "C",
+        "text": "The quarry view point"
+       },
+       {
+        "key": "D",
+        "text": "The waterwheel feature"
+       },
+       {
+        "key": "E",
+        "text": "The blacksmith's forge"
+       }
+      ],
+      "answer": [
+       "A",
+       "D"
+      ],
+      "ref": "p2-09",
+      "explanation": "The stone arch bridge (A) and the waterwheel feature (D) were restored this year. The underground tunnels (B) remain sealed, the quarry view point (C) was renovated five years ago, and the blacksmith's forge (E) will be restored next winter.",
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Anna and Leah, discussing their research project comparing traditional and online newspapers.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-1/part3-6UhWdkhqFNOUhEWRB9lmO4mbQOU9mi.mp3",
+     "duration": 363.81,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.38,
+      "p3-01": 34.65,
+      "p3-02": 42.6,
+      "p3-03": 51.2,
+      "p3-04": 71.77,
+      "p3-05": 83.99,
+      "p3-06": 96.32,
+      "p3-07": 103.19,
+      "p3-08": 118.64,
+      "p3-09": 136.8,
+      "p3-10": 145.5,
+      "p3-11": 153.75,
+      "p3-n3": 160.73,
+      "p3-n4": 179.25,
+      "p3-12": 185.33,
+      "p3-13": 191.2,
+      "p3-14": 196.28,
+      "p3-15": 212.8,
+      "p3-16": 218.07,
+      "p3-17": 221.6,
+      "p3-18": 237.32,
+      "p3-19": 241.27,
+      "p3-20": 247.69,
+      "p3-21": 263.19,
+      "p3-22": 266.66,
+      "p3-23": 271.69,
+      "p3-24": 278.12,
+      "p3-25": 289.99,
+      "p3-26": 294.24,
+      "p3-27": 297.89,
+      "p3-28": 314.91,
+      "p3-29": 318.56,
+      "p3-30": 323.98,
+      "p3-31": 336.88,
+      "p3-n5": 343.91
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO advantages of online news sites do the students agree to focus on? (Questions 21-22)",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "constant updates"
+       },
+       {
+        "key": "B",
+        "text": "interactive reader comments"
+       },
+       {
+        "key": "C",
+        "text": "lower subscription costs"
+       },
+       {
+        "key": "D",
+        "text": "embedded video clips"
+       },
+       {
+        "key": "E",
+        "text": "customisable homepage layouts"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p3-05",
+      "explanation": "In lines 3-5, Anna dismisses constant updates (A) as not unique, and in line 5 mentions lower subscription costs (C) and customisable homepage layouts (E) but agrees with Leah that reader interactivity/comments (B) and embedded video clips/multimedia content (D) are the two main strengths to highlight.",
+      "questions": []
+     },
+     {
+      "id": "g3-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 23–24",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO major challenges facing print newspapers do the students decide to present? (Questions 23-24)",
+      "select": 2,
+      "numbers": [
+       23,
+       24
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "falling advertising revenue"
+       },
+       {
+        "key": "B",
+        "text": "high costs of physical distribution"
+       },
+       {
+        "key": "C",
+        "text": "difficulty retaining journalists"
+       },
+       {
+        "key": "D",
+        "text": "competition from podcasts"
+       },
+       {
+        "key": "E",
+        "text": "a decrease in younger readers"
+       }
+      ],
+      "answer": [
+       "B",
+       "E"
+      ],
+      "ref": "p3-10",
+      "explanation": "In lines 7-10, Anna initially mentions falling ad revenue (A) but rejects it as primary; she and Leah identify high costs of physical distribution (B) and a decline in younger readers (E) as the key challenges, dismissing journalist retention (C) and competition from podcasts (D) as secondary.",
+      "questions": []
+     },
+     {
+      "id": "g3-3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "How do the students decide to gather data from readers?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By posting an online questionnaire on social media"
+         },
+         {
+          "key": "B",
+          "text": "By conducting telephone interviews with subscribers"
+         },
+         {
+          "key": "C",
+          "text": "By handing out paper surveys in public locations"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-15",
+        "explanation": "Anna suggests an online questionnaire on social media (A), but Leah points out this will skew data toward digitally savvy people and proposes paper questionnaires outside libraries and newsagents (C). Telephone interviews (B) are not chosen. Anna agrees in line 4."
+       },
+       {
+        "number": 26,
+        "prompt": "What is the final sample size target agreed upon by the students?",
+        "options": [
+         {
+          "key": "A",
+          "text": "50 respondents"
+         },
+         {
+          "key": "B",
+          "text": "100 respondents"
+         },
+         {
+          "key": "C",
+          "text": "200 respondents"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-18",
+        "explanation": "Anna mentions their tutor suggested 50 (A) and she considered 200 (C), but given the deadline, she proposes 100 respondents (B), which Leah agrees is the right balance in line 7."
+       },
+       {
+        "number": 27,
+        "prompt": "Why do the students select the Gazette Herald for their case study?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It recently switched entirely to a digital format."
+         },
+         {
+          "key": "B",
+          "text": "It has maintained a steady print readership."
+         },
+         {
+          "key": "C",
+          "text": "Its online transition was standard for the industry."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-20",
+        "explanation": "Leah notes the City Gazette had a typical/standard transition (C), whereas the Gazette Herald completely stopped its daily print run to become digital-only (A). Option B is not true as it stopped print."
+       },
+       {
+        "number": 28,
+        "prompt": "What task will Leah take responsibility for in preparing the presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Analyzing the financial data"
+         },
+         {
+          "key": "B",
+          "text": "Summarizing qualitative survey feedback"
+         },
+         {
+          "key": "C",
+          "text": "Designing the visual layout of the slides"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-24",
+        "explanation": "Anna offers to analyze financial data (A) and let Leah summarize feedback (B), but Leah asks to take on the data analysis (A) to practice spreadsheet skills, leaving Anna with the qualitative feedback."
+       },
+       {
+        "number": 29,
+        "prompt": "When do the students agree to meet to practice their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Wednesday afternoon"
+         },
+         {
+          "key": "B",
+          "text": "Thursday afternoon"
+         },
+         {
+          "key": "C",
+          "text": "Friday morning"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-28",
+        "explanation": "Anna suggests Thursday afternoon (B) but notes the room is booked, and considers Friday morning (C) but says it's too late. They settle on Wednesday afternoon (A), which Leah confirms in line 17."
+       },
+       {
+        "number": 30,
+        "prompt": "What was Dr Reynolds' primary critique of their project outline?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The research questions were unclear."
+         },
+         {
+          "key": "B",
+          "text": "The scope of the project was too broad."
+         },
+         {
+          "key": "C",
+          "text": "The chosen methodology was inappropriate."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-30",
+        "explanation": "Leah notes that Dr Reynolds praised their research questions as clear (contradicting A), but felt their scope was too broad (B) and advised focusing on local news. Methodology suitability (C) was not her main criticism."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture about the geological mechanisms and measurement of earthquakes.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-1/part4-bzlRxytndGOGNGvpl8MISoye02QaFu.mp3",
+     "duration": 375.66,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 33.83,
+      "p4-01": 39.9,
+      "p4-02": 80.48,
+      "p4-03": 112.16,
+      "p4-04": 143.65,
+      "p4-05": 172.81,
+      "p4-06": 205.04,
+      "p4-07": 235.43,
+      "p4-08": 267.81,
+      "p4-09": 298.77,
+      "p4-10": 329.84,
+      "p4-n3": 360.88
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 31–33",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 31,
+        "prompt": "According to the lecturer, tectonic plates move at a rate of",
+        "options": [
+         {
+          "key": "A",
+          "text": "a few millimetres a day."
+         },
+         {
+          "key": "B",
+          "text": "a few centimetres a year."
+         },
+         {
+          "key": "C",
+          "text": "several metres a century."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer states that tectonic plates 'creep along at an extraordinarily slow pace, typically moving just a few centimetres every single year'."
+       },
+       {
+        "number": 32,
+        "prompt": "What causes the sudden release of energy during an earthquake?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The smooth sliding of smooth rock edges"
+         },
+         {
+          "key": "B",
+          "text": "The melting of rock deep within the mantle"
+         },
+         {
+          "key": "C",
+          "text": "The snapping of rock after strain builds up"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer explains that friction causes plates to become locked, building up elastic strain until force causes the rock to 'snap suddenly and release the stored power'."
+       },
+       {
+        "number": 33,
+        "prompt": "How does the epicentre differ from the hypocentre?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It is the point on the ground surface directly above the fracture."
+         },
+         {
+          "key": "B",
+          "text": "It is the exact subterranean location where the rock ruptures."
+         },
+         {
+          "key": "C",
+          "text": "It is the origin point of primary compressional waves."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p4-03",
+        "explanation": "The hypocentre (or focus) is the point underground where rupture occurs, whereas the epicentre refers to 'the location on the Earth's surface situated directly above that subterranean rupture point'."
+       }
+      ]
+     },
+     {
+      "id": "g4-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 34–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Summary of Seismic Waves and Earthquake Measurement",
+      "lines": [
+       "## Seismic Wave Types",
+       "P-waves can travel through both solid rock and {34} layers.",
+       "S-waves are blocked by the Earth's outer core, creating a {35} zone.",
+       "Surface waves have a higher amplitude and cause most of the {36} to structures.",
+       "## Measurement and Monitoring",
+       "In a seismometer, the frame moves while the suspended mass remains still due to {37}.",
+       "Seismometers produce a visual trace called a {38}.",
+       "Intensity measures the observed {39} of ground shaking at a given location.",
+       "## Early Warning Systems",
+       "Detection of fast-moving P-waves allows automatic shutdown of {40} pipelines."
+      ],
+      "questions": [
+       {
+        "number": 34,
+        "answer": [
+         "liquid"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer mentions that 'P-waves can move through both solid rock and liquid layers'."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "shadow"
+        ],
+        "ref": "p4-05",
+        "explanation": "S-waves cannot move through liquid, which creates a 'distinct shadow zone on seismic readings'."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "damage"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer says surface waves 'are primarily responsible for the structural damage inflicted on buildings'."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "inertia"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer states that 'the suspended weight remains still due to inertia'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "seismogram"
+        ],
+        "ref": "p4-07",
+        "explanation": "The relative motion is recorded as 'a line trace called a seismogram'."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "effects"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer notes that 'Intensity, on the other hand, describes the observed effects of ground shaking'."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "gas"
+        ],
+        "ref": "p4-10",
+        "explanation": "Early warning systems provide time to 'shut down high-speed trains, isolate gas pipelines'."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-26",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-25-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 25 December 2026",
@@ -3147,1604 +4881,6 @@
   ],
   "daily": "2026-12-25",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-24-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 24 December 2026",
-  "summary": "Home Energy Check Booking · Pineridge Holiday Campsite Orientation · Child Second Language Acquisition Project · The Migration of European Eels",
-  "questionCount": 40,
-  "durationMinutes": 24,
-  "durationLabel": "About 22 minutes of audio, plus 2 minutes to review",
-  "difficulty": "British English · written and checked by AI (not calibrated)",
-  "accent": "british",
-  "layouts": [
-   "1B",
-   "2E",
-   "3B",
-   "4A"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-24-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a woman telephoning a local council officer to book a home energy assessment. First, you have some time to look at questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Good morning, Greendale Community Energy Team, Joe speaking. How can I help you today?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "Hello, I would like to arrange a home energy check for my property, please.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Certainly. I just need to take a few details first. May I have your full name?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "Yes, it is Anna Calloway. That is spelled C A L L O W A Y.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Thank you, Anna. And what is your street address?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "It is 42 Highfield Avenue. We are just opposite the local library.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Great. What type of property is it? Is it a house or a flat?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "Well, it is a cottage, built about fifty years ago.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Right, a cottage. And could you tell me what kind of heating system you currently have?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "We used to have electric heaters, but last year we switched over to gas.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "That is fine. Finally, is there a specific area you are particularly concerned about, such as drafty windows?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "The windows are actually fine, but the floor feels extremely cold during winter.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Okay, I will make a note of that for our assessor.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Now, let us discuss scheduling the visit. When would be convenient for you?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "Is next week possible? I am free on Tuesday afternoon.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Unfortunately, Tuesday is fully booked. How about Thursday?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "Yes, Thursday works well for me.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Excellent. Our technician will arrive around two o'clock.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "That is ideal. How long does the assessment usually take?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "It usually lasts about ninety minutes.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "Okay. Will there be any fee for the visit?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Normally the assessment costs thirty pounds, but for council residents, it is just fifteen pounds.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "That is reasonable. Is there anything I should prepare before the technician arrives?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "Yes, please have your recent energy bill ready so the technician can review your consumption.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "No problem. Should I clear access to the attic as well?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Joe",
-       "gender": "male",
-       "text": "That would be very helpful. Also, please keep any pets in a separate room while the technician works.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Anna",
-       "gender": "female",
-       "text": "Will do. Thank you for your help, Joe.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a campsite manager called Jake giving a talk to guests at Pineridge Holiday Campsite. First, you have some time to look at questions 11 to 16.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 16.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "Good morning everyone, and welcome to Pineridge Holiday Campsite. My name is Jake, and I hope you're all settling in nicely after your journeys. Before you head off to explore, I'd like to share some practical information about the campsite.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "First of all, regarding the main reception desk, we used to keep it open until ten o'clock at night, and we did consider reducing that to seven. However, we've settled on a closing time of eight thirty in the evening, so please make sure you drop by before then if you need anything.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "If you are looking to buy groceries, our site shop is well stocked with fresh produce. It opens every morning at half past seven, which gives you plenty of time to pick up fresh bread before most guests wake up.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "Now, for those wanting to use the laundry room, please note that the washing machines operate using tokens rather than cash. You can purchase these directly from the main reception desk for three pounds each.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "We also have private BBQ pits available to hire for evening meals. They cost fifteen pounds for a half-day slot, but if you want to rent one for the entire day, the fee is twenty-five pounds.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "If you've brought bicycles with you, please park them in the designated wooden shed behind the shower block. Please do not leave them by your tents or next to the reception building, as those areas must be kept clear.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "Finally, we take campsite safety very seriously, so there is a strict speed limit for all vehicles. Drivers must not exceed ten miles per hour anywhere on the site grounds.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 17 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "Next, I'd like to tell you about some of the entertainment and leisure activities we have planned for this week. There's plenty to do for all ages!",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "For children, we have organized craft workshops running every morning, which are completely free of charge to join. Unfortunately, the guided nature walks had to be cancelled due to path maintenance, and the outdoor cinema sessions are postponed until next month. However, the evening campfire stories are free and open to everyone, while the paddleboarding lessons carry a small additional charge.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Jake",
-       "gender": "male",
-       "text": "Before you head off, I must remind everyone about our site regulations. Please keep quiet after ten o'clock at night so everyone can rest. You must also dispose of all food waste in the animal-proof bins provided. We do permit campfires in designated areas, but open fires near tents are strictly forbidden. Swimming in the lake is permitted only when a lifeguard is on duty, and dogs must be kept on a lead at all times, rather than allowed to run free.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Charlie and Abigail, discussing their research project on how children learn second languages. First, you have some time to look at questions 21 to 25.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 25.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Hi Abigail. Have you had a chance to look over our initial proposal for the child second language acquisition project?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "I have, Charlie. I think focusing on how early childhood education centres introduce new languages is a great starting point.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Right. But when we look at the main reason why parents enroll their young children in these bilingual nurseries, what do you think drives them most?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Well, some parents expect immediate cognitive development, and others just want high-quality childcare. However, our survey data shows that the vast majority are primary motivated by long-term academic success for their children.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "That makes sense. Now, regarding our methodology, I was thinking about how we collect observational data during class sessions.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "We could use video recordings, but some parents might object. Audio recordings are simpler, but they miss non-verbal cues. I really think structured live observation forms filled out by researchers offer the best balance of detail and compliance.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Agreed. Live observations will give us precise insights without privacy complications.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "What about the age group we should focus on for the detailed case studies? Originally, we considered toddlers under three, but their vocabulary is quite limited.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "And seven-year-olds are already in primary school, which introduces too many external variables. So four to five-year-olds in preschool seem to be the ideal cohort for our study.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Perfect. Now, when we review the existing literature, what is the main critique researchers have regarding immersion programs?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Some argue they increase stress levels, while others complain about the cost of materials. But the most frequent criticism in recent papers is the lack of qualified bilingual teaching staff.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Yes, that seems to be a widespread problem reported in almost every journal article.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Finally, how should we structure our final presentation to the department next month?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "We could start with statistical charts or theoretical background, but Dr Harrison suggested opening with real case study examples to engage the audience right away.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "That's a good idea. Presenting practical examples first will definitely grab everyone's attention before we dive into the data.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 26 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Now let's review the different learning strategies we've identified in the literature and match them to our research tasks.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Great. First, what about peer interaction during free play?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "The research shows that unstructured group play allows children to naturally mimic their classmates' speech, which significantly builds social confidence in the target language.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "That's clear. Next is story repetition using illustrated picture books.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "When teachers re-read the same stories regularly, it helps children retain novel vocabulary items much more effectively over time.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Right, vocabulary acquisition is key there. What about song memorisation with gestures?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Singing repetitive songs paired with physical actions helps young learners grasp grammatical patterns without formal instruction.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "That makes sense. Then there's targeted teacher praise.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Specific praise following successful communication attempts encourages children to overcome their fear of making speaking mistakes.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "And finally, what about home-school bridging activities?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Sending bilingual activity packs home fosters active parental involvement in the child's learning process.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Excellent. That gives us a comprehensive framework for our report.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about the life cycle and migration patterns of the European eel. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Good morning, everyone. Today we are looking at one of the most remarkable journeys in the natural world: the migration of the European eel. For centuries, naturalists were puzzled by where these creature came from because no one had ever seen young eels in local rivers. We now know that adult eels leave European rivers and swim thousands of kilometres across the Atlantic Ocean to spawn. Their destination is the Sargasso Sea, an oceanic area near Bermuda known for its calm water and floating seaweed. Interestingly, while early researchers assumed they laid eggs near coastal reefs, deep ocean surveys confirmed the ocean bed of the Sargasso Sea is their true breeding ground.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Once the eggs hatch, the larvae begin their long drift back toward Europe. Guided by oceanic currents, this journey can take up to three years. During this floating phase, the larvae undergo dramatic physical changes. Initially, they resemble tiny, transparent leaves, which helps them hide from predators in open water. Many people confuse their shape with small ribbons, but scientists classify their body structure as leaf-like. As they reach the continental shelf of Europe, they transform into what are commonly called glass eels, maintaining their transparency but taking on a more recognisable cylindrical shape.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "As glass eels enter freshwater estuaries, their skin begins to gain pigmentation, turning them into juvenile eels, known as elvers. At this stage, they exhibit extraordinary determination to move upstream. They navigate fast-moving currents and can even travel across wet grass during moist nights to reach isolated ponds. However, artificial barriers pose a significant obstacle to their journey. Man-made dams in particular disrupt their passage, preventing vast numbers from reaching suitable habitats inland. While water pollution and fishing nets also affect populations, physical obstacles like dams remain the primary cause of habitat loss.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Eels spend the majority of their lives in freshwater systems, growing steadily over a period of ten to twenty years. This extended phase is known as the yellow eel stage, named after their belly colouring. During this prolonged period of growth, their diet consists primarily of small fish, insects, and crustaceans. Their feeding activity is most intense during summer months, whereas in winter, they burrow into the mud at the riverbed and remain dormant, surviving entirely on stored body fat.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "When eels reach full maturity, another remarkable transformation occurs to prepare them for the journey back to the Atlantic. This final freshwater phase is known as the silver eel stage. Their skin darkens on top and turns bright silver underneath to provide camouflage in the open ocean. Crucially, their digestive system shrinks completely and stops functioning. Consequently, the eel must rely entirely on muscle reserves for energy, although many initially assumed they depended on fat stores for the journey. Their fat is actually preserved to nourish their eggs later.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "In addition to internal changes, the eel's sensory organs undergo significant modification before undertaking the ocean crossing. Most notably, their eyes enlarge significantly to help them see in the dark depths of the Atlantic. While researchers once believed their sense of smell was the primary navigational tool altered during this phase, measurements show that visual adaptation is far more dramatic, allowing them to navigate depths where daylight cannot penetrate.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "The return migration covers a staggering distance of up to six thousand kilometres. Satellite tagging studies have revealed fascinating details about their behaviour during this voyage. Rather than swimming at a constant depth, eels engage in daily vertical movements. During the night, they swim in warmer waters relatively close to the surface. However, during daylight hours, they dive down into cold water, reaching depths of over seven hundred metres. Scientists believe this deep diving helps them regulate their body temperature and avoid surface predators.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Despite these adaptations, European eel populations have declined precipitously over the past forty years, dropping by more than ninety percent since the nineteen eighties. In response, environmental agencies have introduced strict conservation measures. Restocking programmes have been initiated across Europe, where juvenile glass eels are collected from river mouths and transported inland to safe waterways. In addition, governments have placed strict limits on commercial trade to prevent overexploitation of vulnerable stocks.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Scientists are also using advanced technology to study eel migration in real time. Modern electronic tags attached to adult eels collect data on temperature, depth, and location before detaching automatically and floating to the surface. The data is then transmitted via satellite to research laboratories. Historically, acoustic tracking was used, but satellite tags have revolutionised our understanding by providing continuous tracking across vast ocean expanses.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Looking to the future, preserving the European eel requires international cooperation. Because their life cycle spans international waters and multiple national territories, isolated conservation efforts within single countries are ineffective. Only through shared research data, joint fishing regulations, and global habitat protection can we ensure the survival of this incredible species for generations to come.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A woman calls a local council officer to arrange an energy efficiency check for her home.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-1/part1-2F7JbYWYtPHO6abtrztn7FmPtIyItj.mp3",
-     "duration": 218.9,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 25.58,
-      "p1-01": 31.13,
-      "p1-02": 37.33,
-      "p1-03": 42.9,
-      "p1-04": 48.5,
-      "p1-05": 54.38,
-      "p1-06": 58.15,
-      "p1-07": 64.18,
-      "p1-08": 69.05,
-      "p1-09": 73.68,
-      "p1-10": 79.45,
-      "p1-11": 85.12,
-      "p1-12": 92.72,
-      "p1-13": 98.97,
-      "p1-n3": 104.4,
-      "p1-n4": 122.45,
-      "p1-14": 127.97,
-      "p1-15": 133.22,
-      "p1-16": 138.17,
-      "p1-17": 143.07,
-      "p1-18": 146.5,
-      "p1-19": 151.02,
-      "p1-20": 156.02,
-      "p1-21": 159.75,
-      "p1-22": 163.55,
-      "p1-23": 170.37,
-      "p1-24": 176.62,
-      "p1-25": 183.07,
-      "p1-26": 187.65,
-      "p1-27": 194.15,
-      "p1-n5": 199.05
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 1–5",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Home Energy Check Details",
-      "lines": [
-       "## Customer Information",
-       "Customer surname: {1}",
-       "Address: 42 {2} Avenue",
-       "## Property Details",
-       "Property type: {3}",
-       "Main heating system: {4}",
-       "Main area of concern: {5}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Calloway"
-        ],
-        "ref": "p1-04",
-        "explanation": "Anna spells out her surname as C-A-L-L-O-W-A-Y."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "Highfield"
-        ],
-        "ref": "p1-06",
-        "explanation": "Anna states that her address is 42 Highfield Avenue."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "cottage"
-        ],
-        "ref": "p1-08",
-        "explanation": "Anna specifies that her property is a cottage."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "gas"
-        ],
-        "ref": "p1-10",
-        "explanation": "Anna mentions they used to have electric heaters, but switched to gas last year, making gas the current main heating system."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "floor"
-        ],
-        "ref": "p1-12",
-        "explanation": "Anna mentions windows are fine, but her main concern is the cold floor."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 6–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Assessment Booking Details",
-      "lines": [
-       "## Appointment Details",
-       "Day of assessment: {6}",
-       "Duration of check: {7} minutes",
-       "Cost for residents: £ {8}",
-       "## Preparation Required",
-       "Customer must provide recent energy {9}",
-       "Please ensure {10} are kept in a separate room"
-      ],
-      "questions": [
-       {
-        "number": 6,
-        "answer": [
-         "Thursday"
-        ],
-        "ref": "p1-17",
-        "explanation": "Anna initially suggested Tuesday, but Joe stated it was fully booked, so they agreed on Thursday."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "90",
-         "ninety"
-        ],
-        "ref": "p1-20",
-        "explanation": "Joe states that the assessment lasts about ninety minutes."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "15",
-         "fifteen"
-        ],
-        "ref": "p1-22",
-        "explanation": "Joe mentions the normal price is thirty pounds (£30), but council residents pay fifteen pounds (£15)."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "bill"
-        ],
-        "ref": "p1-24",
-        "explanation": "Joe asks Anna to have her recent energy bill ready for review."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "pets"
-        ],
-        "ref": "p1-26",
-        "explanation": "Joe asks Anna to keep any pets in a separate room during the visit."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A campsite manager gives a welcome talk to new guests.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-1/part2-LixG9xbIsuOUgTnU25AH9QKOSSr46Z.mp3",
-     "duration": 259.21,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.18,
-      "p2-01": 32.13,
-      "p2-02": 50.09,
-      "p2-03": 69.63,
-      "p2-04": 84.06,
-      "p2-05": 97.98,
-      "p2-06": 111.76,
-      "p2-07": 126.18,
-      "p2-n3": 140.11,
-      "p2-n4": 158.18,
-      "p2-08": 164.33,
-      "p2-09": 174.71,
-      "p2-10": 202.55,
-      "p2-n5": 239.43
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–16",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What time does the main reception desk close in the evening?",
-        "options": [
-         {
-          "key": "A",
-          "text": "7:00 pm"
-         },
-         {
-          "key": "B",
-          "text": "8:30 pm"
-         },
-         {
-          "key": "C",
-          "text": "10:00 pm"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-02",
-        "explanation": "Jake mentions they used to close at 10:00 pm and considered 7:00 pm, but settled on 8:30 pm."
-       },
-       {
-        "number": 12,
-        "prompt": "The site shop opens early in the morning at",
-        "options": [
-         {
-          "key": "A",
-          "text": "7:00 am"
-         },
-         {
-          "key": "B",
-          "text": "7:30 am"
-         },
-         {
-          "key": "C",
-          "text": "8:00 am"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-03",
-        "explanation": "Jake states that the site shop opens every morning at half past seven (7:30 am)."
-       },
-       {
-        "number": 13,
-        "prompt": "Where can guests buy laundry tokens?",
-        "options": [
-         {
-          "key": "A",
-          "text": "At the main reception desk"
-         },
-         {
-          "key": "B",
-          "text": "From a machine in the laundry room"
-         },
-         {
-          "key": "C",
-          "text": "At the campsite shop"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-04",
-        "explanation": "Jake says guests can purchase tokens directly from the main reception desk."
-       },
-       {
-        "number": 14,
-        "prompt": "How much does it cost to hire a BBQ pit for a full day?",
-        "options": [
-         {
-          "key": "A",
-          "text": "£15"
-         },
-         {
-          "key": "B",
-          "text": "£20"
-         },
-         {
-          "key": "C",
-          "text": "£25"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Jake notes that a half-day slot is £15, but a full day costs £25."
-       },
-       {
-        "number": 15,
-        "prompt": "Bicycles should be parked",
-        "options": [
-         {
-          "key": "A",
-          "text": "Next to reception"
-         },
-         {
-          "key": "B",
-          "text": "Behind the shower block"
-         },
-         {
-          "key": "C",
-          "text": "Beside individual tents"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-06",
-        "explanation": "Jake specifies that bikes should be parked in the wooden shed behind the shower block, not by tents or reception."
-       },
-       {
-        "number": 16,
-        "prompt": "What is the speed limit for vehicles on the campsite?",
-        "options": [
-         {
-          "key": "A",
-          "text": "5 mph"
-         },
-         {
-          "key": "B",
-          "text": "10 mph"
-         },
-         {
-          "key": "C",
-          "text": "15 mph"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-07",
-        "explanation": "Jake explicitly states that drivers must not exceed ten miles per hour."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 17–18",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO activities are free for guests to participate in?",
-      "select": 2,
-      "numbers": [
-       17,
-       18
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Craft workshops"
-       },
-       {
-        "key": "B",
-        "text": "Guided nature walks"
-       },
-       {
-        "key": "C",
-        "text": "Outdoor cinema sessions"
-       },
-       {
-        "key": "D",
-        "text": "Campfire stories"
-       },
-       {
-        "key": "E",
-        "text": "Paddleboarding lessons"
-       }
-      ],
-      "answer": [
-       "A",
-       "D"
-      ],
-      "ref": "p2-09",
-      "explanation": "Jake states that craft workshops are completely free of charge (A) and evening campfire stories are free (D). Guided nature walks are cancelled (B), outdoor cinema is postponed (C), and paddleboarding lessons carry a charge (E).",
-      "questions": []
-     },
-     {
-      "id": "g2-3",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 19–20",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO campsite rules are explicitly mentioned by Jake?",
-      "select": 2,
-      "numbers": [
-       19,
-       20
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Quiet hours start at 10:00 pm"
-       },
-       {
-        "key": "B",
-        "text": "Campfires are banned across the entire site"
-       },
-       {
-        "key": "C",
-        "text": "Food waste must be placed in animal-proof bins"
-       },
-       {
-        "key": "D",
-        "text": "Swimming in the lake is forbidden at all times"
-       },
-       {
-        "key": "E",
-        "text": "Dogs may run off-lead in designated fields"
-       }
-      ],
-      "answer": [
-       "A",
-       "C"
-      ],
-      "ref": "p2-10",
-      "explanation": "Jake specifies keeping quiet after 10:00 pm (A) and placing food waste in animal-proof bins (C). Campfires are allowed in designated areas so B is incorrect; swimming is allowed when a lifeguard is present so D is incorrect; dogs must be on a lead at all times so E is incorrect.",
-      "questions": []
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Charlie and Abigail, are discussing their research project on child second language acquisition.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-1/part3-NtsPvuIwQkLjwMBDymAu6mSzi7xWoz.mp3",
-     "duration": 335.09,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.48,
-      "p3-01": 34.83,
-      "p3-02": 44.25,
-      "p3-03": 53.55,
-      "p3-04": 63.93,
-      "p3-05": 80.35,
-      "p3-06": 90.24,
-      "p3-07": 108.14,
-      "p3-08": 115.98,
-      "p3-09": 127.68,
-      "p3-10": 140.23,
-      "p3-11": 150.06,
-      "p3-12": 162.81,
-      "p3-13": 169.81,
-      "p3-14": 176.58,
-      "p3-15": 188.23,
-      "p3-n3": 199.81,
-      "p3-n4": 218.21,
-      "p3-16": 224.23,
-      "p3-17": 232.38,
-      "p3-18": 237.66,
-      "p3-19": 248.93,
-      "p3-20": 255.28,
-      "p3-21": 265.01,
-      "p3-22": 272.39,
-      "p3-23": 281.26,
-      "p3-24": 286.09,
-      "p3-25": 295.54,
-      "p3-26": 300.49,
-      "p3-27": 308.24,
-      "p3-n5": 315.19
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 21–25",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 21,
-        "prompt": "What main reason do parents give for enrolling children in bilingual nurseries?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To boost cognitive development early on"
-         },
-         {
-          "key": "B",
-          "text": "To secure long-term academic success"
-         },
-         {
-          "key": "C",
-          "text": "To access superior childcare facilities"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-04",
-        "explanation": "Abigail notes that while some parents look for cognitive development or quality childcare, survey data shows the vast majority are primarily motivated by long-term academic success."
-       },
-       {
-        "number": 22,
-        "prompt": "Which data collection method do the students decide to use for classroom sessions?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Video recordings"
-         },
-         {
-          "key": "B",
-          "text": "Audio recordings"
-         },
-         {
-          "key": "C",
-          "text": "Live observation forms"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-06",
-        "explanation": "Abigail suggests structured live observation forms filled out by researchers, and Charlie agrees this offers the best approach without privacy issues."
-       },
-       {
-        "number": 23,
-        "prompt": "Which age group have the students selected for their detailed case studies?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Under three years old"
-         },
-         {
-          "key": "B",
-          "text": "Four to five years old"
-         },
-         {
-          "key": "C",
-          "text": "Seven years old"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-09",
-        "explanation": "Abigail rejects toddlers under three and seven-year-olds in primary school, concluding that four to five-year-olds in preschool are the ideal cohort."
-       },
-       {
-        "number": 24,
-        "prompt": "What is identified as the major criticism of language immersion programs in current research?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A shortage of qualified bilingual teachers"
-         },
-         {
-          "key": "B",
-          "text": "Increased psychological stress in young children"
-         },
-         {
-          "key": "C",
-          "text": "High expenses related to teaching resources"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-11",
-        "explanation": "Abigail states that the most frequent criticism in recent papers is the lack of qualified bilingual teaching staff, which Charlie confirms is reported in almost every journal."
-       },
-       {
-        "number": 25,
-        "prompt": "How do the students plan to begin their final project presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By sharing theoretical background information"
-         },
-         {
-          "key": "B",
-          "text": "By presenting real-life case study examples"
-         },
-         {
-          "key": "C",
-          "text": "By displaying statistical data and charts"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-14",
-        "explanation": "Abigail mentions Dr Harrison's advice to open with real case study examples to engage the audience, and Charlie agrees to present practical examples first."
-       }
-      ]
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 26–30",
-      "instructions": "What benefit does the speaker mention for each of the following language learning strategies? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
-      "optionsTitle": "Benefits",
-      "options": [
-       {
-        "key": "A",
-        "text": "Reduces anxiety about making errors"
-       },
-       {
-        "key": "B",
-        "text": "Enhances long-term vocabulary retention"
-       },
-       {
-        "key": "C",
-        "text": "Boosts social confidence among peers"
-       },
-       {
-        "key": "D",
-        "text": "Promotes parental involvement in learning"
-       },
-       {
-        "key": "E",
-        "text": "Improves pronunciation accuracy"
-       },
-       {
-        "key": "F",
-        "text": "Aids understanding of grammatical patterns"
-       },
-       {
-        "key": "G",
-        "text": "Speeds up reading comprehension skills"
-       }
-      ],
-      "questions": [
-       {
-        "number": 26,
-        "prompt": "Peer interaction during free play",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-18",
-        "explanation": "Abigail mentions that unstructured group play significantly builds social confidence in the target language."
-       },
-       {
-        "number": 27,
-        "prompt": "Story repetition",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-20",
-        "explanation": "Abigail states that re-reading stories regularly helps children retain novel vocabulary items much more effectively over time."
-       },
-       {
-        "number": 28,
-        "prompt": "Song memorisation with gestures",
-        "answer": [
-         "F"
-        ],
-        "ref": "p3-22",
-        "explanation": "Abigail explains that singing repetitive songs with physical actions helps learners grasp grammatical patterns."
-       },
-       {
-        "number": 29,
-        "prompt": "Targeted teacher praise",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-24",
-        "explanation": "Abigail notes that specific praise encourages children to overcome their fear of making speaking mistakes (reduces anxiety)."
-       },
-       {
-        "number": 30,
-        "prompt": "Home-school bridging activities",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-26",
-        "explanation": "Abigail highlights that bilingual activity packs taken home foster active parental involvement in the learning process."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture about the life cycle and migration patterns of the European eel.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-1/part4-tIGDUMfo6XRLXGHt5ndO8oNxmH6KfH.mp3",
-     "duration": 481.09,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.6,
-      "p4-01": 41.68,
-      "p4-02": 94.38,
-      "p4-03": 141,
-      "p4-04": 191.48,
-      "p4-05": 229.76,
-      "p4-06": 275.01,
-      "p4-07": 310.2,
-      "p4-08": 353.73,
-      "p4-09": 394.41,
-      "p4-10": 432.67,
-      "p4-n3": 466.31
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "The Life Cycle of the European Eel",
-      "lines": [
-       "## Spawning and Larval Stage",
-       "Adult eels travel to the Sargasso Sea, where the ocean {31} is their main breeding site.",
-       "Floating larvae have a structure resembling tiny {32} to help avoid predators.",
-       "## Upstream Migration",
-       "Young elvers moving upstream are frequently blocked by artificial {33} in rivers.",
-       "## Freshwater Stage",
-       "During winter months, yellow eels hide in riverbed mud and depend on stored body {34}.",
-       "## Preparation for Ocean Journey",
-       "Before ocean migration, silver eels stop eating and rely on {35} reserves for energy.",
-       "Adaptations for ocean swimming include enlarged {36} for deep-water vision.",
-       "## Oceanic Journey",
-       "During daylight hours, migrating eels dive into {37} water to stay cool and safe.",
-       "## Conservation and Research",
-       "Conservation efforts involve setting legal limits on commercial {38}.",
-       "Modern tracking relies primarily on data sent to researchers via {39}.",
-       "Successful protection requires international {40} across borders."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "bed"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that while early researchers thought they laid eggs near coastal reefs, deep ocean surveys confirmed the 'ocean bed' of the Sargasso Sea is their true breeding ground."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "leaves"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker mentions that larvae resemble tiny, transparent leaves, which helps them hide. Distractor: 'ribbons' is mentioned as a common confusion, but 'leaves' is the correct description."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "dams"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer points out that man-made 'dams' disrupt their passage upstream. Pollution and fishing nets are mentioned, but dams are specified as the physical obstacles."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "fat"
-        ],
-        "ref": "p4-04",
-        "explanation": "The speaker explains that in winter, eels stay dormant in the mud and survive on stored body fat."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "muscle"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer states that the eel must rely on 'muscle' reserves for energy during migration, while fat stores are preserved for nourishing eggs."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "eyes"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker says their 'eyes' enlarge significantly to help them see in the dark depths. Smell is mentioned as a distractor."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "cold"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer explains that during daylight hours, eels dive into 'cold' water. Warmer water is mentioned for night swimming."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "trade"
-        ],
-        "ref": "p4-08",
-        "explanation": "The speaker mentions that governments placed strict limits on commercial 'trade' to prevent overexploitation."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "satellite"
-        ],
-        "ref": "p4-09",
-        "explanation": "The speaker states that data from tags is transmitted via 'satellite'. Acoustic tracking is mentioned as a historical method."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "cooperation",
-         "co-operation"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer concludes that preserving the European eel requires international 'cooperation'."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-24",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-24-2",
