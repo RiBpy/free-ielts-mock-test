@@ -1734,6 +1734,1580 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-26-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 26 December 2026",
+  "summary": "Booking a Holiday Cottage · Introduction to a New Shared Workspace · Study on Background Music in Supermarkets · History of the Canal Network",
+  "questionCount": 40,
+  "durationMinutes": 24,
+  "durationLabel": "About 22 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1C",
+   "2A",
+   "3D",
+   "4C"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-26-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a woman calling a rental agency to book a holiday cottage by the sea. First, you have some time to look at questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Hello, Coastline Holiday Rentals, Melissa speaking. How can I help you today?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "Hi Melissa. I'd like to inquire about booking a vacation cottage near the beach for next month.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Certainly! Can I get your full name first, please?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "Sure, my name is Ashley Castellano. That's C. A. S. T. E. L. L. A. N. O.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Thank you, Ms. Castellano. And could I have a contact phone number?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "Yes, my cell phone number is 415-555-0182.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Got it. Which property were you interested in booking?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "We were looking at the Blue Wave Cottage, but we decided on the Sunburst property instead.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Sunburst is a great choice. And what date will you be arriving?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "We originally thought about July 10th, but we shifted it to July 14th.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Great, July 14th. How many nights would you like to stay?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "We'll be staying for seven nights in total.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Perfect. And how many guests will be staying in the cottage?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "There will be four adults and two children, so six guests altogether.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Understood. Is there any special equipment or rental item you'd like added to your booking?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "Yes, we'd like to rent a grill for our evening barbecues on the deck.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "No problem, I can add a portable gas grill to your reservation.",
+       "voice": "af_sarah"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Now, regarding payment, we require a deposit to hold the property today. The standard deposit is usually $300, but for peak summer months like July, it's set at $250.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "That sounds fine. Does that include the cleaning fee as well?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "No, the $100 cleaning fee is payable upon departure, not included in the deposit.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "Okay, got it. What about parking? We're driving down in two cars.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "The cottage driveway has space for one vehicle, but guest parking permits are provided for additional cars to park on the street right in front.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "Oh, perfect. And what time is check-in on the 14th?",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Our standard check-in starts at 4:00 PM, though key pickup opens at 2:00 PM at our main office down the road.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Ashley",
+       "gender": "female",
+       "text": "That works for us since we plan to arrive around 4:30 PM anyway.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Melissa",
+       "gender": "female",
+       "text": "Excellent! I'll email you the confirmation and receipt right away.",
+       "voice": "af_sarah"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a manager presenting a new shared workspace for small businesses. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Welcome everyone to Oakwood Hub. We originally planned to open our doors last autumn, and later shifted the launch date to January, but due to delays in getting our final building permits, we officially opened this past April.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "When you sign up for a hot-desk membership, you might expect to pay seventy dollars like at some nearby locations, or even ninety dollars for premium access. However, our standard monthly rate is set at eighty dollars, which includes full access to all common areas.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "While many co-working hubs highlight their rooftop terraces or complimentary espresso bars, our biggest selling point for members is the 24-hour security system that ensures complete safety at all hours.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "If you plan on driving here, please note that while street parking is restricted to one hour, members can park in the underground garage free of charge, though the nearby public lot requires a daily fee.",
+       "voice": "am_puck"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Now, let me give you a quick tour of our facilities and services. First, the private meeting room is reserved exclusively for formal client presentations and video conferences.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Next to that is the printing center. To maintain a quiet environment for everyone, members must register online before using the equipment there.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Moving along to the event space, this area is undergoing renovations next week, so it will be temporarily unavailable to members.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "As for the kitchen counter, you'll find complimentary tea and coffee stocked every morning, as well as fresh fruit.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Over in the silent lounge, we have strict rules in place, so taking phone calls is strictly prohibited in this section.",
+       "voice": "am_puck"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Aaron",
+       "gender": "male",
+       "text": "Finally, the podcast studio requires a separate fee beyond your standard membership subscription if you wish to record there.",
+       "voice": "am_puck"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two business students called Grant and Brandon discussing a research project on how background music affects consumer behaviour. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Hey Brandon, thanks for meeting up. We really need to finalize our draft for the retail psychology seminar next week.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Sure thing, Grant. I reread our summary of the pilot study we ran at the grocery store downtown. What do you think about our initial purpose?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Well, we originally intended to check whether loud music made people walk faster down aisles, and we even considered comparing classical tracks with modern pop. But in the end, we decided to measure whether playing slow-tempo music actually led to shoppers spending more money overall.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Right, because that gave us concrete receipts to analyze rather than subjective observations. And our findings backed that up clearly.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "What about the survey forms we handed out at the checkout counters? Were you surprised by how customers responded to those?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Definitely. I assumed most shoppers would complain about the volume or tell us they loved the playlist. Instead, the overwhelming majority stated they hadn't even registered that any tunes were playing while they were in the store.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Yeah, that subconscious influence was fascinating. Now, what did Professor Miller say when you showed her our methodology notes yesterday?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "She liked our clear timeline and didn't raise any issues with the sample size of shoppers. However, she warned us that holding the experiment over only three days could distort the trends, so she advised us to extend the duration of the data collection.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "That makes sense. A two-week window will give us a much more reliable comparison between weekdays and weekends.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Exactly. And for the next phase of the project, what should our primary focus be?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Well, some researchers look at staff productivity or how long people browse individual shelves. But I think examining how customer age groups react differently to various musical styles would yield the most useful marketing insights.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "I agree completely. Comparing student shoppers with retirees should show some distinct patterns.",
+       "voice": "am_michael"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Great. Now let's review the academic articles we pulled for our literature review on music in commercial environments.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Sure. The first one on the list is the paper by Areni and Kim about wine stores.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Right. They demonstrated that playing sophisticated classical tracks led patrons to select premium, higher-priced bottles, which proved that music can trigger purchases of luxury items.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Yes, that was a classic piece of research. What about the article by Milliman?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Milliman tracked foot traffic in a supermarket and discovered that slower rhythms noticeably decreased the physical pace of shoppers as they moved through the aisles.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Next is the study by Yalch and Spangenberg on perceived shopping time.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "That was clever. When unfamiliar instrumental music was played, people estimated that their shopping trip was significantly shorter than it actually was.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "That definitely alters their sense of duration. Then there's North and Hargreaves' study in a restaurant setting.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "They found that playing popular chart hits instead of background jazz actually stimulated diners to place extra food orders, which gave a clear boost to food sales.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "That makes sense in dining areas. How about the paper by Kellaris and Kent?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "They looked at acoustic properties like tempo and modality, and they noted that discordant or loud background sounds caused customers acute frustration and provoked annoyance.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "That's a useful warning for store managers. Finally, what did you think of the investigation by Andersson et al.?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "They tracked people walking past apparel boutiques in a shopping mall, showing that upbeat rhythms successfully attracted passersby to enter the shop.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Brandon",
+       "gender": "male",
+       "text": "Excellent. That gives us six solid studies that cover a wide spectrum of effects.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Grant",
+       "gender": "male",
+       "text": "Let's organize those by theme so our presentation slides flow naturally.",
+       "voice": "am_eric"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture about the history of the early canal network in North America. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are going to explore the history of North America's early canal network, focusing on how inland waterways transformed trade in the early nineteenth century. Before canals were constructed, transporting heavy freight overland was incredibly slow and costly. Road networks were largely unpaved dirt tracks that turned into mud during wet seasons. Consequently, rivers were used whenever possible. However, natural rivers presented severe limitations due to unpredictable currents and obstacles. Engineers recognized that artificial channels would provide reliable routes for barges, creating a vital link between coastal ports and agricultural interior regions.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The initial planning of these grand projects faced immense political debate. While some politicians argued that private companies should fund construction, regional governments eventually provided the essential funding. Early estimates projected high revenues, which convinced local legislators to authorize state bonds. The primary cargo intended for transport was not industrial goods, as many assume, but agricultural grain from farms expanding across the Midwest. Moving this bulk commodity to urban centers in the east efficiently was the main motivation behind the early canal boom.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Constructing these waterways presented massive technical obstacles across varied terrain. Thousands of laborers, including many recent immigrants, cleared dense forests and excavated thousands of miles of earth using simple hand tools and draft animals. To maintain flat water levels across uneven land, workers built locks out of timber initially, though these were soon replaced with stone to ensure long-term durability. These lock structures allowed barges to step up or down steep elevation changes safely.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In addition to lock systems, engineers had to solve the problem of crossing natural valleys and rivers. They designed elevated structures called aqueducts. While wooden troughs were used in smaller projects, major canal lines relied on heavy masonry arches supporting watertight iron channels. These impressive structures carried heavy barges safely over flowing rivers below, preventing cargo vessels from having to navigate treacherous natural currents.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The labor force working on these canal sites lived in temporary wilderness camps under extremely difficult conditions. Mosquitoes and poor sanitation caused widespread health issues. While malaria was common, dysentery proved to be the most deadly disease among canal laborers, claiming hundreds of lives during peak summer months. Despite these hardships, work continued steadily to meet strict completion deadlines.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Once operational, canals dramatically reduced shipping costs and travel times. Before canal transport, moving one ton of freight from the Great Lakes to the Atlantic coast took around twenty days. Barges cut this time down to just six days, revolutionizing commercial supply chains. The rapid movement of goods enabled regional markets to flourish, creating boomtowns along the canal corridors.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The economic success of canals directly impacted regional urban growth. Smaller trading posts quickly grew into bustling cities. For instance, cities located at terminal points of canals became major commercial hubs. The local economy of these cities was bolstered by the growth of new manufacturing facilities, which processed raw materials brought directly by canal boats. Warehouses and factories sprung up rapidly near inland ports.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Despite their success, canal networks faced severe seasonal disruptions. Operations were often impacted by weather conditions. In the hot summer, high evaporation rates occasionally reduced water depth, but the most severe operational challenge occurred in winter, when thick ice completely closed the waterways for months. Barges were stranded, forcing businesses to rely on temporary horse-drawn sleighs or wait for the spring thaw.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "By the mid-nineteenth century, a new mode of transportation began to threaten the dominance of canals. Railways offered distinct advantages over water networks. Trains could run year-round regardless of freezing weather, and they traveled at much higher speeds. Although canal companies attempted to lower their rates to stay competitive, shippers increasingly preferred railroads for their reliability and speed.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Today, while early canals no longer serve as primary freight corridors, many have found a second life. Historic locks and towpaths have been restored for public use. Instead of commercial barges, these waterways are now populated by recreational kayaks and boats, while former towpaths have been converted into popular walking and cycling trails, preserving an important chapter of industrial history.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman telephones a holiday rental agency to book a beachside cottage.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-2/part1-oIwYhXTkd8I9LjmbSQJKUlEDks9OWv.mp3",
+     "duration": 245.73,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 25.03,
+      "p1-01": 30.55,
+      "p1-02": 37.05,
+      "p1-03": 44.43,
+      "p1-04": 48.83,
+      "p1-05": 56.13,
+      "p1-06": 61.88,
+      "p1-07": 69.9,
+      "p1-08": 74.52,
+      "p1-09": 81.15,
+      "p1-10": 86.57,
+      "p1-11": 92.85,
+      "p1-12": 98.27,
+      "p1-13": 102,
+      "p1-14": 106.85,
+      "p1-15": 112.37,
+      "p1-16": 119.25,
+      "p1-17": 124.72,
+      "p1-n3": 131.8,
+      "p1-n4": 149.9,
+      "p1-18": 155.42,
+      "p1-19": 169.8,
+      "p1-20": 174.75,
+      "p1-21": 182.45,
+      "p1-22": 188.4,
+      "p1-23": 198.65,
+      "p1-24": 203.6,
+      "p1-25": 212.95,
+      "p1-26": 219.05,
+      "p1-n5": 225.87
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–7",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Cottage Reservation Details",
+      "lines": [
+       "Customer's last name: {1}",
+       "Contact phone number: {2}",
+       "Name of cottage: {3}",
+       "Date of arrival: July {4}",
+       "Length of stay: {5} nights",
+       "Total number of guests: {6}",
+       "Extra requested item: {7}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Castellano"
+        ],
+        "ref": "p1-04",
+        "explanation": "Ashley spells her last name out loud as C-A-S-T-E-L-L-A-N-O."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "415-555-0182",
+         "4155550182"
+        ],
+        "ref": "p1-06",
+        "explanation": "Ashley provides her cell phone number directly as 415-555-0182."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "Sunburst"
+        ],
+        "ref": "p1-08",
+        "explanation": "Ashley mentions Blue Wave Cottage first, but says they decided on Sunburst instead."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "14",
+         "14th",
+         "fourteenth"
+        ],
+        "ref": "p1-10",
+        "explanation": "Ashley mentions July 10th first as an initial thought, but confirms they changed it to July 14th."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "7",
+         "seven"
+        ],
+        "ref": "p1-12",
+        "explanation": "Ashley confirms they will stay for seven nights."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "6",
+         "six"
+        ],
+        "ref": "p1-14",
+        "explanation": "Ashley mentions four adults and two children, making six guests altogether."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "grill"
+        ],
+        "ref": "p1-16",
+        "explanation": "Ashley asks to rent a grill for barbecues, which Melissa confirms as a portable gas grill."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 8–10",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 8,
+        "prompt": "How much deposit must Ashley pay today?",
+        "options": [
+         {
+          "key": "A",
+          "text": "$100"
+         },
+         {
+          "key": "B",
+          "text": "$250"
+         },
+         {
+          "key": "C",
+          "text": "$300"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p1-18",
+        "explanation": "Melissa explains that the standard deposit is $300, but for July it is $250. The $100 amount is the separate cleaning fee."
+       },
+       {
+        "number": 9,
+        "prompt": "Where will the guests park their second car?",
+        "options": [
+         {
+          "key": "A",
+          "text": "In the cottage driveway"
+         },
+         {
+          "key": "B",
+          "text": "In a public garage nearby"
+         },
+         {
+          "key": "C",
+          "text": "On the street outside"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p1-22",
+        "explanation": "The driveway only holds one vehicle, so street parking permits are provided for extra cars right in front."
+       },
+       {
+        "number": 10,
+        "prompt": "What time does check-in at the cottage begin?",
+        "options": [
+         {
+          "key": "A",
+          "text": "2:00 PM"
+         },
+         {
+          "key": "B",
+          "text": "4:00 PM"
+         },
+         {
+          "key": "C",
+          "text": "4:30 PM"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p1-24",
+        "explanation": "Standard check-in begins at 4:00 PM. Key pickup starts earlier at 2:00 PM, and Ashley expects to arrive at 4:30 PM."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A manager is giving a talk about a new shared workspace for small businesses.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-2/part2-F6dhxBWB2h4gAPLoueys4oyFqyRLjX.mp3",
+     "duration": 193.57,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 24.93,
+      "p2-01": 30.9,
+      "p2-02": 46.07,
+      "p2-03": 64.16,
+      "p2-04": 78.24,
+      "p2-n3": 93.29,
+      "p2-n4": 111.19,
+      "p2-05": 117.09,
+      "p2-06": 128.94,
+      "p2-07": 138.84,
+      "p2-08": 147.99,
+      "p2-09": 155.69,
+      "p2-10": 163.64,
+      "p2-n5": 173.79
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "When did the Oakwood Hub officially open?",
+        "options": [
+         {
+          "key": "A",
+          "text": "last autumn"
+         },
+         {
+          "key": "B",
+          "text": "in January"
+         },
+         {
+          "key": "C",
+          "text": "in April"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-01",
+        "explanation": "Aaron states that while opening was planned for autumn and shifted to January, they officially opened this past April."
+       },
+       {
+        "number": 12,
+        "prompt": "How much does a standard monthly hot-desk membership cost?",
+        "options": [
+         {
+          "key": "A",
+          "text": "$70"
+         },
+         {
+          "key": "B",
+          "text": "$80"
+         },
+         {
+          "key": "C",
+          "text": "$90"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Aaron mentions $70 and $90 as prices elsewhere/for premium access, but confirms their standard monthly rate is $80."
+       },
+       {
+        "number": 13,
+        "prompt": "What is considered the main feature of the center?",
+        "options": [
+         {
+          "key": "A",
+          "text": "a rooftop terrace"
+         },
+         {
+          "key": "B",
+          "text": "free espresso bars"
+         },
+         {
+          "key": "C",
+          "text": "24-hour security"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "Aaron notes that while other hubs highlight terraces or espresso bars, their biggest selling point is the 24-hour security system."
+       },
+       {
+        "number": 14,
+        "prompt": "Where can members park their cars for free?",
+        "options": [
+         {
+          "key": "A",
+          "text": "on the street"
+         },
+         {
+          "key": "B",
+          "text": "in the underground garage"
+         },
+         {
+          "key": "C",
+          "text": "in the public lot"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Aaron explains street parking is restricted and the public lot costs money, but members park in the underground garage free of charge."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What does the speaker say about each of the following facilities? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Features / Rules",
+      "options": [
+       {
+        "key": "A",
+        "text": "advance booking is required online"
+       },
+       {
+        "key": "B",
+        "text": "requires an additional fee"
+       },
+       {
+        "key": "C",
+        "text": "strictly no phone calls allowed"
+       },
+       {
+        "key": "D",
+        "text": "free refreshments are provided"
+       },
+       {
+        "key": "E",
+        "text": "closed for renovations soon"
+       },
+       {
+        "key": "F",
+        "text": "meant for client meetings"
+       },
+       {
+        "key": "G",
+        "text": "accessible only on weekends"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "private meeting room",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-05",
+        "explanation": "Aaron states the private meeting room is reserved exclusively for formal client presentations."
+       },
+       {
+        "number": 16,
+        "prompt": "printing center",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-06",
+        "explanation": "Aaron notes that members must register online before using the equipment in the printing center."
+       },
+       {
+        "number": 17,
+        "prompt": "event space",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-07",
+        "explanation": "Aaron mentions the event space is undergoing renovations next week, making it temporarily unavailable."
+       },
+       {
+        "number": 18,
+        "prompt": "kitchen counter",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-08",
+        "explanation": "Aaron states complimentary tea, coffee, and fresh fruit are stocked at the kitchen counter."
+       },
+       {
+        "number": 19,
+        "prompt": "silent lounge",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-09",
+        "explanation": "Aaron explains taking phone calls is strictly prohibited in the silent lounge."
+       },
+       {
+        "number": 20,
+        "prompt": "podcast studio",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-10",
+        "explanation": "Aaron specifies that using the podcast studio requires a separate fee beyond standard membership."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two business students, Grant and Brandon, discussing their research project on the effects of background music on consumer behaviour.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-2/part3-FmiDKUTIHIYibilfbNalafu8dpX20a.mp3",
+     "duration": 346.78,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 29.18,
+      "p3-01": 35.45,
+      "p3-02": 43.35,
+      "p3-03": 54.43,
+      "p3-04": 72.19,
+      "p3-05": 82.62,
+      "p3-06": 90.49,
+      "p3-07": 109.08,
+      "p3-08": 117.83,
+      "p3-09": 136.5,
+      "p3-10": 143.7,
+      "p3-11": 150.5,
+      "p3-12": 165.87,
+      "p3-n3": 175.45,
+      "p3-n4": 193.97,
+      "p3-13": 200.05,
+      "p3-14": 207.82,
+      "p3-15": 214.72,
+      "p3-16": 226.42,
+      "p3-17": 232.75,
+      "p3-18": 242.85,
+      "p3-19": 249.12,
+      "p3-20": 258.77,
+      "p3-21": 267.3,
+      "p3-22": 277.6,
+      "p3-23": 284.05,
+      "p3-24": 294.93,
+      "p3-25": 304.1,
+      "p3-26": 313.28,
+      "p3-27": 319.9,
+      "p3-n5": 326.88
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–24",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What was the main aim of the students' pilot study?",
+        "options": [
+         {
+          "key": "A",
+          "text": "to assess the effect of tempo on total expenditure"
+         },
+         {
+          "key": "B",
+          "text": "to examine how volume influences walking speed"
+         },
+         {
+          "key": "C",
+          "text": "to compare the appeal of different musical genres"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-03",
+        "explanation": "Grant explains that although they considered looking at walking speed and musical genres, they decided to measure whether slow-tempo music led shoppers to spend more money overall."
+       },
+       {
+        "number": 22,
+        "prompt": "What surprised Brandon about the feedback from store customers?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Many felt irritated by the sound level."
+         },
+         {
+          "key": "B",
+          "text": "Most were unaware that music was being played."
+         },
+         {
+          "key": "C",
+          "text": "Several praised the specific song selection."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-06",
+        "explanation": "Brandon says he expected complaints about volume or praise for the playlist, but instead the vast majority said they had not even registered that music was playing."
+       },
+       {
+        "number": 23,
+        "prompt": "What recommendation did Professor Miller give regarding the experiment?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Increase the number of participants observed."
+         },
+         {
+          "key": "B",
+          "text": "Shorten the daily observation periods."
+         },
+         {
+          "key": "C",
+          "text": "Gather data over a longer time frame."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-08",
+        "explanation": "Brandon states that Professor Miller advised them to extend the duration of data collection because running it for only three days could distort results."
+       },
+       {
+        "number": 24,
+        "prompt": "What do the students decide to investigate in the next phase?",
+        "options": [
+         {
+          "key": "A",
+          "text": "variations in responses across demographic brackets"
+         },
+         {
+          "key": "B",
+          "text": "the impact of background tunes on employee efficiency"
+         },
+         {
+          "key": "C",
+          "text": "how long consumers spend examining particular products"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-11",
+        "explanation": "Grant suggests examining how customer age groups react differently to various musical styles, which Brandon agrees with."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "What impact of background music was identified in each of the following studies? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionsTitle": "Impacts of Background Music",
+      "options": [
+       {
+        "key": "A",
+        "text": "It encouraged buyers to select more expensive merchandise."
+       },
+       {
+        "key": "B",
+        "text": "It slowed down customer movement through the store."
+       },
+       {
+        "key": "C",
+        "text": "It caused shoppers to underestimate the time spent inside."
+       },
+       {
+        "key": "D",
+        "text": "It increased total food and drink consumption."
+       },
+       {
+        "key": "E",
+        "text": "It created feelings of irritation among visitors."
+       },
+       {
+        "key": "F",
+        "text": "It persuaded people outside to come into the premises."
+       },
+       {
+        "key": "G",
+        "text": "It distracted shoppers from finding planned items."
+       },
+       {
+        "key": "H",
+        "text": "It caused people to leave the establishment prematurely."
+       }
+      ],
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "Areni and Kim",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-15",
+        "explanation": "Grant notes that classical tracks led patrons to select premium, higher-priced bottles, showing it triggered purchases of luxury items."
+       },
+       {
+        "number": 26,
+        "prompt": "Milliman",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-17",
+        "explanation": "Grant mentions that slower rhythms noticeably decreased the physical pace of shoppers as they moved through the aisles."
+       },
+       {
+        "number": 27,
+        "prompt": "Yalch and Spangenberg",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-19",
+        "explanation": "Grant states that shoppers estimated their shopping trip was significantly shorter than it actually was."
+       },
+       {
+        "number": 28,
+        "prompt": "North and Hargreaves",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-21",
+        "explanation": "Grant notes that playing chart hits stimulated diners to place extra orders, giving a boost to food sales."
+       },
+       {
+        "number": 29,
+        "prompt": "Kellaris and Kent",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-23",
+        "explanation": "Grant explains that discordant or loud background sounds caused customers acute frustration and provoked annoyance."
+       },
+       {
+        "number": 30,
+        "prompt": "Andersson et al.",
+        "answer": [
+         "F"
+        ],
+        "ref": "p3-25",
+        "explanation": "Grant highlights that upbeat rhythms successfully attracted passersby to enter the shop."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture on the history of the early canal network in North America.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-26-2/part4-0q5x1RP5Jen3B13ELWXr2uWvJ17MY7.mp3",
+     "duration": 560.18,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 36.2,
+      "p4-01": 42.28,
+      "p4-02": 117.37,
+      "p4-03": 179.83,
+      "p4-04": 235.01,
+      "p4-05": 281.85,
+      "p4-06": 325.33,
+      "p4-07": 367.69,
+      "p4-08": 415.1,
+      "p4-09": 459.56,
+      "p4-10": 501.54,
+      "p4-n3": 545.41
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "The Early Canal Network in North America",
+      "lines": [
+       "## Background and Planning",
+       "High cost and difficulty of moving goods over land led to the reliance on {31} for transport.",
+       "Construction funding was mainly provided by regional {32}",
+       "The primary product intended for transport was Midwestern {33}",
+       "## Engineering and Construction",
+       "Locks were built out of {34} to ensure durability across elevation changes.",
+       "Engineers built aqueducts to cross valleys and {35}",
+       "The most lethal illness among workers in camps was {36}",
+       "## Economic Impact",
+       "Freight travel time to the coast was reduced to {37} days.",
+       "Towns near canal terminals grew rapidly due to new {38} facilities.",
+       "## Decline and Legacy",
+       "Waterways were completely closed during the winter because of {39}",
+       "Canals were eventually superseded by railways, but are now used mainly for {40} activities."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "rivers"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker notes that roads turned to mud, so 'rivers were used whenever possible' as a transport route before artificial canals were built."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "governments"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer mentions that although some suggested private companies, 'regional governments eventually provided the essential funding'."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "grain"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker points out that the primary cargo was 'agricultural grain' from Midwestern farms."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "stone"
+        ],
+        "ref": "p4-03",
+        "explanation": "The lecturer explains that timber locks were replaced with 'stone to ensure long-term durability'."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "rivers"
+        ],
+        "ref": "p4-04",
+        "explanation": "The text states that aqueducts were designed 'to solve the problem of crossing natural valleys and rivers'."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "dysentery"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer contrasts malaria with dysentery, stating that 'dysentery proved to be the most deadly disease among canal laborers'."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "6",
+         "six"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker mentions that travel time dropped from twenty days to 'just six days'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "manufacturing"
+        ],
+        "ref": "p4-07",
+        "explanation": "The speaker states that local economies expanded through 'the growth of new manufacturing facilities'."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "ice"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer notes that high evaporation happened in summer, but in winter 'thick ice completely closed the waterways'."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "recreational"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer explains that today canals are populated by 'recreational kayaks and boats' and used for leisure activities."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-26",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-25-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 25 December 2026",
@@ -4880,1751 +6454,6 @@
    }
   ],
   "daily": "2026-12-25",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-24-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 24 December 2026",
-  "summary": "Adult Swimming Lessons Inquiry · Introduction to the Discovery Science Center · Seminar presentation on the history of printing · The History and Development of Concrete",
-  "questionCount": 40,
-  "durationMinutes": 28,
-  "durationLabel": "About 26 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1C",
-   "2A",
-   "3C",
-   "4B"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-24-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a woman called Danielle phoning an aquatic center to ask about adult swimming lessons. First, you have some time to look at questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Good morning, Westside Aquatic Center. Hunter speaking. How can I help you today?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Hello, I'm calling to inquire about adult swimming lessons. I've never really learned properly, and I want to start this month.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "That's wonderful! We have several programs designed specifically for beginners. First, let me take down some details to set up your profile. Could I have your full name, please?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Yes, it's Danielle Quintero. That's spelled Q-U-I-N-T-E-R-O.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Thank you, Danielle. And what's your cell phone number?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "It's five-five-five, eight-one-four, six-nine-two-zero.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Got it. And could you give me your current home address?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Sure, it's 742 Mercer Street, apartment 3B.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "742 Mercer Street, got it. And the zip code?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "It's 97205.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Great. Now, regarding your experience, would you describe yourself as an absolute beginner or someone with some water confidence?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Well, I don't panic in the water, but I really have no technique. I think the beginner level would suit me best.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "That sounds right. Our Adult Beginner course starts next week. We have classes on Tuesday evenings and Saturday mornings. Which one fits your schedule?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "I work late on weekdays, so Saturday mornings would be much better.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Perfect. The next Saturday session begins on October twelfth. We had a session opening on October fifth, but that's already fully booked.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "October twelfth works fine for me. What time does the lesson start?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "The pool opens early, but the beginner class starts at nine-thirty and finishes at ten-fifteen.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "That's a convenient time. How much is the course fee?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "The full six-week course is one hundred and eighty dollars. However, if you register today, you qualify for the early bird discount, bringing it down to one hundred and sixty dollars.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Oh, wonderful! I'll definitely take advantage of that.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Excellent. And just one medical detail: do you have any conditions the instructor should know about, like asthma or joint issues?",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "No breathing issues, but I did hurt my shoulder a while back, so I occasionally get stiffness there.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "I'll make a note of that so your instructor can adapt any overhead arm movements.",
-       "voice": "am_eric"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Before your first lesson, there are a couple of things you should know about pool regulations. First, regarding swimming gear, goggles are optional, and while standard swimsuits are fine, all swimmers must wear a silicone or latex swim cap.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Okay, I'll be sure to pick up a swim cap before next Saturday. Do I need to bring my own kickboard or float?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "No, all training aids like pull buoys, fins, and boards are supplied by the center and kept right by the poolside for you.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "That's great. What about the locker rooms? Do I need to bring coins or a padlock?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "We recently upgraded our lockers. You used to need a four-digit combination padlock, but now you just scan your digital member pass on your phone to secure a locker.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-29",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "That's very convenient. And where should I park? I saw on your website that street parking is quite restricted in that neighborhood.",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-30",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "Yes, street parking is limited to one hour. We have an underground parking garage on site, which is free for members for up to two hours. You just need to validate your ticket at reception.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-31",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Perfect. Is there an entrance straight into the building from the garage?",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-32",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "There is. Take elevator B from the garage level directly up to the main lobby on the first floor.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p1-33",
-       "speaker": "Danielle",
-       "gender": "female",
-       "text": "Wonderful. Thank you so much for all the information, Hunter. I'll see you on the twelfth!",
-       "voice": "af_kore"
-      },
-      {
-       "id": "p1-34",
-       "speaker": "Hunter",
-       "gender": "male",
-       "text": "You're welcome, Danielle. Have a great day!",
-       "voice": "am_eric"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a representative named Nicole introducing the Discovery Science Center to local families. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Hello everyone, and welcome! My name is Nicole, and I am thrilled to tell you all about the newly renovated Discovery Science Center. Before we discuss our exhibits, I want to clarify our parking arrangements because there have been a few recent changes. We used to offer free parking in the underground garage, but that space is currently undergoing repairs. Drivers should avoid the street meters as well, which now have a strict one-hour limit. Instead, visitors are encouraged to use the surface lot located directly behind the main center building, where parking remains completely free of charge for all guests.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Now, let us talk about ticket pricing for families visiting this season. Individual adult tickets usually cost twenty dollars, but we currently have a special package discount. While a standard family pass for two adults and two children was originally listed at fifty dollars, we have reduced it to forty dollars for the entire summer. We did briefly consider dropping it down to thirty-five dollars during our opening weekend, but forty dollars is the final confirmed rate for all family bundles.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Many parents ask about our daily guided tours. We used to schedule them twice a day, at ten in the morning and two in the afternoon, but visitors found those times too rigid. To give everyone more flexibility, our educators now lead a new tour at the start of every hour from ten in the morning until four in the afternoon. You do not need to book in advance; just gather near the central fountain.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Finally, I am excited to announce a brand-new facility that just opened this month. We already have a fantastic gift shop near the exit and a spacious picnic lawn outside, but many parents asked for a place to relax while younger kids take a break. In response, we converted part of the ground floor into a bright indoor café serving light snacks, coffee, and fruit juices.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Now let me give you a quick overview of our interactive zones so you can plan your walk through the center. First, let us look at the Robotics Workshop. Children often expect to build complex machinery here, but its true focus is demonstrating basic computer code through hands-on games.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Next up is the Space Exploration Room. While many people think this room highlights historical rocket launches, its main goal is to let visitors experience virtual zero-gravity conditions through interactive simulators.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Moving on to the Eco-System Zone, this area is always a favorite. Parents often assume it focuses on climate change statistics, but what really sets it apart is that it houses live animals and plants, allowing kids to see miniature habitats up close.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Over in the Sound and Light Lab, you will find our most energetic setup. Although it includes some visual optics experiments, the primary attraction here is that it encourages children to create loud musical rhythms using giant electronic instruments.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Then we have the Renewable Energy Hall. Visitors often guess that this room displays solar panels, but its real intent is to teach simple mechanics through water wheels and wind turbines that kids can operate themselves.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Nicole",
-       "gender": "female",
-       "text": "Lastly, do not miss the Health and Human Body Gallery. Some guests expect a modern virtual reality medical tour, but what makes this gallery unique is that it features microscopic biological specimens that visitors can inspect using powerful digital lenses.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students, Tyler and Cody, talking about a seminar presentation on the history of printing. First, you have some time to look at questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "Hey Cody, we really need to finalize the outline for our history of printing presentation.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Right. I think we should start by discussing why moveable woodblock printing was so significant long before metal type was invented.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "Agreed. It was incredible because it allowed multiple standard copies of texts to be distributed widely, whereas handwritten manuscripts were constantly full of copying errors.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Exactly, it made standardized copies possible for the first time. Plus, it drastically cut down the time required to create a full text.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "True, though scribes were still employed to illustrate them, and it didn't immediately lower the overall cost of paper or make books affordable to common folk.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Good point. Now, what about the invention of movable metal type by Gutenberg in the fifteenth century?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "That's a huge turning point. Which key consequences of metal type should we highlight for the class?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Well, some scholars claim it made literacy rates soar overnight, but recent data shows literacy increased quite gradually.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "Yes, but it definitely led to scientific findings being shared much faster across Europe, which accelerated research.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "That's a major one. It also enabled local dialects and regional languages to develop into standardized national written forms.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "Right, though Latin remained dominant in universities for another century, and religious authorities actually increased censorship rather than losing control immediately.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "So we'll focus on the rapid dissemination of scientific research and the standardization of national languages.",
-       "voice": "am_fenrir"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "For the second half of our seminar, let's look at nineteenth-century steam-powered printing presses.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Sounds good. Why don't we focus on Koenig's steam press introduced for The Times newspaper in London?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "Great idea. It revolutionized journalism because it raised output from a few hundred sheets an hour to thousands.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "And that transformed daily newspapers from expensive niche items into mass media accessible to the working class.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "Next, we should talk about the offset lithography process developed in the early twentieth century.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Right. Its key innovation was printing onto a flexible rubber roller first, which then transferred ink to paper.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "That allowed sharp, colorful images to be printed alongside text at a very low price point.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Now, how should we organize our slide deck for the class?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "I thought about dividing it by geographical regions, but chronologically by technological breakthrough makes much more sense.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "I agree completely. A timeline structure will keep our presentation logical and easy to follow.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "What about the practical demonstration part of our seminar?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "I checked with the university library museum, and they offered to lend us a small working tabletop hand press!",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "That's fantastic! Students can actually print a souvenir page themselves.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Finally, who is going to present which section of the paper?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "I'd like to cover the early Asian developments and Gutenberg, if that's fine with you.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Sure, then I'll handle the Industrial Revolution press through modern digital printing technology.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Tyler",
-       "gender": "male",
-       "text": "Perfect. Let's practice our presentation together on Thursday afternoon in the student center.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Cody",
-       "gender": "male",
-       "text": "Sounds good to me. See you then!",
-       "voice": "am_fenrir"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture on the history and development of concrete. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today, we're going to explore the evolution of one of the most widely used building materials on Earth: concrete. When people think of early architectural breakthroughs, they often picture limestone blocks or marble columns. However, the foundational discovery that led to modern concrete was actually the identification of volcanic ash as a powerful binding agent. When ancient builders mixed this unique material with lime and water, it created a chemical reaction that cured into an extraordinarily durable stone-like substance.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "What made this ancient blend particularly famous was its remarkable capacity to harden underwater. While many historians initially believed this allowed Romans to build taller apartment buildings, architectural records show that its true significance lay in maritime engineering. Builders could construct massive harbor structures and breakwaters directly in ocean currents without relying on wooden frameworks that would quickly rot away in saltwater.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "After the fall of the Western Roman Empire, the techniques for creating hydraulic mortar were largely forgotten in Europe for over a millennium. It wasn't until the nineteenth century that concrete underwent a true rebirth. In eighteen twenty-four, an English bricklayer named Joseph Aspdin patented what he called Portland cement. He gave it this name not because it was made on the Isle of Portland, but because the cured material closely resembled the famous gray limestone quarried there, which was highly prized by British architects.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Despite Aspdin's innovation, unreinforced concrete had a major flaw: while it possessed immense compressive strength, its tensile strength was relatively poor. This meant it could crack easily when subjected to stretching or twisting forces. The solution came from an unlikely source-a French gardener named Joseph Monier. In eighteen sixty-seven, Monier embedded mesh made of steel into his concrete garden tubs to prevent them from breaking under heavy soil loads, effectively creating reinforced concrete.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Let's break down the basic components of modern concrete. At its core, concrete consists of three main elements: aggregate, water, and Portland cement. Aggregate refers to coarse and fine materials such as gravel and sand. It makes up seventy to eighty percent of the volume and provides structural stability. Water is essential because it triggers the chemical process known as hydration, which binds the aggregate together into a solid matrix.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Engineers often introduce chemical admixtures to modify the properties of fresh or hardened concrete. For example, retarders are added to slow down the setting rate, which is especially useful in hot weather conditions where fast drying can cause surface cracks. Conversely, accelerators speed up curing in cold climates. Air-entraining agents introduce microscopic bubbles to improve resistance to freeze-thaw cycles.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "During the mixing phase, the ratio of water to cement is critical. If too much water is added, the concrete becomes easier to pour, but its final strength is drastically compromised. Conversely, too little water creates voids, preventing proper compaction. Therefore, precise measurement is vital to achieve optimal density and durability in structural foundations.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Once concrete is poured into molds or formwork, it must undergo a process called curing. Curing maintains adequate moisture and temperature conditions so hydration can continue uninterrupted. Proper curing prevents shrinkage and ensures the structural element reaches its intended load-bearing capacity. Methods include spraying water mist, covering with damp burlap, or applying chemical curing compounds to seal in moisture.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In recent decades, environmental concerns have pushed the construction industry toward sustainable innovations. Concrete production is responsible for a significant fraction of global carbon dioxide emissions, primarily due to the intense heat required to manufacture cement clinker. To lower this impact, industrial byproducts like fly ash from power plants are now commonly substituted for a portion of traditional cement.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Looking toward the future, researchers are developing self-healing concrete. By incorporating specific strains of bacteria and nutrient spores into the mix, micro-cracks that form over time can automatically repair themselves. When rainwater enters a crack, the dormant bacteria activate and produce calcium carbonate, sealing the gap before structural damage can spread.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A telephone conversation about registering for adult swimming lessons.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-2/part1-OlYD1YQogFnU7mOQKyDBFJxNE29etO.mp3",
-     "duration": 314.72,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 25.7,
-      "p1-01": 31.23,
-      "p1-02": 36.83,
-      "p1-03": 45.98,
-      "p1-04": 56.55,
-      "p1-05": 62.15,
-      "p1-06": 66,
-      "p1-07": 70.7,
-      "p1-08": 74.57,
-      "p1-09": 80.15,
-      "p1-10": 84.87,
-      "p1-11": 88.82,
-      "p1-12": 96.77,
-      "p1-13": 104.62,
-      "p1-14": 113.62,
-      "p1-15": 118.95,
-      "p1-16": 127.55,
-      "p1-17": 133.1,
-      "p1-18": 139.37,
-      "p1-19": 143.6,
-      "p1-20": 154.45,
-      "p1-21": 158.95,
-      "p1-22": 166.95,
-      "p1-23": 174.3,
-      "p1-n3": 180.97,
-      "p1-n4": 199.07,
-      "p1-24": 204.6,
-      "p1-25": 219.19,
-      "p1-26": 227.47,
-      "p1-27": 235.49,
-      "p1-28": 241.49,
-      "p1-29": 251.59,
-      "p1-30": 260.59,
-      "p1-31": 271.97,
-      "p1-32": 277.02,
-      "p1-33": 283.44,
-      "p1-34": 289.92,
-      "p1-n5": 294.87
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–7",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Adult Swimming Lessons Registration Form",
-      "lines": [
-       "Last name: {1}",
-       "Street address: 742 {2} Street",
-       "Start date: October {3}",
-       "Class start time: {4} a.m.",
-       "Discounted fee: $ {5}",
-       "Relevant physical condition: injury to {6}",
-       "Preferred day: {7}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Quintero"
-        ],
-        "ref": "p1-04",
-        "explanation": "Danielle clearly states and spells her last name as 'Q-U-I-N-T-E-R-O'."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "Mercer"
-        ],
-        "ref": "p1-08",
-        "explanation": "Danielle states her street address as '742 Mercer Street'."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "12",
-         "12th",
-         "twelfth"
-        ],
-        "ref": "p1-15",
-        "explanation": "Hunter mentions that October 5th is fully booked, so the session starts on October 12th."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "9:30",
-         "9.30",
-         "nine-thirty"
-        ],
-        "ref": "p1-17",
-        "explanation": "Hunter explains that the beginner class starts at nine-thirty (9:30)."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "160"
-        ],
-        "ref": "p1-19",
-        "spokenDifferently": true,
-        "explanation": "The standard fee is $180, but the early bird discount reduces it to $160."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "shoulder"
-        ],
-        "ref": "p1-22",
-        "explanation": "Danielle mentions that she hurt her shoulder and gets stiffness there."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "Saturday",
-         "Saturdays"
-        ],
-        "ref": "p1-14",
-        "explanation": "Hunter offers Tuesday evenings or Saturday mornings, and Danielle chooses Saturday."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 8–10",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 8,
-        "prompt": "What item is compulsory for swimmers in the pool?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A swim cap"
-         },
-         {
-          "key": "B",
-          "text": "Protective goggles"
-         },
-         {
-          "key": "C",
-          "text": "A floating device"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p1-24",
-        "explanation": "Hunter states that goggles are optional and equipment is supplied, but all swimmers must wear a silicone or latex swim cap."
-       },
-       {
-        "number": 9,
-        "prompt": "How are the lockers locked?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By inserting a coin"
-         },
-         {
-          "key": "B",
-          "text": "By using an electronic pass"
-         },
-         {
-          "key": "C",
-          "text": "By entering a combination code"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p1-28",
-        "explanation": "Hunter mentions that people used to need combination padlocks, but now members simply scan a digital pass on their phone."
-       },
-       {
-        "number": 10,
-        "prompt": "What is Danielle advised to do regarding parking?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Pay for street parking nearby"
-         },
-         {
-          "key": "B",
-          "text": "Park in an outdoor public lot"
-         },
-         {
-          "key": "C",
-          "text": "Have her garage ticket validated"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p1-30",
-        "explanation": "Hunter states that street parking is restricted, but the on-site underground garage is free for two hours if the ticket is validated at reception."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A representative giving a talk to local families about the Discovery Science Center.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-2/part2-JAhl2FHBmQit0Yra4zRgXommN5I5Z9.mp3",
-     "duration": 428.18,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.75,
-      "p2-01": 32.73,
-      "p2-02": 94.75,
-      "p2-03": 144.34,
-      "p2-04": 186,
-      "p2-n3": 227.51,
-      "p2-n4": 245.41,
-      "p2-05": 251.31,
-      "p2-06": 279.5,
-      "p2-07": 302.2,
-      "p2-08": 329.7,
-      "p2-09": 355.54,
-      "p2-10": 378.41,
-      "p2-n5": 408.41
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Where are visitors currently advised to park their cars?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In the street meter spaces"
-         },
-         {
-          "key": "B",
-          "text": "In the underground garage"
-         },
-         {
-          "key": "C",
-          "text": "In the rear outdoor lot"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-01",
-        "explanation": "Nicole explains that the underground garage is undergoing repairs and street meters have a one-hour limit, so visitors are encouraged to use the surface lot behind the main center building."
-       },
-       {
-        "number": 12,
-        "prompt": "How much is the special summer family ticket package?",
-        "options": [
-         {
-          "key": "A",
-          "text": "$35"
-         },
-         {
-          "key": "B",
-          "text": "$40"
-         },
-         {
-          "key": "C",
-          "text": "$50"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-02",
-        "explanation": "Nicole notes that the family pass was originally fifty dollars and they considered thirty-five dollars for opening weekend, but forty dollars is the final confirmed rate for the summer."
-       },
-       {
-        "number": 13,
-        "prompt": "How often are guided tours currently offered?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Twice a day"
-         },
-         {
-          "key": "B",
-          "text": "Every hour"
-         },
-         {
-          "key": "C",
-          "text": "Every half hour"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-03",
-        "explanation": "Nicole mentions that while tours used to be twice a day, educators now lead a tour at the start of every hour from 10 a.m. to 4 p.m."
-       },
-       {
-        "number": 14,
-        "prompt": "Which new amenity opened at the center this month?",
-        "options": [
-         {
-          "key": "A",
-          "text": "An indoor café"
-         },
-         {
-          "key": "B",
-          "text": "A gift shop"
-         },
-         {
-          "key": "C",
-          "text": "An outdoor picnic area"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-04",
-        "explanation": "Nicole says that while they already had a gift shop and outdoor picnic lawn, they just opened a brand-new indoor café on the ground floor this month."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What is the main feature of each of the following zones in the science center? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "Demonstrating basic computer code"
-       },
-       {
-        "key": "B",
-        "text": "Displaying solar panel technology"
-       },
-       {
-        "key": "C",
-        "text": "Experiencing virtual zero-gravity conditions"
-       },
-       {
-        "key": "D",
-        "text": "Housing live animals and plants"
-       },
-       {
-        "key": "E",
-        "text": "Encouraging children to create loud musical rhythms"
-       },
-       {
-        "key": "F",
-        "text": "Teaching simple mechanics through water wheels"
-       },
-       {
-        "key": "G",
-        "text": "Featuring microscopic biological specimens"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Robotics Workshop",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-05",
-        "explanation": "Nicole states that the Robotics Workshop's true focus is demonstrating basic computer code through hands-on games."
-       },
-       {
-        "number": 16,
-        "prompt": "Space Exploration Room",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "Nicole mentions that the main goal of the Space Exploration Room is to let visitors experience virtual zero-gravity conditions."
-       },
-       {
-        "number": 17,
-        "prompt": "Eco-System Zone",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-07",
-        "explanation": "Nicole explains that what sets the Eco-System Zone apart is that it houses live animals and plants."
-       },
-       {
-        "number": 18,
-        "prompt": "Sound and Light Lab",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-08",
-        "explanation": "Nicole says the primary attraction of the Sound and Light Lab is encouraging children to create loud musical rhythms."
-       },
-       {
-        "number": 19,
-        "prompt": "Renewable Energy Hall",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-09",
-        "explanation": "Nicole states that the real intent of the Renewable Energy Hall is teaching simple mechanics through water wheels and wind turbines."
-       },
-       {
-        "number": 20,
-        "prompt": "Health and Human Body Gallery",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-10",
-        "explanation": "Nicole notes that the gallery's unique feature is featuring microscopic biological specimens that visitors can inspect."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two students, Tyler and Cody, discussing their upcoming university seminar presentation on the history of printing.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-2/part3-owA8UCivUxg4LSacsJbbDbEYb9Gm5f.mp3",
-     "duration": 310.93,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.05,
-      "p3-01": 33.33,
-      "p3-02": 40,
-      "p3-03": 49.23,
-      "p3-04": 61.4,
-      "p3-05": 71.63,
-      "p3-06": 82.25,
-      "p3-07": 89.6,
-      "p3-08": 96.45,
-      "p3-09": 105.22,
-      "p3-10": 113.85,
-      "p3-11": 123.4,
-      "p3-12": 135.07,
-      "p3-n3": 144.65,
-      "p3-n4": 163.17,
-      "p3-13": 169.25,
-      "p3-14": 176.12,
-      "p3-15": 183.2,
-      "p3-16": 191.7,
-      "p3-17": 200.15,
-      "p3-18": 207.27,
-      "p3-19": 215.52,
-      "p3-20": 222.72,
-      "p3-21": 226.95,
-      "p3-22": 235.82,
-      "p3-23": 243.32,
-      "p3-24": 247.92,
-      "p3-25": 256.27,
-      "p3-26": 262,
-      "p3-27": 266.4,
-      "p3-28": 272.52,
-      "p3-29": 279.75,
-      "p3-30": 286.78,
-      "p3-n5": 291.03
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO main advantages of woodblock printing do the students agree to emphasize?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Reduction in production time per text"
-       },
-       {
-        "key": "B",
-        "text": "Elimination of the need for illustrations"
-       },
-       {
-        "key": "C",
-        "text": "Creation of consistent copies without scribal errors"
-       },
-       {
-        "key": "D",
-        "text": "Immediate decrease in the cost of paper"
-       },
-       {
-        "key": "E",
-        "text": "Widespread affordability for lower-income groups"
-       }
-      ],
-      "answer": [
-       "A",
-       "C"
-      ],
-      "ref": "p3-04",
-      "explanation": "In line 3 and line 4, Tyler and Cody agree that woodblock printing produced standardized copies without manual copying errors (C) and drastically cut down production time (A). Scribes were still needed for illustrations (B is wrong), paper costs did not drop immediately (D is wrong), and books were not yet affordable to common folk (E is wrong).",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 23–24",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO consequences of Gutenberg's movable metal type press do the students decide to focus on?",
-      "select": 2,
-      "numbers": [
-       23,
-       24
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "A sudden dramatic spike in general literacy rates"
-       },
-       {
-        "key": "B",
-        "text": "Faster sharing of scientific discovery and research"
-       },
-       {
-        "key": "C",
-        "text": "The decline of censorship by religious bodies"
-       },
-       {
-        "key": "D",
-        "text": "The standardization of regional written languages"
-       },
-       {
-        "key": "E",
-        "text": "The immediate replacement of Latin in universities"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p3-12",
-      "explanation": "In lines 9 and 10, the students select the rapid sharing of scientific research (B) and the standardization of national/regional written languages (D). Literacy rates grew gradually rather than overnight (A is wrong), censorship actually increased (C is wrong), and Latin stayed dominant in universities for another century (E is wrong).",
-      "questions": []
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 25–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 25,
-        "prompt": "What main impact of the nineteenth-century steam-powered press do the students highlight?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It reduced the physical labor required of press operators."
-         },
-         {
-          "key": "B",
-          "text": "It made daily newspapers affordable for the general public."
-         },
-         {
-          "key": "C",
-          "text": "It improved the visual print quality of headline fonts."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-16",
-        "explanation": "Cody notes that the steam press transformed daily newspapers from expensive niche items into mass media accessible to the working class."
-       },
-       {
-        "number": 26,
-        "prompt": "According to the students, what was the major innovation of offset lithography?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Transferring ink via an intermediate rubber surface"
-         },
-         {
-          "key": "B",
-          "text": "Using synthetic chemical inks instead of water-based ones"
-         },
-         {
-          "key": "C",
-          "text": "Printing on continuous rolls of paper rather than sheets"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-18",
-        "explanation": "Cody explicitly states that the key innovation was printing onto a flexible rubber roller first, which then transferred the ink to paper."
-       },
-       {
-        "number": 27,
-        "prompt": "How do Tyler and Cody decide to structure their presentation slides?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By geographical region"
-         },
-         {
-          "key": "B",
-          "text": "By technological timeline"
-         },
-         {
-          "key": "C",
-          "text": "By economic impact"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-22",
-        "explanation": "Tyler considers geographical regions first but suggests chronological order by technological breakthrough, which Cody agrees is a clear timeline structure."
-       },
-       {
-        "number": 28,
-        "prompt": "What practical activity have the students arranged for their seminar?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A video demonstration of a industrial printing plant"
-         },
-         {
-          "key": "B",
-          "text": "A hands-on activity using a borrowed historical hand press"
-         },
-         {
-          "key": "C",
-          "text": "A display of original rare manuscripts from the university library"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-24",
-        "explanation": "Cody confirms the university library museum agreed to lend them a small working tabletop hand press so classmates can print a page themselves."
-       },
-       {
-        "number": 29,
-        "prompt": "Which part of the presentation will Tyler present?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The Industrial Revolution and steam power"
-         },
-         {
-          "key": "B",
-          "text": "Modern digital printing technologies"
-         },
-         {
-          "key": "C",
-          "text": "Early Asian printing and Gutenberg's press"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-27",
-        "explanation": "Tyler volunteers to cover early Asian developments and Gutenberg, leaving the Industrial Revolution and digital era to Cody."
-       },
-       {
-        "number": 30,
-        "prompt": "Where do the students plan to rehearse their presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In the campus library museum"
-         },
-         {
-          "key": "B",
-          "text": "In the student center"
-         },
-         {
-          "key": "C",
-          "text": "In their seminar classroom"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-29",
-        "explanation": "Tyler suggests practicing together on Thursday afternoon in the student center, which Cody agrees to."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture on the history, composition, and technological evolution of concrete.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-24-2/part4-KjsfL1h1CqcyZwEDnYnORcMSJdjK14.mp3",
-     "duration": 533.3,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 34.95,
-      "p4-01": 41.03,
-      "p4-02": 99.46,
-      "p4-03": 145.47,
-      "p4-04": 199.46,
-      "p4-05": 253.11,
-      "p4-06": 300.3,
-      "p4-07": 346.01,
-      "p4-08": 384.64,
-      "p4-09": 431.23,
-      "p4-10": 477.77,
-      "p4-n3": 518.53
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 31–33",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 31,
-        "prompt": "What key material allowed ancient builders to produce early concrete?",
-        "options": [
-         {
-          "key": "A",
-          "text": "crushed marble aggregate"
-         },
-         {
-          "key": "B",
-          "text": "volcanic ash binder"
-         },
-         {
-          "key": "C",
-          "text": "refined limestone blocks"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that 'the foundational discovery that led to modern concrete was actually the identification of volcanic ash as a powerful binding agent', whereas marble and limestone are mentioned as initial misconceptions."
-       },
-       {
-        "number": 32,
-        "prompt": "What was the main engineering advantage of Roman underwater concrete?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It enabled the construction of taller residential towers."
-         },
-         {
-          "key": "B",
-          "text": "It reduced the reliance on heavy stone blocks."
-         },
-         {
-          "key": "C",
-          "text": "It allowed the building of durable marine structures."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer mentions that although historians thought it was for taller apartment buildings, its true significance was allowing builders to 'construct massive harbor structures and breakwaters directly in ocean currents'."
-       },
-       {
-        "number": 33,
-        "prompt": "Joseph Aspdin named his product 'Portland cement' because",
-        "options": [
-         {
-          "key": "A",
-          "text": "it was manufactured on the Isle of Portland."
-         },
-         {
-          "key": "B",
-          "text": "it looked like a specific type of quarry stone."
-         },
-         {
-          "key": "C",
-          "text": "it was endorsed by famous British architects."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p4-03",
-        "explanation": "Aspdin gave it this name 'because the cured material closely resembled the famous gray limestone quarried there', explicitly clarifying it was not made on the Isle of Portland."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 34–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Concrete Production and Modern Innovations",
-      "lines": [
-       "## Key Historical Milestones",
-       "Reinforcement: steel mesh was first added to prevent damage to concrete {34} containers.",
-       "## Composition and Additives",
-       "Components: aggregate (sand and gravel) provides structural stability, while water starts the chemical reaction called {35}",
-       "Admixtures: retarders are used in hot weather to prevent surface {36} from forming.",
-       "## Mixing and Curing",
-       "Mixing: an excess of water reduces the final structural {37} of the concrete.",
-       "Curing: essential for controlling moisture levels to prevent concrete {38}",
-       "## Future Developments",
-       "Sustainability: industrial byproducts such as fly {39} can replace part of the cement.",
-       "Advanced Tech: self-healing concrete uses {40} to produce calcium carbonate inside cracks."
-      ],
-      "questions": [
-       {
-        "number": 34,
-        "answer": [
-         "garden"
-        ],
-        "ref": "p4-04",
-        "explanation": "Joseph Monier put steel mesh into 'garden tubs' to stop them breaking under heavy loads."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "hydration"
-        ],
-        "ref": "p4-05",
-        "explanation": "The speaker explains that water triggers 'the chemical process known as hydration'."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "cracks"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer notes that retarders slow setting in hot weather where fast drying 'can cause surface cracks'."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "strength"
-        ],
-        "ref": "p4-07",
-        "explanation": "The text states that if too much water is added, the concrete's 'final strength is drastically compromised'."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "shrinkage"
-        ],
-        "ref": "p4-08",
-        "explanation": "The speaker notes that 'Proper curing prevents shrinkage and ensures the structural element reaches its intended load-bearing capacity.'"
-       },
-       {
-        "number": 39,
-        "answer": [
-         "ash"
-        ],
-        "ref": "p4-09",
-        "explanation": "The speaker explains that 'byproducts like fly ash from power plants are now commonly substituted for a portion of traditional cement.'"
-       },
-       {
-        "number": 40,
-        "answer": [
-         "bacteria"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer explains that dormant 'bacteria activate and produce calcium carbonate, sealing the gap'."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-24",
   "slot": 2
  }
 ]
