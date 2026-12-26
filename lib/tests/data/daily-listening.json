@@ -1,5 +1,1524 @@
 [
  {
+  "id": "daily-listening-2026-12-27-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 27 December 2026",
+  "summary": "Engineering Apprenticeship Enquiry · Weekend Community Arts Festival · Dissertation Plan on the Decline of Local High Streets · Bamboo in Modern Construction",
+  "questionCount": 40,
+  "durationMinutes": 22,
+  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1D",
+   "2B",
+   "3B",
+   "4A"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-27-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a woman telephoning an engineering firm to ask about an apprenticeship scheme. First, you have some time to look at questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Good morning, Apex Engineering. Freya speaking. How can I help you?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "Hello, I'm calling to ask about your junior engineering apprenticeship scheme for next autumn.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Certainly! I just need to take down a few details first. May I have your full name, please?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "Yes, it's Caitlin Ormerod. That's O R M E R O D.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Thank you, Caitlin. And what is the best contact phone number for you?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "You can reach me on 07700 900341. Oh wait, that's my old landline number. My mobile is 07700 900582.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Got it. And what preferred branch of engineering are you hoping to specialise in?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "I was initially considering civil engineering, but I've decided to focus on mechanical engineering instead.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Great, we have an excellent mechanical division. What qualification do you currently hold?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "I completed a national diploma in science last summer.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Perfect. And when would you be available to start the training module?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "I can start on the twelfth of September, though my college course actually finishes on the fifth.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "That start date fits our schedule perfectly.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Now, let me explain a bit about the practical arrangements. The initial interview will take place at our main office, which is located opposite the library.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "Oh, is that near the train station?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "It's near the station, but the building itself is directly across from the library.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "That's easy to find. What should I bring with me on the day?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "You'll need your certificates, and please remember to bring your passport for identity verification. We used to require a driving licence, but passport is mandatory now.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "Fine. How long does the practical assessment last?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "The written task takes an hour, but the practical workshop task lasts for forty-five minutes.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "Understood. And what about safety gear during the workplace tour?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "We provide safety glasses, but candidates must bring their own boots to wear in the workshop area.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "Okay, I have safety footwear. Finally, is there any allowance provided during training?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Freya",
+       "gender": "female",
+       "text": "Yes, all apprentices receive a weekly travel allowance of fifteen pounds to cover bus or train fares, plus a regular salary.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Caitlin",
+       "gender": "female",
+       "text": "That sounds brilliant. Thank you very much for your help!",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a radio presenter called Holly talking about events taking place at a weekend community arts festival. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Welcome back to Community Radio. Today I'm looking ahead to the annual Highfield Arts Festival taking place this weekend across the town. There are plenty of exciting activities planned, but visitors should note a couple of changes to the advertised timetable. First of all, the open-air theatre performance in the Park Gardens has been moved to the Town Hall due to predicted rain. However, the guided photography walk along the river will proceed as planned, and although the pottery workshop was initially cancelled due to illness, I'm pleased to say a replacement instructor has been found so it will definitely go ahead. The children's storytelling sessions remain in the library, though the evening live jazz concert has unfortunately been called off entirely.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "If you are planning to attend, there are a few practical details to keep in mind regarding facilities and access. The central car park will be closed to general traffic to accommodate food stalls, so drivers are advised to use the multi-storey near the station. Shuttle buses will run every fifteen minutes between the station and the main venue free of charge. You won't need to purchase tickets in advance for any of the daytime outdoor events as entry is free, though pre-booking online is required for the indoor evening talks. Finally, please bring cash if you wish to buy craft goods, as mobile card readers often struggle with the weak network coverage around the green.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Now, let's take a closer look at the individual venues hosting events across the weekend. The Old Market Hall will host our interactive digital art exhibition. Visitors should be aware that spaces inside are limited, so you will need to register for a specific time slot at the welcome desk upon arrival.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Moving on to St Peter's Church, this historic building will be the venue for classical choir performances. Because of the delicate acoustic environment and setting, organizers ask that attendees refrain from taking any photos or recording video during the concerts.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Next up is the Riverside Pavilion, where local craft workers will be offering live demonstrations. If you want to try your hand at glassblowing or woodturning, you'll be glad to hear that all tools and materials are provided at no extra cost.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Over at the Mill Community Centre, we have the youth sculpture exhibition. This area is fully accessible and includes a quiet sensory room designed specifically for visitors who might feel overwhelmed by large crowds.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "The Priory Gardens will host the outdoor sculpture trail. Because the path winds through grassy areas and slopes, sensible footwear is strongly recommended, especially if it rains.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Holly",
+       "gender": "female",
+       "text": "Finally, the Foundry Studio is where local artists are displaying paintings for sale. All profits from the artwork sold here will be donated directly to the local children's hospice charity.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Jake and Oscar, discussing their dissertation plan on the decline of local high streets. First, you have some time to look at questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "Hi Oscar, thanks for meeting up to discuss our joint dissertation outline on high street regeneration.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "No problem, Jake. I think we need to decide why we're focusing on this specific topic rather than general retail trends.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "Well, our tutor suggested doing e-commerce growth, but I feel local high streets reflect community identity much more directly than online shopping data.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "That's true, it really captures how neighbourhoods are changing social spaces, so that's our core motivation.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "Now, about the main cause of business closures on town high streets-do you think it's rising shop rents?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Many shopkeepers complain about business rates and rent, but recent surveys show steep parking fees in town centres are actually the chief deterrent for shoppers.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "Right, people just drive to out-of-town retail parks instead where parking is free.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Next, what primary research method should we use for collecting data from local shoppers?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "We could distribute postal questionnaires, but response rates are always terrible for those.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Focus groups might be difficult to organise as well, so face-to-face street interviews would be much more reliable for getting immediate feedback.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "Agreed, let's conduct those outside the indoor market next Tuesday.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "What about the geographical scope of our case study? Should we examine several towns across the region?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "We initially talked about comparing three neighbouring district centres, but given our tight word count, concentrating on just one single market town will let us produce a far more thorough analysis.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Good point, quality over quantity. Finally, what's our main concern regarding the project timeline?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "I was worried about getting ethics approval, but the department signed that off yesterday.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "My real concern is transcribing all those spoken interview recordings-it's going to take up way more hours than we originally budgeted for.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "Let's review the prospective solutions for high street revitalization that we need to evaluate in chapter four.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "First on the list is introducing pop-up artisan markets on weekends.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "That definitely boosts local tourist footfall significantly whenever neighbouring towns try it.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "What about pedestrianising the main shopping thoroughfare?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "Local delivery drivers and taxi operators always lodge strong protests against vehicular bans, so council approval is rarely granted.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Next is converting vacant retail space into residential flats.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "I've seen research showing that bringing permanent residents into town centres creates a reliable demand for evening leisure services like dining.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "How about offering municipal tax breaks for independent traders?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "It sounds promising, but council budgets are already so stretched that reducing tax revenue usually forces cuts to basic public amenities like street cleaning.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Finally, upgrading public Wi-Fi infrastructure throughout the shopping district?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Jake",
+       "gender": "male",
+       "text": "The implementation costs are surprisingly low, but empirical evidence demonstrates it does very little to change spending habits or attract shoppers.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Oscar",
+       "gender": "male",
+       "text": "Excellent, we have a clear analytical perspective on all five proposed initiatives now.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecturer talking about the use of bamboo in modern construction. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. Today we are examining bamboo, a material historically associated with traditional housing in tropical regions, but now gaining rapid traction in international architecture. What makes bamboo so remarkable is its exceptional growth rate. While conventional timber species like oak or pine take decades to reach maturity, bamboo is actually a giant grass. Under optimal weather conditions, certain species can grow nearly a metre in a single day, allowing a harvest cycle of just three years compared to thirty years for standard softwoods.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "When we analyse its physical properties, bamboo displays extraordinary structural integrity. In structural testing, its tensile strength actually surpasses that of steel, which often surprises engineering students. People frequently assume its strength lies in compression, similar to concrete, but it is actually its resistance to being pulled apart that makes it so resilient during structural stress.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Another major factor behind bamboo's popularity among eco-friendly designers is its environmental performance. Because it grows so rapidly, a bamboo grove absorbs significantly more carbon dioxide than a forest of equivalent size. In fact, research shows it sequesters around four times more carbon than traditional hardwood trees, making it an invaluable asset in carbon-neutral development projects.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Furthermore, harvesting bamboo does not cause the soil degradation typical of conventional forestry. Traditional logging usually destroys root networks, leading to severe erosion. In contrast, the extensive underground root systems of bamboo remain entirely intact after cutting. This unique root network serves to stabilise the soil, preventing landslides and topsoil loss in rainy regions.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Now, let us turn to the practical challenges of using raw bamboo in modern buildings. Untreated bamboo stems, or culms, are highly vulnerable to natural decay. Insects, particularly beetles, are attracted to the high starch content inside the plant tissue. While termites can also cause problems in tropical climates, it is beetles that pose the primary threat to harvested culms if left untreated.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To ensure long-term durability, raw bamboo must undergo preservation treatments before construction. The traditional method involved soaking culms in natural water bodies, but today industrial processors use chemical solutions. Soaking the stems in a bath of borax is the most common method, effectively neutralizing the sugars and preventing pest infestation for decades.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Another physical limitation of raw bamboo stems is their irregular shape. Unlike standardized timber planks, bamboo culms taper along their length and vary in diameter. Consequently, engineers face difficulties when designing structural joints. The hollow nature of the stems makes standard bolting tricky, as applying too much pressure causes the outer wall to split easily.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To overcome these geometric limitations, manufacturers have developed engineered bamboo products. Raw stems are crushed or sliced into thin strips, which are then thoroughly dried and combined under high pressure. By using a strong synthetic resin, these individual fibres are bound together to create dense, highly uniform structural components.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "These modern processing techniques yield materials with predictable strength ratings, suitable for multi-storey buildings. Engineered bamboo panels can replace structural plywood, while heavy structural beams produced from compressed bamboo strips are now regularly used in place of tropical hardwoods or structural steel.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Looking to the future, bamboo architecture is expanding rapidly in urban areas. While early modern projects focused primarily on pavilion designs or temporary structures, architects are now utilizing bamboo in permanent commercial buildings. Its combination of aesthetic warmth, sustainability, and structural strength ensures it will play a key role in future urban architecture.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman called Caitlin is calling Freya to enquire about an engineering apprenticeship program.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-1/part1-5rxhLwNsidIqu6v4TEZ6nobH3JlUIe.mp3",
+     "duration": 241.03,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 25.23,
+      "p1-01": 30.78,
+      "p1-02": 36.63,
+      "p1-03": 43.25,
+      "p1-04": 49.83,
+      "p1-05": 54.55,
+      "p1-06": 59.83,
+      "p1-07": 75.3,
+      "p1-08": 81.15,
+      "p1-09": 89.13,
+      "p1-10": 95.82,
+      "p1-11": 100.67,
+      "p1-12": 105.65,
+      "p1-13": 112.12,
+      "p1-n3": 117.52,
+      "p1-n4": 135.57,
+      "p1-14": 141.1,
+      "p1-15": 151.13,
+      "p1-16": 154.82,
+      "p1-17": 161.07,
+      "p1-18": 165.73,
+      "p1-19": 176.83,
+      "p1-20": 181.12,
+      "p1-21": 187.92,
+      "p1-22": 192.85,
+      "p1-23": 199.92,
+      "p1-24": 206.57,
+      "p1-25": 215.52,
+      "p1-n5": 221.17
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–5",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Apprenticeship Application Details",
+      "lines": [
+       "Surname: {1}",
+       "Mobile number: {2}",
+       "Preferred field: {3} engineering",
+       "Current qualification: {4} diploma",
+       "Available start date: {5} September"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Ormerod"
+        ],
+        "ref": "p1-04",
+        "explanation": "Caitlin spells out her surname as O R M E R O D."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "07700 900582",
+         "07700900582"
+        ],
+        "ref": "p1-06",
+        "explanation": "Caitlin mentions her landline number 07700 900341 first by mistake, before giving her mobile number 07700 900582."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "mechanical"
+        ],
+        "ref": "p1-08",
+        "explanation": "Caitlin says she initially considered civil engineering, but decided to focus on mechanical engineering."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "national"
+        ],
+        "ref": "p1-10",
+        "explanation": "Caitlin states that she completed a national diploma last summer."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "12th",
+         "12",
+         "twelfth"
+        ],
+        "ref": "p1-12",
+        "explanation": "Caitlin mentions her course ends on the fifth of September, but she is available to start on the twelfth."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "sentences",
+      "title": "Questions 6–10",
+      "instructions": "Complete the sentences below.",
+      "wordLimit": {
+       "words": 2,
+       "number": true
+      },
+      "wordLimitLabel": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "heading": "Interview and Assessment Information",
+      "lines": [
+       "The interview will take place in the main office located opposite the {6}.",
+       "Candidates must present a valid {7} upon arrival.",
+       "The practical task will take {8} to complete.",
+       "Applicants need to bring their own {9} for the site walk.",
+       "Apprentices will receive a weekly {10} allowance of £15."
+      ],
+      "questions": [
+       {
+        "number": 6,
+        "answer": [
+         "library"
+        ],
+        "ref": "p1-14",
+        "explanation": "Freya clarifies that although it is near the station, the office is located opposite the library."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "passport"
+        ],
+        "ref": "p1-18",
+        "explanation": "Freya notes that a driving licence used to be acceptable, but bringing a passport is now mandatory."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "45 minutes",
+         "forty-five minutes"
+        ],
+        "ref": "p1-20",
+        "explanation": "Freya mentions the written task is an hour, but the practical workshop task lasts forty-five minutes."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "boots"
+        ],
+        "ref": "p1-22",
+        "explanation": "Freya says safety glasses are provided, but candidates must bring their own boots."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "travel"
+        ],
+        "ref": "p1-24",
+        "explanation": "Freya states that apprentices receive a weekly travel allowance of fifteen pounds."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A radio presenter giving an overview of events at the local arts festival.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-1/part2-4xQN1Lj5gEiqjHqzSO3iRvs0OmJW4I.mp3",
+     "duration": 267.39,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 27.63,
+      "p2-01": 33.6,
+      "p2-02": 83.48,
+      "p2-n3": 128.41,
+      "p2-n4": 146.31,
+      "p2-03": 152.21,
+      "p2-04": 172.9,
+      "p2-05": 190.94,
+      "p2-06": 206.99,
+      "p2-07": 221.28,
+      "p2-08": 233.13,
+      "p2-n5": 247.61
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 11–12",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO events are going ahead in a different way or location than originally planned?",
+      "select": 2,
+      "numbers": [
+       11,
+       12
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "The open-air theatre performance"
+       },
+       {
+        "key": "B",
+        "text": "The guided photography walk"
+       },
+       {
+        "key": "C",
+        "text": "The pottery workshop"
+       },
+       {
+        "key": "D",
+        "text": "The children's storytelling"
+       },
+       {
+        "key": "E",
+        "text": "The live jazz concert"
+       }
+      ],
+      "answer": [
+       "A",
+       "C"
+      ],
+      "ref": "p2-01",
+      "explanation": "A is correct because the theatre performance was moved from Park Gardens to the Town Hall. C is correct because the pottery workshop was initially cancelled but will now go ahead with a replacement instructor. B is incorrect as the photography walk proceeds as planned. D is incorrect as storytelling remains in the library unchanged. E is incorrect as the jazz concert was called off entirely rather than altered.",
+      "questions": []
+     },
+     {
+      "id": "g2-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 13–14",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO pieces of practical advice does the presenter give to festival visitors?",
+      "select": 2,
+      "numbers": [
+       13,
+       14
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Park in the town's central car park"
+       },
+       {
+        "key": "B",
+        "text": "Take advantage of the free shuttle bus service"
+       },
+       {
+        "key": "C",
+        "text": "Book daytime outdoor events online in advance"
+       },
+       {
+        "key": "D",
+        "text": "Carry paper money for purchasing craft items"
+       },
+       {
+        "key": "E",
+        "text": "Expect strong mobile phone reception across the site"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p2-02",
+      "explanation": "B is correct because shuttle buses from the station to the venue are free of charge. D is correct because visitors are advised to bring cash (paper money) due to poor card reader connections. A is wrong because the central car park is closed. C is wrong because daytime outdoor events are free and do not require advance booking (only indoor evening talks do). E is wrong because mobile network coverage around the green is weak.",
+      "questions": []
+     },
+     {
+      "id": "g2-3",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What does the presenter say about each of the following venues? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "optionsTitle": "Special Features / Requirements",
+      "options": [
+       {
+        "key": "A",
+        "text": "All necessary equipment is supplied"
+       },
+       {
+        "key": "B",
+        "text": "Entry requires timed registration on arrival"
+       },
+       {
+        "key": "C",
+        "text": "Suitable shoes are advised"
+       },
+       {
+        "key": "D",
+        "text": "Photography is strictly prohibited"
+       },
+       {
+        "key": "E",
+        "text": "Proceeds go to a charitable cause"
+       },
+       {
+        "key": "F",
+        "text": "Food and drink are available for purchase"
+       },
+       {
+        "key": "G",
+        "text": "A dedicated quiet room is available"
+       },
+       {
+        "key": "H",
+        "text": "Parking spaces must be reserved in advance"
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "The Old Market Hall",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "The speaker mentions that visitors must register for a specific time slot at the welcome desk on arrival."
+       },
+       {
+        "number": 16,
+        "prompt": "St Peter's Church",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-04",
+        "explanation": "Organizers ask attendees to refrain from taking photos or recording video during concerts."
+       },
+       {
+        "number": 17,
+        "prompt": "Riverside Pavilion",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-05",
+        "explanation": "All tools and materials are provided at no extra cost."
+       },
+       {
+        "number": 18,
+        "prompt": "Mill Community Centre",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-06",
+        "explanation": "Includes a quiet sensory room designed for visitors overwhelmed by crowds."
+       },
+       {
+        "number": 19,
+        "prompt": "Priory Gardens",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-07",
+        "explanation": "Sensible footwear (suitable shoes) is strongly recommended due to grassy and sloped paths."
+       },
+       {
+        "number": 20,
+        "prompt": "Foundry Studio",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-08",
+        "explanation": "All profits from artwork sold will be donated directly to a local children's hospice charity."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two undergraduate students, Jake and Oscar, are discussing their dissertation proposal on the economic decline of local high streets.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-1/part3-pxEmRY4JzrQ4KsjRYwG5ndhqrrMy6K.mp3",
+     "duration": 325.65,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.2,
+      "p3-01": 34.55,
+      "p3-02": 43.03,
+      "p3-03": 52.98,
+      "p3-04": 65.4,
+      "p3-05": 73.52,
+      "p3-06": 81.45,
+      "p3-07": 93.72,
+      "p3-08": 100.4,
+      "p3-09": 107.77,
+      "p3-10": 115.05,
+      "p3-11": 125.72,
+      "p3-12": 131.55,
+      "p3-13": 139.37,
+      "p3-14": 153.35,
+      "p3-15": 161.55,
+      "p3-16": 168.42,
+      "p3-n3": 180.75,
+      "p3-n4": 199.15,
+      "p3-17": 205.17,
+      "p3-18": 213.95,
+      "p3-19": 220.6,
+      "p3-20": 228.35,
+      "p3-21": 233.42,
+      "p3-22": 244.57,
+      "p3-23": 250.6,
+      "p3-24": 261.05,
+      "p3-25": 266.58,
+      "p3-26": 279.13,
+      "p3-27": 285.58,
+      "p3-28": 296.73,
+      "p3-n5": 305.75
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–25",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "Why did the students choose to focus on local high streets?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Their tutor strongly recommended the topic."
+         },
+         {
+          "key": "B",
+          "text": "It highlights changes in local community identity."
+         },
+         {
+          "key": "C",
+          "text": "Online shopping data was difficult to obtain."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-04",
+        "explanation": "Oscar notes that focusing on local high streets captures how neighbourhoods are changing social spaces, which Jake agrees is their core motivation."
+       },
+       {
+        "number": 22,
+        "prompt": "According to the students, what is the principal reason for declining footfall on high streets?",
+        "options": [
+         {
+          "key": "A",
+          "text": "High parking charges in town centres"
+         },
+         {
+          "key": "B",
+          "text": "Increased property rents for store owners"
+         },
+         {
+          "key": "C",
+          "text": "Unaffordable business rates imposed by councils"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-06",
+        "explanation": "Oscar highlights that while business rates and rent are mentioned, surveys show steep parking fees are the chief deterrent for shoppers."
+       },
+       {
+        "number": 23,
+        "prompt": "Which methodology have the students selected for gathering shopper feedback?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Postal surveys"
+         },
+         {
+          "key": "B",
+          "text": "Focus group sessions"
+         },
+         {
+          "key": "C",
+          "text": "Street-level interviews"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-10",
+        "explanation": "Oscar suggests face-to-face street interviews because postal questionnaires have poor response rates and focus groups are hard to organise."
+       },
+       {
+        "number": 24,
+        "prompt": "What decision did they reach regarding their geographical focus?",
+        "options": [
+         {
+          "key": "A",
+          "text": "They will compare three adjacent district centres."
+         },
+         {
+          "key": "B",
+          "text": "They will limit their research to a single market town."
+         },
+         {
+          "key": "C",
+          "text": "They will analyse nationwide high street trends."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-13",
+        "explanation": "Jake explains that concentrating on just one single market town allows for a more thorough analysis given their strict word count."
+       },
+       {
+        "number": 25,
+        "prompt": "What is the primary challenge regarding their project schedule?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Securing formal ethical clearance"
+         },
+         {
+          "key": "B",
+          "text": "Meeting the final submission deadline"
+         },
+         {
+          "key": "C",
+          "text": "The time required to transcribe interview data"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-16",
+        "explanation": "Oscar states his main concern is that transcribing the spoken interview recordings will take far more hours than budgeted."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 26–30",
+      "instructions": "What comment do the students make about each of the following high street initiatives? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "It leads to opposition from local transport services."
+       },
+       {
+        "key": "B",
+        "text": "It generates consistent demand for night-time businesses."
+       },
+       {
+        "key": "C",
+        "text": "It attracts a higher volume of visitors to the area."
+       },
+       {
+        "key": "D",
+        "text": "It places a heavy financial burden on local government funds."
+       },
+       {
+        "key": "E",
+        "text": "It has negligible impact on consumer spending behaviour."
+       },
+       {
+        "key": "F",
+        "text": "It increases property values in surrounding residential zones."
+       },
+       {
+        "key": "G",
+        "text": "It requires long-term capital investment from private sponsors."
+       }
+      ],
+      "questions": [
+       {
+        "number": 26,
+        "prompt": "Pop-up artisan markets",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-19",
+        "explanation": "Jake points out that pop-up markets boost local tourist footfall significantly (attracts a higher volume of visitors)."
+       },
+       {
+        "number": 27,
+        "prompt": "Pedestrianising main streets",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-21",
+        "explanation": "Jake explains that delivery drivers and taxi operators lodge strong protests against vehicular bans (opposition from local transport services)."
+       },
+       {
+        "number": 28,
+        "prompt": "Converting shops into housing",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-23",
+        "explanation": "Jake notes that bringing permanent residents into town centres creates reliable demand for evening leisure services like dining (generates consistent demand for night-time businesses)."
+       },
+       {
+        "number": 29,
+        "prompt": "Tax relief for independent stores",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-25",
+        "explanation": "Jake mentions that reducing tax revenue forces cuts to basic public amenities due to stretched council budgets (places a heavy financial burden on local government funds)."
+       },
+       {
+        "number": 30,
+        "prompt": "Upgrading digital connectivity",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-27",
+        "explanation": "Jake states that empirical evidence demonstrates free Wi-Fi does very little to change spending habits (has negligible impact on consumer spending behaviour)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A lecture about the use of bamboo as a sustainable building material.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-1/part4-fgyGRMeXek8wJCtF0bUHuPrec0SV10.mp3",
+     "duration": 360.53,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34.95,
+      "p4-01": 41.03,
+      "p4-02": 84.41,
+      "p4-03": 113.45,
+      "p4-04": 144.86,
+      "p4-05": 177.15,
+      "p4-06": 208.03,
+      "p4-07": 236.92,
+      "p4-08": 266.13,
+      "p4-09": 292.17,
+      "p4-10": 314.97,
+      "p4-n3": 345.76
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Bamboo in Construction",
+      "lines": [
+       "## Growth and Environmental Characteristics",
+       "Harvest cycle is only {31} years compared to 30 for softwood.",
+       "Tensile strength is greater than that of {32}",
+       "Absorbs four times more {33} than standard hardwood forests.",
+       "Its underground root system helps to stabilize the {34}",
+       "## Challenges with Raw Bamboo",
+       "Raw stems are particularly vulnerable to attack by {35}",
+       "Preservation often involves soaking stems in a chemical solution containing {36}",
+       "The hollow stems tend to {37} if bolts are tightened too much.",
+       "## Engineered Bamboo Solutions",
+       "Strips are bound together using synthetic {38}",
+       "Compressed bamboo can be used to make strong structural {39}",
+       "Increasingly used in permanent {40} buildings."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "three"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer notes a harvest cycle of 'just three years'. The answer must be 'three' as ONE WORD ONLY (no digits)."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "steel"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer states that bamboo's tensile strength 'surpasses that of steel'. Concrete is mentioned as a comparison for compression strength, not tensile strength."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "carbon"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker mentions that bamboo sequesters four times more 'carbon' (carbon dioxide) than hardwood trees."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "soil"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer explains that the root network 'serves to stabilise the soil'."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "beetles"
+        ],
+        "ref": "p4-05",
+        "explanation": "The speaker notes that while termites can cause issues, 'it is beetles that pose the primary threat'."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "borax"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer mentions that 'soaking the stems in a bath of borax is the most common method'."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "split"
+        ],
+        "ref": "p4-07",
+        "explanation": "The speaker states that applying too much pressure causes the outer wall to 'split easily'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "resin"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer explains that manufacturers use a 'strong synthetic resin' to bind fibres together."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "beams"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker specifically mentions 'heavy structural beams produced from compressed bamboo strips'."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "commercial"
+        ],
+        "ref": "p4-10",
+        "explanation": "The speaker concludes by stating architects now use bamboo in 'permanent commercial buildings'. Temporary structures/pavilions were mentioned as earlier projects."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-27",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-26-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 26 December 2026",
@@ -3306,1561 +4825,6 @@
   ],
   "daily": "2026-12-26",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-25-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 25 December 2026",
-  "summary": "Conference Accommodation Booking · Community Activities for Seniors · Plant Growth Light Experiment · History of Tea in Britain",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "British English · written and checked by AI (not calibrated)",
-  "accent": "british",
-  "layouts": [
-   "1D",
-   "2B",
-   "3A",
-   "4D"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-25-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a conversation between an attendee and a conference accommodation officer. First, you have some time to look at questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Good morning, Conference Accommodation Office, Declan speaking. How may I help you today?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Hello Declan. I am registered for the Renewable Energy Conference next month and I need to book my room on campus.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Certainly, sir. Let me just open the delegate registration system. Could I take your full name, please?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Yes, my first name is Oliver, and the surname is McAllister. That is spelt M. C. A. L. L. I. S. T. E. R.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Thank you, Mr McAllister. And do you have your delegate ID number handy?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "I do. It was originally RE-seven-zero-two on my receipt, but they issued an updated confirmation with RE-eight-one-five.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Right, eight-one-five. Got it. Now, what date will you be arriving?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "The main event begins on the fifteenth of June, but I need to attend the committee workshop, so I will check in on the fourteenth.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Understood. The fourteenth of June. And how many nights will you require accommodation for?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "I was considering staying four nights to sightsee, but my funding only covers three nights, so three please.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "That is fine. We have a couple of accommodation halls available: Bramley Court and Sedgwick Hall. Which would you prefer?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "A colleague suggested Bramley, but they mentioned the construction nearby, so Sedgwick would be much better.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Excellent choice, it is very quiet and right next to the park. I have entered that for you.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Now, let us run through a few details about your stay and the facilities in Sedgwick Hall.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Great. What sort of cooking facilities are there? I like to make a hot drink in the evenings.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Each floor has a communal kitchen with a microwave and fridge, but each individual bedroom is equipped with a kettle.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Oh, that is very convenient. And what about breakfast? Is that included?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "A continental breakfast is supplied in the main dining room from seven thirty every morning.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Lovely. I will be travelling up by car from Bristol. Where can I leave my vehicle?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "There is a multi-storey near the science block, but delegates staying in halls receive a free pass for the underground car park.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "That will keep it safe from the weather. And where do I collect the key card when I arrive?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Normally people collect keys at the main gatehouse, but after four o'clock you should pick them up from the security office.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Understood. My train... sorry, my drive will get me there around half past five, so that will be the security office.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Splendid. Lastly, I just need to remind you about check-out. You will need to vacate the room by ten o'clock on your final morning.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Ten o'clock is fine. My morning session wraps up just before that anyway.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Perfect. You will receive an email confirmation within an hour. Have a safe journey, Mr McAllister.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Oliver",
-       "gender": "male",
-       "text": "Thank you for all your help, Declan. Goodbye.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a coordinator named Owen introducing a local scheme of free activities for older people. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Good morning, everyone, and welcome. My name is Owen, and I'm delighted to present our new schedule of free events designed specifically for older members of our neighbourhood. Before we look at the specific groups, I'd like to highlight a couple of important benefits included in the scheme. First of all, although many people ask whether free local bus passes are provided, that's handled directly by the council rather than our team, so we cannot issue those. However, we have arranged for all participants to receive complimentary entry vouchers for the municipal leisure centre, which covers the swimming pool and gym. On top of that, while we don't supply personal sports gear or clothing, everyone who signs up gets free hot drinks and refreshments after every session. I should also mention that although there was talk of offering free taxi travel, that plan was dropped due to budget limits, and our newsletter is sent by email for free, though print copies carry a small postal fee.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Now, turning to the registration process for these activities, there are two key requirements you must meet to complete your application. We used to ask for a medical certificate from a GP, but we've removed that requirement entirely to make joining easier. Instead, applicants must show proof of local address, such as a utility bill or bank statement, to confirm they reside within the borough. You will also need to provide emergency contact details, so we have a phone number for a family member or neighbour in case you feel unwell during a session. Please note that while submitting a passport photograph was considered, it is not necessary, and although an online account can be created for convenience, it isn't mandatory as paper forms are accepted.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Let me give you some details about the weekly activities taking place across the town. First up is the gentle walking group, which meets every Monday morning. Because it relies heavily on clear weather, sessions are frequently cancelled when it rains, so do check the forecast beforehand.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "On Tuesday afternoons, we host the watercolour painting session in the community hall. We've seen a massive surge in popularity for this class, so booking early is essential as places fill up within hours.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Wednesday is dedicated to our chair yoga class. This activity is uniquely tailored for individuals who have reduced mobility or joint stiffness, allowing everyone to exercise safely from a seated position.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Then on Thursday morning, we have the digital skills workshop held in the library computer room. The primary goal of this session is to boost confidence with technology, helping attendees master tablets, smartphones, and internet browsing.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Friday features the local history talk at the museum. The guest speakers are passionate historians who present fascinating heritage topics, making it extremely informative for anyone interested in the area's past.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Owen",
-       "gender": "male",
-       "text": "Finally, on Saturday mornings, we run the gardening club at the allotment. This group requires considerable physical effort, so participants should be prepared for active outdoor digging, weeding, and planting.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Rhys and Jasmine, discussing an experiment on plant growth under coloured light. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Hi Jasmine, have you had a chance to look over our proposal for the biology module yet?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Yes, Rhys, I have. I think investigating how different light wavelengths affect bean seedlings is a solid topic, but we need to refine our experimental design.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Agreed. First, we need to decide what parameters we should measure to evaluate overall growth.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Well, measuring stem length is standard, but leaf surface area gives a much clearer picture of overall photosynthetic capacity. We should definitely track that.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "That makes sense. I also wondered about counting the number of leaves, but that can be quite misleading if the leaves remain tiny.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "True. What about root mass? Dry root weight is extremely reliable for showing root system development.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Good point, let's include dry root mass as our second key measurement, rather than looking at flowering time, which takes too long.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Great. Now, what about the different light filters we plan to test?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Let's go through them. First is the red plastic filter.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "I checked the specifications for that one. It turns out it allows too much ambient green light through, so the wavelength isn't pure enough.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Right, so the wavelength accuracy is questionable for the red filter. Next is the blue glass filter.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "That one is very precise, but it's much thicker than the others, which reduces the total light intensity reaching the plants.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "So light intensity is restricted there. What about the green filter?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "The supplier mentioned that those sheets degrade rapidly under continuous lamp heat, so they become brittle.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Okay, so physical durability is an issue for the green filter. Finally, the yellow filter.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "That one is fine quality-wise, but because it's imported from a specialised botanical supplier, it costs far more than our budget allows.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Right, so expense is the main barrier there. Let's look for alternatives.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Now let's talk about the practical setup for the experiment in the greenhouse.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Right. I was thinking we should set up the light rigs on the upper shelf near the windows, but the ambient sunlight might interfere with our filter conditions.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "Exactly. That's why setting up in the central shaded bay is essential, as it eliminates natural light variation.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Good call. And regarding the watering schedule, should we use an automated drip system?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "I considered that, but drip systems can easily clog. Manual watering using a measuring cylinder ensures every seedling receives the exact same volume of water daily.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Fair enough. What about the temperature control in that bay?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "The thermostat there is set to twenty-two degrees Celsius automatically, so we don't need to monitor heat fluctuations manually.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "That saves us a lot of time. Finally, how are we going to record the daily data?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Jasmine",
-       "gender": "female",
-       "text": "We could write it in a lab notebook first, but entering measurements straight into a shared spreadsheet prevents transcription errors and lets us generate charts immediately.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Rhys",
-       "gender": "male",
-       "text": "Perfect. Let's make sure we bring our tablets to the greenhouse every afternoon then.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture on the history of tea in Britain. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we are examining how tea transformed from a rare luxury into a fundamental aspect of British culture. Although tea was introduced to Britain in the mid-seventeenth century, it was initially viewed with some suspicion. Rather than being seen purely as a comforting beverage, early promoters framed it as a powerful medicine. Apothecaries advertised tea as a cure for ailments ranging from fatigue to indigestion, which justified its exceptionally high price among the wealthy elite.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The popularisation of tea gained momentum when King Charles the Second married the Portuguese princess, Catherine of Braganza, in 1662. Catherine brought her personal habit of drinking tea daily to the English court. Courtiers quickly emulated her tastes, turning tea into a symbol of prestige. However, while coffee was widely consumed in public establishments, tea was primarily enjoyed within the domestic sphere. Because of its cost, hosting a private tea gathering became a way for families to demonstrate their social status.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Throughout the eighteenth century, heavy import duties levied by the government made legally imported tea unaffordable for ordinary citizens. This high taxation inadvertently created a thriving black market. Smuggling became widespread along the British coastline, with secret networks distributing contraband leaf across the country. While some historians assumed that adulteration by local sellers was the main cause for the trade's expansion, it was actually taxation that drove millions of Britons to buy illegally imported tea.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "To combat this illicit trade, Prime Minister William Pitt the Younger introduced the Commutation Act in 1784. This landmark legislation slashed the tax on tea dramatically from 119 percent down to just 12 and a half percent. Overnight, smuggling ceased to be profitable. More importantly, legal tea became affordable to the working classes, transforming it into a daily necessity rather than an exclusive privilege for the affluent.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "As consumption surged in the nineteenth century, the East India Company sought to break China's monopoly on tea production. British botanists established commercial plantations in India, particularly in Assam and Darjeeling. To transport this fresh harvest across the globe as fast as possible, shipping merchants developed a new type of vessel known as the clipper. These sleek wooden ships competed in annual ocean races to dock in London first with the new season's tea cargo.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Back in Britain, the rising popularity of tea coincided with the temperance movement of the Victorian era. Social reformers promoted tea as a wholesome alternative to alcohol. Factory owners actively supported this shift, discovering that providing tea breaks improved worker productivity and reduced workplace accidents. Consequently, temperance halls and alcohol-free tea taverns opened in major industrial cities across the nation.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "During the mid-nineteenth century, a distinct British custom emerged: afternoon tea. credited to Anna Maria Russell, the Duchess of Bedford, in the 1840s, this meal addressed the long gap between breakfast and a late dinner. Served with delicate sandwiches, scones, and cakes, afternoon tea quickly evolved from a private bedroom tray into a fashionable social ritual for upper-class women.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "By the late Victorian period, public tea rooms began to appear on high streets. Establishments such as the Aerated Bread Company opened spaces where women could socialise without a male chaperone. This provided unprecedented autonomy for middle-class women in public life. Unlike traditional taverns or private clubs, tea rooms offered a safe, respectable location where women could meet, converse, and organise.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The twentieth century brought further changes to how tea was packaged and consumed. Although invented accidentally in the United States, the tea bag gained widespread popularity in Britain by the 1960s. Consumers favored its convenience over traditional loose leaves. While critics argued that tea bags sacrificed quality, they catered perfectly to the faster pace of modern urban life.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In conclusion, tea influenced British society in ways that extended far beyond culinary habits. It shaped economic policy, foreign trade, class dynamics, and gender roles. Today, even with the rise of modern coffee culture, tea remains deeply embedded in the national identity of Britain.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A telephone conversation between a conference organiser and a delegate booking accommodation.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-1/part1-dAFlu4f6Ve578XTcBuuow3fMZC5cbr.mp3",
-     "duration": 275.52,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 25.08,
-      "p1-01": 30.63,
-      "p1-02": 37.15,
-      "p1-03": 46.8,
-      "p1-04": 53.93,
-      "p1-05": 63.65,
-      "p1-06": 69.4,
-      "p1-07": 79.4,
-      "p1-08": 84.3,
-      "p1-09": 93.93,
-      "p1-10": 100.25,
-      "p1-11": 108.55,
-      "p1-12": 116.5,
-      "p1-13": 124.5,
-      "p1-n3": 132,
-      "p1-n4": 150.05,
-      "p1-14": 155.57,
-      "p1-15": 162,
-      "p1-16": 168.6,
-      "p1-17": 176.4,
-      "p1-18": 182.6,
-      "p1-19": 189.32,
-      "p1-20": 195.75,
-      "p1-21": 204.02,
-      "p1-22": 210.75,
-      "p1-23": 218.5,
-      "p1-24": 227.7,
-      "p1-25": 236.32,
-      "p1-26": 242.9,
-      "p1-27": 250.02,
-      "p1-n5": 255.67
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–5",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Conference Accommodation Booking Form",
-      "lines": [
-       "Delegate surname: {1}",
-       "Delegate ID: RE- {2}",
-       "Date of arrival: {3} of June",
-       "Length of stay: {4} nights",
-       "Chosen residence: {5} Hall"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "McAllister"
-        ],
-        "ref": "p1-04",
-        "explanation": "Oliver gives his surname and spells it out as M-C-A-L-L-I-S-T-E-R."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "815",
-         "eight-one-five"
-        ],
-        "ref": "p1-06",
-        "explanation": "Oliver mentions RE-702 from his receipt as a distractor, before confirming the updated ID is RE-815."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "14th",
-         "14",
-         "fourteenth"
-        ],
-        "ref": "p1-08",
-        "explanation": "Oliver says the conference begins on the fifteenth (distractor), but he will arrive on the fourteenth for a workshop."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "3",
-         "three"
-        ],
-        "ref": "p1-10",
-        "explanation": "Oliver considered four nights (distractor), but his funding only covers three nights."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "Sedgwick"
-        ],
-        "ref": "p1-12",
-        "explanation": "Oliver decides against Bramley Court due to construction and chooses Sedgwick Hall."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 6–10",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 2,
-       "number": true
-      },
-      "wordLimitLabel": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
-      "heading": "Accommodation Details",
-      "lines": [
-       "Every private bedroom includes a {6} for delegates to use.",
-       "A complimentary {7} is served in the dining room each morning.",
-       "Residents are provided with free parking in the {8} car park.",
-       "Guests arriving after 4 pm should collect their keys from the {9}.",
-       "On the departure day, rooms must be vacated by {10}."
-      ],
-      "questions": [
-       {
-        "number": 6,
-        "answer": [
-         "kettle"
-        ],
-        "ref": "p1-16",
-        "explanation": "Declan explains that while communal kitchens have microwaves and fridges, each individual room contains a kettle."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "continental breakfast",
-         "breakfast"
-        ],
-        "ref": "p1-18",
-        "explanation": "Declan states that a continental breakfast is provided in the main dining room from 7.30."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "underground"
-        ],
-        "ref": "p1-20",
-        "explanation": "Declan notes the multi-storey car park as an option on campus, but specifies halls delegates get a pass for the underground one."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "security office",
-         "security"
-        ],
-        "ref": "p1-22",
-        "explanation": "Declan explains that although earlier arrivals use the gatehouse, late arrivals must go to the security office."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "10 o'clock",
-         "10:00",
-         "10",
-         "ten o'clock",
-         "ten"
-        ],
-        "ref": "p1-24",
-        "explanation": "Declan informs Oliver that check-out requires vacating the room by ten o'clock."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a coordinator about free community activities for older residents.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-1/part2-oQKvSZ3d93943sLwiKkWqILfgqiE2w.mp3",
-     "duration": 272.83,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.7,
-      "p2-01": 32.67,
-      "p2-02": 93.45,
-      "p2-n3": 141.77,
-      "p2-n4": 159.67,
-      "p2-03": 165.58,
-      "p2-04": 184.54,
-      "p2-05": 197.09,
-      "p2-06": 210.26,
-      "p2-07": 226.01,
-      "p2-08": 239.08,
-      "p2-n5": 253.06
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 11–12",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO benefits are provided free to all scheme participants?",
-      "select": 2,
-      "numbers": [
-       11,
-       12
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Local bus travel"
-       },
-       {
-        "key": "B",
-        "text": "Access to the leisure centre"
-       },
-       {
-        "key": "C",
-        "text": "Drinks and snacks"
-       },
-       {
-        "key": "D",
-        "text": "Personal sports equipment"
-       },
-       {
-        "key": "E",
-        "text": "Door-to-door taxi transport"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p2-01",
-      "explanation": "Owen states that participants get 'complimentary entry vouchers for the municipal leisure centre' (B) and 'free hot drinks and refreshments after every session' (C). Bus passes (A) are managed by the council, sports gear (D) is not supplied, and free taxi travel (E) was dropped.",
-      "questions": []
-     },
-     {
-      "id": "g2-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 13–14",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO items are required when registering for the activities?",
-      "select": 2,
-      "numbers": [
-       13,
-       14
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "A doctor's medical note"
-       },
-       {
-        "key": "B",
-        "text": "Proof of home address"
-       },
-       {
-        "key": "C",
-        "text": "An emergency contact number"
-       },
-       {
-        "key": "D",
-        "text": "A passport-sized photo"
-       },
-       {
-        "key": "E",
-        "text": "An active online account"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p2-02",
-      "explanation": "Owen explains that applicants must provide 'proof of local address' (B) and 'emergency contact details' (C). A medical certificate (A) is no longer needed, a photo (D) is not necessary, and an online account (E) is optional.",
-      "questions": []
-     },
-     {
-      "id": "g2-3",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What comment does the speaker make about each activity? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "It requires high physical exertion."
-       },
-       {
-        "key": "B",
-        "text": "It is dependent on weather conditions."
-       },
-       {
-        "key": "C",
-        "text": "It aims to build self-assurance."
-       },
-       {
-        "key": "D",
-        "text": "Advance booking is recommended."
-       },
-       {
-        "key": "E",
-        "text": "It is suitable for people with limited movement."
-       },
-       {
-        "key": "F",
-        "text": "It focuses on local culture and heritage."
-       },
-       {
-        "key": "G",
-        "text": "It is held in a newly renovated venue."
-       },
-       {
-        "key": "H",
-        "text": "It involves a small fee for materials."
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Gentle walking group",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-03",
-        "explanation": "The speaker mentions that walking sessions are 'frequently cancelled when it rains' and depend on clear weather, matching option B."
-       },
-       {
-        "number": 16,
-        "prompt": "Watercolour painting",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-04",
-        "explanation": "The speaker states that 'booking early is essential as places fill up within hours', which corresponds to option D."
-       },
-       {
-        "number": 17,
-        "prompt": "Chair yoga",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-05",
-        "explanation": "The session is described as tailored for those with 'reduced mobility or joint stiffness', matching option E."
-       },
-       {
-        "number": 18,
-        "prompt": "Digital skills workshop",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "The goal is to 'boost confidence with technology', which matches option C (build self-assurance)."
-       },
-       {
-        "number": 19,
-        "prompt": "Local history talk",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-07",
-        "explanation": "The talks cover 'fascinating heritage topics' and the area's past, matching option F."
-       },
-       {
-        "number": 20,
-        "prompt": "Gardening club",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-08",
-        "explanation": "The speaker explains that the group 'requires considerable physical effort', which matches option A."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Rhys and Jasmine, discussing their biology research project on plant growth under coloured light.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-1/part3-Udwm7YErV75gYcR2ZFCCUxP5bCABRD.mp3",
-     "duration": 286.48,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.55,
-      "p3-01": 33.78,
-      "p3-02": 40.03,
-      "p3-03": 51.25,
-      "p3-04": 58.18,
-      "p3-05": 69.2,
-      "p3-06": 77.45,
-      "p3-07": 84.98,
-      "p3-08": 93.12,
-      "p3-09": 98.02,
-      "p3-10": 102.6,
-      "p3-11": 111.82,
-      "p3-12": 119.02,
-      "p3-13": 127.55,
-      "p3-14": 132.9,
-      "p3-15": 140.27,
-      "p3-16": 147.22,
-      "p3-17": 156.9,
-      "p3-n3": 163.65,
-      "p3-n4": 182.1,
-      "p3-18": 188.27,
-      "p3-19": 193.9,
-      "p3-20": 203.47,
-      "p3-21": 211.85,
-      "p3-22": 217.7,
-      "p3-23": 229.4,
-      "p3-24": 233.9,
-      "p3-25": 242.55,
-      "p3-26": 248.42,
-      "p3-27": 259.2,
-      "p3-n5": 266.57
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO growth parameters do the students decide to measure in their experiment?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Leaf surface area"
-       },
-       {
-        "key": "B",
-        "text": "Stem length"
-       },
-       {
-        "key": "C",
-        "text": "Number of leaves"
-       },
-       {
-        "key": "D",
-        "text": "Dry root mass"
-       },
-       {
-        "key": "E",
-        "text": "Flowering time"
-       }
-      ],
-      "answer": [
-       "A",
-       "D"
-      ],
-      "ref": "p3-04",
-      "explanation": "Jasmine suggests leaf surface area on line 4, which Rhys agrees to, and Rhys suggests dry root mass on line 7, which Jasmine agrees is reliable. Stem length (B) is mentioned as standard but bypassed, number of leaves (C) is rejected as misleading, and flowering time (E) is rejected because it takes too long.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What issue do the students identify for each of the following light filters? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Issues",
-      "options": [
-       {
-        "key": "A",
-        "text": "It degrades quickly under heat"
-       },
-       {
-        "key": "B",
-        "text": "It is too expensive"
-       },
-       {
-        "key": "C",
-        "text": "The light intensity is restricted"
-       },
-       {
-        "key": "D",
-        "text": "The wavelength accuracy is questionable"
-       },
-       {
-        "key": "E",
-        "text": "It is difficult to attach to lamps"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Red plastic filter",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-10",
-        "explanation": "Jasmine notes it allows ambient green light through, so Rhys concludes its wavelength accuracy is questionable."
-       },
-       {
-        "number": 24,
-        "prompt": "Blue glass filter",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-12",
-        "explanation": "Because the glass is thicker, it reduces total light intensity reaching the plants."
-       },
-       {
-        "number": 25,
-        "prompt": "Green filter",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-14",
-        "explanation": "Jasmine explains that green sheets degrade rapidly under continuous lamp heat."
-       },
-       {
-        "number": 26,
-        "prompt": "Yellow filter",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-16",
-        "explanation": "Jasmine states it costs far more than their budget allows, making expense the main barrier."
-       }
-      ]
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "Why do the students decide to conduct the experiment in the central shaded bay?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To avoid temperature fluctuations"
-         },
-         {
-          "key": "B",
-          "text": "To prevent natural light from affecting results"
-         },
-         {
-          "key": "C",
-          "text": "To make access to water sources easier"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-20",
-        "explanation": "Jasmine explains that setting up in the central shaded bay eliminates natural light variation, preventing ambient sunlight from interfering."
-       },
-       {
-        "number": 28,
-        "prompt": "How do the students plan to water the seedlings?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Using an automated drip system"
-         },
-         {
-          "key": "B",
-          "text": "By spraying water on the leaves"
-         },
-         {
-          "key": "C",
-          "text": "By manually measuring water volumes"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-22",
-        "explanation": "Jasmine rejects the drip system due to clogging and recommends manual watering using a measuring cylinder to ensure exact volumes."
-       },
-       {
-        "number": 29,
-        "prompt": "What does Jasmine say about the greenhouse temperature control?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It is managed automatically by a thermostat."
-         },
-         {
-          "key": "B",
-          "text": "It requires regular manual checks by the students."
-         },
-         {
-          "key": "C",
-          "text": "It fluctuates too much during the day."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-24",
-        "explanation": "Jasmine states that the thermostat is set to twenty-two degrees Celsius automatically, so manual monitoring of heat fluctuations is unnecessary."
-       },
-       {
-        "number": 30,
-        "prompt": "How will the students record their daily experimental data?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By writing in a physical lab notebook"
-         },
-         {
-          "key": "B",
-          "text": "By entering data directly into a digital spreadsheet"
-         },
-         {
-          "key": "C",
-          "text": "By taking photos of the growth stages"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-26",
-        "explanation": "Jasmine advocates entering measurements straight into a shared spreadsheet to prevent transcription errors."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture on the history of tea consumption in Britain.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-1/part4-PjM8bUaKiObyFe05EZmuMpZONzhhlK.mp3",
-     "duration": 369.38,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 33.55,
-      "p4-01": 39.63,
-      "p4-02": 76.03,
-      "p4-03": 113.66,
-      "p4-04": 151.12,
-      "p4-05": 183.33,
-      "p4-06": 216.66,
-      "p4-07": 248.4,
-      "p4-08": 274.19,
-      "p4-09": 303.53,
-      "p4-10": 331.99,
-      "p4-n3": 354.61
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 31–34",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Early History of Tea in Britain",
-      "lines": [
-       "When tea first arrived in Britain, it was marketed as a {31} rather than a standard drink.",
-       "In the 17th century, tea drinking took place mainly in a {32} environment.",
-       "The widespread illegal tea trade in the 18th century was largely caused by high {33}.",
-       "In 1784, a reduction in tax meant that tea became accessible to the {34} classes."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "medicine"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that early promoters framed tea as a powerful 'medicine', curing various ailments."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "domestic"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer states that tea was primarily enjoyed within the 'domestic' sphere, unlike coffee which was drunk in public establishments."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "taxation"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker explicitly mentions that 'it was actually taxation that drove millions of Britons to buy illegally imported tea', clarifying that adulteration was not the main cause."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "working"
-        ],
-        "ref": "p4-04",
-        "explanation": "The speaker states that after the tax cut, tea became affordable to the 'working' classes."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 35–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Developments in the 19th and 20th Centuries",
-      "lines": [
-       "## Trade and Transport",
-       "Fast sailing ships called {35} were built to transport tea quickly from India.",
-       "## Social Movements",
-       "Factory managers noticed that tea breaks led to an increase in worker {36}.",
-       "Afternoon tea was introduced to fill a long gap between {37} and dinner.",
-       "## Public Tea Rooms",
-       "Public tea rooms gave middle-class women greater {38} in society.",
-       "## Modern Innovation",
-       "The main advantage of the tea bag for consumers was its {39}.",
-       "Despite competition from coffee, tea is still central to the country's {40}."
-      ],
-      "questions": [
-       {
-        "number": 35,
-        "answer": [
-         "clippers",
-         "clipper"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer explains that merchants developed a new type of vessel known as the 'clipper' (or clippers) to transport fresh tea fast."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "productivity"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker mentions that factory owners found providing tea breaks improved worker 'productivity'."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "breakfast"
-        ],
-        "ref": "p4-07",
-        "explanation": "The text explains that afternoon tea addressed the long gap between 'breakfast' and a late dinner."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "autonomy"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer states that public tea rooms provided unprecedented 'autonomy' for middle-class women."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "convenience"
-        ],
-        "ref": "p4-09",
-        "explanation": "The text notes that consumers favored the tea bag's 'convenience' over traditional loose leaves."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "identity"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer concludes that tea remains deeply embedded in the national 'identity' of Britain."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-25",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-25-2",
