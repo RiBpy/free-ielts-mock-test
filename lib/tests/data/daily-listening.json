@@ -1519,6 +1519,1611 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-27-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 27 December 2026",
+  "summary": "Signing Up for a Cookery Course · Backstage Tour of the Rexford Theater · Economics of Music Festivals · Urban Beekeeping and Honey Bee Decline",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1E",
+   "2C",
+   "3C",
+   "4B"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-27-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a customer and an administrator at a culinary school. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Good morning, Downtown Culinary Center. My name is Alexis. How can I help you today?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Hi Alexis! I'd like to sign up for one of your evening cooking courses. I saw your flyer online.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Great! We have several options available this term. Are you interested in beginner or intermediate level?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Definitely beginner. I want to learn basic technique, especially how to prepare fresh pasta.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Perfect. Our Italian Basics course focuses on pasta making. It starts next month on October twelfth.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Oh, October twelfth is a bit late for me. Is there anything starting sooner?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Let me check... Ah, we have a global cuisine series starting on September fifth. That covers Mediterranean dishes, including handmade pasta.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "September fifth sounds ideal! How long does that class run each evening?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "The sessions run for two hours, starting at six thirty pm.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "That fits my schedule perfectly. Where are the sessions held?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "That class meets in our main kitchen, which is located in the annex building right behind our administrative offices.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Okay, got it. And what do students need to bring with them?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "We provide all the ingredients and cookware. We used to ask students to bring an apron, but we supply those now too. You just need to bring your own container to take food home.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Wonderful. What is the total cost of the course?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "The full fee was originally two hundred and twenty dollars, but we currently have a discount rate of one hundred and eighty dollars.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "That's a great price. Is parking available near the center?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Yes, street parking can be tricky, but students can park for free in the garage located on Maple Street.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "I can complete your registration right now over the phone if you have a few moments.",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "Sure, let's do that.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "May I have your full name, please?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "My first name is Kaitlyn, and my last name is Lindqvist. That's L-I-N-D-Q-V-I-S-T.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Thank you. And what is your mailing address?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "I live at 415 Pine Avenue, Apartment 3B.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Got it. What is the best phone number to reach you at?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "My home phone is 555-0143, but my cell phone is 555-0198. Please use the cell number.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Perfect, I've noted down 555-0198. Lastly, do you have any dietary restrictions we should know about?",
+       "voice": "af_nicole"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Kaitlyn",
+       "gender": "female",
+       "text": "I'm allergic to seafood, so I can't cook with any fish or shellfish.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "No problem at all. I will put seafood allergy on your student record.",
+       "voice": "af_nicole"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a tour guide named Savannah introducing visitors to a backstage tour of the Rexford Theater. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "Good morning, everyone, and welcome to the Rexford Theater! My name is Savannah, and I'll be taking you behind the scenes today. Before we begin walking around, I'd like to share a brief history of our building. While many historic theaters in this city began as movie palaces or opera venues, the Rexford was actually built in 1922 specifically to host vaudeville acts and touring variety shows.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "Over the past century, the theater has undergone several major renovations to keep up with changing demands. The modern lighting rig was installed back in 1985, and just two years ago we upgraded our backstage soundproofing. However, the major overhaul of the auditorium seating, which visitors frequently praise, was completed in 2010.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "As we move through the narrow corridors backstage today, I must ask everyone to keep safety in mind. Although taking photographs is permitted throughout the building, please make sure you disable your camera flash, as bright lights can startle crew members working on ladders. Also, while you might be tempted to leave your bags in the hallway, all personal items must stay with you at all times.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "Our first major stop today will be the prop room, located down the hall on your right. Many guests expect us to start in the main costume shop, but that space is currently locked for preparations. We will end the tour on the main stage itself, but for now, we'll head straight into the prop room to see items used in upcoming productions.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "If any of you are interested in attending tonight's musical performance, tickets are still available at the box office. While standard balcony seats usually cost $45, today they are reduced to $30 for tour participants, though students can grab them for just $25 with a valid ID.",
+       "voice": "af_bella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "Now, let's talk a little about how our production team manages daily operations backstage. First, in terms of staff roles, every performance is managed by a stage manager who oversees the entire backstage workflow. This includes coordinating technical cues, directing stagehands, and ensuring everything runs smoothly from start to finish.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "When it comes to equipment maintenance, all handheld microphones undergo a thorough inspection every afternoon. The sound engineers check battery levels and audio signals systematically before actors arrive for warmups.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "Next, let's look at wardrobe care. After every single performance, the costumes are taken directly to the laundry area. While heavy suits are dry-cleaned weekly, all shirts must be ironed each evening so they look crisp under the stage lights.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "Safety procedures are paramount in a busy theater setting. Before every show, technical staff conduct a mandatory inspection of the emergency exits backstage to clear any scenery pieces or cords that might block them.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Savannah",
+       "gender": "female",
+       "text": "Finally, for visitor access, guests are reminded that the control booth located at the top of the balcony is strictly restricted to staff members during live performances due to high-voltage equipment.",
+       "voice": "af_bella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Kevin and Mason, discussing their presentation on the economics of music festivals. First, you have some time to look at questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 24.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Hi Mason. We should finalize the topics for our presentation on music festival economics.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Right. I was thinking we could focus on how organizers boost revenue. Ticket sales are obvious, but merchandise sales generate a huge profit margin too.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "That's true. Food vendors pay high rental fees for stalls, but vendor stall rentals are pretty standard. What really surprised me in the research was corporate sponsorship deals-they make up almost thirty percent of total income now.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Good point. VIP pass upgrades are also rising, but sponsorships are definitely a major driver. So let's highlight merchandise sales and corporate sponsorship deals as our two main financial drivers.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Agreed. Now, what about the unexpected operational costs that festival organizers face?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "Well, artist booking fees take up most of the budget, but that's expected. Waste management and site cleanup costs often catch organizers off guard because local councils enforce strict penalties if the land isn't restored perfectly.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Definitely. Also, emergency medical service staffing is often under-budgeted. Stage equipment rentals and security personnel costs are high, but they're usually calculated accurately in advance.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "So we'll focus on waste cleanup and medical staffing as the main unforeseen expenditures.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Sounds good. That covers the financial overview for the first part of our talk.",
+       "voice": "am_fenrir"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 25 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Moving on to our case study, should we look at a urban festival or a remote rural festival?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "I think analyzing a multi-day rural event like the Desert Echoes festival in Arizona would show the economic impact on local businesses much better.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Good idea. What surprised you most about the local impact data from last year?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "I expected hotel rates to skyrocket, but actually, the surrounding small towns saw the biggest boost in sales tax revenue collected by the county.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "That makes sense, given the increased spending on gas and groceries. Now, how should we structure the second half of our slide deck?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "We should start with an infographic showing ticket price inflation over the last decade.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Instead of static charts, why don't we use an interactive flow chart that shows where a single ticket's revenue goes?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "That's much more engaging. Let's do that. What about our conclusion?",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "We need to address the future trends. Climate change risks are causing insurance premiums to double for summer events.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "That's critical. Many independent festivals are going out of business because insurance companies refuse to cover extreme heat cancellations.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Right. Finally, who is going to design the visual slides for the audience?",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Mason",
+       "gender": "male",
+       "text": "I can handle the formatting and visual presentation if you gather the rest of the statistical data.",
+       "voice": "am_michael"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Kevin",
+       "gender": "male",
+       "text": "Deal. Let's meet at the campus library center tomorrow afternoon at two to assemble the final draft.",
+       "voice": "am_fenrir"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the decline of honey bees in urban environments. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. In today's lecture on urban ecology, we are going to examine the growing concern over the decline of honey bee populations in major American cities. While many people assume that air pollution or rising temperatures in cities are the primary drivers of this decrease, recent ecological studies actually point toward habitat loss as the main cause. As green spaces are replaced by pavement and high-rise developments, bees lose the essential foraging grounds they rely on for survival, which severely disrupts their nesting patterns.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Now, when urban planners initially attempted to address this crisis, their focus was primarily on establishing large floral reserves in suburban districts. However, researchers soon noticed that managed colonies placed on city rooftops yielded far more positive outcomes. While some community garden initiatives also showed modest success, rooftop hives provided a surprisingly rich and protected environment away from street-level disruptions, allowing urban bee populations to stabilize much faster than expected.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Despite these encouraging results, urban honey bees still face several major challenges within city limits. While pesticide exposure is often highlighted in the news, urban bees are actually most threatened by nutritional stress caused by a lack of floral diversity. Many city plantings consist of a single species of ornamental flower. When bees consume nectar from just one plant source, their immunity drops significantly, making them far more vulnerable to parasites.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "To counteract these issues, environmentalists are advocating for strategic planting choices in public parks and private gardens. One key recommendation is to plant native flowers that bloom at different times throughout the summer season. Having a continuous food source ensures that honey bees do not experience periods of starvation during mid-summer lulls when early blooms fade.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Another crucial factor for healthy urban hives is access to fresh water. Honey bees require water not just for drinking, but also to regulate the temperature inside their hives during hot summer days. City residents are encouraged to leave shallow dishes filled with water and small pebbles, which prevent the bees from drowning while they drink.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Architects are also getting involved by designing specialized green roofs on new construction projects. Rather than just planting grass, these roofs feature a mix of wild herbs and flowering shrubs. Studies show that these elevated sanctuaries offer shelter from strong winds, which can otherwise prevent bees from flying efficiently between food sources.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In addition to physical habitat improvements, community engagement plays a massive role in urban bee conservation. Many city councils now host educational workshops to teach residents how to construct simple wooden nest boxes. These structures offer vital nesting space for solitary bee species, which are just as essential for local pollination as social honey bees.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Furthermore, researchers are utilizing technology to monitor hive health across metropolitan areas. By attaching miniature sensors to hives, scientists can collect real-time data on internal humidity levels. This data helps beekeepers identify early signs of fungal infections before an entire colony is lost.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Public policy is also shifting to support pollinator protection. Several municipalities have introduced financial incentives for building owners who reduce their chemical fertilizer use. By offering a discount on local property tax payments, cities have successfully reduced the total volume of harmful synthetic compounds washing into urban soils.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Looking ahead, the goal is to create continuous green corridors across urban centers. By linking scattered parks, residential yards, and rooftop gardens, we can ensure that honey bees travel safely without encountering vast concrete barriers. Through a combination of research, urban design, and public participation, cities can become safe havens for bees.",
+       "voice": "af_kore"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A woman calls a culinary center to inquire about and register for a cooking class.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-2/part1-KxBkbAovQi2x9V9Rl8wOk75oJJEDNs.mp3",
+     "duration": 309.85,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 25.85,
+      "p1-01": 31.38,
+      "p1-02": 41.55,
+      "p1-03": 48.9,
+      "p1-04": 60.05,
+      "p1-05": 67.15,
+      "p1-06": 79.55,
+      "p1-07": 85.48,
+      "p1-08": 101.42,
+      "p1-09": 107.02,
+      "p1-10": 113.82,
+      "p1-11": 118.57,
+      "p1-12": 130.65,
+      "p1-13": 135.32,
+      "p1-14": 152.4,
+      "p1-15": 156.3,
+      "p1-16": 170.17,
+      "p1-17": 174.87,
+      "p1-n3": 187.7,
+      "p1-n4": 205.95,
+      "p1-18": 211.57,
+      "p1-19": 220.17,
+      "p1-20": 222.57,
+      "p1-21": 226.4,
+      "p1-22": 233.4,
+      "p1-23": 238.32,
+      "p1-24": 243.5,
+      "p1-25": 248.95,
+      "p1-26": 260.6,
+      "p1-27": 275.37,
+      "p1-28": 280.7,
+      "p1-n5": 289.97
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 1–6",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Course Details",
+      "lines": [
+       "## General Information",
+       "Start date: {1}",
+       "Start time: {2} pm",
+       "## Location and Facilities",
+       "Class location: the {3} building",
+       "## Course Requirements",
+       "Students must bring their own: {4}",
+       "## Fees and Parking",
+       "Total fee: {5} dollars",
+       "Free parking site: {6} on Maple Street"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "September 5",
+         "September 5th",
+         "5 September",
+         "5th September"
+        ],
+        "ref": "p1-07",
+        "spokenDifferently": true,
+        "explanation": "Alexis first mentions October 12th, but Kaitlyn asks for something earlier, so Alexis confirms September 5th."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "6:30",
+         "6.30"
+        ],
+        "ref": "p1-09",
+        "spokenDifferently": true,
+        "explanation": "Alexis states that classes start at six thirty pm."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "annex"
+        ],
+        "ref": "p1-11",
+        "explanation": "Alexis specifies that the main kitchen is located in the annex building."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "container"
+        ],
+        "ref": "p1-13",
+        "explanation": "Alexis notes that aprons are now supplied, so students only need to bring a container."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "180"
+        ],
+        "ref": "p1-15",
+        "spokenDifferently": true,
+        "explanation": "The original price was $220, but the discounted course fee is $180."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "garage"
+        ],
+        "ref": "p1-17",
+        "explanation": "Alexis mentions street parking is difficult, but students can use the garage on Maple Street for free."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 7–10",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Registration Form",
+      "lines": [
+       "Last Name: {7}",
+       "Address: {8} Pine Avenue, Apartment 3B",
+       "Contact Number: {9}",
+       "Dietary Requirement: {10} allergy"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "Lindqvist"
+        ],
+        "ref": "p1-21",
+        "explanation": "Kaitlyn spells her last name out as L-I-N-D-Q-V-I-S-T."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "415"
+        ],
+        "ref": "p1-23",
+        "explanation": "Kaitlyn gives her address street number as 415."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "555-0198",
+         "5550198"
+        ],
+        "ref": "p1-25",
+        "explanation": "Kaitlyn mentions her home phone (555-0143) first, but asks to use her cell number, which is 555-0198."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "seafood"
+        ],
+        "ref": "p1-27",
+        "explanation": "Kaitlyn states she is allergic to seafood."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A tour guide gives visitors a backstage tour of a local historic theater.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-2/part2-ojulBc3Z2ujbR9I2OupgLwd1G0Z4qY.mp3",
+     "duration": 294.81,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.8,
+      "p2-01": 32.7,
+      "p2-02": 61.81,
+      "p2-03": 87.73,
+      "p2-04": 113.92,
+      "p2-05": 137.91,
+      "p2-n3": 161.1,
+      "p2-n4": 179.03,
+      "p2-06": 184.98,
+      "p2-07": 210.92,
+      "p2-08": 226.42,
+      "p2-09": 243.8,
+      "p2-10": 259.63,
+      "p2-n5": 275.03
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What was the Rexford Theater originally built to host?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Opera performances"
+         },
+         {
+          "key": "B",
+          "text": "Variety shows"
+         },
+         {
+          "key": "C",
+          "text": "Silent movies"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Savannah explains that while other local venues began as movie palaces or opera venues, the Rexford was built specifically for vaudeville acts and touring variety shows."
+       },
+       {
+        "number": 12,
+        "prompt": "In which year were the current auditorium seats installed?",
+        "options": [
+         {
+          "key": "A",
+          "text": "1985"
+         },
+         {
+          "key": "B",
+          "text": "2010"
+         },
+         {
+          "key": "C",
+          "text": "2022"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Savannah states that the modern lighting rig was installed in 1985, soundproofing was updated two years ago, but the overhaul of auditorium seating was completed in 2010."
+       },
+       {
+        "number": 13,
+        "prompt": "What safety rule must tour members follow backstage?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Avoid taking any photographs."
+         },
+         {
+          "key": "B",
+          "text": "Turn off camera flashes."
+         },
+         {
+          "key": "C",
+          "text": "Leave large bags in designated hallways."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Photography is allowed, but visitors are instructed to disable camera flashes so as not to startle crew members. Bags cannot be left in hallways."
+       },
+       {
+        "number": 14,
+        "prompt": "Where will the tour group go first?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The costume shop"
+         },
+         {
+          "key": "B",
+          "text": "The main stage"
+         },
+         {
+          "key": "C",
+          "text": "The prop room"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-04",
+        "explanation": "Savannah mentions that although guests often expect to start in the costume shop, it is locked, so the group will start in the prop room before ending on the main stage."
+       },
+       {
+        "number": 15,
+        "prompt": "How much is a tour participant's discount ticket for tonight's show?",
+        "options": [
+         {
+          "key": "A",
+          "text": "$25"
+         },
+         {
+          "key": "B",
+          "text": "$30"
+         },
+         {
+          "key": "C",
+          "text": "$45"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-05",
+        "explanation": "Standard tickets are $45 and student tickets are $25, but the price for tour participants is reduced to $30."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 16–20",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Backstage Operations Overview",
+      "lines": [
+       "## Staff Roles",
+       "The stage manager coordinates the backstage {16} during performances.",
+       "## Equipment Maintenance",
+       "Handheld microphones are subject to an afternoon {17} by sound engineers.",
+       "## Wardrobe Care",
+       "All costume {18} are ironed every evening.",
+       "## Safety Procedures",
+       "Staff perform a pre-show check of all emergency {19} to ensure they are clear.",
+       "## Visitor Access",
+       "The control {20} is off-limits to visitors during live shows."
+      ],
+      "questions": [
+       {
+        "number": 16,
+        "answer": [
+         "workflow"
+        ],
+        "ref": "p2-06",
+        "explanation": "Savannah states that the stage manager oversees the entire backstage workflow."
+       },
+       {
+        "number": 17,
+        "answer": [
+         "inspection"
+        ],
+        "ref": "p2-07",
+        "explanation": "Savannah explains that handheld microphones undergo a thorough inspection every afternoon."
+       },
+       {
+        "number": 18,
+        "answer": [
+         "shirts"
+        ],
+        "ref": "p2-08",
+        "explanation": "Savannah notes that heavy suits are dry-cleaned weekly, but all shirts must be ironed each evening."
+       },
+       {
+        "number": 19,
+        "answer": [
+         "exits"
+        ],
+        "ref": "p2-09",
+        "explanation": "Savannah says technical staff conduct an inspection of the emergency exits backstage before every show."
+       },
+       {
+        "number": 20,
+        "answer": [
+         "booth"
+        ],
+        "ref": "p2-10",
+        "explanation": "Savannah points out that the control booth is strictly restricted to staff members."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Kevin and Mason, discussing their upcoming presentation on the economics of music festivals.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-2/part3-GXGelL1NtlJW8LPgFjKKuf1QhC3fqz.mp3",
+     "duration": 297.49,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.18,
+      "p3-01": 34.42,
+      "p3-02": 41.43,
+      "p3-03": 54.53,
+      "p3-04": 71.69,
+      "p3-05": 88.32,
+      "p3-06": 95.26,
+      "p3-07": 113.98,
+      "p3-08": 128.14,
+      "p3-09": 135.79,
+      "p3-n3": 143.01,
+      "p3-n4": 161.54,
+      "p3-10": 167.61,
+      "p3-11": 174.46,
+      "p3-12": 186.74,
+      "p3-13": 192.91,
+      "p3-14": 204.86,
+      "p3-15": 213.81,
+      "p3-16": 220.86,
+      "p3-17": 229.11,
+      "p3-18": 234.73,
+      "p3-19": 243.21,
+      "p3-20": 254.93,
+      "p3-21": 260.31,
+      "p3-22": 268.28,
+      "p3-n5": 277.53
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO sources of revenue do the students decide to highlight in their presentation?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Food vendor stall rentals"
+       },
+       {
+        "key": "B",
+        "text": "Merchandise sales"
+       },
+       {
+        "key": "C",
+        "text": "VIP pass upgrades"
+       },
+       {
+        "key": "D",
+        "text": "Corporate sponsorship deals"
+       },
+       {
+        "key": "E",
+        "text": "Standard ticket sales"
+       }
+      ],
+      "answer": [
+       "B",
+       "D"
+      ],
+      "ref": "p3-04",
+      "explanation": "Mason confirms in line 4 that they should highlight merchandise sales (B) and corporate sponsorship deals (D). Ticket sales (E), vendor rentals (A), and VIP upgrades (C) are mentioned as standard or secondary factors, but rejected for highlighting.",
+      "questions": []
+     },
+     {
+      "id": "g3-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 23–24",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO unexpected operational costs do the students agree to discuss?",
+      "select": 2,
+      "numbers": [
+       23,
+       24
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Artist booking fees"
+       },
+       {
+        "key": "B",
+        "text": "Waste cleanup costs"
+       },
+       {
+        "key": "C",
+        "text": "Emergency medical service staffing"
+       },
+       {
+        "key": "D",
+        "text": "Stage equipment rentals"
+       },
+       {
+        "key": "E",
+        "text": "Security personnel costs"
+       }
+      ],
+      "answer": [
+       "B",
+       "C"
+      ],
+      "ref": "p3-08",
+      "explanation": "Mason confirms in line 8 that they will focus on waste cleanup (B) and medical staffing (C) as unforeseen expenses. Artist booking fees (A), stage equipment rentals (D), and security costs (E) are described as predictable or expected expenses.",
+      "questions": []
+     },
+     {
+      "id": "g3-3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 25–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 25,
+        "prompt": "Which festival do the students select for their case study?",
+        "options": [
+         {
+          "key": "A",
+          "text": "A single-day urban event"
+         },
+         {
+          "key": "B",
+          "text": "A multi-day rural event"
+         },
+         {
+          "key": "C",
+          "text": "An international tour"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-11",
+        "explanation": "Mason suggests a multi-day rural event (Desert Echoes festival in Arizona), which Kevin agrees to."
+       },
+       {
+        "number": 26,
+        "prompt": "What local economic factor experienced the most significant boost according to their research?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Hotel room prices"
+         },
+         {
+          "key": "B",
+          "text": "County sales tax revenue"
+         },
+         {
+          "key": "C",
+          "text": "Restaurant staffing levels"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-13",
+        "explanation": "Mason states that small towns saw the biggest boost in sales tax revenue collected by the county, whereas hotel rates were expected to rise but weren't the biggest boost."
+       },
+       {
+        "number": 27,
+        "prompt": "How do the students decide to present ticket revenue breakdown on their slides?",
+        "options": [
+         {
+          "key": "A",
+          "text": "With a static bar chart"
+         },
+         {
+          "key": "B",
+          "text": "With an interactive flow chart"
+         },
+         {
+          "key": "C",
+          "text": "With an infographic image"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-16",
+        "explanation": "Mason had suggested an infographic, but Kevin suggested an interactive flow chart, which Mason agreed was much more engaging."
+       },
+       {
+        "number": 28,
+        "prompt": "According to the students, what major risk is driving independent festivals out of business?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Declining attendance rates"
+         },
+         {
+          "key": "B",
+          "text": "Rising artist performance fees"
+         },
+         {
+          "key": "C",
+          "text": "Increasing weather-related insurance costs"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-19",
+        "explanation": "Mason explains that festivals are going out of business because insurance companies refuse to cover extreme heat cancellations due to doubling insurance premiums."
+       },
+       {
+        "number": 29,
+        "prompt": "What role does Mason take for the final preparation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Designing the visual slides"
+         },
+         {
+          "key": "B",
+          "text": "Gathering statistical data"
+         },
+         {
+          "key": "C",
+          "text": "Writing the spoken transcript"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-21",
+        "explanation": "Mason agrees to handle formatting and visual slide design, while Kevin gathers the statistical data."
+       },
+       {
+        "number": 30,
+        "prompt": "Where do the students agree to meet tomorrow?",
+        "options": [
+         {
+          "key": "A",
+          "text": "At Kevin's apartment"
+         },
+         {
+          "key": "B",
+          "text": "At the campus library center"
+         },
+         {
+          "key": "C",
+          "text": "At a local coffee shop"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-22",
+        "explanation": "Kevin suggests meeting at the campus library center tomorrow afternoon at two."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the decline of urban honey bees and strategies for their protection.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-27-2/part4-lg1jVmYFSopXGJdA5H1Hfbaz0UqOAu.mp3",
+     "duration": 350.99,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34.95,
+      "p4-01": 41.03,
+      "p4-02": 81.61,
+      "p4-03": 118.98,
+      "p4-04": 153.64,
+      "p4-05": 181.05,
+      "p4-06": 205.59,
+      "p4-07": 231.25,
+      "p4-08": 258.5,
+      "p4-09": 282.56,
+      "p4-10": 308.2,
+      "p4-n3": 336.22
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 31–33",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 31,
+        "prompt": "What does the lecturer identify as the main cause of urban honey bee decline?",
+        "options": [
+         {
+          "key": "A",
+          "text": "high levels of air pollution"
+         },
+         {
+          "key": "B",
+          "text": "loss of natural habitat"
+         },
+         {
+          "key": "C",
+          "text": "increasing urban temperatures"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer notes that while air pollution and rising temperatures are assumed by many to be the cause, studies point to habitat loss as the main cause."
+       },
+       {
+        "number": 32,
+        "prompt": "Which initiative proved most effective in supporting urban bee populations?",
+        "options": [
+         {
+          "key": "A",
+          "text": "suburban floral reserves"
+         },
+         {
+          "key": "B",
+          "text": "community gardens"
+         },
+         {
+          "key": "C",
+          "text": "rooftop beehives"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer states that rooftop hives yielded far more positive outcomes than suburban reserves or community garden initiatives."
+       },
+       {
+        "number": 33,
+        "prompt": "What is the biggest threat to urban bee health according to recent findings?",
+        "options": [
+         {
+          "key": "A",
+          "text": "exposure to pesticides"
+         },
+         {
+          "key": "B",
+          "text": "lack of varied food sources"
+         },
+         {
+          "key": "C",
+          "text": "high parasite counts"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p4-03",
+        "explanation": "Pesticide exposure is mentioned in the news, but the lecturer clarifies that urban bees are most threatened by nutritional stress due to a lack of floral diversity (lack of varied food sources)."
+       }
+      ]
+     },
+     {
+      "id": "g4-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 34–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Urban Bee Conservation Strategies",
+      "lines": [
+       "## Garden and Park Management",
+       "Plant native flowers that provide a continuous supply of {34} throughout the summer.",
+       "Provide shallow water sources containing small {35} to protect drinking bees.",
+       "## Urban Architecture",
+       "Construct green roofs that protect bees from strong {36} while foraging.",
+       "## Community Involvement",
+       "Encourage residents to build wooden {37} for solitary bees.",
+       "## Technology and Monitoring",
+       "Install sensors to track internal hive {38} and detect fungal diseases early.",
+       "## Policy Incentives",
+       "Offer a property {39} discount to owners who limit chemical fertilizers.",
+       "## Future Directions",
+       "Develop green corridors to prevent concrete {40} from isolating bee colonies."
+      ],
+      "questions": [
+       {
+        "number": 34,
+        "answer": [
+         "food"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker mentions that a continuous food source ensures bees do not experience starvation."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "pebbles"
+        ],
+        "ref": "p4-05",
+        "explanation": "The speaker explains that dishes should contain small pebbles so bees do not drown."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "winds"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker states elevated sanctuaries on green roofs offer shelter from strong winds."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "boxes"
+        ],
+        "ref": "p4-07",
+        "explanation": "The speaker mentions workshops teaching residents to construct simple wooden nest boxes."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "humidity"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker explains that sensors collect real-time data on internal humidity levels."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "tax"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker notes that cities offer a discount on local property tax payments."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "barriers"
+        ],
+        "ref": "p4-10",
+        "explanation": "The speaker states green corridors help bees travel without encountering vast concrete barriers."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-27",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-26-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 26 December 2026",
@@ -4824,1600 +6429,6 @@
    }
   ],
   "daily": "2026-12-26",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-25-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 25 December 2026",
-  "summary": "Reporting Lost Luggage at Airport · Welcome Week Orientation · Agricultural Robotics Research Project · How Birds Navigate",
-  "questionCount": 40,
-  "durationMinutes": 25,
-  "durationLabel": "About 23 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1A",
-   "2D",
-   "3B",
-   "4A"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-25-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a woman reporting lost luggage to an airport customer service agent. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Hello, welcome to Lost Luggage Services. How can I help you today?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Hi, my suitcase didn't come out on the baggage carousel. I just arrived on flight 408 from Chicago.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "I am sorry to hear that. Let me open a missing bag report for you. Could I have your last name, please?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Yes, it's Schaefer. That's S C H A E F E R.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Thank you, Ms. Schaefer. And what is your first name?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "It's Paige.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Got it. Can I have a contact phone number where we can reach you?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Sure, my cell phone is 555-0194. Oh wait, that's my work landline. My cell number is 555-0172.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Thanks. And what address will you be staying at while we locate your suitcase?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "I am staying at my sister's place. The street address is 42 Maple Avenue, apartment 3B.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Great. What zip code is that?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "It is 90210.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Perfect. Now, can you describe the bag? What size and style is it?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "It's a medium-sized hard-shell suitcase with four wheels.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "And what color is it?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "I used to have a dark blue one, but this new one is silver.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Okay, silver hard-shell suitcase. Does it have any distinguishing features or tags?",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Yes, it has a bright green ribbon tied to the top handle.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "That's very helpful. Now, let me explain the next steps for retrieving your luggage.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Okay, how long does it usually take to track it down?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Most bags are located within twenty-four hours. Once we find it, courier delivery to your address is totally free.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "That's a relief. What if I need emergency items tonight like toiletries?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "You can purchase basic necessities and submit receipts for reimbursement. The maximum allowance for daily expenses is fifty dollars per day.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Good to know. Do I submit those online?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "You can submit them through our official website, or send them by email to our support center. Email is usually processed faster.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Okay, I will send them by email. How can I check the status of my claim?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "I will give you a claim reference number right now. You just enter it on our website homepage.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Great, what is the reference code?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-29",
-       "speaker": "Brandon",
-       "gender": "male",
-       "text": "Your reference code is TX99.",
-       "voice": "am_fenrir"
-      },
-      {
-       "id": "p1-30",
-       "speaker": "Paige",
-       "gender": "female",
-       "text": "Thank you so much for your help.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a university coordinator named Mallory giving an orientation talk to new students about Welcome Week. First, you have some time to look at questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Hello, everyone, and welcome to Crestview University! My name is Mallory, and as the student activities coordinator, I want to walk you through some key events taking place around campus during Welcome Week. Let me begin with a few special gatherings scheduled over the next few days.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "First up, tomorrow morning we have the Campus Walking Tour. While in past years this was primarily aimed at showing freshmen around residential halls, this fall it focuses strictly on helping you locate essential academic resources like departmental advising offices and tutoring labs.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "On Tuesday afternoon, don't miss the International Food Fair on the main quad. We used to ask local restaurants to cater, but this time student volunteers will be cooking and serving dishes, so you will need to pay a small fee at the entrance to help cover their ingredient costs.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Then Wednesday evening brings the Outdoor Movie Night by the campus lake. Seating is on the lawn, and because of strict safety caps on the grassy bank, we can only accommodate a fixed number of people, meaning you must reserve a ticket on the student portal in advance.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Thursday features our annual Student Involvement Expo in the recreation center. It's often thought of as just a social mixer, but its real purpose is to let you meet campus club leaders and register for student organizations directly on the spot.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Finally, on Friday night we have the Welcome Concert at the arts auditorium. Tickets are completely free, but please note that attendance is open exclusively to first-year undergraduates, so remember to bring your freshman student ID card to get through the door.",
-       "voice": "af_sarah"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Now, let's talk about getting set up with essential campus services. Every student needs to pick up their university smart card from the central services desk before the end of the week.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "To receive your card, you will need to provide proof of identity. A driver's license or passport works fine, but don't bother bringing printed utility bills or apartment lease agreements, because staff won't accept those; you specifically need your official registration confirmation letter from the registrar alongside your photo ID.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Regarding campus transportation, the university shuttle bus operates along three main routes connecting student housing to lecture halls. Although some older leaflets state that rides cost one dollar fifty, the service is currently fully funded through student activity fees, so you ride at no charge simply by scanning your card.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "If you plan on bringing a bicycle, you must register it with campus security. Many students assume they have to visit the security office near the north gate, but the entire process has actually moved online via the campus security portal, saving you an unnecessary trip across campus.",
-       "voice": "af_sarah"
-      },
-      {
-       "id": "p2-11",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Lastly, I want to highlight two practical perks offered by our Student Union building. You might already know about the computer repair lab and the discounted movie tickets desk, which are great, but the union also provides free lockable day lockers in the basement where you can safely store books and gym bags between lectures, as well as an emergency loan service for short-term financial help if your stipend or pay check is delayed. Be sure to stop by and check those out.",
-       "voice": "af_sarah"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Dylan and Courtney, discussing a report on the use of robots in agriculture. First, you have some time to look at questions 21 to 25.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 25.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Hi Courtney, thanks for meeting up. Have you had a chance to look over Professor Mitchell's guidelines for our agriculture report?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Yes, I read through them yesterday. Initially, I assumed we should look into automated tractors across large grain farms, or maybe packing house systems, but the brief specifically requires us to focus on automated harvesting equipment in fruit orchards.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Right, that makes sense since fruit picking requires much more precision. Now, regarding our target audience, the syllabus mentioned writing either for agricultural investors or farm equipment manufacturers, but Professor Mitchell clarified in class that we should write primarily for regional farm owners who might actually adopt the technology.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Good, keeping commercial growers in mind will make our recommendations much more practical. Did you read that recent case study from the state university center on field trials?",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "I did. What surprised me most was that although battery drainage is often cited as the top obstacle, the field trials showed the machines handled long work shifts really well. What really held them back was navigating uneven terrain between the trees.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Yeah, and I expected optical recognition to fail under changing sunlight, but the computer vision actually adapted fine; it was definitely the ground conditions that caused disruptions.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Exactly. Now, when we discuss economic impacts, a lot of growers worry that maintenance fees will eat up all their profits, and some labor groups emphasize job displacement. But the primary economic advantage highlighted in the report is lowering seasonal labor recruitment costs, which have gotten out of hand lately.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "That's true; finding temporary workers every harvest season is becoming nearly impossible in many rural counties.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "So for our introductory section, should we outline the history of farm mechanization, or should we include a full glossary of technical jargon?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Well, background history isn't really necessary, and technical terms can just be explained as they appear. I think our opening section ought to summarize current federal safety regulations governing autonomous field vehicles.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "I agree completely. Setting out legal standards right at the start gives the whole paper a solid framework.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Great, then let's move on to the company case studies we need to evaluate.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Sounds good. Let's look at the five companies we picked.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 26 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Okay, the first developer on our list is Agribotix. What should we note about their prototype?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Their system was very clever, but their trials were carried out exclusively on flat test tracks rather than actual commercial farms, so the data is unrealistic.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "True, artificial conditions make it hard to judge real performance. Next is TerraSystems. What was unique about them?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Well, unlike companies that rely entirely on private venture capital, they received substantial government grant funding to develop their prototypes.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Yes, public funding really helped them absorb early development risks. Then we have HarvestFlow.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "HarvestFlow stands out because they entered a formal joint venture with a major university research lab to refine their sensor arrays.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "That academic collaboration definitely gave their software an edge. What about OrchardWorks?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Their biggest selling point is that they designed their robotic arms to attach directly onto ordinary tractors that farmers already own.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Right, being compatible with existing machinery saves growers from having to buy entirely new vehicles. Finally, there's Verdant Robotics.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Their standout feature is their specialized gripper mechanism made of soft silicone, which prevents bruising delicate crops during harvesting.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "Yes, avoiding crop damage is critical for high-value soft fruit. That covers all five developers.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Courtney",
-       "gender": "female",
-       "text": "Perfect. Let's start organizing our notes into the slide deck.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Dylan",
-       "gender": "male",
-       "text": "I'll create the shared document right now.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a lecture about bird navigation. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Good morning, everyone. Today, we're going to explore how migratory birds navigate vast distances across continents with remarkable precision. Historically, researchers believed birds relied primarily on landmarks like rivers and mountain ranges. While physical terrain plays a role during the final stage of a flight, long-distance orientation actually depends heavily on cosmic cues. During daylight hours, many bird species determine their travel direction by assessing the position of the sun. They don't just look at where it is, but combine this visual information with an internal biological clock to maintain a constant heading as the sun moves across the sky.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Night-migrating species face a different challenge, as solar cues are unavailable. Experiments in planetariums have demonstrated that nocturnal migrants orient themselves using stars. Interestingly, young birds aren't born knowing specific constellations like Orion or the Big Dipper. Instead, they observe the night sky to identify the central point around which all the stars rotate. This fixed rotational axis provides them with a clear north-south reference. Furthermore, recent studies show that nocturnal species are especially sensitive to the moon, which helps calibrate their directional sense right before departure.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Weather conditions, however, pose a major obstacle. Cloud cover can completely obscure celestial bodies, forcing birds to rely on non-visual orientation mechanisms. Scientists discovered that birds can detect subtle variations in the earth's magnetic field. This geomagnetic sense functions as a natural compass. Initially, researchers assumed this ability depended entirely on tiny magnetic crystals located near the beak. While those sensors do exist, current evidence confirms that specialized proteins called cryptochromes, located inside the eye, are primary in sensing magnetic vectors.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "These eye proteins absorb light and trigger chemical reactions sensitive to magnetic field orientation. Biologists speculate that birds do not experience magnetism as a feeling or touch, but rather perceive field variations visually. Specifically, magnetic field lines overlay the bird's field of view, creating distinct patterns of light and shade. By detecting these subtle visual variations across their surroundings, the bird can maintain its course even in complete darkness or thick fog, effectively seeing the magnetic field as it flies.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "In addition to visual and magnetic cues, birds utilize sensory input from their ears and nasal passages. Auditory navigation relies on low-frequency acoustic energy known as infrasound. Generated by ocean waves colliding with shorelines or wind blowing across mountain peaks, these low frequencies travel thousands of miles. By listening to infrasound, birds map out large geographical features. Although higher frequencies like bird calls or urban noise exist, they dissipate too quickly to serve as effective long-distance navigation markers.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Olfactory navigation is another fascinating area of study. Seabirds, such as albatrosses and petrels, wander across featureless oceans where visual landmarks are absent. Scientists found that these birds track environmental scent plumes to find food and locate isolated nesting islands. Rather than following a straight line, they crisscross the ocean until they catch a familiar odor, such as dimethyl sulfide produced by marine plankton, which guides them directly toward their destination.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Genetics also plays a vital role in migratory behavior, particularly for young birds undertaking their first migration without parents. This inherited programming is known as vector navigation. The bird is born with innate instructions regarding direction and flight duration. For instance, a juvenile songbird might inherit a genetic program to fly southwest for twenty days. It doesn't know the final location, but strictly following this genetic timing ensures it reaches its wintering grounds.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "While genetic programming guides young birds, older birds benefit from experience. Experienced migrants build a cognitive map of the world by integrating multiple sensory inputs over successive journeys. If an adult bird is displaced off course by strong storm winds, it recognizes the error and makes a course correction. In contrast, a juvenile bird lacks this mental map and will simply continue flying in its programmed direction, often ending up hundreds of miles off target.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Recent human activities have introduced significant disruption to these natural navigation systems. Light pollution from large cities attracts night-migrating birds, causing confusion and collisions with high-rise structures. Additionally, artificial electromagnetic noise generated by power lines and urban communications interferes with the delicate magnetic sense of songbirds. Studies indicate that urban magnetic noise disrupts their internal compass, delaying departure times and disorienting birds near densely populated regions.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Understanding bird navigation is essential for global conservation efforts. Creating protected migratory corridors along key flyways helps safeguard stopover sites where birds rest and refuel. Researchers are now using lightweight satellite transmitters to track individual birds in real time, gathering vital spatial data. By mapping these crucial transit zones, conservationists can advocate for regulations that limit urban sprawl and reduce light pollution during peak migration seasons.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A passenger is reporting a lost bag at an airport customer service desk.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part1-5WWJdPm18Mf1VoqEalxml5wnyHy5XS.mp3",
-     "duration": 243.3,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 24.75,
-      "p1-01": 30.28,
-      "p1-02": 35.75,
-      "p1-03": 44,
-      "p1-04": 51.43,
-      "p1-05": 55.75,
-      "p1-06": 59.6,
-      "p1-07": 61.85,
-      "p1-08": 66.43,
-      "p1-09": 78.95,
-      "p1-10": 84.12,
-      "p1-11": 91.75,
-      "p1-12": 94.52,
-      "p1-13": 97.87,
-      "p1-14": 102.97,
-      "p1-15": 107.5,
-      "p1-16": 109.8,
-      "p1-17": 114.35,
-      "p1-18": 120.9,
-      "p1-n3": 126.9,
-      "p1-n4": 145.15,
-      "p1-19": 150.77,
-      "p1-20": 156.72,
-      "p1-21": 161.22,
-      "p1-22": 170.15,
-      "p1-23": 175.85,
-      "p1-24": 186.32,
-      "p1-25": 189.92,
-      "p1-26": 199.87,
-      "p1-27": 205.62,
-      "p1-28": 212.45,
-      "p1-29": 215.52,
-      "p1-30": 219.15,
-      "p1-n5": 223.42
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–6",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Lost Luggage Report Form",
-      "lines": [
-       "Passenger Surname: {1}",
-       "Contact Cell Phone: {2}",
-       "Delivery Address: {3} Maple Avenue, Apt 3B",
-       "Zip Code: {4}",
-       "Main Color: {5}",
-       "Identifying Feature: {6} ribbon on top handle"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Schaefer"
-        ],
-        "ref": "p1-04",
-        "explanation": "Paige spells her surname out letter by letter as S C H A E F E R."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "555-0172",
-         "555 0172",
-         "5550172"
-        ],
-        "ref": "p1-08",
-        "explanation": "Paige initially gives 555-0194, but corrects herself, stating that it is her work landline and her cell number is 555-0172."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "42"
-        ],
-        "ref": "p1-10",
-        "explanation": "Paige gives the street address as 42 Maple Avenue."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "90210"
-        ],
-        "ref": "p1-12",
-        "explanation": "Paige states her zip code is 90210 when asked by Brandon."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "silver"
-        ],
-        "ref": "p1-16",
-        "explanation": "Paige mentions her old bag was dark blue, but confirms her current bag is silver."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "green"
-        ],
-        "ref": "p1-18",
-        "explanation": "Paige mentions the bag has a bright green ribbon tied to the top handle."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 7–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Lost Luggage Claim Process",
-      "lines": [
-       "## Delivery details",
-       "Delivery to passenger address is {7}",
-       "## Compensation",
-       "Maximum allowance for daily expenses is $ {8}",
-       "Receipts should be sent by {9} for faster processing",
-       "## Tracking status",
-       "Claim reference code: {10}"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "free"
-        ],
-        "ref": "p1-21",
-        "explanation": "Brandon states that courier delivery to the address is totally free once located."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "50",
-         "fifty"
-        ],
-        "ref": "p1-23",
-        "explanation": "Brandon says the maximum daily expense allowance for necessities is fifty dollars."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "email"
-        ],
-        "ref": "p1-25",
-        "explanation": "Brandon mentions you can use the website or send them by email, noting email is processed faster."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "TX99"
-        ],
-        "ref": "p1-29",
-        "explanation": "Brandon states that the reference code to check online is TX99."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A university coordinator talking to incoming students about campus events and services during Welcome Week.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part2-dAqCDuMpoASJ51k3921whFIA5Am5R9.mp3",
-     "duration": 304.71,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 27.4,
-      "p2-01": 33.3,
-      "p2-02": 53.94,
-      "p2-03": 74.01,
-      "p2-04": 92.93,
-      "p2-05": 111.15,
-      "p2-06": 129.14,
-      "p2-n3": 149.11,
-      "p2-n4": 167.04,
-      "p2-07": 172.99,
-      "p2-08": 185.27,
-      "p2-09": 208.36,
-      "p2-10": 230.88,
-      "p2-11": 250.8,
-      "p2-n5": 284.94
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 11–15",
-      "instructions": "What does the speaker say about each of the following events? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
-      "optionsTitle": "Features",
-      "options": [
-       {
-        "key": "A",
-        "text": "It requires an admission charge."
-       },
-       {
-        "key": "B",
-        "text": "It is limited to first-year students."
-       },
-       {
-        "key": "C",
-        "text": "It provides free refreshments."
-       },
-       {
-        "key": "D",
-        "text": "It has a limited number of spaces."
-       },
-       {
-        "key": "E",
-        "text": "It is held off campus."
-       },
-       {
-        "key": "F",
-        "text": "It emphasizes academic support facilities."
-       },
-       {
-        "key": "G",
-        "text": "It gives opportunities to join clubs."
-       }
-      ],
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Campus Walking Tour",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-02",
-        "explanation": "Mallory states that this fall the tour 'focuses strictly on helping you locate essential academic resources like departmental advising offices and tutoring labs'."
-       },
-       {
-        "number": 12,
-        "prompt": "International Food Fair",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "Mallory notes that attendees 'will need to pay a small fee at the entrance to help cover their ingredient costs'."
-       },
-       {
-        "number": 13,
-        "prompt": "Outdoor Movie Night",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-04",
-        "explanation": "Mallory explains that 'because of strict safety caps... we can only accommodate a fixed number of people, meaning you must reserve a ticket... in advance'."
-       },
-       {
-        "number": 14,
-        "prompt": "Student Involvement Expo",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-05",
-        "explanation": "Mallory mentions that the expo's real purpose is to 'let you meet campus club leaders and register for student organizations directly on the spot'."
-       },
-       {
-        "number": 15,
-        "prompt": "Welcome Concert",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-06",
-        "explanation": "Mallory highlights that 'attendance is open exclusively to first-year undergraduates, so remember to bring your freshman student ID'."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 16–18",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 16,
-        "prompt": "To collect a university smart card, students must show photo identification and",
-        "options": [
-         {
-          "key": "A",
-          "text": "an official course registration letter."
-         },
-         {
-          "key": "B",
-          "text": "a copy of an apartment lease."
-         },
-         {
-          "key": "C",
-          "text": "a recent residential utility bill."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-08",
-        "explanation": "Mallory states that staff will not accept utility bills or apartment lease agreements, but students 'specifically need your official registration confirmation letter from the registrar alongside your photo ID'."
-       },
-       {
-        "number": 17,
-        "prompt": "What does Mallory say about the campus shuttle bus?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It charges one dollar fifty per journey."
-         },
-         {
-          "key": "B",
-          "text": "It is free to use with a student card."
-         },
-         {
-          "key": "C",
-          "text": "It requires an extra transportation fee."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-09",
-        "explanation": "Mallory clarifies that although older leaflets mention a fare of one dollar fifty, 'the service is currently fully funded through student activity fees, so you ride at no charge simply by scanning your card'."
-       },
-       {
-        "number": 18,
-        "prompt": "How should students register their bicycles on campus?",
-        "options": [
-         {
-          "key": "A",
-          "text": "by visiting the campus security office"
-         },
-         {
-          "key": "B",
-          "text": "by speaking to staff at the north gate"
-         },
-         {
-          "key": "C",
-          "text": "by completing a form on a website"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-10",
-        "explanation": "Mallory points out that although students think they need to visit the office near the north gate, 'the entire process has actually moved online via the campus security portal'."
-       }
-      ]
-     },
-     {
-      "id": "g2-3",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 19–20",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO services provided by the Student Union does Mallory particularly recommend?",
-      "select": 2,
-      "numbers": [
-       19,
-       20
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "short-term emergency loans"
-       },
-       {
-        "key": "B",
-        "text": "discounted movie tickets"
-       },
-       {
-        "key": "C",
-        "text": "day-use storage lockers"
-       },
-       {
-        "key": "D",
-        "text": "a laptop repair facility"
-       },
-       {
-        "key": "E",
-        "text": "used textbook exchanges"
-       }
-      ],
-      "answer": [
-       "A",
-       "C"
-      ],
-      "ref": "p2-11",
-      "explanation": "Mallory specifically highlights 'free lockable day lockers in the basement' (C) and 'an emergency loan service for short-term financial help' (A). She mentions the computer repair lab (D) and discounted movie tickets (B) as things students might already know about rather than the highlighted perks, and used textbook exchanges (E) are not mentioned.",
-      "questions": []
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two students discussing a research project on the use of robots in agriculture.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part3-gT0v78ncrCltzlCZUqP91gDfG0MWA2.mp3",
-     "duration": 411.37,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.93,
-      "p3-01": 34.33,
-      "p3-02": 42.23,
-      "p3-03": 68.9,
-      "p3-04": 90.17,
-      "p3-05": 108.64,
-      "p3-06": 125.63,
-      "p3-07": 145.65,
-      "p3-08": 166.59,
-      "p3-09": 179.64,
-      "p3-10": 188.92,
-      "p3-11": 212.24,
-      "p3-12": 219.51,
-      "p3-13": 227.86,
-      "p3-n3": 233.41,
-      "p3-n4": 251.84,
-      "p3-14": 257.86,
-      "p3-15": 264.21,
-      "p3-16": 281.99,
-      "p3-17": 290.19,
-      "p3-18": 304.97,
-      "p3-19": 311.69,
-      "p3-20": 326.14,
-      "p3-21": 332.67,
-      "p3-22": 347.62,
-      "p3-23": 356.89,
-      "p3-24": 371.62,
-      "p3-25": 378.79,
-      "p3-26": 386.27,
-      "p3-n5": 391.42
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 21–25",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 21,
-        "prompt": "What is the specific focus of the students' report?",
-        "options": [
-         {
-          "key": "A",
-          "text": "automated tractors on grain farms"
-         },
-         {
-          "key": "B",
-          "text": "packing systems in distribution centers"
-         },
-         {
-          "key": "C",
-          "text": "fruit harvesting robotics in orchards"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-02",
-        "explanation": "Courtney notes that while she initially considered tractors or packing houses, the brief specifically requires them to focus on automated harvesting equipment in fruit orchards."
-       },
-       {
-        "number": 22,
-        "prompt": "The report is intended to be read mainly by",
-        "options": [
-         {
-          "key": "A",
-          "text": "agricultural technology investors."
-         },
-         {
-          "key": "B",
-          "text": "regional commercial farm owners."
-         },
-         {
-          "key": "C",
-          "text": "machinery manufacturing companies."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-03",
-        "explanation": "Dylan clarifies that Professor Mitchell instructed them to write primarily for regional farm owners who might adopt the technology."
-       },
-       {
-        "number": 23,
-        "prompt": "What unexpected problem occurred during the recent university field trials?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The robots struggled with uneven ground surfaces."
-         },
-         {
-          "key": "B",
-          "text": "The battery life was shorter than projected."
-         },
-         {
-          "key": "C",
-          "text": "The optical sensors malfunctioned in bright sunlight."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-05",
-        "explanation": "Dylan states that what surprised him was that navigating uneven terrain between trees held the machines back, which Courtney confirms."
-       },
-       {
-        "number": 24,
-        "prompt": "According to the students, what is the main financial benefit of using robotic harvesters?",
-        "options": [
-         {
-          "key": "A",
-          "text": "a decrease in ongoing machine maintenance"
-         },
-         {
-          "key": "B",
-          "text": "a reduction in seasonal worker recruitment costs"
-         },
-         {
-          "key": "C",
-          "text": "an increase in the market price of picked produce"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-07",
-        "explanation": "Dylan explains that the primary economic advantage highlighted in the report is lowering seasonal labor recruitment costs."
-       },
-       {
-        "number": 25,
-        "prompt": "What will Dylan and Courtney include in their introduction?",
-        "options": [
-         {
-          "key": "A",
-          "text": "an overview of existing federal safety standards"
-         },
-         {
-          "key": "B",
-          "text": "a historical summary of agricultural mechanization"
-         },
-         {
-          "key": "C",
-          "text": "a glossary defining specialized engineering terms"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-10",
-        "explanation": "Courtney suggests that their opening section ought to summarize current federal safety regulations governing autonomous field vehicles, and Dylan agrees."
-       }
-      ]
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 26–30",
-      "instructions": "What comment do the students make about each of the following robotics companies? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "tested only in artificial conditions"
-       },
-       {
-        "key": "B",
-        "text": "supported by government grant funding"
-       },
-       {
-        "key": "C",
-        "text": "offering 24-hour customer technical support"
-       },
-       {
-        "key": "D",
-        "text": "partnered with a university research lab"
-       },
-       {
-        "key": "E",
-        "text": "designed to work with existing farm machinery"
-       },
-       {
-        "key": "F",
-        "text": "specialized in avoiding physical damage to crops"
-       },
-       {
-        "key": "G",
-        "text": "priced lower than competing products"
-       }
-      ],
-      "questions": [
-       {
-        "number": 26,
-        "prompt": "Agribotix",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-15",
-        "explanation": "Courtney points out that their trials were carried out exclusively on flat test tracks rather than actual farms, so the data is unrealistic."
-       },
-       {
-        "number": 27,
-        "prompt": "TerraSystems",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-17",
-        "explanation": "Courtney notes that they received substantial government grant funding to develop their prototypes."
-       },
-       {
-        "number": 28,
-        "prompt": "HarvestFlow",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-19",
-        "explanation": "Courtney mentions that HarvestFlow entered a formal joint venture with a major university research lab."
-       },
-       {
-        "number": 29,
-        "prompt": "OrchardWorks",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-21",
-        "explanation": "Courtney states their arms attach directly onto ordinary tractors that farmers already own, meaning they work with existing machinery."
-       },
-       {
-        "number": 30,
-        "prompt": "Verdant Robotics",
-        "answer": [
-         "F"
-        ],
-        "ref": "p3-23",
-        "explanation": "Courtney highlights their soft silicone gripper that prevents bruising delicate crops during harvesting."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture about the mechanisms birds use for navigation during migration.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-25-2/part4-52H6eWWAwGTSoVeaXv2DMWhwIsCE5Y.mp3",
-     "duration": 416.14,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 33.17,
-      "p4-01": 39.25,
-      "p4-02": 82.95,
-      "p4-03": 123.1,
-      "p4-04": 164.37,
-      "p4-05": 199.41,
-      "p4-06": 236.14,
-      "p4-07": 267.75,
-      "p4-08": 300.58,
-      "p4-09": 331.89,
-      "p4-10": 366.93,
-      "p4-n3": 401.36
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Bird Navigation Mechanisms",
-      "lines": [
-       "## Celestial Cues",
-       "Daytime migrants combine the position of the sun with an internal {31} clock.",
-       "Night migrants determine north and south by finding the sky's point of {32}.",
-       "## Magnetic Sensitivity",
-       "Proteins responsible for magnetic sensing are found inside the bird's {33}.",
-       "Birds may perceive magnetic fields as visual {34} of light and shade.",
-       "## Other Sensory Cues",
-       "Birds can hear low-frequency {35} produced by ocean waves and mountains.",
-       "Seabirds rely on their sense of smell to follow ocean {36} plumes.",
-       "## Learning and Experience",
-       "Young birds use innate genetic programming to determine flight direction and {37}.",
-       "Adult birds are capable of making a course {38} if blown off target by storms.",
-       "## Human Impact and Conservation",
-       "Urban electromagnetic {39} can interfere with a bird's internal magnetic compass.",
-       "Researchers gather location tracking data using lightweight satellite {40}."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "biological"
-        ],
-        "ref": "p4-01",
-        "explanation": "The speaker mentions that birds combine visual information about the sun with an 'internal biological clock'."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "rotation"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker explains that birds look for the central point around which stars rotate (point of rotation), rather than knowing constellations."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "eye"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer notes that while crystals in the beak exist, cryptochrome proteins 'located inside the eye' are primary."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "patterns"
-        ],
-        "ref": "p4-04",
-        "explanation": "The speaker explicitly states that magnetic field lines create distinct 'patterns of light and shade'."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "infrasound"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer mentions low-frequency acoustic energy called 'infrasound', while contrasting it with higher frequencies."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "scent"
-        ],
-        "ref": "p4-06",
-        "explanation": "The text states that seabirds track environmental 'scent plumes' across featureless ocean areas."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "duration"
-        ],
-        "ref": "p4-07",
-        "explanation": "The lecturer explains that innate instructions cover direction and flight 'duration'."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "correction"
-        ],
-        "ref": "p4-08",
-        "explanation": "The speaker notes that an adult bird displaced by wind makes a course 'correction', whereas a juvenile does not."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "noise"
-        ],
-        "ref": "p4-09",
-        "explanation": "The lecturer explains that artificial electromagnetic 'noise' disrupts the delicate magnetic sense of birds."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "transmitters"
-        ],
-        "ref": "p4-10",
-        "explanation": "The speaker mentions that researchers track birds in real time using lightweight satellite 'transmitters'."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-25",
   "slot": 2
  }
 ]
