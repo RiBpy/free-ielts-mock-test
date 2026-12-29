@@ -1,5 +1,1607 @@
 [
  {
+  "id": "daily-listening-2026-12-30-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 30 December 2026",
+  "summary": "Booking a Wildlife Boat Trip · Oakfield Summer Festival · Museum Label Design Project · The History of Street Lighting",
+  "questionCount": 40,
+  "durationMinutes": 23,
+  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1A",
+   "2D",
+   "3A",
+   "4D"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-30-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a man telephoning a boat tour company to book a trip to see local wildlife. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "Good morning, Seal Coast Boat Tours. Luke speaking. How can I help you?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "Hello. I'd like to book a wildlife trip for next month, please.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "Certainly. Can I start with your name, please?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "Yes, it's Neil Calloway. That's C A L L O W A Y.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "Thank you, Mr Calloway. And could I take a contact phone number?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "My home number is 01632 960114, but it's best to reach me on my mobile: 07700 900342.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "Great, got that. Which date were you thinking of for the tour?",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "We were hoping to go on the fourteenth of August, but my wife has to work then, so let's make it the sixteenth instead.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "The sixteenth of August is fine. We have two departures that day: morning and afternoon.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "We'd prefer the morning one.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "Right, the morning trip departs promptly at ten o'clock.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "That sounds perfect. How many people will it be?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "There will be four adults in total.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "Okay, four adults. The standard price is thirty-five pounds per person, but since you are booking a group of four, it comes to thirty pounds each.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "That is good value. Where does the boat depart from?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "It leaves from the pier just behind the harbour office.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "Now, just a few details about what to bring and expect. You'll definitely want to bring a jacket because it gets quite chilly out on the water, even in summer.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "Good point. What about footwear?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "We advise wearing boots with non-slip soles rather than sandals or soft shoes.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "Right. Are binoculars provided?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "We do have some available for hire on board, but most passengers prefer to bring their own camera to take photos.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "Okay, I'll bring ours. And what animals are we likely to spot?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "We almost always see seals resting on the rocks. Dolphins are occasionally spotted, but seals are guaranteed this season.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "Wonderful. Is lunch included?",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "We don't supply full meals, but we offer complimentary soup at mid-day to keep everyone warm.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Neil",
+       "gender": "male",
+       "text": "That sounds very nice. Thank you for your help!",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Luke",
+       "gender": "male",
+       "text": "You're welcome. See you on the sixteenth!",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a radio presenter talking about events at a local festival. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "Welcome back to the afternoon show. Today we're looking at the upcoming Oakfield Summer Festival, which kicks off this Friday with a fantastic lineup of activities across the town. First up is the Grand Parade on Friday afternoon. While it's completely free to attend and open to everyone, space along the High Street fills up fast, so prior booking is essential if you want a reserved seat on the viewing platform.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "Next, on Saturday morning, the Craft Market opens in the Town Hall. Although entry to the market itself doesn't cost anything, all the proceed raised from the stall fees are being donated directly to the local hospice charity.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "If you're interested in local history, don't miss the Heritage Walking Tour leaving from St Mary's Church on Saturday afternoon. The tour guide has recommended bringing waterproof jackets, as the weather forecast is unpredictable, though comfortable shoes are also a must.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "For families with children, the Open-Air Cinema in the park on Saturday evening is always a highlight. Please note that due to safety regulations, adults will not be admitted unless they are accompanying a child under sixteen.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "Finally, the festival closes on Sunday evening with the Gala Concert at the Pavilion. The organisers have managed to secure extra funding this year, so tickets are half the price of last year's event.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "Now, if you're planning to travel into town for the festival, there are a few transport options to consider. Drivers should note that the main town centre car park is undergoing repairs and will be closed throughout the weekend. There is parking available at the railway station, but spaces are limited. We strongly advise taking the park-and-ride bus service from the sports centre, which will run every ten minutes.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "If you're feeling hungry during the festivities, the Riverside Food Court will be open all weekend. While last year featured a range of international street food stalls, this year the organisers have decided to focus entirely on showcasing produce from regional farms and bakers, so you can enjoy local cheeses, pies and cakes.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "For volunteers who have signed up to help out during the festival, please remember there is a briefing meeting on Thursday night. It was originally scheduled for seven o'clock in the Community Centre, but due to a room booking clash, it will now take place at half past seven in the Library Hall.",
+       "voice": "bm_fable"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Jack",
+       "gender": "male",
+       "text": "Finally, I'd like to highlight two exciting new features added to the festival site this year. We've introduced a dedicated quiet zone in the botanical gardens for anyone needing a calm break from the crowds. In addition, visitors will benefit from a free Wi-Fi network covering the entire park area. We had hoped to open a temporary outdoor swimming area and a bicycle hire scheme, but those have been postponed until next summer, while the children's play area has simply been relocated.",
+       "voice": "bm_fable"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two students, Oliver and Joanna, discussing their university project on the design of museum labels. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Hi Joanna, have you had a chance to look at the notes from our initial visit to the city museum for our label design project?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "Yes, I have. I was quite surprised by how much information they tried to pack onto every single panel. It seemed a bit overwhelming for general visitors.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "I agree. When we were watching people in the archaeology gallery, it was striking how little time they actually spent reading. Most visitors just walked right past them.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "Exactly. Dr Evans mentioned that many museums make the mistake of using excessively academic language, but I actually found the vocabulary quite accessible. The main issue was definitely the sheer amount of text.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "That's true. And what about the display height? Some experts say children can't see the descriptions properly, though the cases seemed well positioned to me.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "The height was fine, but what really frustrated people was the font size. Several older visitors had to lean right in because the typeface was far too small to read comfortably from a standing distance.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Yes, I noticed that too! And while the lighting on the exhibits themselves was lovely, the tiny print was a real barrier. So those are our two main critiques: excessive text and small font.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "Now, we need to decide what we'll recommend for the four specific sections of the gallery we evaluated.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Right. Let's start with the Bronze Age tools. The descriptions there were so dry and isolated from human experience.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "Yes, rather than listing measurements and alloy compositions, we should explain how ordinary folk used them in daily life. Providing practical context would make them much more memorable.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Good idea. What about the Roman coin hoard? The labels there tried to tell the whole political history of the empire.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "It was impossible to take in. For that section, we should advise them to cut down the background narrative and keep only the essential facts about where and when the coins were buried.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Agreed, brevity is key there. Then we have the medieval textiles display. The fabrics are so fragile that the room is kept quite dim, which makes reading anything tricky.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "And the cards are placed flat inside the case. I think we need to suggest using backlit boards mounted on the exterior rail, so visitors don't strain their eyes.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "That would solve the visibility problem completely. Finally, what should we do about the maritime trade section? The route maps were quite confusing.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "They were very static. If they added QR codes leading to short digital animations of the sailing voyages, it would clarify the trading routes brilliantly.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Brilliant. That will make that section far more engaging for younger audiences.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Now, we also need to finalise our plan for testing the prototype labels we are producing next week.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "That's right. Where do you think we should set up our trial? We considered asking students in the campus library, or approaching people at the community centre in town.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Well, the education officer at the museum offered us space in their foyer. I think that's far better because we'll get real museum-goers from different age groups.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "You're right, having actual visitors will give us much more reliable data than just sampling students. Let's accept her offer.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "And how should we gather feedback? A few people suggested timing how long they look at each label, and someone else mentioned using formal written questionnaires.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "I think questionnaires feel too much like a test, and stopwatches won't tell us if they understood anything. A brief semi-structured interview right after they read the label would give us the richest insights.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Yes, talking directly with them will reveal their genuine impressions. Now, regarding the colour scheme for our test designs, what contrast levels should we use?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "Some designers swear by white text on dark grey boards, and others use tinted paper to reduce glare. But the accessibility guidelines we read insisted that dark navy text on an off-white card provides the best clarity for partially sighted readers.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "Let's stick to those accessibility guidelines then; we can't go wrong following established standards. Finally, when are we going to deliver our presentation to the seminar group?",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "The tutor originally scheduled us for the twelfth of May, but two other groups asked to swap, so she offered us either the fourteenth or the nineteenth.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Oliver",
+       "gender": "male",
+       "text": "The fourteenth is too close to our sociology essay deadline, so let's book the nineteenth. That gives us plenty of time to analyse the interview transcripts.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Joanna",
+       "gender": "female",
+       "text": "Agreed. I'll email the tutor this afternoon to confirm that date.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the history of street lighting. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. Today we are examining the evolution of street lighting and how artificial illumination transformed urban life over the centuries. Before municipal lighting systems were introduced, navigating city streets after dusk was exceptionally perilous. Citizens in medieval towns were often obliged to carry torches or lanterns if they ventured outdoors at night. To address the widespread fear of crime, some early European cities enacted laws requiring householders to hang a candle outside their street-facing windows. Although this provided minimal illumination, its main intended benefit was to deter any thief from operating under cover of darkness.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "By the late seventeenth century, major cities began organizing more structured public lighting systems. In Paris and London, oil lamps mounted on wooden posts began to replace temporary domestic lanterns. However, maintaining these early lamps was a considerable challenge. The oil burned quickly and generated a thick soot, which rapidly coated the glass housing. Consequently, city authorities had to hire teams of workers whose sole responsibility was cleaning the lamps on a daily basis so that light could pass through effectively.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "A major technological breakthrough occurred at the turn of the nineteenth century with the introduction of coal gas for lighting. Gas lighting produced a far brighter and more reliable flame than animal oils or tallow candles. The first public street illuminated entirely by gas was Pall Mall in London, which was fitted with gas lamps in eighteen hundred and seven. This innovation quickly spread across industrial cities, turning formerly dark thoroughfares into vibrant spaces that remained active long after sunset.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Despite its success, gas lighting carried distinct hazards. Leaking pipes frequently caused fires, and gasometer explosions were a constant concern for municipal planners. Furthermore, the light produced by gas burners had a distinct green tint, which many contemporary observers found unappealing and artificial compared to natural daylight. Nevertheless, the convenience of centralized fuel delivery through underground pipes outweighed these aesthetic and safety drawbacks for several decades.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The advent of electricity in the late nineteenth century revolutionized urban illumination once again. The earliest electric streetlights were arc lamps, which produced an intensely bright light by creating an electrical spark between carbon rods. While these were suitable for wide boulevards and open plazas, their harsh glare made them impractical for narrow residential lanes. Consequently, arc lamps were eventually superseded by the incandescent filament bulb invented by Thomas Edison and Joseph Swan.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "The widespread adoption of electric street lighting had a profound impact on urban sociology and daily human routines. Historically, human activity was strictly dictated by the rising and setting of the sun. With bright illumination available on demand, evening commerce flourished, and night shifts became common in factories. Sociologists noted that artificial light fundamentally altered human sleep patterns, as people began staying up much later into the night than previous generations had ever considered.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In the twentieth century, low-pressure sodium lamps became the standard choice for major highways and arterial roads. You may recognize these by the characteristic orange light they cast across motorways. Sodium lamps were widely adopted by local councils primarily because of their exceptional efficiency, consuming significantly less energy per unit of light produced than older incandescent alternatives.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "In recent years, modern urban planners have turned their attention to the environmental side effects of pervasive illumination. The excessive use of artificial light has led to light pollution, which severely disrupts the natural behavior of urban wildlife. For instance, migratory birds frequently become disoriented by bright city skyglow, veering off their traditional flight paths and exhausting crucial energy reserves.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Today, municipal authorities are rapidly transitioning to light-emitting diode, or LED, technology. Unlike older systems that operate on fixed timers, modern LED fixtures can be integrated into smart networks. This allows city administrators to implement automated dimming during hours of low traffic, drastically reducing electrical power consumption and municipal expenditure.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Looking to the future, researchers are experimenting with innovative biological solutions to urban lighting. One fascinating area of study involves bio-luminescent plants and trees, which are genetically engineered to emit a natural glow. If successful, such living light sources could one day replace conventional lamp posts altogether, turning urban pavements into energy-neutral green spaces.",
+       "voice": "bf_emma"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A man named Neil is calling Luke at a boat tour company to book a wildlife viewing trip.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-1/part1-Ph4GxCvtdFHFG99JJch4XlvVEJcSUK.mp3",
+     "duration": 238.03,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 25.2,
+      "p1-01": 30.73,
+      "p1-02": 36.53,
+      "p1-03": 41.85,
+      "p1-04": 45.95,
+      "p1-05": 51.65,
+      "p1-06": 57.1,
+      "p1-07": 73.05,
+      "p1-08": 77.75,
+      "p1-09": 86.38,
+      "p1-10": 92.88,
+      "p1-11": 96.38,
+      "p1-12": 101.07,
+      "p1-13": 105.3,
+      "p1-14": 109.15,
+      "p1-15": 118.87,
+      "p1-16": 123.47,
+      "p1-n3": 129.47,
+      "p1-n4": 147.72,
+      "p1-17": 153.35,
+      "p1-18": 163.1,
+      "p1-19": 166.55,
+      "p1-20": 172.92,
+      "p1-21": 176.55,
+      "p1-22": 184.2,
+      "p1-23": 189.87,
+      "p1-24": 198.3,
+      "p1-25": 201.85,
+      "p1-26": 208.47,
+      "p1-27": 212.9,
+      "p1-n5": 218.15
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–6",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Wildlife Boat Trip Booking Form",
+      "lines": [
+       "Customer surname: {1}",
+       "Mobile number: {2}",
+       "Date of trip: {3} August",
+       "Departure time: {4} a.m.",
+       "Cost per person: £ {5}",
+       "Departure point: near the {6} office"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Calloway"
+        ],
+        "ref": "p1-04",
+        "explanation": "Neil spells out his surname C-A-L-L-O-W-A-Y when asked for his name."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "07700 900342",
+         "07700900342"
+        ],
+        "ref": "p1-06",
+        "explanation": "Neil mentions his landline first (01632 960114) as a distractor, but specifies that his mobile is 07700 900342."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "16th",
+         "16",
+         "sixteenth"
+        ],
+        "ref": "p1-08",
+        "explanation": "Neil originally thought about the 14th of August, but corrects himself to the 16th because of his wife's work."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "10",
+         "10.00",
+         "10:00",
+         "ten"
+        ],
+        "ref": "p1-11",
+        "explanation": "Luke explains that the morning trip leaves promptly at ten o'clock."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "30",
+         "thirty"
+        ],
+        "ref": "p1-14",
+        "explanation": "The standard rate is £35, but for a group of four it is discounted to £30 each."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "harbour",
+         "harbor"
+        ],
+        "ref": "p1-16",
+        "explanation": "Luke states that the boat leaves from the pier located behind the harbour office."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 7–10",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Information for Passengers",
+      "lines": [
+       "## What to bring",
+       "Must wear suitable footwear such as sturdy {7}",
+       "Recommended to take a {8} for photography",
+       "## Wildlife highlights",
+       "High chance of seeing {9} near the rocks",
+       "## Refreshments",
+       "Free {10} provided during the trip"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "boots"
+        ],
+        "ref": "p1-19",
+        "explanation": "Luke advises passengers to wear boots instead of sandals or soft shoes."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "camera"
+        ],
+        "ref": "p1-21",
+        "explanation": "Luke mentions binoculars can be hired, but notes that most people prefer to bring a camera."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "seals"
+        ],
+        "ref": "p1-23",
+        "explanation": "Luke mentions dolphins are seen occasionally, but seals are almost always spotted on the rocks."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "soup"
+        ],
+        "ref": "p1-25",
+        "explanation": "Full meals are not provided, but complimentary soup is served around mid-day."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A radio presenter giving information about events at the Oakfield Summer Festival.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-1/part2-gEQ1gPd9tTNnRk03rhWzOaB6VGcclr.mp3",
+     "duration": 262.06,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 24.8,
+      "p2-01": 30.7,
+      "p2-02": 58.24,
+      "p2-03": 73.56,
+      "p2-04": 90.83,
+      "p2-05": 105.77,
+      "p2-n3": 119.49,
+      "p2-n4": 137.42,
+      "p2-06": 143.37,
+      "p2-07": 170.2,
+      "p2-08": 190.75,
+      "p2-09": 208.29,
+      "p2-n5": 242.28
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "What does the speaker say about each of the following festival events? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 11–15.",
+      "optionsTitle": "Features",
+      "options": [
+       {
+        "key": "A",
+        "text": "It raises money for a local charity."
+       },
+       {
+        "key": "B",
+        "text": "Prior booking is essential for seats."
+       },
+       {
+        "key": "C",
+        "text": "Suitable clothing is advised."
+       },
+       {
+        "key": "D",
+        "text": "Children must be accompanied by an adult."
+       },
+       {
+        "key": "E",
+        "text": "Adults are only admitted if accompanying children."
+       },
+       {
+        "key": "F",
+        "text": "Tickets are cheaper than last year."
+       },
+       {
+        "key": "G",
+        "text": "Food and drinks are provided."
+       }
+      ],
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Grand Parade",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "The presenter states that 'prior booking is essential if you want a reserved seat on the viewing platform'."
+       },
+       {
+        "number": 12,
+        "prompt": "Craft Market",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "The speaker mentions that proceeds from stall fees 'are being donated directly to the local hospice charity'."
+       },
+       {
+        "number": 13,
+        "prompt": "Heritage Walking Tour",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "The presenter notes that bringing waterproof jackets and wearing comfortable shoes is recommended due to the weather."
+       },
+       {
+        "number": 14,
+        "prompt": "Open-Air Cinema",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-04",
+        "explanation": "The speaker states that 'adults will not be admitted unless they are accompanying a child under sixteen'."
+       },
+       {
+        "number": 15,
+        "prompt": "Gala Concert",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-05",
+        "explanation": "The speaker mentions that 'tickets are half the price of last year's event'."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 16–18",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 16,
+        "prompt": "What is the recommended mode of transport for festival visitors?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Parking at the town centre car park"
+         },
+         {
+          "key": "B",
+          "text": "Using the railway station car park"
+         },
+         {
+          "key": "C",
+          "text": "Taking the park-and-ride bus service"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-06",
+        "explanation": "The town centre car park is closed and station parking is limited, so taking the park-and-ride bus service is strongly advised."
+       },
+       {
+        "number": 17,
+        "prompt": "What will be offered at the Riverside Food Court this year?",
+        "options": [
+         {
+          "key": "A",
+          "text": "International street food"
+         },
+         {
+          "key": "B",
+          "text": "Locally produced food"
+         },
+         {
+          "key": "C",
+          "text": "Fast food options"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-07",
+        "explanation": "Last year featured international street food, but this year focuses entirely on produce from regional farms and bakers (local food)."
+       },
+       {
+        "number": 18,
+        "prompt": "Where will the volunteer briefing meeting take place?",
+        "options": [
+         {
+          "key": "A",
+          "text": "The Community Centre"
+         },
+         {
+          "key": "B",
+          "text": "The Library Hall"
+         },
+         {
+          "key": "C",
+          "text": "The Town Hall"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "It was originally scheduled for the Community Centre, but will now take place in the Library Hall."
+       }
+      ]
+     },
+     {
+      "id": "g2-3",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 19–20",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO new features have been added to the festival site this year?",
+      "select": 2,
+      "numbers": [
+       19,
+       20
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "A quiet zone in the botanical gardens"
+       },
+       {
+        "key": "B",
+        "text": "A temporary outdoor swimming area"
+       },
+       {
+        "key": "C",
+        "text": "A free Wi-Fi network across the park"
+       },
+       {
+        "key": "D",
+        "text": "A bicycle hire scheme"
+       },
+       {
+        "key": "E",
+        "text": "A new children's play area"
+       }
+      ],
+      "answer": [
+       "A",
+       "C"
+      ],
+      "ref": "p2-09",
+      "explanation": "The presenter explicitly states that a dedicated quiet zone (A) and a free Wi-Fi network (C) are the two new features added this year. The swimming area (B) and bike hire (D) were postponed until next summer, and the children's play area (E) was relocated rather than newly added.",
+      "questions": []
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two students, Oliver and Joanna, discussing their university project on the design of museum labels.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-1/part3-zIwunrydScAQy8QSVKIEC8kQ6Ua6PK.mp3",
+     "duration": 398.32,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.75,
+      "p3-01": 33.98,
+      "p3-02": 43.35,
+      "p3-03": 53.9,
+      "p3-04": 65.82,
+      "p3-05": 80.02,
+      "p3-06": 90.7,
+      "p3-07": 103.65,
+      "p3-08": 117.9,
+      "p3-09": 125.22,
+      "p3-10": 134.45,
+      "p3-11": 146.67,
+      "p3-12": 155.65,
+      "p3-13": 167.47,
+      "p3-14": 180.42,
+      "p3-15": 190.97,
+      "p3-16": 201.82,
+      "p3-17": 212.4,
+      "p3-n3": 220.45,
+      "p3-n4": 238.9,
+      "p3-18": 245,
+      "p3-19": 253.22,
+      "p3-20": 263.85,
+      "p3-21": 275.62,
+      "p3-22": 284.3,
+      "p3-23": 295.63,
+      "p3-24": 308.05,
+      "p3-25": 320.43,
+      "p3-26": 338.02,
+      "p3-27": 350.57,
+      "p3-28": 360.1,
+      "p3-29": 371.72,
+      "p3-n5": 378.37
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO problems with the current museum labels did the students both observe?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "overcomplicated vocabulary"
+       },
+       {
+        "key": "B",
+        "text": "unsuitable display height"
+       },
+       {
+        "key": "C",
+        "text": "excessive quantity of text"
+       },
+       {
+        "key": "D",
+        "text": "inadequate lighting on exhibits"
+       },
+       {
+        "key": "E",
+        "text": "print that is too small"
+       }
+      ],
+      "answer": [
+       "C",
+       "E"
+      ],
+      "ref": "p3-07",
+      "explanation": "Joanna points out the sheer amount of text (C) and Oliver agrees; Joanna then points out that the typeface was far too small (E) which Oliver confirms in line 7 ('So those are our two main critiques: excessive text and small font'). A is rejected because Joanna found the vocabulary quite accessible; B is rejected as Joanna notes the height was fine; D is rejected because Oliver mentions the lighting on the exhibits was lovely.",
+      "questions": []
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What recommendation do the students make for each of the following gallery displays? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Recommendations",
+      "options": [
+       {
+        "key": "A",
+        "text": "simplify historical background information"
+       },
+       {
+        "key": "B",
+        "text": "focus on everyday practical use"
+       },
+       {
+        "key": "C",
+        "text": "introduce interactive digital content"
+       },
+       {
+        "key": "D",
+        "text": "translate labels into multiple languages"
+       },
+       {
+        "key": "E",
+        "text": "install specialised illumination"
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Bronze Age tools",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-10",
+        "explanation": "Joanna suggests explaining how ordinary folk used them in daily life to provide practical context."
+       },
+       {
+        "number": 24,
+        "prompt": "Roman coin hoard",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-12",
+        "explanation": "Joanna recommends cutting down the background narrative and keeping only essential facts, which matches simplifying the historical background."
+       },
+       {
+        "number": 25,
+        "prompt": "Medieval textiles",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-14",
+        "explanation": "Joanna suggests using backlit boards mounted on the exterior rail to improve visibility in the dim room."
+       },
+       {
+        "number": 26,
+        "prompt": "Maritime trade",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-16",
+        "explanation": "Joanna suggests adding QR codes linked to short digital animations of voyages."
+       }
+      ]
+     },
+     {
+      "id": "g3-3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "Where do the students decide to conduct their prototype testing?",
+        "options": [
+         {
+          "key": "A",
+          "text": "in the university library"
+         },
+         {
+          "key": "B",
+          "text": "at a local community centre"
+         },
+         {
+          "key": "C",
+          "text": "in the entrance area of the museum"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-21",
+        "explanation": "Oliver recommends the museum foyer (entrance area) offered by the education officer because of the diverse visitor base, and Joanna agrees in line 4. Options A and B were considered but rejected."
+       },
+       {
+        "number": 28,
+        "prompt": "Which method will the students use to collect feedback from participants?",
+        "options": [
+         {
+          "key": "A",
+          "text": "carrying out short interviews"
+         },
+         {
+          "key": "B",
+          "text": "distributing written questionnaires"
+         },
+         {
+          "key": "C",
+          "text": "timing visitors with stopwatches"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-23",
+        "explanation": "Joanna advocates for a brief semi-structured interview, rejecting written questionnaires and timing with stopwatches, and Oliver confirms this in line 7."
+       },
+       {
+        "number": 29,
+        "prompt": "What colour combination will they use for the prototype labels?",
+        "options": [
+         {
+          "key": "A",
+          "text": "white text on a dark grey background"
+         },
+         {
+          "key": "B",
+          "text": "dark navy text on an off-white background"
+         },
+         {
+          "key": "C",
+          "text": "black text on tinted paper"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-26",
+        "explanation": "Joanna highlights that accessibility guidelines recommend dark navy text on off-white card, and Oliver agrees in line 9 to follow these standards. White text on dark grey and tinted paper are mentioned as other designers' ideas but not chosen."
+       },
+       {
+        "number": 30,
+        "prompt": "When will Oliver and Joanna give their project presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "on the 12th of May"
+         },
+         {
+          "key": "B",
+          "text": "on the 14th of May"
+         },
+         {
+          "key": "C",
+          "text": "on the 19th of May"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-28",
+        "explanation": "The original date was the 12th of May, and the 14th was rejected due to an essay deadline, so they choose the 19th of May."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the historical development of public street lighting.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-1/part4-CtanLwvTy94oKT6CTT5VwkPGC9sgmH.mp3",
+     "duration": 383.21,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 33.6,
+      "p4-01": 39.68,
+      "p4-02": 85.95,
+      "p4-03": 122.38,
+      "p4-04": 156.36,
+      "p4-05": 188.85,
+      "p4-06": 223.21,
+      "p4-07": 258.42,
+      "p4-08": 285.78,
+      "p4-09": 313.2,
+      "p4-10": 339.77,
+      "p4-n3": 368.43
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "sentences",
+      "title": "Questions 31–34",
+      "instructions": "Complete the sentences below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Early Methods of Street Illumination",
+      "lines": [
+       "Early laws required householders to put candles in windows to deter any {31} at night.",
+       "Seventeenth-century oil lamps required regular {32} due to soot accumulation.",
+       "Gas lighting was first introduced on a public street in the year {33}.",
+       "Early gas lights were criticized for producing light with an unappealing {34} color."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "thief"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer explains that householders had to hang candles outside windows to 'deter any thief from operating under cover of darkness'."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "cleaning"
+        ],
+        "ref": "p4-02",
+        "explanation": "Soot coated the glass housing of oil lamps, so workers were hired for 'cleaning the lamps on a daily basis'."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "1807"
+        ],
+        "ref": "p4-03",
+        "spokenDifferently": true,
+        "explanation": "The speaker mentions that Pall Mall in London was fitted with gas lamps in 'eighteen hundred and seven' (1807)."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "green"
+        ],
+        "ref": "p4-04",
+        "explanation": "The text notes that the light produced by gas burners had a 'distinct green tint', which observers found unappealing."
+       }
+      ]
+     },
+     {
+      "id": "g4-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 35–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Development and Impact of Modern Lighting",
+      "lines": [
+       "## Electric Lighting",
+       "Early electric arc lamps produced too much {35} for narrow residential streets.",
+       "Electric streetlights led to major shifts in human {36} habits.",
+       "## Twentieth-Century Developments",
+       "Sodium lamps were favoured on motorways because of their high {37}.",
+       "City skyglow often causes confusion for migratory {38}.",
+       "## Future Trends",
+       "Smart LED networks enable automatic {39} of streetlights during off-peak hours.",
+       "Scientists are studying bio-luminescent {40} as potential future light sources."
+      ],
+      "questions": [
+       {
+        "number": 35,
+        "answer": [
+         "glare"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer states that arc lamps produced an intensely bright light and 'their harsh glare made them impractical for narrow residential lanes'."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "sleep"
+        ],
+        "ref": "p4-06",
+        "explanation": "Sociologists noted that artificial light altered 'human sleep patterns'. 'Sleep' is the exact word used."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "efficiency"
+        ],
+        "ref": "p4-07",
+        "explanation": "Local councils adopted sodium lamps primarily due to their 'exceptional efficiency'."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "birds"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer mentions that 'migratory birds frequently become disoriented by bright city skyglow'."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "dimming"
+        ],
+        "ref": "p4-09",
+        "explanation": "Smart LED networks allow administrators to implement 'automated dimming' when traffic is low."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "plants"
+        ],
+        "ref": "p4-10",
+        "explanation": "Researchers are experimenting with 'bio-luminescent plants and trees' as natural living light sources."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-30",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2026-12-29-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 29 December 2026",
@@ -3188,1608 +4790,6 @@
   ],
   "daily": "2026-12-29",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-28-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 28 December 2026",
-  "summary": "Arranging Dog-Walking and Pet-Sitting · Improvements to Oakfield Park · Supermarket Food Waste Reduction Project · Origins of the Ancient Olympic Games",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "British English · written and checked by AI (not calibrated)",
-  "accent": "british",
-  "layouts": [
-   "1B",
-   "2E",
-   "3D",
-   "4C"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-28-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between Ethan from a pet-care agency and a customer named Stuart about dog-walking and pet-sitting services. First, you have some time to look at questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Good morning, Paw Care Services, Ethan speaking. How can I help you today?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Hello Ethan. I'd like to register my dog for your daily walking service, and maybe arrange some house visits later in the month.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Certainly! Let's take down your details first. May I have your full name, please?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Yes, it's Stuart Stainton. That's S T A I N T O N.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Thank you, Mr Stainton. And what's your address?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "I live at flat four, 28 Riverview Close, near the city centre.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Great. What is the best contact number for you?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "My home phone is 01632 960112, but my mobile is better. That's 07700 900418.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Got it. Now, tell me a bit about your dog. What's his or her name?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "His name is Barney. He's a three-year-old spaniel.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Wonderful. Does Barney have any health conditions or dietary requirements we should be aware of?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "He's very healthy overall, but he has a sensitive stomach, so he needs special food.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Understood. Is he okay with other dogs during group walks?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "He gets on well with most dogs, but he gets scared around big dogs, so he can be quite nervous.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "That's fine, we can match him with suitable companions.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Now, regarding the walking schedule, how many days a week would you like us to walk Barney?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "I used to need five days, but now I work from home on Fridays, so three days a week would be ideal: Tuesday, Wednesday, and Thursday.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "That works well. What time of day do you prefer?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Around midday if possible, say twelve o'clock.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Our standard group walks take place at eleven o'clock or one o'clock. Which suits you better?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Let's go for one o'clock then.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Perfect. Now, about the pet-sitting service you mentioned for later in the month. What dates were you thinking of?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "I'm away from the 14th to the 18th of next month. Could someone visit twice a day?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Yes, we can do morning and evening visits. During those visits, our walker will feed Barney, refresh his water, and check on his toy collection. Do you have a spare key we can keep?",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Yes, I can leave a key in your lockbox at the office on Monday.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "Great. As for payment, our individual walking sessions cost fourteen pounds, but for three days a week in a group, it's twelve pounds per walk.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "Twelve pounds sounds fair. How do I pay?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-28",
-       "speaker": "Ethan",
-       "gender": "male",
-       "text": "We issue a bill at the end of each month, which you can pay by card online.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p1-29",
-       "speaker": "Stuart",
-       "gender": "male",
-       "text": "That's convenient. Thank you, Ethan!",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a parks officer named Naomi giving a talk about planned changes to Oakfield Park. First, you have some time to look at questions 11 to 16.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 16.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "Good morning, everyone, and welcome to our public information session about Oakfield Park. First, I would like to address the main reason behind these upgrades: although local residents frequently requested a larger café, our survey revealed that the biggest demand was actually for improving safety lighting along the main paths, which outweighed concerns about sports pitch maintenance.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "Regarding the central lake area, work was originally planned to begin in March, but due to severe rainfall, the start date was pushed back to May. We are pleased to confirm that all desilting work will now commence in July.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "We have also reviewed our car parking arrangements. While some visitors suggested introducing timed parking disks, and others wanted free parking for all, the council has decided to make parking free specifically for electric vehicle charging users, whereas other motorists will pay a flat rate.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "Moving on to the children's play area, we initially considered adding water play features or a modern climbing wall, but after consulting with local primary schools, we decided to construct a wooden adventure trail instead.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "For dog walkers, please note the new regulations starting next month. Dogs must be kept on a lead near the rose garden and duck pond, but they remain completely prohibited inside the fenced floral display zone.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "Finally, if you would like to join our volunteer park ranger scheme, we host monthly meetings. These were previously held in the library and then temporarily shifted to the community centre, but they will now take place regularly in the newly renovated visitor pavilion.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 17 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 17 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "Now, I'd like to tell you about some of the new facilities available in the park starting this weekend. We have installed outdoor gym equipment for adults and opened a new community orchard where residents can pick fruit. The proposed skateboard park was delayed, the outdoor chess tables are still under construction, and the cycle hire hub won't open until next spring.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Naomi",
-       "gender": "female",
-       "text": "Lastly, we are looking for volunteers to assist with several summer events. We urgently need people to help manage event parking and to sell tickets at the entrance gate. We already have plenty of helpers for setting up stalls, clean-up duties are handled by our full-time staff, and the guided tree tours are led by experts.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Charlotte and Edward, discussing their project on how supermarkets reduce food waste. First, you have some time to look at questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Hi Edward. Have you had a chance to look over the notes for our project on supermarket food waste?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "Yes, I have. I was surprised to learn that such a huge proportion of unsold food gets discarded before it even hits the shelves. I originally thought consumer home waste was the biggest driver.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Me too. But the main factor that initially prompted us to select this specific topic was how rapidly retailer strategies have evolved over the last couple of years.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "That's right. Although the economic loss for stores is major and government targets are strict, it was the swift change in business practices that really caught our interest.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Now, about our case study on FreshMarket stores, what surprised you most about their inventory tracking system?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "Well, I expected the technology to cut down on staff hours, but it actually required more staff training. What really shocked me was how accurately it predicts daily store footfall to adjust orders.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Yes! I thought it would just focus on automated expiry date alerts, but predicting customer numbers in advance is remarkable.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "Regarding the interview with the store manager, what did she say about discount stickers on items nearing their expiry date?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "She mentioned that customers used to ignore yellow stickers, but now shoppers actively seek them out because of rising living costs, so they sell out almost instantly.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "Exactly. I thought she might say it damaged the store's brand image, but she confirmed it actually boosts customer loyalty.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "What should we highlight in our introductory presentation next week?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "We could talk about charity partnerships, but everyone does that. Let's focus on the role of supply chain logistics in minimizing farm-level surplus.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Agreed. That offers a much more original angle for our classmates.",
-       "voice": "bf_isabella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "Let's review the six food waste initiatives we're evaluating for the second part of our report.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Great. First is the 'Wonky Veg' box scheme, where imperfect produce is sold at a reduced price.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "The data shows that while consumers like the idea, transport costs for sorting and repackaging these items turned out to be far higher than expected.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Right, so financial overheads are a drawback there. Next is the dynamic pricing algorithm, where prices drop automatically as items get closer to expiry.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "That one has been brilliant. Stores using it reported an immediate increase in sales of items on their final day of shelf life.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Yes, it produced an instant rise in sales. What about the community fridge donations?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "Local charities appreciate it, but store managers reported that organizing volunteers and scheduling daily pickups required unexpected effort from store staff.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "So it demanded extra staff time to manage. What about removing 'Best Before' dates on fresh fruit and vegetables?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "That led to a lot of customer confusion at first, as people weren't sure how long produce would stay fresh without a label.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "True, it created uncertainty among shoppers. Then there's the waste-to-energy anaerobic digestion programme.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "It's effective, but setting up the specialized processing facilities requires enormous upfront capital expenditure.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Yes, high initial investment is the main issue there. Finally, what about the staff training workshops on stock rotation?",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "The feedback was clear: store employees felt much more confident managing stock shelf lives properly afterwards.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Charlotte",
-       "gender": "female",
-       "text": "Excellent. That really boosted employee confidence across all branches.",
-       "voice": "bf_isabella"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Edward",
-       "gender": "male",
-       "text": "I think we have all the findings we need to complete our project summary now.",
-       "voice": "bm_fable"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture about the origins of the ancient Olympic Games. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Good morning, everyone. Today we will explore the origins of the ancient Olympic Games, which were held in Olympia in ancient Greece. While modern sports events focus primarily on athleticism, the ancient games were fundamentally tied to religion. Although various gods were honoured across Greece, this specific festival was dedicated exclusively to Zeus, the ruler of the Olympian gods. Visitors traveled from across the Mediterranean to pay tribute to him through ritual and competition. This sacred aspect shaped every element of the games, from their scheduling to the rules imposed on athletes.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Historically, the games took place every four years, a four-year cycle known as an Olympiad. The earliest recorded festival took place in the eighth century BC, specifically in the year seven hundred and seventy-six BC. While some local traditions suggest older informal gatherings occurred, official record-keeping and historical consensus begin with this date. The event was held during the summer months, aligned with the full moon after the summer solstice, drawing thousands of spectators who camped around the sacred sanctuary.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "One of the most remarkable aspects of the games was the declaration of a sacred truce across the Greek world. Messenger envoys traveled to all city-states to announce the exact timing of the festival. Under this agreement, all military conflicts were suspended. The main purpose of this truce was to guarantee safety for travellers journeying to Olympia, allowing athletes and pilgrims to pass through hostile territory without fear of attack. It did not permanently end wars, but secured safe passage for participants.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "In the very early years, the festival was quite brief, lasting just a single day. However, as new athletic disciplines were introduced, the duration expanded significantly. At its peak, the festival lasted for five days, featuring not only athletic contests but also elaborate sacrifices, banquets, and processions. Interestingly, the first ever recorded games consisted of just one athletic event: a short sprint across the stadium track, known as the stade.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "That initial footrace measured roughly one hundred and ninety-two metres, which was one length of the track. The victorious runner in seven hundred and seventy-six BC was a man named Coroebus. Historical records note that he was not a professional athlete or a nobleman, but worked as a cook in the nearby city of Elis. His victory brought him immense prestige and secured his name in historical records as the very first Olympic champion.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Over time, additional running events and combat sports were introduced to the programme. Unlike modern competitors who wear specialized gear, ancient athletes competed entirely naked, a practice intended to pay homage to the human form. Before competing, participants covered their skin in oil. While some historians once thought mud was applied for protection, records clarify that olive oil was rubbed over the body to retain moisture and protect against the intense heat.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Unlike the modern Olympics, there were no cash prizes or gold medals awarded to victors. Instead, the winner was presented with a wreath made from the foliage of an olive tree that grew within the sacred grove of Zeus. Silver or bronze objects were sometimes awarded in local festivals elsewhere in Greece, but at Olympia, this simple branch remained the sole official physical award, symbolizing supreme honour and divine favour.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "However, returning champions received substantial material benefits from their home cities. Upon returning, victors were often granted lifetime privileges, such as free meals at public expense, tax exemptions, and front-row seats at theatrical performances. Furthermore, wealthy patrons or city councils frequently commissioned a statue of the champion to be erected in their honour, ensuring their athletic achievements were immortalized for future generations.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "Participation in the games was strictly regulated. Athletes had to be free male Greek citizens, which excluded enslaved people and foreigners. Women were strictly forbidden from competing in or even attending the main festival. However, married women did have their own separate sporting event dedicated to the goddess Hera. This female festival, held at a different time of year, featured running races for young unmarried women divided into three age categories.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "female",
-       "text": "The ancient Olympic Games continued for over a thousand years, but eventually came to an end in the late fourth century AD. In the year three hundred and ninety-three AD, the Roman Emperor Theodosius the First officially abolished the games. Following his conversion to Christianity, he sought to eliminate all pagan rituals and temples throughout the empire. The sacred site was later abandoned, destroyed by earthquakes and floods, until modern excavations revived interest in the nineteenth century.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man phones a pet-care agency to arrange dog-walking and pet-sitting services.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-1/part1-oFsSQldnzRyCHIhQKqegXzjLU59w3F.mp3",
-     "duration": 256.2,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 29.28,
-      "p1-01": 34.82,
-      "p1-02": 40.4,
-      "p1-03": 48.78,
-      "p1-04": 54.38,
-      "p1-05": 59.35,
-      "p1-06": 63.38,
-      "p1-07": 69.13,
-      "p1-08": 72.97,
-      "p1-09": 86.03,
-      "p1-10": 91.03,
-      "p1-11": 95.75,
-      "p1-12": 102.42,
-      "p1-13": 108.77,
-      "p1-14": 113.47,
-      "p1-15": 120.25,
-      "p1-n3": 126.12,
-      "p1-n4": 144.17,
-      "p1-16": 149.7,
-      "p1-17": 155.82,
-      "p1-18": 164.87,
-      "p1-19": 168.77,
-      "p1-20": 173.27,
-      "p1-21": 179.7,
-      "p1-22": 183,
-      "p1-23": 189.95,
-      "p1-24": 196.42,
-      "p1-25": 207.17,
-      "p1-26": 212.22,
-      "p1-27": 221.47,
-      "p1-28": 225.62,
-      "p1-29": 231.2,
-      "p1-n5": 236.35
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 1–5",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Client Details",
-      "lines": [
-       "## Personal Information",
-       "Customer's surname: {1}",
-       "Address: Flat 4, 28 {2} Close",
-       "Preferred phone number: {3}",
-       "## Pet Profile",
-       "Dietary needs: requires special {4}",
-       "Temperament: feels {5} around larger dogs"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Stainton"
-        ],
-        "ref": "p1-04",
-        "explanation": "Stuart spells his surname out clearly as S T A I N T O N."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "Riverview"
-        ],
-        "ref": "p1-06",
-        "explanation": "Stuart states his address as 28 Riverview Close."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "07700 900418",
-         "07700900418"
-        ],
-        "ref": "p1-08",
-        "explanation": "Stuart mentions his home phone first (01632 960112), but says his mobile is better and gives 07700 900418."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "food"
-        ],
-        "ref": "p1-12",
-        "explanation": "Stuart mentions Barney has a sensitive stomach and needs special food."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "nervous",
-         "scared"
-        ],
-        "ref": "p1-14",
-        "explanation": "Stuart states Barney gets scared around big dogs and can be quite nervous."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 6–10",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Service Arrangements",
-      "lines": [
-       "## Dog-Walking Options",
-       "Frequency of walks: {6} days a week",
-       "Preferred walk time: {7} p.m.",
-       "## Pet-Sitting Service",
-       "Pet-sitting: walker will check Barney's {8} during visits",
-       "Location to leave key: in the {9} at the office",
-       "## Fees and Payment",
-       "Cost per group walk: £ {10}"
-      ],
-      "questions": [
-       {
-        "number": 6,
-        "answer": [
-         "3",
-         "three"
-        ],
-        "ref": "p1-17",
-        "explanation": "Stuart mentions he used to need five days, but now only needs three days a week."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "1",
-         "one",
-         "1.00",
-         "1:00"
-        ],
-        "ref": "p1-21",
-        "explanation": "Stuart wanted twelve o'clock, but Ethan offers eleven or one o'clock, and Stuart chooses one o'clock."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "toy",
-         "toys"
-        ],
-        "ref": "p1-24",
-        "explanation": "Ethan explains the walker will feed Barney, refresh his water, and check on his toy collection."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "lockbox"
-        ],
-        "ref": "p1-25",
-        "explanation": "Stuart says he will leave a key in the lockbox at the office."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "12",
-         "twelve"
-        ],
-        "ref": "p1-26",
-        "explanation": "Ethan mentions individual walks are 14 pounds, but group walks three days a week are 12 pounds."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a parks officer about recent and upcoming improvements to Oakfield Park.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-1/part2-gKLleoAxiNOOmRnVg6PtDXfeaYYn5g.mp3",
-     "duration": 228.24,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.05,
-      "p2-01": 32,
-      "p2-02": 56.1,
-      "p2-03": 71.11,
-      "p2-04": 90.09,
-      "p2-05": 104.34,
-      "p2-06": 117.89,
-      "p2-n3": 137.16,
-      "p2-n4": 155.23,
-      "p2-07": 161.38,
-      "p2-08": 185.17,
-      "p2-n5": 208.46
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–16",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What was the main reason for updating Oakfield Park?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A demand for better lighting"
-         },
-         {
-          "key": "B",
-          "text": "A need to repair sports pitches"
-         },
-         {
-          "key": "C",
-          "text": "A request for a larger café"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-01",
-        "explanation": "Naomi notes that while a larger café was requested and sports pitches were considered, the main demand from the survey was improving safety lighting."
-       },
-       {
-        "number": 12,
-        "prompt": "When will work on the central lake actually begin?",
-        "options": [
-         {
-          "key": "A",
-          "text": "March"
-         },
-         {
-          "key": "B",
-          "text": "May"
-         },
-         {
-          "key": "C",
-          "text": "July"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Work was planned for March, delayed to May, but will now officially commence in July."
-       },
-       {
-        "number": 13,
-        "prompt": "What is the new rule regarding the park car park?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Parking is free for all visitors."
-         },
-         {
-          "key": "B",
-          "text": "Drivers of electric cars get free parking."
-         },
-         {
-          "key": "C",
-          "text": "All motorists must use timed parking disks."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-03",
-        "explanation": "Naomi explains that parking will be free specifically for electric vehicle charging users, while others pay a flat rate."
-       },
-       {
-        "number": 14,
-        "prompt": "What feature will be added to the children's play area?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A wooden adventure trail"
-         },
-         {
-          "key": "B",
-          "text": "A water play area"
-         },
-         {
-          "key": "C",
-          "text": "A climbing wall"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-04",
-        "explanation": "Water play features and a climbing wall were considered, but they decided to build a wooden adventure trail."
-       },
-       {
-        "number": 15,
-        "prompt": "Where are dogs strictly banned from entering?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The rose garden"
-         },
-         {
-          "key": "B",
-          "text": "The duck pond"
-         },
-         {
-          "key": "C",
-          "text": "The floral display zone"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Dogs must be on a lead near the rose garden and duck pond, but are completely prohibited in the floral display zone."
-       },
-       {
-        "number": 16,
-        "prompt": "Where will volunteer park ranger meetings now take place?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The library"
-         },
-         {
-          "key": "B",
-          "text": "The community centre"
-         },
-         {
-          "key": "C",
-          "text": "The visitor pavilion"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "Meetings were held in the library and community centre in the past, but will now take place in the visitor pavilion."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 17–18",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO new facilities are open to the public from this weekend?",
-      "select": 2,
-      "numbers": [
-       17,
-       18
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "outdoor gym equipment"
-       },
-       {
-        "key": "B",
-        "text": "community orchard"
-       },
-       {
-        "key": "C",
-        "text": "skateboard park"
-       },
-       {
-        "key": "D",
-        "text": "outdoor chess tables"
-       },
-       {
-        "key": "E",
-        "text": "cycle hire hub"
-       }
-      ],
-      "answer": [
-       "A",
-       "B"
-      ],
-      "ref": "p2-07",
-      "explanation": "Naomi mentions that the outdoor gym equipment (A) and community orchard (B) are ready. The skateboard park (C) was delayed, chess tables (D) are under construction, and the cycle hub (E) opens next spring.",
-      "questions": []
-     },
-     {
-      "id": "g2-3",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 19–20",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO volunteer roles are currently needed for the summer events?",
-      "select": 2,
-      "numbers": [
-       19,
-       20
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "setting up stalls"
-       },
-       {
-        "key": "B",
-        "text": "managing event parking"
-       },
-       {
-        "key": "C",
-        "text": "leading guided tree tours"
-       },
-       {
-        "key": "D",
-        "text": "selling tickets at the gate"
-       },
-       {
-        "key": "E",
-        "text": "post-event clean-up duties"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p2-08",
-      "explanation": "Volunteers are urgently needed to manage parking (B) and sell tickets (D). Setting up stalls (A) already has enough helpers, clean-up (E) is done by staff, and guided tours (C) are done by experts.",
-      "questions": []
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Charlotte and Edward, are discussing their research project on food waste reduction in British supermarkets.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-1/part3-990E6S0CnpnjvvoogbjUV7euJVdn5k.mp3",
-     "duration": 322.43,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 27.83,
-      "p3-01": 34.1,
-      "p3-02": 40.95,
-      "p3-03": 53.38,
-      "p3-04": 63.95,
-      "p3-05": 74.65,
-      "p3-06": 82.48,
-      "p3-07": 94.78,
-      "p3-08": 103.7,
-      "p3-09": 111.85,
-      "p3-10": 123.05,
-      "p3-11": 131.3,
-      "p3-12": 136.32,
-      "p3-13": 146.57,
-      "p3-n3": 153.2,
-      "p3-n4": 171.72,
-      "p3-14": 177.8,
-      "p3-15": 184.65,
-      "p3-16": 191.95,
-      "p3-17": 202.15,
-      "p3-18": 213.42,
-      "p3-19": 222.22,
-      "p3-20": 229.05,
-      "p3-21": 240.37,
-      "p3-22": 248.35,
-      "p3-23": 256.7,
-      "p3-24": 264.65,
-      "p3-25": 273.13,
-      "p3-26": 281.68,
-      "p3-27": 289.65,
-      "p3-28": 295.35,
-      "p3-n5": 302.53
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 21–24",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 21,
-        "prompt": "What main reason made Charlotte and Edward choose supermarket food waste for their project?",
-        "options": [
-         {
-          "key": "A",
-          "text": "The financial impact on major retailers"
-         },
-         {
-          "key": "B",
-          "text": "The rapid developments in supermarket practices"
-         },
-         {
-          "key": "C",
-          "text": "The strict government regulations introduced recently"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-03",
-        "explanation": "Charlotte states that the main factor prompting them to choose the topic was 'how rapidly retailer strategies have evolved', which Edward confirms."
-       },
-       {
-        "number": 22,
-        "prompt": "What feature of FreshMarket's inventory system surprised Edward the most?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Its ability to forecast daily customer numbers"
-         },
-         {
-          "key": "B",
-          "text": "Its automated alerts for upcoming expiry dates"
-         },
-         {
-          "key": "C",
-          "text": "Its reduction in the total staff hours required"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-06",
-        "explanation": "Edward states that what really shocked him was 'how accurately it predicts daily store footfall', where footfall refers to daily customer numbers."
-       },
-       {
-        "number": 23,
-        "prompt": "What did the store manager report about discounted items near their expiry date?",
-        "options": [
-         {
-          "key": "A",
-          "text": "They harm the supermarket's brand reputation."
-         },
-         {
-          "key": "B",
-          "text": "They tend to be overlooked by most shoppers."
-         },
-         {
-          "key": "C",
-          "text": "They sell extremely quickly due to price consciousness."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-09",
-        "explanation": "Charlotte notes that the manager said shoppers actively seek out yellow stickers due to rising costs, 'so they sell out almost instantly'."
-       },
-       {
-        "number": 24,
-        "prompt": "What do the students decide to focus on in their introductory presentation?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Supermarket partnerships with local charities"
-         },
-         {
-          "key": "B",
-          "text": "Supply chain management up to farm level"
-         },
-         {
-          "key": "C",
-          "text": "Consumer behavior regarding food waste at home"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-12",
-        "explanation": "Edward suggests focusing on 'the role of supply chain logistics in minimizing farm-level surplus', which Charlotte agrees provides an original angle."
-       }
-      ]
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 25–30",
-      "instructions": "What comment do the students make about each of the following supermarket initiatives? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
-      "optionsTitle": "Comments",
-      "options": [
-       {
-        "key": "A",
-        "text": "Led to customer confusion"
-       },
-       {
-        "key": "B",
-        "text": "Resulted in high transport costs"
-       },
-       {
-        "key": "C",
-        "text": "Demanded extra staff time"
-       },
-       {
-        "key": "D",
-        "text": "Prompted an instant rise in sales"
-       },
-       {
-        "key": "E",
-        "text": "Improved employee confidence"
-       },
-       {
-        "key": "F",
-        "text": "Required high initial investment"
-       },
-       {
-        "key": "G",
-        "text": "Received negative public feedback"
-       },
-       {
-        "key": "H",
-        "text": "Reduced store operating hours"
-       }
-      ],
-      "questions": [
-       {
-        "number": 25,
-        "prompt": "'Wonky Veg' box scheme",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-16",
-        "explanation": "Edward points out that 'transport costs for sorting and repackaging these items turned out to be far higher than expected'."
-       },
-       {
-        "number": 26,
-        "prompt": "Dynamic pricing algorithm",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-18",
-        "explanation": "Edward highlights that stores reported an 'immediate increase in sales', which Charlotte summarizes as an 'instant rise in sales'."
-       },
-       {
-        "number": 27,
-        "prompt": "Community fridge donations",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-20",
-        "explanation": "Edward mentions that organizing pickups 'required unexpected effort from store staff', which Charlotte notes as demanding extra staff time."
-       },
-       {
-        "number": 28,
-        "prompt": "Removing 'Best Before' dates",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-22",
-        "explanation": "Edward states that this led to 'a lot of customer confusion at first', which Charlotte confirms as creating uncertainty among shoppers."
-       },
-       {
-        "number": 29,
-        "prompt": "Anaerobic digestion programme",
-        "answer": [
-         "F"
-        ],
-        "ref": "p3-24",
-        "explanation": "Edward mentions that setting up facilities requires 'enormous upfront capital expenditure', matching 'high initial investment'."
-       },
-       {
-        "number": 30,
-        "prompt": "Staff training workshops",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-26",
-        "explanation": "Edward notes employees felt 'much more confident', and Charlotte confirms it 'boosted employee confidence'."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture about the history and origins of the ancient Olympic Games in Greece.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-1/part4-gcsW0PvrBmjLciI3LFsVEpsDlEdh8x.mp3",
-     "duration": 398.79,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.5,
-      "p4-01": 41.58,
-      "p4-02": 83.93,
-      "p4-03": 120.73,
-      "p4-04": 156.59,
-      "p4-05": 189.72,
-      "p4-06": 220.93,
-      "p4-07": 253.97,
-      "p4-08": 283.16,
-      "p4-09": 314.65,
-      "p4-10": 347.28,
-      "p4-n3": 384.02
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "The Origins of the Ancient Olympic Games",
-      "lines": [
-       "## Religious Context and Timing",
-       "The games were held primarily to honour the god {31}.",
-       "The first recorded Olympic Games took place in the year {32} BC.",
-       "A sacred truce was declared to ensure the {33} of competitors and spectators travelling to Olympia.",
-       "## Events and Participants",
-       "At the height of the festival, the games lasted for {34} days.",
-       "The first Olympic champion worked as a {35}.",
-       "Athletes rubbed their bodies with {36} before taking part in events.",
-       "## Prizes and Rewards",
-       "Winners were presented with a wreath made from an {37} tree.",
-       "Cities often paid for a {38} to be made of a victorious athlete.",
-       "## Decline of the Games",
-       "Women competed in a separate festival named after the goddess {39}.",
-       "The ancient games were banned by a Roman emperor who favoured {40}."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "Zeus"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer states that while various gods were honoured across Greece, this specific festival was dedicated exclusively to Zeus."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "776"
-        ],
-        "ref": "p4-02",
-        "spokenDifferently": true,
-        "explanation": "The lecturer confirms that official record-keeping begins in the year seven hundred and seventy-six (776) BC."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "safety"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker mentions that the main purpose of the truce was to guarantee safety for travellers journeying to Olympia."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "5",
-         "five"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer notes that while the festival initially lasted just a single day, at its peak it expanded to five days."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "cook"
-        ],
-        "ref": "p4-05",
-        "explanation": "The speaker clarifies that the winner, Coroebus, was not a professional athlete or nobleman, but worked as a cook."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "oil"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer explains that participants covered their skin in oil, ruling out mud which was only a common misconception."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "olive"
-        ],
-        "ref": "p4-07",
-        "explanation": "The speaker mentions that winners received a wreath made from the foliage of an olive tree."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "statue"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer states that city councils or wealthy patrons frequently commissioned a statue of the champion."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "Hera"
-        ],
-        "ref": "p4-09",
-        "explanation": "The speaker notes that married women had their own sporting event dedicated to the goddess Hera."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "Christianity"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer explains that Emperor Theodosius abolished the games following his conversion to Christianity, aiming to end pagan rituals."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-28",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-28-2",
