@@ -1602,6 +1602,1656 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2026-12-30-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 30 December 2026",
+  "summary": "Apartment Repair Request · Orientation Talk at Whispering Pines Nature Reserve · Seminar on Social Media for Small Charities · Ant Colony Organization",
+  "questionCount": 40,
+  "durationMinutes": 25,
+  "durationLabel": "About 23 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1C",
+   "2A",
+   "3B",
+   "4A"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2026-12-30-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a tenant and a property manager about arranging repairs to an apartment. First, you have some time to look at questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 7.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Good morning, Highfield Property Management. Jordan speaking. How can I help you today?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Hello, Jordan. I'm calling to report a couple of maintenance issues in my rental apartment.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Sure thing, I can log a service request for you right now. Could I start with your full name, please?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Yes, it's Lindsay Whitaker. That's W-H-I-T-A-K-E-R.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Thanks, Lindsay. And what's your current address?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "I'm in building four at ninety-two Elmwood Street, apartment three-fourteen. Actually, wait, sorry, that was my previous unit-I moved into apartment five-twenty last month.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Got it, unit five-twenty. And could I confirm your zip code?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Sure, it's 0-7-4-1-8.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Thank you. What's the best cell phone number to reach you on?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "You can reach me at 5-5-5, 0-1-6-3.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Perfect. Now, could you describe what needs to be fixed?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Well, the biggest issue is in the kitchen. The refrigerator was making a buzzing sound last week, but yesterday the disposal unit under the sink completely stopped working.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Understood, garbage disposal unit. Anything else in the kitchen or elsewhere?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Yes, in the bathroom. The water won't drain properly in the shower. I thought the pipe was loose, but it seems there's a stubborn blockage.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Okay, shower blockage recorded. Is there anything else?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "There's also a broken handle on the balcony door, but that's not urgent. The lock works fine.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Good to know. We can send a technician out early next week. Would Monday, October fourteenth work for you?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "I'll be out of town that day. Could we do the sixteenth instead?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Wednesday the sixteenth works great. Let's schedule it then.",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 8 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Now, regarding the technician's arrival time on Wednesday, we have slots in the morning, afternoon, or evening. Which do you prefer?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Morning would be best. I work from home until noon, but after that I have to run errands downtown, so I won't be around in the afternoon.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Sure, I'll put you down for nine to eleven in the morning. And how will the technician access the apartment?",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Since I'll be in meetings, I won't be able to open the door myself. Should I leave a key under the mat, or with building security?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "Company policy doesn't allow keys under mats. Leaving it with the concierge desk in the main lobby is the safest way.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "Great, I'll hand the spare key to the concierge the night before.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "One last thing: our standard call-out deposit is twenty dollars, but since these are regular maintenance issues covered by the building lease, you don't need to pay that. If you request a weekend call-out, there's a fifty-dollar surcharge, but since it's a Wednesday, the entire repair visit is completely free.",
+       "voice": "am_liam"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Lindsay",
+       "gender": "female",
+       "text": "That's wonderful news! Thanks so much for your help, Jordan.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Jordan",
+       "gender": "male",
+       "text": "You're very welcome, Lindsay. Have a good day!",
+       "voice": "am_liam"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a park ranger called Taylor giving an introductory talk to visitors at Whispering Pines Nature Reserve. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Good morning, everyone, and welcome to Whispering Pines Nature Reserve. My name is Taylor, and I am the lead interpretive ranger on duty today. Before you set off exploring our trails, I want to give you a quick briefing so you can make the most of your visit.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "First off, a brief bit of history about the reserve. Many visitors assume the land was originally set aside as a timber plantation or donated by a local mining magnate, but it actually served as a commercial apple orchard until the late nineteen seventies. After that operation closed down, the regional conservation trust stepped in to restore the native pine ecosystem.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "You will be glad to know that general entry to the park is completely free, though we do charge five dollars for overnight backcountry camping permits. If you plan to leave a vehicle in our paved parking lot, the daily parking fee is twelve dollars, which helps fund our trail maintenance crews, whereas the shuttle bus from downtown costs only three dollars.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Now, regarding wildlife safety, this is black bear habitat, so please take care with food items. While some older guidebooks suggest hanging packs from tree limbs or carrying noisemakers, park policy now requires everyone to store all snacks and scented trash inside the steel lockboxes placed at every trailhead. Do not leave anything inside a locked car trunk either, as bears can easily smell it.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Finally, before you head out, I strongly recommend stopping by the visitor center desk to pick up a paper trail guide. While our mobile app has useful offline maps, cell phone coverage is nonexistent across most of the valley floor, so you cannot rely on digital devices if you get turned around.",
+       "voice": "af_aoede"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Now, let me say a few words about the specific highlights and facilities around the grounds so you can plan your day.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "First, the Lookout Tower is one of our most popular destinations for panoramic views. However, winter storms caused structural issues, so the observation deck is closed for repairs until next month, though you can still hike up to its base.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Next up is Beaver Pond, located along the southern boundary. If you are hoping to view our resident beaver colony, you must be accompanied by an official ranger on a scheduled tour, as unguided access is restricted to protect their sensitive dams.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Then we have the Cedar Creek Bridge. This is an easy twenty-minute stroll from here, and because the path is paved and completely level, it is fully wheelchair accessible for visitors of all mobility levels.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Further out is the Falcon Ridge Trail, which ascends the western bluffs. Because this route passes through loose shale and features sheer drops along the cliff edge, sturdy hiking boots are mandatory for anyone attempting it.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-11",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "If you are interested in photography, make sure to visit the Wildflower Meadow. To catch the blossoms open and see the rare blue butterflies at their most active, the ideal viewing period is late afternoon when the sun warms the hillside.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-12",
+       "speaker": "Taylor",
+       "gender": "female",
+       "text": "Finally, we have the historic Logging Cabin near the old rail junction. You are welcome to explore it freely, but please be aware that the interior displays are completely unlit, so bringing a flashlight is strongly advised if you want to inspect the artifacts.",
+       "voice": "af_aoede"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Ryan and Tiffany, discussing a seminar project on the use of social media by small charities. First, you have some time to look at questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Hey Ryan, have you had a chance to review the notes for our seminar presentation on small charities and social media?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "Yeah, I was looking over the background research last night. I was surprised by how much time small non-profits spend on digital campaigns. I thought their main hurdle would be a lack of technical knowledge, but most staff actually adapt quickly.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "That's true. And while creating content takes work, the real issue seems to be finding enough staff to manage accounts daily, since most operate with tiny teams.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "Right, limited personnel really restricts their outreach compared to funding or software skills.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Now, about our target audience analysis. Should we focus on general community volunteers, or local corporate sponsors who might donate funds?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "Well, corporate partners are great for long-term growth, but for this presentation, focusing on individual monthly donors will give us much clearer data to analyze.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Agreed. Let's make individual supporters the primary focus of our case study.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "Great. What about the case study of the Green Earth Initiative campaign from last year?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Their video post went viral on Instagram, which brought in a lot of one-time clicks. But what really made it successful was how effectively it drove long-term engagement on their website blog.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "Exactly. The immediate increase in followers was nice, but the sustained traffic to their main platform was the real achievement.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Next, we need to choose which analytical tool to recommend to small organizations.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "I initially thought about suggesting MetricPro because of its complex reporting features, but it's way too expensive for small budgets.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "And DataFlow has a steep learning curve. I think InsightHub is best because its user-friendly dashboard allows beginners to track metrics easily without special training.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "I agree. InsightHub is definitely the most practical option.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Finally, how should we structure the opening five minutes of our presentation?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "We could start with recent statistical graphs, or maybe replay a snippet of a successful charity video clip.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Videos are engaging, but sharing a personal story from a local charity founder will establish an emotional connection with the audience right away.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "That's a strong idea. Let's start with that personal account.",
+       "voice": "am_eric"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "Now, let's go over the division of tasks for preparing the seminar materials.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Sure. First, who's going to handle the slide presentation deck?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "I can take care of designing the slides. I'll make sure to double-check all the spelling and formatting so there aren't any typos on screen.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Great, accurate text formatting is super important for visual slides. What about the audience feedback form?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "I was thinking of drafting the questions, but I want to make sure it doesn't take up too much paper or take long to fill out. It needs to be brief and concise so attendees complete it quickly.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "I can draft that form keeping it very short. Next is the summary handout for classmates.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "I'll write the handout. I want to include extra links and sources so people can do further independent reading after our session.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "That's a good idea-providing additional reading material will make the handout really useful. Then we have the video clip selection.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "I've already bookmarked several examples, but I need to make sure the clip we choose is suitable for an international audience and doesn't use localized slang.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Definitely, cultural appropriateness is essential. Lastly, what about the interactive Q&A session at the end?",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "We should prepare a few prompt questions in advance just in case the audience is hesitant to ask questions right away.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Tiffany",
+       "gender": "female",
+       "text": "Good point. Having backup prompts will encourage audience participation if things quiet down. I'll write those out.",
+       "voice": "af_sarah"
+      },
+      {
+       "id": "p3-31",
+       "speaker": "Ryan",
+       "gender": "male",
+       "text": "Awesome. Sounds like our seminar plan is totally finalized!",
+       "voice": "am_eric"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture about ant colony organization. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. Today we will be examining how ant colonies manage complex social tasks without a central coordinator. While people often assume the queen ant commands the worker ants, her role is actually strictly related to reproduction. Instead, task allocation relies entirely on decentralized interactions. One key mechanism workers use to assess colony needs is chemical signaling. As ants move around, they deposit pheromones that communicate information. However, recent research shows that the most vital indicator of job assignment is the frequency of contact between individuals rather than the density of chemical trails left on the ground.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "When two ants meet, they touch each other with their antennae to exchange information about their current activities. Researchers previously thought that visual cues like body size determined worker roles, but experimenters proved that physical touch is the primary trigger for switching tasks. Through brief antennal taps, an ant can detect chemical compounds on another's shell that reveal how recently that worker was engaged in foraging or nest maintenance. If a worker encounters many successful foragers within a short period, it infers that food is plentiful and may switch to internal nest duties.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "The physical structure of the nest also heavily influences how work is organized. Ants construct intricate underground networks consisting of chambers connected by narrow tunnels. Rather than keeping all resources in a central depot, colonies maintain specific storage areas distributed throughout the nest structure. This decentralized design prevents bottlenecks and allows workers to access supplies quickly. Furthermore, the temperature inside these chambers is carefully regulated by workers moving soil and altering entrance sizes, creating optimal microclimates for developing larvae.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Division of labor in ant societies is not fixed for life; rather, it changes as ants age, a phenomenon known as temporal polyethism. Younger worker ants typically remain inside the nest to care for the brood and clean the chambers, activities that carry low risk. As workers grow older, they transition to tasks outside the nest, such as defense and resource collection. However, environmental stress can reverse this progression. If a sudden flood destroys part of the nest, older foragers will immediately return to structural repair, while younger ants may be recruited to assist with defense.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Foraging behavior is particularly efficient. When an ant discovers a food source, it returns to the nest while laying a pheromone trail. Other ants follow this trail to the food, reinforcing it on their return journey. Interestingly, ants choose paths not just based on distance, but also on the level of safety along the route. If a short path is exposed to predators, the colony will collectively prefer a longer, sheltered path. As the food source becomes depleted, fewer ants deposit chemical signals, causing the trail to fade naturally without requiring explicit instructions.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Another crucial aspect of ant organization is task flexible recruitment. When a large food item is discovered that cannot be moved by a single ant, the discoverer uses direct physical interactions to recruit assistance. It returns to the nest and performs a specific running pattern, colliding with nearby nestmates to alert them. This physical contact acts as an urgent summons. Interestingly, ants do not recruit a fixed number of helpers; instead, the number of responding workers corresponds directly to the weight of the object, ensuring efficient allocation of labor.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In addition to food gathering, nest sanitation is critical for colony survival. Waste management is handled by specialized workers termed refuse workers. These ants collect debris, discarded food fragments, and deceased nestmates, carrying them to designated refuse piles outside the main living areas. Interestingly, while older ants are usually assigned high-risk duties outside, sanitation workers are often isolated from the rest of the colony to prevent the spread of harmful bacteria and fungal spores, demonstrating a sophisticated form of quarantine.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Nest defence also exhibits sophisticated organization. Many species deploy soldier ants with enlarged jaws specialized for combat. However, physical aggression is not always the first line of defense. In many cases, colonies rely on alarm pheromones released by sentries positioned near entrances. When an intruder is detected, sentries release volatile compounds that trigger immediate defensive behavior in nearby workers. Rather than attacking blindly, workers respond according to the concentration of the signal, gathering near entrances if the concentration is low, but evacuating vulnerable larvae if the signal is intense.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Colony reproduction and expansion present another organizational challenge. During certain seasons, colonies produce winged reproductive males and females that leave the nest for mating flights. Once mated, young queens shed their wings and search for suitable sites to establish new colonies. A critical factor in site selection is moisture level, as desiccation is the leading cause of mortality for founding queens. Young queens will dig small burrows in damp soil and seal themselves inside, surviving on energy reserves stored in their flight muscles until the first generation of workers emerges.",
+       "voice": "am_fenrir"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To conclude, ant colonies demonstrate that complex social structures do not require centralized leadership or high individual intelligence. Simple behavioral rules, localized interactions, and feedback loops allow thousands of individuals to function as a unified superorganism. By studying these self-organizing systems, scientists and engineers are developing algorithms for managing robotic swarms and optimizing human logistical networks. Understanding ant behavior offers valuable insights far beyond the domain of biological science.",
+       "voice": "am_fenrir"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A tenant calls a property management office to report maintenance issues in her apartment.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-2/part1-nBrQhgEbR4Z30ykMZ8mfwK42h64M6i.mp3",
+     "duration": 275.27,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 27.15,
+      "p1-01": 32.67,
+      "p1-02": 38.8,
+      "p1-03": 46.15,
+      "p1-04": 52.65,
+      "p1-05": 58.1,
+      "p1-06": 61.65,
+      "p1-07": 74,
+      "p1-08": 78.8,
+      "p1-09": 83.3,
+      "p1-10": 87.43,
+      "p1-11": 93.65,
+      "p1-12": 97.82,
+      "p1-13": 109.8,
+      "p1-14": 115.72,
+      "p1-15": 125.27,
+      "p1-16": 130.05,
+      "p1-17": 137.27,
+      "p1-18": 144.25,
+      "p1-19": 149.45,
+      "p1-n3": 155.45,
+      "p1-n4": 173.55,
+      "p1-20": 179.07,
+      "p1-21": 187.67,
+      "p1-22": 197.75,
+      "p1-23": 204.65,
+      "p1-24": 213.65,
+      "p1-25": 221.7,
+      "p1-26": 226.87,
+      "p1-27": 245.27,
+      "p1-28": 250.37,
+      "p1-n5": 255.42
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–7",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Apartment Maintenance Request Form",
+      "lines": [
+       "Tenant's last name: {1}",
+       "Apartment number: {2}",
+       "Zip code: {3}",
+       "Contact phone number: 555- {4}",
+       "Kitchen problem: broken {5}",
+       "Bathroom problem: a {6} in the shower",
+       "Preferred date of repair: October {7}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Whitaker"
+        ],
+        "ref": "p1-04",
+        "explanation": "Lindsay spells her last name aloud as W-H-I-T-A-K-E-R."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "520",
+         "five-twenty"
+        ],
+        "ref": "p1-06",
+        "explanation": "Lindsay mentions 314 first, but corrects herself, saying she moved into apartment 520 last month."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "07418"
+        ],
+        "ref": "p1-08",
+        "spokenDifferently": true,
+        "explanation": "Lindsay clearly gives her zip code as 07418."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "0163"
+        ],
+        "ref": "p1-10",
+        "spokenDifferently": true,
+        "explanation": "Lindsay states her cell phone number as 555-0163; the prefix 555 is already given."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "disposal"
+        ],
+        "ref": "p1-12",
+        "explanation": "Although the refrigerator made buzzing sounds, she states that the disposal unit under the sink completely stopped working."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "blockage"
+        ],
+        "ref": "p1-14",
+        "explanation": "She thought the pipe was loose, but explains that the problem is a blockage."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "16th",
+         "16",
+         "sixteenth"
+        ],
+        "ref": "p1-18",
+        "explanation": "Jordan suggests the 14th, but Lindsay says she will be away and asks for the 16th, which Jordan confirms."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 8–10",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 8,
+        "prompt": "What time of day will the technician visit?",
+        "options": [
+         {
+          "key": "A",
+          "text": "in the morning"
+         },
+         {
+          "key": "B",
+          "text": "in the afternoon"
+         },
+         {
+          "key": "C",
+          "text": "in the evening"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p1-21",
+        "explanation": "Lindsay explains that she will be running errands downtown in the afternoon, so the morning is best before she finishes working at noon."
+       },
+       {
+        "number": 9,
+        "prompt": "Where will the spare key be left for the technician?",
+        "options": [
+         {
+          "key": "A",
+          "text": "under the doormat"
+         },
+         {
+          "key": "B",
+          "text": "with building security"
+         },
+         {
+          "key": "C",
+          "text": "at the concierge desk"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p1-25",
+        "explanation": "Jordan advises that leaving it with the concierge desk is the safest option according to company policy, and Lindsay confirms she will do that."
+       },
+       {
+        "number": 10,
+        "prompt": "How much will Lindsay pay for the repair visit?",
+        "options": [
+         {
+          "key": "A",
+          "text": "nothing"
+         },
+         {
+          "key": "B",
+          "text": "$20"
+         },
+         {
+          "key": "C",
+          "text": "$50"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p1-26",
+        "explanation": "Jordan mentions a $20 standard call-out deposit and a $50 weekend fee, but explains that because it is regular maintenance on a Wednesday, the visit is completely free."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A talk by a park ranger welcoming visitors to a nature reserve in Oregon.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-2/part2-B04LGPNUDjM2xijJVuiNzUGmHET6tK.mp3",
+     "duration": 300.11,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 27.28,
+      "p2-01": 33.25,
+      "p2-02": 51.47,
+      "p2-03": 78.05,
+      "p2-04": 101.07,
+      "p2-05": 128.92,
+      "p2-n3": 150.98,
+      "p2-n4": 168.89,
+      "p2-06": 174.79,
+      "p2-07": 182.36,
+      "p2-08": 198.88,
+      "p2-09": 215.97,
+      "p2-10": 229.77,
+      "p2-11": 244.62,
+      "p2-12": 261.09,
+      "p2-n5": 280.33
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–14",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "Before becoming a nature reserve, the land was used as",
+        "options": [
+         {
+          "key": "A",
+          "text": "a timber plantation."
+         },
+         {
+          "key": "B",
+          "text": "an apple orchard."
+         },
+         {
+          "key": "C",
+          "text": "a mining site."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-02",
+        "explanation": "Taylor states that although people assume it was a timber plantation or linked to a mining magnate, it 'actually served as a commercial apple orchard until the late nineteen seventies'."
+       },
+       {
+        "number": 12,
+        "prompt": "What is the current charge for parking a vehicle for the day?",
+        "options": [
+         {
+          "key": "A",
+          "text": "$3"
+         },
+         {
+          "key": "B",
+          "text": "$5"
+         },
+         {
+          "key": "C",
+          "text": "$12"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-03",
+        "explanation": "Taylor mentions the shuttle is $3 and a camping permit is $5, but 'the daily parking fee is twelve dollars'."
+       },
+       {
+        "number": 13,
+        "prompt": "To prevent encounters with bears, visitors are required to",
+        "options": [
+         {
+          "key": "A",
+          "text": "carry noisemakers while walking."
+         },
+         {
+          "key": "B",
+          "text": "place all food inside steel lockboxes."
+         },
+         {
+          "key": "C",
+          "text": "store supplies inside their car trunks."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-04",
+        "explanation": "Taylor notes that guidebooks suggest noisemakers, and warns against using car trunks, stating 'park policy now requires everyone to store all snacks and scented trash inside the steel lockboxes'."
+       },
+       {
+        "number": 14,
+        "prompt": "Why does Taylor recommend taking a paper trail guide?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Cell phone service is unavailable in most of the reserve."
+         },
+         {
+          "key": "B",
+          "text": "The mobile app contains outdated map details."
+         },
+         {
+          "key": "C",
+          "text": "Paper guides include information about special wildlife sightings."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-05",
+        "explanation": "Taylor explains that 'cell phone coverage is nonexistent across most of the valley floor, so you cannot rely on digital devices'."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What comment does the ranger make about each of the following locations? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "It is best visited later in the day."
+       },
+       {
+        "key": "B",
+        "text": "A guided group is required to enter."
+       },
+       {
+        "key": "C",
+        "text": "It is temporarily shut to the public."
+       },
+       {
+        "key": "D",
+        "text": "It is suitable for wheelchair users."
+       },
+       {
+        "key": "E",
+        "text": "Specialist footwear is required."
+       },
+       {
+        "key": "F",
+        "text": "Visitors need to carry a light source."
+       },
+       {
+        "key": "G",
+        "text": "A prior reservation must be booked online."
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Lookout Tower",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-07",
+        "explanation": "Taylor explains that 'the observation deck is closed for repairs until next month'."
+       },
+       {
+        "number": 16,
+        "prompt": "Beaver Pond",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-08",
+        "explanation": "Taylor says 'you must be accompanied by an official ranger on a scheduled tour, as unguided access is restricted'."
+       },
+       {
+        "number": 17,
+        "prompt": "Cedar Creek Bridge",
+        "answer": [
+         "D"
+        ],
+        "ref": "p2-09",
+        "explanation": "Taylor notes that because it is paved and flat, 'it is fully wheelchair accessible for visitors of all mobility levels'."
+       },
+       {
+        "number": 18,
+        "prompt": "Falcon Ridge Trail",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-10",
+        "explanation": "Taylor warns of sheer cliffs and shale, stating that 'sturdy hiking boots are mandatory for anyone attempting it'."
+       },
+       {
+        "number": 19,
+        "prompt": "Wildflower Meadow",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-11",
+        "explanation": "Taylor says that 'the ideal viewing period is late afternoon when the sun warms the hillside'."
+       },
+       {
+        "number": 20,
+        "prompt": "Logging Cabin",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-12",
+        "explanation": "Taylor points out that displays are unlit, so 'bringing a flashlight is strongly advised'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Ryan and Tiffany, are discussing their upcoming group seminar on how small charities use social media.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-2/part3-3QV0xtARi0PiImzqfK9ysfHtxloK8i.mp3",
+     "duration": 344.74,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 29.13,
+      "p3-01": 35.48,
+      "p3-02": 44.1,
+      "p3-03": 59.89,
+      "p3-04": 71.39,
+      "p3-05": 77.82,
+      "p3-06": 88.69,
+      "p3-07": 99.12,
+      "p3-08": 105.54,
+      "p3-09": 111.14,
+      "p3-10": 124.56,
+      "p3-11": 133.04,
+      "p3-12": 139.96,
+      "p3-13": 148.64,
+      "p3-14": 160.94,
+      "p3-15": 165.86,
+      "p3-16": 171.84,
+      "p3-17": 179.26,
+      "p3-18": 189.96,
+      "p3-n3": 195.81,
+      "p3-n4": 214.21,
+      "p3-19": 220.24,
+      "p3-20": 225.81,
+      "p3-21": 231.34,
+      "p3-22": 239.64,
+      "p3-23": 247.94,
+      "p3-24": 258.99,
+      "p3-25": 266.24,
+      "p3-26": 274.29,
+      "p3-27": 283.76,
+      "p3-28": 293.36,
+      "p3-29": 302.07,
+      "p3-30": 309.84,
+      "p3-31": 318.69,
+      "p3-n5": 324.84
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–25",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What do Ryan and Tiffany agree is the biggest challenge for small charities using social media?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Lack of financial resources for paid advertising"
+         },
+         {
+          "key": "B",
+          "text": "Shortage of dedicated staff members"
+         },
+         {
+          "key": "C",
+          "text": "Difficulty in learning new technical tools"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-03",
+        "explanation": "Tiffany highlights that 'finding enough staff to manage accounts daily' is the real issue, and Ryan confirms that 'limited personnel really restricts their outreach'."
+       },
+       {
+        "number": 22,
+        "prompt": "Which group of people have they decided to focus on for their seminar analysis?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Corporate sponsors"
+         },
+         {
+          "key": "B",
+          "text": "Individual monthly donors"
+         },
+         {
+          "key": "C",
+          "text": "Community volunteers"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-06",
+        "explanation": "Ryan suggests focusing on 'individual monthly donors' because it gives clearer data, and Tiffany agrees to make 'individual supporters the primary focus'."
+       },
+       {
+        "number": 23,
+        "prompt": "According to the students, what was the main success of the Green Earth Initiative campaign?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It increased long-term traffic to their blog."
+         },
+         {
+          "key": "B",
+          "text": "It resulted in a sudden rise in social media followers."
+         },
+         {
+          "key": "C",
+          "text": "It produced a video that went viral across multiple platforms."
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-08",
+        "explanation": "Tiffany mentions that 'what really made it successful was how effectively it drove long-term engagement on their website blog', which Ryan confirms."
+       },
+       {
+        "number": 24,
+        "prompt": "Why do the students recommend the tool InsightHub?",
+        "options": [
+         {
+          "key": "A",
+          "text": "It provides the most detailed statistical reports."
+         },
+         {
+          "key": "B",
+          "text": "It is available at a low annual cost."
+         },
+         {
+          "key": "C",
+          "text": "It has an accessible interface for non-experts."
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-13",
+        "explanation": "Tiffany states InsightHub is best because 'its user-friendly dashboard allows beginners to track metrics easily without special training'."
+       },
+       {
+        "number": 25,
+        "prompt": "How do they decide to begin their presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By showing statistical graphs"
+         },
+         {
+          "key": "B",
+          "text": "By playing a short charity video clip"
+         },
+         {
+          "key": "C",
+          "text": "By sharing an individual's personal experience"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-17",
+        "explanation": "Tiffany suggests 'sharing a personal story from a local charity founder', which Ryan agrees is the best way to start."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 26–30",
+      "instructions": "What comment do the students make about each of the following seminar materials? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "It must be brief and quick to complete."
+       },
+       {
+        "key": "B",
+        "text": "It needs to include extra reading links."
+       },
+       {
+        "key": "C",
+        "text": "It should be checked carefully for spelling errors."
+       },
+       {
+        "key": "D",
+        "text": "It requires high-quality graphic images."
+       },
+       {
+        "key": "E",
+        "text": "It must be culturally appropriate for everyone."
+       },
+       {
+        "key": "F",
+        "text": "It should help encourage audience participation."
+       },
+       {
+        "key": "G",
+        "text": "It must be printed in color."
+       }
+      ],
+      "questions": [
+       {
+        "number": 26,
+        "prompt": "Slide presentation deck",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-21",
+        "explanation": "Ryan says he will 'double-check all the spelling and formatting so there aren't any typos on screen', matching option C."
+       },
+       {
+        "number": 27,
+        "prompt": "Audience feedback form",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-23",
+        "explanation": "Ryan notes it 'needs to be brief and concise so attendees complete it quickly', matching option A."
+       },
+       {
+        "number": 28,
+        "prompt": "Summary handout",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-25",
+        "explanation": "Tiffany mentions that 'providing additional reading material will make the handout really useful', matching option B."
+       },
+       {
+        "number": 29,
+        "prompt": "Video clip selection",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-27",
+        "explanation": "Tiffany says 'cultural appropriateness is essential' after Ryan notes the clip must be suitable for an international audience, matching option E."
+       },
+       {
+        "number": 30,
+        "prompt": "Interactive Q&A session",
+        "answer": [
+         "F"
+        ],
+        "ref": "p3-30",
+        "explanation": "Tiffany says 'backup prompts will encourage audience participation', matching option F."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture on how ants organize their colonies and distribute tasks.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-30-2/part4-nxQ87sY23LTDrrBu39PbY1opYsHu16.mp3",
+     "duration": 479.7,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 34.9,
+      "p4-01": 40.98,
+      "p4-02": 88.72,
+      "p4-03": 130.16,
+      "p4-04": 171.94,
+      "p4-05": 214.29,
+      "p4-06": 255.72,
+      "p4-07": 295.8,
+      "p4-08": 335.21,
+      "p4-09": 381.21,
+      "p4-10": 423.26,
+      "p4-n3": 464.92
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Ant Colony Organization",
+      "lines": [
+       "## Task Allocation",
+       "Workers assess colony needs based on the {31} of contact with other ants.",
+       "Ants use physical {32} via antennae to exchange information.",
+       "## Nest Structure",
+       "Food and supplies are kept in multiple {33} areas throughout the nest.",
+       "## Division of Labor",
+       "Younger ants perform lower-risk tasks inside the nest to protect the {34}.",
+       "## Foraging",
+       "Ants select foraging routes considering both distance and {35}.",
+       "The number of workers recruited to move an object depends on its {36}.",
+       "## Sanitation and Defense",
+       "Refuse workers practice a form of {37} to prevent disease spread.",
+       "The worker response depends on the {38} of the alarm pheromone.",
+       "## Colony Reproduction",
+       "New queens choose nest sites primarily based on soil {39}.",
+       "## Applications",
+       "Research on ant behavior helps engineers create better {40} for robotics and logistics."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "frequency"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker notes that the most vital indicator of job assignment is the frequency of contact between individuals rather than chemical trail density."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "touch"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer mentions that experimenters proved physical touch is the primary trigger for switching tasks when ants meet."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "storage"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker states that colonies maintain specific storage areas distributed throughout the nest structure."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "brood"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker explains that younger worker ants stay inside to care for the brood."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "safety"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer explains that ants choose paths based not just on distance, but also on the level of safety."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "weight"
+        ],
+        "ref": "p4-06",
+        "explanation": "The speaker states that the number of responding workers corresponds directly to the weight of the object."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "quarantine"
+        ],
+        "ref": "p4-07",
+        "explanation": "The speaker mentions that refuse workers are isolated from the rest of the colony, demonstrating a sophisticated form of quarantine."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "concentration"
+        ],
+        "ref": "p4-08",
+        "explanation": "The lecturer points out that workers respond according to the concentration of the chemical signal."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "moisture"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker notes that a critical factor in site selection is the moisture level of the soil."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "algorithms"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer concludes by explaining that scientists and engineers develop algorithms for robotic swarms and logistics inspired by ant systems."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2026-12-30",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2026-12-29-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 29 December 2026",
@@ -4789,1628 +6439,6 @@
    }
   ],
   "daily": "2026-12-29",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-28-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 28 December 2026",
-  "summary": "Booking a venue for a wedding reception · Home-Swap Holiday Club · Hospitality Management Case Study · Wind Turbine Design and Technology",
-  "questionCount": 40,
-  "durationMinutes": 26,
-  "durationLabel": "About 24 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1C",
-   "2A",
-   "3A",
-   "4D"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-28-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a telephone conversation between Trevor Vanderbilt and a hall manager named Brooke, discussing a wedding reception booking. First, you have some time to look at questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 7.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Good morning, Oakridge Events Center. Brooke speaking. How can I help you today?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "Hello Brooke. I'm calling to inquire about renting a hall for a wedding reception next year.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Congratulations! I'd be happy to assist you. May I have your full name first?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "Sure, it's Trevor Vanderbilt. That's V A N D E R B I L T.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Thank you, Mr. Vanderbilt. And what date are you looking at for the reception?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "We originally wanted June tenth, but my partner's family can only make it on June seventeenth.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Let me check our calendar... Yes, June seventeenth is open! What time would you like the event to begin?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "We'd like guests to arrive at five o'clock in the afternoon.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Got it. How many guests are you expecting to host?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "We initially thought about inviting one hundred people, but our final list is ninety.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Great. And which main course option would you prefer for the dinner menu?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "We'd like to serve chicken for the primary main course.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Perfect. Is there a specific centerpiece style you'd like for the guest tables?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "We'd love to have candles as the main centerpiece on each table.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Understood. Lastly, where would you like the evening band to set up inside the room?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "Please place the band near the stage at the front of the hall.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "That works very well with our sound system.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 8 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "Now, regarding the deposit payment, we require a percentage to secure the date.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "Is the deposit refundable if our plans change?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "It is fully refundable if you cancel at least thirty days before the date, but non-refundable after that.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "That sounds fair. What about parking arrangements for our guests?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "We have a private lot behind the center that offers free parking for all your attendees.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "That's great news. Are there any restrictions on decorations we can bring?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "You can use ribbons and floral arrangements freely, but we strictly forbid hanging items with tape on the painted walls.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Trevor",
-       "gender": "male",
-       "text": "Good to know. Thank you for all the help, Brooke!",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Brooke",
-       "gender": "female",
-       "text": "You're very welcome, Trevor. Have a great day!",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a representative called Kelsey giving a presentation about a home-exchange vacation club. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Hello everyone, and welcome to this introductory session on the Maple Holiday Exchange club. When our founder started this program ten years ago, the intention was to help retirees find affordable travel, but we quickly realized that young families and working professionals were actually our most enthusiastic participants, so today our community consists almost entirely of independent remote workers and families looking to explore new regions without huge hotel bills.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Now, you might wonder how we handle membership verification before anyone can list an apartment or house. Some services rely merely on peer reviews, and others demand a personal video interview, but we've found the most secure approach is having every applicant upload a government-issued photo ID along with proof of address like a utility bill. That way, every participant knows their exchange partner has been properly authenticated.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "As for our pricing structure, there are no hidden booking fees per trip, which keeps things straightforward. While a standard individual membership costs one hundred and twenty dollars a year, we currently have a special promotional package where full access to international listings, alongside our domestic directory, is bundled together for ninety-five dollars annually. If you prefer to pay on a monthly schedule, that option is slightly higher at fifteen dollars a month, so the annual bundle is definitely the best deal.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Finally, people often ask what occurs if an emergency forces someone to pull out right before a trip. Rather than penalizing members financially or leaving the other party stranded, our support desk steps in to secure alternative accommodations nearby, paying up to five hundred dollars toward an emergency hotel stay. The person who had to cancel is also permitted to rebook at a future date without losing any membership credits.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Next, let's look at the essential preparation stages you should follow once you've agreed on an exchange with another member. First, regarding the Guest Welcome Guide, we ask that you don't just leave a handwritten note on the kitchen counter. It needs to be uploaded directly to our portal ahead of time so your guests can review details about parking rules, trash collection days, and heating controls before they even set off.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Moving on to Household Valuables, such as family heirlooms, small electronics, or sentimental jewelry. While our community is built on mutual trust, our policy firmly advises storing these items inside a locked closet or a fireproof safe on the premises. You don't need to remove them from your home completely, but keeping them securely inaccessible gives everyone peace of mind.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Next is Pet Care Arrangements if you have cats or dogs staying behind. Some members assume exchange guests will automatically feed their animals, but this must never be assumed. In fact, our club rules strictly require that you obtain explicit written consent in the exchange contract before any guest takes on the duty of watching a pet.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Now, let's talk about Pantry and Refrigerator Supplies. You don't have to clear out every shelf, but you are required to leave adequate space for your guests' groceries. As a courtesy rule across our network, you should ensure there are fresh breakfast basics available for their first morning, such as milk, bread, and coffee.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "When it comes to Home Keys, please do not hide a spare key beneath a flowerpot or a doormat, as that creates an obvious security risk. We insist that all hosts install an exterior push-button lockbox or provide a digital smart-lock code that can be updated after each visitor departs.",
-       "voice": "af_nicole"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Kelsey",
-       "gender": "female",
-       "text": "Finally, consider the Neighborhood Information Sheet. While our central website offers general regional maps, your personal recommendations for local dining, quiet running paths, and grocery stores are invaluable. We suggest tailoring this list specifically to your guests' interests, especially if they have young kids or specific dietary preferences.",
-       "voice": "af_nicole"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two hospitality management students, Valerie and Justin, preparing for a tutorial discussion about a family-run hotel. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Hi Valerie, have you gone through the background notes on the Maple Ridge Inn case study yet?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Yes, Justin. It's fascinating how a small family business expanded so rapidly after opening in Oregon. What surprised you most about their initial problems?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Well, lots of people assume they suffered from poor online reviews early on, but guest satisfaction was actually high. What really caught them off guard was unexpected maintenance costs after purchasing the historic property.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "That's true, the plumbing repairs were massive. And although staff turnover was stable and they secured a bank loan without delay, they struggled because of uneven cash flow across different seasons.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Exactly, summer brought in plenty of revenue, but winter bookings dropped completely. Now, our professor wants us to evaluate the four departments in the business and assign an operational focus to each.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Right, let's start with Front Desk operations. They have computerized reservations, but guests still face long wait times during check-in.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Yes, so that department really needs to introduce automated check-in kiosks to speed things up.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Agreed, upgrading technological tools should be their top priority there.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "What about the Housekeeping department? Some managers wanted to recruit extra temporary staff, but the current employees just aren't following standard protocols consistently.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "You're right, providing formal training programs for the existing crew would solve the cleanliness complaints much better.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "That makes sense. Next is the Food and Beverage team. Their dining room menu hasn't changed in three years, and they're wasting a lot of ingredients.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Definitely. They need to revamp their supply chain contracts so they stop ordering surplus perishable goods.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Good point. Revising supplier agreements will bring their kitchen costs down quickly.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Finally, Marketing. They've spent thousands of dollars advertising in local newspapers, which hardly reaches out-of-state travelers.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Yeah, they should switch entirely to targeted digital campaigns to draw customers from major urban centers.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Exactly, expanding their promotional outreach online is essential.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Now, let's prepare the specific discussion questions for tomorrow's tutorial with Professor Alvarez.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Good idea. The first topic is their recent decision to add an eco-friendly spa center on the property.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Right. Many analysts thought they built it to attract corporate retreat bookings, but the owners actually did it to boost occupancy during the slow midweek period.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "True, and the report shows it did raise midweek bookings by thirty percent, even though local residents rarely use it.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Next, what about the conflict between the founder and his daughter regarding room pricing?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "His daughter wanted dynamic pricing based on real-time market algorithms, while her father insisted on keeping flat seasonal rates to protect their traditional reputation.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Right, he felt loyal returning guests would feel cheated if room prices varied from day to day.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "Then there's the question about employee benefits. The hotel introduced profit-sharing last year.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Yeah, management expected productivity would soar immediately, but the main outcome was actually a marked decline in staff absenteeism.",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "That's significant, because staff sickness had been creating major scheduling headaches before that.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "Lastly, how should the family finance their proposed second branch in Seattle?",
-       "voice": "am_puck"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Valerie",
-       "gender": "female",
-       "text": "They considered taking on private equity partners, but they were terrified of losing operational control. So they chose to reinvest accumulated business reserves instead of taking out another large commercial mortgage.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Justin",
-       "gender": "male",
-       "text": "That's a cautious strategy, but it definitely keeps complete ownership within the family.",
-       "voice": "am_puck"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture about the design and development of modern wind turbines. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Good morning, everyone. Today we will be examining the modern wind turbine and how aerodynamic principles influence its design. Although early windmills were used mainly for pumping water or grinding grain, contemporary turbines are complex electrical generators built to operate efficiently in challenging environments. The single most critical component in capturing wind energy is the rotor. Historically, engineers experimented with several materials for modern rotors, including aluminium and various wood composites. However, modern designs rely heavily on fiberglass because it offers an ideal balance of low weight and exceptional structural flexibility under variable wind loads.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "When looking at the overall design, the shape of the blades is fundamental to performance. Unlike simple flat paddles, turbine blades are shaped as airfoils, very similar to aircraft wings. As wind passes over the curved surface, it creates a differential in pressure. Many people assume that it is the direct push of the wind that drives rotation, but in reality, it is lift that pulls the blade around. Drag is actually a force engineers work hard to minimize, as it resists movement and reduces electrical output.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Another essential structural decision involves the number of blades. You might think that adding four or five blades would yield more energy. However, while extra blades increase heavy torque at low speeds, they create excess air turbulence. Two-bladed designs were tested extensively because they are lighter and cheaper, but they tend to wobble during directional shifts. Consequently, the three-bladed model has become the industry standard because it provides optimal stability while maintaining high efficiency.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "To prevent structural failure during extreme weather events, turbines require automated control mechanisms. When wind speeds become dangerous, the computer system adjusts the angle of the blades-a process known as pitching. If storm conditions worsen further, a secondary safeguard is triggered. While mechanical brakes can be used in emergencies, the main system relies on sensor technology to initiate automatic braking before structural damage occurs.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Now let us move on to the internal mechanical components housed inside the nacelle at the top of the tower. The rotor turns a main shaft, which typically rotates at a relatively low speed of fifteen to twenty revolutions per minute. However, standard grid generators require much faster rotation to function. To bridge this gap, engineers install a gearbox that increases the rotational speed up to over fifteen hundred revolutions per minute.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "The tower itself must support these heavy components while withstanding immense environmental stress. Tall towers allow turbines to reach higher altitudes where wind is stronger and less turbulent. Tubular steel is the standard material for utility-scale turbines. The entire structure is anchored securely to a deep foundation made of reinforced concrete, which absorbs vibrations and prevents tipping.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "To ensure maximum energy capture throughout the day, the orientation of the turbine must change as the wind shifts direction. At the top of the tower, just beneath the nacelle, is the yaw system. Driven by electric motors, the yaw drive rotates the entire housing to face directly into the wind, Guided by continuous data sent from an electronic wind vane mounted on top.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "The operational lifespan of a modern wind turbine is designed to be around twenty years. Over this timeframe, routine maintenance is vital to prevent mechanical failure. Technicians regularly inspect the internal components for friction damage. The gearbox in particular requires continuous lubrication to prevent excessive wear on gears and bearings.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Looking to the future, offshore wind farms are expanding rapidly. Offshore locations offer stronger and more consistent wind patterns than land sites. However, installing fixed foundations in deep ocean waters presents massive logistical and financial challenges. To solve this, marine engineers are developing floating platforms tethered to the seabed by heavy mooring cables.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Finally, environmental impact remains a key consideration in modern turbine engineering. Early public complaints often focused on operational noise, but improved blade design and acoustic insulation inside the nacelle have largely resolved that issue. Today, research focuses primarily on recyclability, ensuring that old turbine blades can be reused rather than sent to landfills at the end of their service life.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man calls a venue coordinator to book a hall for a wedding reception.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-2/part1-mMcnWQfKpeCQ8CXaK9TmUzq8cjnaPN.mp3",
-     "duration": 222.53,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 27.95,
-      "p1-01": 33.48,
-      "p1-02": 39.35,
-      "p1-03": 45.98,
-      "p1-04": 51.78,
-      "p1-05": 57.25,
-      "p1-06": 62.73,
-      "p1-07": 70.13,
-      "p1-08": 77.7,
-      "p1-09": 82.22,
-      "p1-10": 86.15,
-      "p1-11": 92.75,
-      "p1-12": 97.97,
-      "p1-13": 102.05,
-      "p1-14": 107.7,
-      "p1-15": 112.82,
-      "p1-16": 118.92,
-      "p1-17": 123.3,
-      "p1-n3": 128.15,
-      "p1-n4": 146.25,
-      "p1-18": 151.77,
-      "p1-19": 157.92,
-      "p1-20": 161.97,
-      "p1-21": 169.35,
-      "p1-22": 173.95,
-      "p1-23": 180.1,
-      "p1-24": 185.55,
-      "p1-25": 193.97,
-      "p1-26": 197.4,
-      "p1-n5": 202.67
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–7",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Wedding Reception Booking Form",
-      "lines": [
-       "Contact surname: {1}",
-       "Date of event: June {2}",
-       "Start time: {3} p.m.",
-       "Number of guests: {4}",
-       "Main meal choice: {5}",
-       "Table decoration: {6}",
-       "Location of band: near the {7}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Vanderbilt"
-        ],
-        "ref": "p1-04",
-        "explanation": "Trevor provides his surname and spells it out as V-A-N-D-E-R-B-I-L-T."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "17",
-         "17th",
-         "seventeenth"
-        ],
-        "ref": "p1-06",
-        "explanation": "Trevor mentions June 10th first as an initial choice, but clarifies that June 17th is the actual date needed."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "5",
-         "5.00",
-         "5:00",
-         "five"
-        ],
-        "ref": "p1-08",
-        "explanation": "Trevor states that they want guests to arrive at 5 o'clock in the afternoon."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "90",
-         "ninety"
-        ],
-        "ref": "p1-10",
-        "explanation": "Trevor mentions 100 as the initial thought, but confirms the final list is 90."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "chicken"
-        ],
-        "ref": "p1-12",
-        "explanation": "Trevor states they would like to serve chicken for the main meal."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "candles",
-         "candle"
-        ],
-        "ref": "p1-14",
-        "explanation": "Trevor requests candles as the centerpiece style."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "stage"
-        ],
-        "ref": "p1-16",
-        "explanation": "Trevor asks to place the band near the stage."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 8–10",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 8,
-        "prompt": "What is the policy on the venue deposit?",
-        "options": [
-         {
-          "key": "A",
-          "text": "It cannot be refunded under any circumstances."
-         },
-         {
-          "key": "B",
-          "text": "It is fully refundable up to 30 days before the event."
-         },
-         {
-          "key": "C",
-          "text": "It is only partially refundable after booking."
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p1-20",
-        "explanation": "Brooke states the deposit is fully refundable if cancelled at least 30 days prior to the date."
-       },
-       {
-        "number": 9,
-        "prompt": "What parking option is available for guests?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Free parking in a private lot behind the venue"
-         },
-         {
-          "key": "B",
-          "text": "Paid parking on the street nearby"
-         },
-         {
-          "key": "C",
-          "text": "Complimentary valet parking at the front entrance"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p1-22",
-        "explanation": "Brooke mentions a private lot behind the center offering free parking for attendees."
-       },
-       {
-        "number": 10,
-        "prompt": "Which item is prohibited when decorating the hall?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Ribbons"
-         },
-         {
-          "key": "B",
-          "text": "Floral arrangements"
-         },
-         {
-          "key": "C",
-          "text": "Tape on painted walls"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p1-24",
-        "explanation": "Brooke notes that ribbons and flowers are allowed, but tape on painted walls is strictly forbidden."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A talk by a representative explaining how a vacation home-exchange network operates.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-2/part2-LgVUpPzbTpXpcomTHMXc80SCFeyYMi.mp3",
-     "duration": 488.81,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 26.58,
-      "p2-01": 32.55,
-      "p2-02": 82.71,
-      "p2-03": 128.8,
-      "p2-04": 179.8,
-      "p2-n3": 227.19,
-      "p2-n4": 245.09,
-      "p2-05": 250.99,
-      "p2-06": 292.68,
-      "p2-07": 332.57,
-      "p2-08": 369.48,
-      "p2-09": 401.2,
-      "p2-10": 432.19,
-      "p2-n5": 469.03
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–14",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "Who forms the majority of the club's current members?",
-        "options": [
-         {
-          "key": "A",
-          "text": "retired homeowners"
-         },
-         {
-          "key": "B",
-          "text": "working professionals and families"
-         },
-         {
-          "key": "C",
-          "text": "college students on vacation"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-01",
-        "explanation": "Kelsey explains that although the founder originally intended to help retirees, the community today consists almost entirely of remote workers and families."
-       },
-       {
-        "number": 12,
-        "prompt": "What is required to complete the member verification process?",
-        "options": [
-         {
-          "key": "A",
-          "text": "an online video interview"
-         },
-         {
-          "key": "B",
-          "text": "written recommendations from previous guests"
-         },
-         {
-          "key": "C",
-          "text": "official identification and proof of residence"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "She notes that they require applicants to upload a government-issued photo ID and proof of address like a utility bill, rather than peer reviews or video interviews."
-       },
-       {
-        "number": 13,
-        "prompt": "How much is the current promotional annual membership?",
-        "options": [
-         {
-          "key": "A",
-          "text": "$95"
-         },
-         {
-          "key": "B",
-          "text": "$120"
-         },
-         {
-          "key": "C",
-          "text": "$180"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-03",
-        "explanation": "The standard membership is $120, but the promotional bundle combining domestic and international access is currently $95 per year."
-       },
-       {
-        "number": 14,
-        "prompt": "What assistance does the club provide if a host cancels at the last minute?",
-        "options": [
-         {
-          "key": "A",
-          "text": "a cash refund of membership dues"
-         },
-         {
-          "key": "B",
-          "text": "a financial contribution toward local hotel lodging"
-         },
-         {
-          "key": "C",
-          "text": "immediate booking in another member's home"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-04",
-        "explanation": "Kelsey mentions that the support desk covers up to $500 toward an emergency hotel stay nearby for the displaced traveler."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What advice does the speaker give about each of the following preparations? Choose SIX answers from the box and write the correct letter, A–G, next to questions 15–20.",
-      "optionsTitle": "Advice",
-      "options": [
-       {
-        "key": "A",
-        "text": "Submit this via the website prior to the visit."
-       },
-       {
-        "key": "B",
-        "text": "Lock these in a designated secure space in the home."
-       },
-       {
-        "key": "C",
-        "text": "Remove these entirely from the property."
-       },
-       {
-        "key": "D",
-        "text": "Secure formal agreement before asking guests to handle this."
-       },
-       {
-        "key": "E",
-        "text": "Provide essential items for the visitors' arrival."
-       },
-       {
-        "key": "F",
-        "text": "Use a secure digital or coded entry method."
-       },
-       {
-        "key": "G",
-        "text": "Customize recommendations to match the visitors' needs."
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Guest Welcome Guide",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-05",
-        "explanation": "Kelsey states that the guide must be uploaded directly to their portal ahead of time."
-       },
-       {
-        "number": 16,
-        "prompt": "Household Valuables",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-06",
-        "explanation": "She advises keeping valuable items inside a locked closet or a fireproof safe on the premises."
-       },
-       {
-        "number": 17,
-        "prompt": "Pet Care Arrangements",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-07",
-        "explanation": "Hosts must obtain explicit written consent in the contract before a guest looks after an animal."
-       },
-       {
-        "number": 18,
-        "prompt": "Pantry and Refrigerator Supplies",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-08",
-        "explanation": "Hosts should ensure fresh breakfast basics are available for the visitors' first morning."
-       },
-       {
-        "number": 19,
-        "prompt": "Home Keys",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-09",
-        "explanation": "She insists on using an exterior push-button lockbox or a digital smart-lock code."
-       },
-       {
-        "number": 20,
-        "prompt": "Neighborhood Information Sheet",
-        "answer": [
-         "G"
-        ],
-        "ref": "p2-10",
-        "explanation": "She suggests tailoring the neighborhood list specifically to the guests' particular interests."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two students discussing a case study of a family-run hotel for a business tutorial.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-2/part3-ELbWLWV7svV5gCCyFgBnpETLMKfvf3.mp3",
-     "duration": 344.62,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 28.98,
-      "p3-01": 35.2,
-      "p3-02": 41.68,
-      "p3-03": 53.6,
-      "p3-04": 69.24,
-      "p3-05": 81.97,
-      "p3-06": 95.27,
-      "p3-07": 105.14,
-      "p3-08": 112.32,
-      "p3-09": 118.37,
-      "p3-10": 130.44,
-      "p3-11": 138.47,
-      "p3-12": 148.52,
-      "p3-13": 156.32,
-      "p3-14": 162.59,
-      "p3-15": 172.07,
-      "p3-16": 180.24,
-      "p3-n3": 187.09,
-      "p3-n4": 205.54,
-      "p3-17": 211.72,
-      "p3-18": 219.17,
-      "p3-19": 227.29,
-      "p3-20": 238.27,
-      "p3-21": 246.74,
-      "p3-22": 252.94,
-      "p3-23": 265.17,
-      "p3-24": 272.42,
-      "p3-25": 279.57,
-      "p3-26": 289.82,
-      "p3-27": 296.44,
-      "p3-28": 302.34,
-      "p3-29": 317.02,
-      "p3-n5": 324.72
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO challenges did the hotel face during its first year of operation?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Negative customer reviews"
-       },
-       {
-        "key": "B",
-        "text": "High employee turnover"
-       },
-       {
-        "key": "C",
-        "text": "Unanticipated repair expenses"
-       },
-       {
-        "key": "D",
-        "text": "Seasonal income fluctuations"
-       },
-       {
-        "key": "E",
-        "text": "Delays in obtaining financing"
-       }
-      ],
-      "answer": [
-       "C",
-       "D"
-      ],
-      "ref": "p3-04",
-      "explanation": "In line 3, Justin notes that guest satisfaction was high (rejecting A) and mentions unexpected maintenance costs (C). In line 4, Valerie confirms this and rejects B (staff turnover was stable) and E (they secured a bank loan without delay), while confirming uneven cash flow across seasons (D).",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What recommendation do the students agree on for each hotel department? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Recommendations",
-      "options": [
-       {
-        "key": "A",
-        "text": "Upgrading technological tools"
-       },
-       {
-        "key": "B",
-        "text": "Providing formal training programs"
-       },
-       {
-        "key": "C",
-        "text": "Revising supplier agreements"
-       },
-       {
-        "key": "D",
-        "text": "Hiring additional seasonal staff"
-       },
-       {
-        "key": "E",
-        "text": "Expanding promotional outreach"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Front Desk",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-08",
-        "explanation": "Justin suggests automated check-in kiosks to reduce wait times, and Valerie agrees that upgrading technological tools is the priority."
-       },
-       {
-        "number": 24,
-        "prompt": "Housekeeping",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-10",
-        "explanation": "Justin dismisses hiring extra temporary staff (distractor D), pointing out protocols aren't followed, and Valerie agrees that formal training programs are required."
-       },
-       {
-        "number": 25,
-        "prompt": "Food and Beverage",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-13",
-        "explanation": "Valerie mentions wasting surplus goods and changing supply chain contracts, which Justin summarizes as revising supplier agreements."
-       },
-       {
-        "number": 26,
-        "prompt": "Marketing",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-16",
-        "explanation": "Justin proposes targeted digital campaigns instead of local papers, and Valerie confirms expanding their promotional outreach online."
-       }
-      ]
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What was the main reason for constructing the eco-friendly spa center?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To appeal to business conference groups"
-         },
-         {
-          "key": "B",
-          "text": "To increase bookings during the middle of the week"
-         },
-         {
-          "key": "C",
-          "text": "To attract customers living in the surrounding community"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-19",
-        "explanation": "Justin states that while analysts thought it was for corporate retreat bookings (A), the real reason was to boost occupancy during the slow midweek period (B). Valerie adds that local residents rarely use it (C)."
-       },
-       {
-        "number": 28,
-        "prompt": "Why did the founder object to his daughter's pricing plan?",
-        "options": [
-         {
-          "key": "A",
-          "text": "He feared regular patrons would feel unfairly treated."
-         },
-         {
-          "key": "B",
-          "text": "He believed competitor rates were too unpredictable."
-         },
-         {
-          "key": "C",
-          "text": "He thought dynamic software was too costly to implement."
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-23",
-        "explanation": "Justin explains that the founder felt loyal returning guests would feel cheated if prices varied day to day (A). B and C are not given as reasons."
-       },
-       {
-        "number": 29,
-        "prompt": "What was the primary result of introducing the profit-sharing scheme?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A rapid rise in daily worker output"
-         },
-         {
-          "key": "B",
-          "text": "A noticeable reduction in employee absences"
-         },
-         {
-          "key": "C",
-          "text": "An improvement in teamwork across departments"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-25",
-        "explanation": "Justin notes that management hoped productivity would soar (A), but the actual primary outcome was a marked decline in staff absenteeism (B)."
-       },
-       {
-        "number": 30,
-        "prompt": "How does the family intend to fund their new Seattle location?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By forming a partnership with private investors"
-         },
-         {
-          "key": "B",
-          "text": "By securing a second commercial bank loan"
-         },
-         {
-          "key": "C",
-          "text": "By using profits retained from the existing hotel"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-28",
-        "explanation": "Valerie mentions they considered private equity (A) and commercial mortgages (B), but decided instead to reinvest accumulated business reserves (C)."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A lecture about the engineering and design principles behind modern wind turbines.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-28-2/part4-GyhsusQuB4Et5I29FRfEiEeQLlOqYD.mp3",
-     "duration": 354.24,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 36.1,
-      "p4-01": 42.18,
-      "p4-02": 87.4,
-      "p4-03": 120.85,
-      "p4-04": 153.26,
-      "p4-05": 182.99,
-      "p4-06": 211.35,
-      "p4-07": 237.51,
-      "p4-08": 261.28,
-      "p4-09": 285.12,
-      "p4-10": 310.28,
-      "p4-n3": 339.47
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 31–34",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Principles of Wind Turbine Design",
-      "lines": [
-       "Modern turbine blades are primarily made of {31} to ensure durability and flexibility.",
-       "The primary force that enables the rotor blades to turn is aerodynamic {32}.",
-       "Engineers prefer three-bladed designs because they offer superior structural {33}.",
-       "To prevent damage during extreme storms, the turbine uses automatic {34} systems."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "fiberglass",
-         "fibre-glass",
-         "fiber-glass"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that although aluminium and wood were tested, modern designs rely heavily on fiberglass."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "lift"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker mentions that while people assume direct push drives rotation, it is lift that pulls the blade around, while drag is minimized."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "stability"
-        ],
-        "ref": "p4-03",
-        "explanation": "The speaker explains that two-bladed models wobble, but the three-bladed model became standard because it provides optimal stability."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "braking"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer mentions mechanical brakes, but specifies that sensor technology initiates automatic braking to avoid structural damage."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 35–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Wind Turbine Components and Features",
-      "lines": [
-       "## Internal Components",
-       "A internal {35} is used to increase rotational speed for the generator.",
-       "## Tower Structure",
-       "The tower is anchored to a deep base made of {36}.",
-       "The yaw mechanism uses information provided by a wind {37} to face the wind.",
-       "## Maintenance and Offshore Use",
-       "Regular {38} is essential to protect internal gear parts from wear.",
-       "New deep-water offshore projects use {39} structures attached to the seabed.",
-       "Current research aims to improve blade {40} to reduce landfill waste."
-      ],
-      "questions": [
-       {
-        "number": 35,
-        "answer": [
-         "gearbox"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer explains that to bridge the gap between low rotor speed and fast generator requirements, engineers install a gearbox."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "concrete"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker notes that while the tower is made of tubular steel, the structure is anchored to a foundation made of concrete."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "vane"
-        ],
-        "ref": "p4-07",
-        "explanation": "The nacelle rotates into the wind guided by continuous data sent from an electronic wind vane."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "lubrication"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer points out that over its lifespan, the gearbox requires continuous lubrication to prevent wear."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "floating"
-        ],
-        "ref": "p4-09",
-        "explanation": "Instead of fixed foundations, engineers are developing floating platforms tethered to the seabed."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "recyclability"
-        ],
-        "ref": "p4-10",
-        "explanation": "While noise was an earlier concern, today research focuses primarily on blade recyclability."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-28",
   "slot": 2
  }
 ]
