@@ -3,9 +3,10 @@ import { SITE } from "@/lib/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { ThemeToggle } from "./ThemeToggle";
 
-// The test site's own pages.
 const NAV = [
-  { href: "/mock-test", label: "Mock tests" },
+  { href: "/mock-test", label: "Listening tests" },
+  { href: "/writing", label: "Writing samples" },
+  { href: "/speaking", label: "Speaking samples" },
   { href: "/scoring", label: "How scoring works" },
   { href: "/reports", label: "My reports" },
 ];
@@ -45,7 +46,7 @@ export function SiteHeader() {
           </ButtonLink>
         </div>
       </div>
-      <nav aria-label="Main (mobile)" className="relative flex gap-1 overflow-x-auto border-t border-line px-2 py-1 md:hidden">
+      <nav aria-label="Main (mobile)" className="scrollbar-none relative flex gap-1 overflow-x-auto border-t border-line px-2 py-1 md:hidden">
         {NAV.map((item) => (
           <Link key={item.href} href={item.href} className="shrink-0 rounded px-3 py-1.5 text-sm text-ink-soft hover:bg-canvas">
             {item.label}

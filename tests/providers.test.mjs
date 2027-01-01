@@ -182,3 +182,22 @@ test("listModels reports the models a key can use, or why the key was refused", 
     srv.close();
   }
 });
+
+test("the daily tests' reviewer is Groq when its key is set, and the model can be changed", async () => {
+  const { getReviewProvider } = await import("@/lib/ai/provider");
+  const NAMES = ["REVIEW_PROVIDER", "REVIEW_MODEL", "GROQ_API_KEY", "ANTHROPIC_API_KEY"];
+  const saved = NAMES.map((n) => [n, process.env[n]]);
+  try {
+    for (const n of NAMES) delete process.env[n];
+    assert.equal(getReviewProvider(), null);
+    process.env.GROQ_API_KEY = "test";
+    assert.equal(getReviewProvider().name, "groq");
+    assert.equal(getReviewProvider().model, "openai/gpt-oss-120b");
+    process.env.REVIEW_MODEL = "another-model";
+    assert.equal(getReviewProvider().model, "another-model");
+    process.env.REVIEW_PROVIDER = "anthropic";
+    assert.equal(getReviewProvider(), null, "no key for it");
+  } finally {
+    for (const [n, v] of saved) v === undefined ? delete process.env[n] : (process.env[n] = v);
+  }
+});

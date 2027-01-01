@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { isGeneratedId, resolveTest } from "@/lib/tests/resolve";
+import { getTest } from "@/lib/tests/test-data";
 import { markObjectiveAttempt, validateAnswers } from "@/lib/scoring/mark-objective";
 
 export async function POST(request) {
@@ -9,21 +9,18 @@ export async function POST(request) {
   } catch {
     return NextResponse.json({ error: "Request body must be JSON." }, { status: 400 });
   }
-  const { module, testId, answers, token } = body ?? {};
+  const { module, testId, answers } = body ?? {};
   if (module !== "listening") {
     return NextResponse.json({ error: "Only Listening is marked by answer key." }, { status: 400 });
   }
-  const test = resolveTest(module, testId, token);
-  if (!test) {
-    const error = isGeneratedId(testId) ? "This AI-generated test could not be verified (it may be more than 30 days old)." : "Test not found.";
-    return NextResponse.json({ error }, { status: 404 });
-  }
+  const test = getTest(module, testId);
+  if (!test) return NextResponse.json({ error: "Test not found." }, { status: 404 });
 
   const problem = validateAnswers(test, answers);
   if (problem) return NextResponse.json({ error: problem }, { status: 400 });
 
   const marked = markObjectiveAttempt(test, answers);
-  // Generated Listening tests are spoken by the browser, so there are no audio files or timings.
+  // Tests without recordings are spoken by the browser, so there are no audio files or timings.
   const recorded = Boolean(test.script) && test.sections.every((s) => s.audio?.src);
   return NextResponse.json({
     ...marked,

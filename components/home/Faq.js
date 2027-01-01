@@ -1,7 +1,7 @@
 const FAQ = [
   {
     q: "Is this really free?",
-    a: "Yes. Every test can be taken without an account, and Listening is marked instantly at no cost. Writing and Speaking feedback uses AI services with a limited free allowance, so the number of evaluations per hour is limited. You will always be told before anything is sent for evaluation.",
+    a: "Yes. There is no account and nothing to pay. Every Listening test is marked instantly, and all the Writing and Speaking sample answers are open to read.",
   },
   {
     q: "Are these official IELTS scores?",
@@ -9,19 +9,23 @@ const FAQ = [
   },
   {
     q: "How accurate are the band estimates?",
-    a: "Listening answers are marked against a fixed answer key, so your raw score is exact for this test. The conversion from raw score to band uses widely published indicative tables, and real tests vary slightly. Writing and Speaking bands are produced by an AI model applying the public band descriptors. They have not been validated against certified examiners, so treat them as a guide to your strengths and weaknesses, not a prediction.",
+    a: "Your answers are marked against a fixed answer key, so your raw score is exact for this test. The conversion from raw score to band uses widely published indicative tables, and real tests vary slightly, so treat the band as a guide to your level, not a prediction.",
   },
   {
-    q: "Why doesn't my Speaking report include a pronunciation score?",
-    a: "Pronunciation cannot be judged reliably from a text transcript, so the report says it was not assessed instead of guessing. Because it is one of four equally weighted criteria, no overall Speaking band is calculated either. You get bands for the other three criteria.",
+    q: "Can I take a Writing or Speaking test here?",
+    a: "No. Listening is the only test. For Writing and Speaking, you can read questions with full sample answers, the ideas behind them and useful phrases.",
   },
   {
-    q: "Where are my answers and recordings stored?",
-    a: "Answers and reports are stored only in your browser's local storage. Nothing is stored on our servers. Speaking recordings stay in the open browser tab and are uploaded to the transcription service only when you choose to submit them. Clearing your browser data, using private browsing or switching devices will lose your progress.",
+    q: "Should I learn the sample answers by heart?",
+    a: "No. The real questions will be different, and examiners notice answers that were learned. Use the samples to see what to include, how to organise it and which phrases are useful, then practise with your own ideas.",
+  },
+  {
+    q: "Where are my answers stored?",
+    a: "Answers and reports are stored only in your browser's local storage. Nothing is stored on our servers. Clearing your browser data, using private browsing or switching devices will lose your progress.",
   },
   {
     q: "Are the test materials copied from real exams?",
-    a: "No. All recordings, questions and prompts were written for this site in the IELTS format. The listening audio and the Speaking examiner are generated with an open-source speech synthesis model, so voices are less natural than in the real exam.",
+    a: "No. All recordings, questions and sample answers were written for this site in the IELTS format. The listening audio is generated with an open-source speech synthesis model, so voices are less natural than in the real exam.",
   },
   {
     q: "Where do the daily Listening tests come from?",

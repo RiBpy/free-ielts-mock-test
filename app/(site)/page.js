@@ -1,7 +1,6 @@
-import { ListChecks, ScanSearch, Scale, ShieldCheck } from "lucide-react";
+import { Captions, ListChecks, Scale, ShieldCheck } from "lucide-react";
 import { ButtonLink } from "@/components/ui/Button";
 import { ModuleCards } from "@/components/home/ModuleCards";
-import { SampleReport } from "@/components/home/SampleReport";
 import { Faq } from "@/components/home/Faq";
 import { BAND_SCALE } from "@/lib/scoring/ielts-bands";
 import { SITE } from "@/lib/site";
@@ -9,23 +8,23 @@ import { SITE } from "@/lib/site";
 const STEPS = [
   {
     Icon: ListChecks,
-    title: "Objective marking where an answer is right or wrong",
-    text: "Listening is marked against a fixed answer key with defined accepted spellings and word limits. Each answer is explained, and the script shows the moment in the recording that proves it.",
+    title: "Marked against a fixed answer key",
+    text: "Each question is worth one mark. Accepted spellings and word limits are set in advance, as in the real test, so the same answers always get the same score.",
+  },
+  {
+    Icon: Captions,
+    title: "Every answer is explained",
+    text: "The script opens with each answer marked in it, and you can play the moment in the recording that proves it.",
   },
   {
     Icon: Scale,
-    title: "Criteria-based assessment for Writing and Speaking",
-    text: "An AI model is given the exact task, your complete response and the four public assessment criteria. It must award a band for each criterion and justify every band with evidence from what you actually wrote or said.",
-  },
-  {
-    Icon: ScanSearch,
-    title: "Evidence is checked before you see it",
-    text: "Every quoted error is checked against your response. Quotes that do not appear in your text are removed. Overall bands are calculated by fixed rules, not by the AI.",
+    title: "Your raw score becomes an estimated band",
+    text: "The score out of 40 is converted with the indicative table that is widely published for Listening. You can see the whole table on the scoring page.",
   },
   {
     Icon: ShieldCheck,
     title: "Limits are stated, not hidden",
-    text: "If a response is too short to assess, or a criterion such as pronunciation cannot be judged from the evidence available, the report says so instead of producing a number.",
+    text: "Real tests are adjusted slightly for each version, so the band is a guide to your level and not an official result.",
   },
 ];
 
@@ -40,15 +39,15 @@ export default function HomePage() {
               Prepare for IELTS. Know Your Real Band Score.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-8 text-ink-soft">
-              Practise IELTS Listening, Writing and Speaking for free, under exam conditions, with two new Listening tests every day. Get
-              strict, criterion-by-criterion feedback that tells you what is holding your score back.
+              Take free IELTS Listening mock tests under exam conditions, with two new tests every day. For Writing and Speaking, read
+              sample answers to real-style questions and get ideas for what to write and say.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/mock-test" size="lg">
-                Start Free Mock Test
+                Start free Listening test
               </ButtonLink>
-              <ButtonLink href="#sample-report" variant="secondary" size="lg">
-                See a sample report
+              <ButtonLink href="#modules" variant="secondary" size="lg">
+                See sample answers
               </ButtonLink>
             </div>
             <p className="mt-6 max-w-xl text-sm leading-6 text-ink-muted">
@@ -56,12 +55,12 @@ export default function HomePage() {
             </p>
           </div>
           <div className="rounded-lg border border-line bg-canvas p-5">
-            <p className="text-xs font-medium uppercase tracking-wide text-ink-muted">What you get after each test</p>
+            <p className="text-xs font-medium uppercase tracking-wide text-ink-muted">What you can do here</p>
             <ul className="mt-4 space-y-3 text-sm">
               {[
-                ["Listening", "Raw score out of 40, estimated band, every answer explained and marked in the script"],
-                ["Writing", "Four criterion bands per task, error table quoting your own sentences, revised example"],
-                ["Speaking", "Transcript, measured pauses and speaking rate, bands for three of the four criteria with quoted evidence"],
+                ["Listening: take a test", "Raw score out of 40, estimated band, and every answer explained and marked in the script"],
+                ["Writing: read sample answers", "Reports, letters and essays, with the ideas behind each one and useful phrases"],
+                ["Speaking: read sample answers", "All three parts, with cue card notes and natural spoken answers"],
               ].map(([k, v]) => (
                 <li key={k} className="rounded-md border border-line bg-surface px-4 py-3">
                   <p className="font-medium">{k}</p>
@@ -73,12 +72,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6" aria-labelledby="modules-heading">
+      <section id="modules" className="mx-auto max-w-6xl px-4 py-16 sm:px-6" aria-labelledby="modules-heading">
         <h2 id="modules-heading" className="text-2xl font-semibold tracking-tight">
-          Three modules, each in the real exam format
+          Test your Listening, get ideas for Writing and Speaking
         </h2>
         <p className="mt-2 max-w-2xl text-ink-soft">
-          Timers, question navigation and instructions follow the computer-delivered test. Answers are not revealed until you submit.
+          Listening tests follow the computer-delivered exam, and answers are not shown until you submit. Writing and Speaking are for reading,
+          so there is nothing to record or send.
         </p>
         <div className="mt-8">
           <ModuleCards />
@@ -88,11 +88,10 @@ export default function HomePage() {
       <section className="border-y border-line bg-surface" aria-labelledby="eval-heading">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <h2 id="eval-heading" className="text-2xl font-semibold tracking-tight">
-            How evaluation works
+            How Listening is marked
           </h2>
           <p className="mt-2 max-w-2xl text-ink-soft">
-            Feedback is written to be useful, not comforting. Scores are not inflated, praise is not given unless the evidence supports it,
-            and nothing is invented to fill a section.
+            You get your result as soon as you submit, with the reason for every mark.
           </p>
           <ol className="mt-8 grid gap-6 md:grid-cols-2">
             {STEPS.map(({ Icon, title, text }, i) => (
@@ -152,26 +151,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="sample-report" className="scroll-mt-8 border-y border-line bg-surface" aria-labelledby="sample-heading">
+      <section className="border-t border-line" aria-labelledby="faq-heading">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-          <h2 id="sample-heading" className="text-2xl font-semibold tracking-tight">
-            What a report looks like
+          <h2 id="faq-heading" className="text-2xl font-semibold tracking-tight">
+            Frequently asked questions
           </h2>
-          <p className="mt-2 max-w-2xl text-ink-soft">
-            Every band is justified, and every error is quoted from the response itself, with a correction and the reason.
-          </p>
           <div className="mt-8">
-            <SampleReport />
+            <Faq />
           </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6" aria-labelledby="faq-heading">
-        <h2 id="faq-heading" className="text-2xl font-semibold tracking-tight">
-          Frequently asked questions
-        </h2>
-        <div className="mt-8">
-          <Faq />
         </div>
       </section>
     </>

@@ -26,8 +26,7 @@
  * Writers: DAILY_WRITERS (default "gemini,mistral,groq") are tried in turn;
  * when one runs out of free quota or stays busy, the next takes over and the
  * parts already written are kept. Writers without a key are skipped. Models:
- *   gemini   DAILY_GEMINI_MODEL (or AI_MODEL), default DAILY_GEMINI_MODELS, so the
- *            model visitors' Writing marking uses keeps its own free quota;
+ *   gemini   DAILY_GEMINI_MODEL (or AI_MODEL), default DAILY_GEMINI_MODELS;
  *            GEMINI_API_KEY_2 is used when GEMINI_API_KEY is out of quota
  *   mistral  DAILY_MISTRAL_MODEL, default mistral-large-latest (MISTRAL_API_KEY)
  *   groq     DAILY_GROQ_MODEL, default DAILY_GROQ_MODELS: not the reviewer's model,

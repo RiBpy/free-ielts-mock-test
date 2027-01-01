@@ -1,7 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
-import { GENERATORS } from "@/lib/ai/generate";
 import { generateListeningTest } from "@/lib/ai/generate/listening";
 import { GenerationProblem } from "@/lib/ai/generate/shared";
 import { LISTENING_PART1 } from "@/lib/ai/generate/topics";
@@ -10,7 +9,6 @@ import { stripOptionLetters } from "@/lib/ai/generate/shared";
 import { allNumbers, groupNumbers, scriptLineIndex } from "@/lib/tests/test-data";
 import { exceedsLimit } from "@/lib/scoring/answer-check";
 import { markObjectiveAttempt } from "@/lib/scoring/mark-objective";
-import { sealTest, openTest } from "@/lib/tests/sealed";
 import { toPublicTest } from "@/lib/tests/public";
 
 /* ---------- Canned AI output, chosen by what the prompt asks for ---------- */
@@ -77,25 +75,6 @@ function fakePart(partNo, layout) {
   return raw;
 }
 
-const WRITING = {
-  academicTask1: {
-    chartKind: "line",
-    description: "The graph below shows the number of visitors to three parks between 2000 and 2020.",
-    title: "Park visitors (thousands)",
-    unit: "",
-    seriesLabel: "Park",
-    categories: ["2000", "2010", "2020"],
-    series: [
-      { name: "North Park", values: [12, 18, 25] },
-      { name: "River Park", values: [30, 22, 15] },
-      { name: "Hill Park", values: [8, 9, 11] },
-    ],
-  },
-  academicTask2: { type: "opinion", statement: "Some people think homework should be banned.", question: "To what extent do you agree or disagree?" },
-  generalTask1: { register: "formal", situation: "Your neighbour's dog barks all night.", recipient: "your local council", bullets: ["describe the problem", "explain how it affects you", "say what you want the council to do"] },
-  generalTask2: { type: "discussion", statement: "Some people prefer to work alone, while others prefer teams.", question: "Discuss both these views and give your own opinion." },
-};
-
 function fakeProvider() {
   const calls = [];
   return {
@@ -104,11 +83,9 @@ function fakeProvider() {
     calls,
     async generateStructured({ prompt, schema }) {
       calls.push(prompt);
-      let raw;
       const listening = prompt.match(/Write Part (\d) of an original IELTS Listening test \(layout (\w+)\)/);
-      if (listening) raw = fakePart(Number(listening[1]), LAYOUTS.flat().find((l) => l.id === listening[2]));
-      else if (/four tasks of an original IELTS Writing/.test(prompt)) raw = WRITING;
-      else throw new Error(`unexpected prompt: ${prompt.slice(0, 80)}`);
+      if (!listening) throw new Error(`unexpected prompt: ${prompt.slice(0, 80)}`);
+      const raw = fakePart(Number(listening[1]), LAYOUTS.flat().find((l) => l.id === listening[2]));
       // The canned output must itself satisfy the schema the generator asked for.
       return zodOutputFormat(schema).parse(JSON.stringify(raw));
     },
@@ -213,37 +190,9 @@ test("the public version of a generated Listening test carries speech but no ans
   assert.deepEqual(Object.keys(pub.sections[0].audio).sort(), ["duration", "tts"]);
 });
 
-test("a generated Writing test has the shape the runner expects", async () => {
-  const w = await GENERATORS.writing(fakeProvider());
-  const figure = w.variants.academic.task1.figure;
-  if (figure.kind === "table") {
-    assert.equal(w.variants.academic.task1.type, "academic-table");
-    assert.deepEqual(figure.rows[0], ["North Park", "12", "18", "25"]);
-  } else {
-    assert.ok(["line", "grouped-bar"].includes(figure.kind));
-    assert.equal(figure.max, 40);
-    assert.ok(Number.isInteger(figure.max / figure.step));
-  }
-  assert.ok(w.variants.general.task1.prompt.includes("• say what you want the council to do"));
-  assert.match(w.variants.academic.task2.prompt, /Give reasons for your answer/);
-
-});
-
 test("letters the AI adds to option texts are removed, but only when every option has one", () => {
   assert.deepEqual(stripOptionLetters(["A the cost", "B) the time", "C. the place"]), ["the cost", "the time", "the place"]);
   assert.deepEqual(stripOptionLetters(["A protective apron", "a name badge", "formal clothing"]), ["A protective apron", "a name badge", "formal clothing"]);
-});
-
-test("sealed tokens round-trip and reject tampering or the wrong test", async () => {
-  const t = await GENERATORS.writing(fakeProvider());
-  const token = sealTest(t);
-  assert.deepEqual(openTest(token, { module: "writing", testId: t.id }), t);
-  assert.equal(openTest(token, { module: "listening" }), null);
-  assert.equal(openTest(token, { testId: "gen-writing-other" }), null);
-  const parts = token.split(".");
-  const flipped = parts[3][0] === "A" ? "B" : "A";
-  assert.equal(openTest([...parts.slice(0, 3), flipped + parts[3].slice(1)].join("."), {}), null);
-  assert.equal(openTest("nonsense"), null);
 });
 
 test("with a seed, topics are taken in turn, so consecutive tests differ", async () => {

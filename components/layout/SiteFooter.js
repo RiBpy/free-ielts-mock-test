@@ -2,6 +2,9 @@ import Link from "next/link";
 import { SITE } from "@/lib/site";
 
 const LINKS = [
+  { href: "/mock-test", label: "Listening tests" },
+  { href: "/writing", label: "Writing samples" },
+  { href: "/speaking", label: "Speaking samples" },
   { href: "/about", label: "About" },
   { href: "/scoring", label: "How scoring works" },
   { href: "/privacy", label: "Privacy and local data" },

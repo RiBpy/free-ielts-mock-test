@@ -39,7 +39,7 @@ export default function ReportsPage() {
       ) : reports.length === 0 ? (
         <div className="mt-8 rounded-lg border border-dashed border-line-strong bg-surface p-8 text-center">
           <p className="font-medium">No reports yet</p>
-          <p className="mt-1 text-sm text-ink-soft">Finish a test and its report will appear here.</p>
+          <p className="mt-1 text-sm text-ink-soft">Finish a Listening test and its report will appear here.</p>
           <ButtonLink href="/mock-test" className="mt-4">
             Start a test
           </ButtonLink>

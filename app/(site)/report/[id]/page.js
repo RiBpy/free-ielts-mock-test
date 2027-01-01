@@ -8,7 +8,7 @@ import { WritingReport } from "@/components/report/WritingReport";
 import { SpeakingReport } from "@/components/report/SpeakingReport";
 import { ButtonLink } from "@/components/ui/Button";
 
-// Reading reports saved before Reading was retired still open.
+// Listening is the only test now. Reports saved from the earlier tests still open.
 const VIEWS = {
   listening: ObjectiveReport,
   reading: ObjectiveReport,

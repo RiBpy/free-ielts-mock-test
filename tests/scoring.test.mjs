@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { rawToBand, roundToHalfBand, writingOverall, speakingOverall, taskBand, overallBand } from "@/lib/scoring/ielts-bands";
+import { rawToBand, roundToHalfBand, overallBand } from "@/lib/scoring/ielts-bands";
 import { normalizeAnswer, exceedsLimit, isAcceptedText, markGroup } from "@/lib/scoring/answer-check";
 
 test("half-band rounding follows the .25/.75 convention", () => {
@@ -21,25 +21,7 @@ test("raw score conversion", () => {
   assert.throws(() => rawToBand(41, "listening"));
 });
 
-test("writing overall weights Task 2 double", () => {
-  // Task 1 mean 5, Task 2 mean 7 -> (5 + 14) / 3 = 6.33 -> 6.5
-  assert.equal(writingOverall([5, 5, 5, 5], [7, 7, 7, 7]), 6.5);
-  // Task 1 mean 7, Task 2 mean 5 -> (7 + 10) / 3 = 5.67 -> 5.5
-  assert.equal(writingOverall([7, 7, 7, 7], [5, 5, 5, 5]), 5.5);
-  assert.equal(writingOverall([6, 6, 6], [6, 6, 6, 6]), null);
-});
-
-test("task band is the rounded mean of four whole-band criteria", () => {
-  assert.equal(taskBand([6, 6, 7, 6]), 6.5); // 6.25 -> 6.5
-  assert.equal(taskBand([6, 6, 6, 7]), 6.5);
-  assert.equal(taskBand([5, 6, 6, 6]), 6); // 5.75 -> 6
-  assert.equal(taskBand([6, 6, 6.5, 6]), null);
-});
-
-test("speaking and overall", () => {
-  assert.equal(speakingOverall([6, 7, 6, 6]), 6.5);
-  assert.equal(speakingOverall([6, 6, 6, 7]), 6.5);
-  assert.equal(speakingOverall([6, 6, 6, 6]), 6);
+test("overall band across the four modules", () => {
   assert.equal(overallBand([6.5, 6.5, 5, 7]), 6.5); // 6.25 -> 6.5
   assert.equal(overallBand([6.5, 6, 5.5, 6.5]), 6); // 6.125 -> 6
 });

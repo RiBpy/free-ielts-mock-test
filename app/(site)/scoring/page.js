@@ -38,7 +38,8 @@ export default function ScoringPage() {
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <h1 className="text-3xl font-semibold tracking-tight">How scoring works</h1>
       <p className="mt-3 leading-7 text-ink-soft">
-        Every band on this site is an estimate. This page explains exactly how each one is produced, and what it cannot tell you.
+        Listening is the only test on this site, and its band is an estimate. This page explains exactly how it is produced, and what it cannot tell
+        you. Writing and Speaking are sample answers to read, so they have no score.
       </p>
 
       <div className="mt-10 space-y-10 leading-7">
@@ -60,46 +61,10 @@ export default function ScoringPage() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold">Writing</h2>
+          <h2 className="text-xl font-semibold">What the band is not</h2>
           <p className="mt-2 text-ink-soft">
-            Each task is assessed by an AI model on the four public criteria: Task Achievement (Task 1) or Task Response (Task 2), Coherence and Cohesion,
-            Lexical Resource, and Grammatical Range and Accuracy. The model gives a whole band for each criterion with a justification and quoted evidence.
-          </p>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-ink-soft">
-            <li>Task band: the average of the four criteria, rounded to the nearest half band.</li>
-            <li>Overall Writing band: (Task 1 + 2 × Task 2) ÷ 3, using the unrounded task averages, then rounded to the nearest half band.</li>
-            <li>A task with no response scores 0. A task with fewer than 20 words is not assessed, and no overall band is calculated.</li>
-            <li>Any quoted error that cannot be found word for word in your response is removed before you see the report.</li>
-          </ul>
-        </section>
-
-        <section>
-          <h2 className="text-xl font-semibold">Speaking</h2>
-          <p className="mt-2 text-ink-soft">
-            Your recordings are transcribed by a speech-recognition service that also returns the time of every word. From those timings we measure your
-            speech rate and every pause of one second or longer. The transcripts and measurements are then assessed by an AI model on Fluency and
-            Coherence, Lexical Resource, and Grammatical Range and Accuracy.
-          </p>
-          <p className="mt-2 text-ink-soft">
-            Pronunciation is different. Word stress, rhythm, intonation and individual sounds are not visible in a transcript, so the AI is not allowed to
-            score Pronunciation from text, and it is reported as not assessed. Because it is one of four equally weighted criteria, no overall Speaking
-            band is calculated.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="text-xl font-semibold">Rounding</h2>
-          <p className="mt-2 text-ink-soft">
-            Averages are rounded to the nearest half band: an average ending in .25 rounds up to .5, and one ending in .75 rounds up to the next whole band.
-            For example, 6.25 becomes 6.5, 6.75 becomes 7.0, and 6.125 becomes 6.0.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="text-xl font-semibold">What these estimates are not</h2>
-          <p className="mt-2 text-ink-soft">
-            AI assessment has not been validated against certified IELTS examiners on this site, and no confidence figure is given because there is no
-            validation data to support one. Use the bands to understand your relative strengths and weaknesses, not as a prediction of your official result.
+            It is not an official result, and it says nothing about your Reading, Writing or Speaking. Use it to follow your progress and to find the kinds of
+            question you get wrong, not as a prediction of your exam score.
           </p>
         </section>
       </div>
