@@ -3,10 +3,12 @@ import { MODULES, getTest } from "@/lib/tests/test-data";
 import { toPublicTest } from "@/lib/tests/public";
 import { ListeningRunner } from "@/components/listening/ListeningRunner";
 import { WritingRunner } from "@/components/writing/WritingRunner";
+import { SpeakingRunner } from "@/components/speaking/SpeakingRunner";
 
 const RUNNERS = {
   listening: ListeningRunner,
   writing: WritingRunner,
+  speaking: SpeakingRunner,
 };
 
 export function generateStaticParams() {

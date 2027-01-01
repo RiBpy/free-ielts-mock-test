@@ -1,7 +1,7 @@
 const FAQ = [
   {
     q: "Is this really free?",
-    a: "Yes. Every test can be taken without an account, and Listening is marked instantly at no cost. Writing feedback uses an AI service with a limited free allowance, so the number of evaluations per hour is limited. You will always be told before anything is sent for evaluation.",
+    a: "Yes. Every test can be taken without an account, and Listening is marked instantly at no cost. Writing and Speaking feedback uses AI services with a limited free allowance, so the number of evaluations per hour is limited. You will always be told before anything is sent for evaluation.",
   },
   {
     q: "Are these official IELTS scores?",
@@ -9,15 +9,19 @@ const FAQ = [
   },
   {
     q: "How accurate are the band estimates?",
-    a: "Listening answers are marked against a fixed answer key, so your raw score is exact for this test. The conversion from raw score to band uses widely published indicative tables, and real tests vary slightly. Writing bands are produced by an AI model applying the public band descriptors. They have not been validated against certified examiners, so treat them as a guide to your strengths and weaknesses, not a prediction.",
+    a: "Listening answers are marked against a fixed answer key, so your raw score is exact for this test. The conversion from raw score to band uses widely published indicative tables, and real tests vary slightly. Writing and Speaking bands are produced by an AI model applying the public band descriptors. They have not been validated against certified examiners, so treat them as a guide to your strengths and weaknesses, not a prediction.",
   },
   {
-    q: "Where are my answers stored?",
-    a: "Answers and reports are stored only in your browser's local storage. Nothing is stored on our servers. Clearing your browser data, using private browsing or switching devices will lose your progress.",
+    q: "Why doesn't my Speaking report include a pronunciation score?",
+    a: "Pronunciation cannot be judged reliably from a text transcript, so the report says it was not assessed instead of guessing. Because it is one of four equally weighted criteria, no overall Speaking band is calculated either. You get bands for the other three criteria.",
+  },
+  {
+    q: "Where are my answers and recordings stored?",
+    a: "Answers and reports are stored only in your browser's local storage. Nothing is stored on our servers. Speaking recordings stay in the open browser tab and are uploaded to the transcription service only when you choose to submit them. Clearing your browser data, using private browsing or switching devices will lose your progress.",
   },
   {
     q: "Are the test materials copied from real exams?",
-    a: "No. All recordings, questions and prompts were written for this site in the IELTS format. The listening audio is generated with an open-source speech synthesis model, so voices are less natural than in the real exam.",
+    a: "No. All recordings, questions and prompts were written for this site in the IELTS format. The listening audio and the Speaking examiner are generated with an open-source speech synthesis model, so voices are less natural than in the real exam.",
   },
   {
     q: "Where do the daily Listening tests come from?",

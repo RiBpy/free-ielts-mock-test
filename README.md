@@ -1,10 +1,11 @@
 # Bandscope: free IELTS-style mock tests
 
-A Next.js (App Router, JavaScript) site where anyone can take full IELTS-format Listening and Writing mock tests without an account, and get strict, evidence-based feedback.
+A Next.js (App Router, JavaScript) site where anyone can take full IELTS-format Listening, Writing and Speaking mock tests without an account, and get strict, evidence-based feedback.
 
 - **Listening** is marked deterministically against an answer key on the server, with explanations, the script with every answer marked, audio timestamps and an estimated band from a configurable conversion table.
 - **Two new Listening tests every day**, written by AI, checked automatically, reviewed by a second AI model and recorded with Kokoro. They are published only if every check passes (see [Daily Listening tests](#daily-listening-tests)). The list shows today's and yesterday's tests; the three ready-made tests fill in only when there are fewer than four daily ones.
-- **Writing** is assessed by an AI model against the four public criteria, with criterion bands, quoted corrections, an improvement plan and an illustrative revision. "New AI test" writes brand-new Writing tasks on demand.
+- **Writing** is assessed by an AI model against the four public criteria, with criterion bands, quoted corrections, an improvement plan and an illustrative revision. "New AI test" writes brand-new Writing tasks on demand. The eight ready-made tests cover every kind of Academic Task 1: bar, line and pie charts, tables, mixed charts, a process diagram and maps.
+- **Speaking** is a recorded three-part interview with a spoken examiner (six ready-made tests). Answers are transcribed with word timings, pauses and speaking rate are measured, and an AI model assesses Fluency and Coherence, Lexical Resource and Grammar. Pronunciation cannot be judged from a transcript, so it is not scored and no overall Speaking band is given.
 - **Light and dark themes**, following the system setting by default, with a toggle in every header.
 
 The site is independent and not affiliated with IELTS. All bands are estimates.
@@ -14,12 +15,13 @@ The site is independent and not affiliated with IELTS. All bands are estimates.
 ```bash
 npm install
 # optional: create .env.local with AI_PROVIDER and its key to enable Writing evaluation
+#           and TRANSCRIPTION_PROVIDER to enable Speaking evaluation as well
 npm run dev                  # http://localhost:3000
 npm test                     # scoring rules and test-content integrity checks
 npm run build && npm start   # production
 ```
 
-Node 20+ is required. Without any keys, every test can be taken and Listening is fully marked; Writing tells the user that evaluation is unavailable and saves their work without scores. No fake evaluation is ever shown.
+Node 20+ is required. Without any keys, every test can be taken and Listening is fully marked; Writing and Speaking tell the user that evaluation is unavailable and save their work without scores. No fake evaluation is ever shown.
 
 ## Configuration
 
@@ -27,9 +29,10 @@ All configuration is server-side environment variables. Keys are only read in `l
 
 | Feature | Variables |
 | --- | --- |
-| Writing assessment and Writing test generation | `AI_PROVIDER` (`anthropic` by default, or `gemini`, `groq`, `openrouter`, `ollama`, `openai-compatible`), that provider's key, optional `AI_MODEL`. See [Running it for free](#running-it-for-free). |
+| Writing and Speaking assessment, and Writing test generation | `AI_PROVIDER` (`anthropic` by default, or `gemini`, `groq`, `openrouter`, `ollama`, `openai-compatible`), that provider's key, optional `AI_MODEL`. See [Running it for free](#running-it-for-free). |
+| Speech-to-text for Speaking | `TRANSCRIPTION_PROVIDER` (`groq`, free tier, or `openai`; off by default), using that provider's own key (`GROQ_API_KEY`, `OPENAI_API_KEY`) or `TRANSCRIPTION_API_KEY`. Optional `TRANSCRIPTION_MODEL` and `TRANSCRIPTION_BASE_URL`; the service must return word timestamps. Speaking is scored only when both this and the assessment provider are set. |
 | Generated-test tokens | `GENERATED_TEST_SECRET` (recommended in production; any long random string, the same on every instance) |
-| Abuse limits | `RATE_LIMIT_WRITING_PER_HOUR` (default 6), `RATE_LIMIT_GENERATE_PER_HOUR` (default 8). In-memory, per instance, best effort. |
+| Abuse limits | `RATE_LIMIT_WRITING_PER_HOUR` (default 6), `RATE_LIMIT_SPEAKING_PER_HOUR` (default 4), `RATE_LIMIT_TRANSCRIPTIONS_PER_HOUR` (default 90; a test has about 15 answers), `RATE_LIMIT_GENERATE_PER_HOUR` (default 8). In-memory, per instance, best effort. |
 | Daily Listening tests (GitHub Actions only) | `GEMINI_API_KEY` (and optional `GEMINI_API_KEY_2`, `MISTRAL_API_KEY`), `GROQ_API_KEY`, `BLOB_READ_WRITE_TOKEN`; see [Daily Listening tests](#daily-listening-tests). |
 
 Each key variable must appear **once** in `.env.local`. If a variable is listed twice, the last line wins, so a second empty `GEMINI_API_KEY=` line switches the key off.
@@ -43,13 +46,15 @@ app/
   test/writing/ai         writes a new Writing test with AI, then runs it
   api/mark                answer-key marking for Listening
   api/evaluate/writing    AI Writing assessment
+  api/speaking/transcribe speech-to-text for one recorded answer
+  api/evaluate/speaking   AI Speaking assessment from the transcripts
   api/generate            AI Writing test generation (returns the test + a sealed token)
   api/status              whether AI is configured
 components/
   ui/                     design system: Button, Card, Badge, Alert, Dialog, Tabs, ProgressBar
   layout/                 site header and footer, theme toggle
   test/                   exam header, question navigation, question renderers, figures, generated-test loader
-  listening/ writing/     module runners
+  listening/ writing/ speaking/   module runners
   report/                 report views
 lib/
   tests/data/             test content (original material), listening scripts and timings, daily-listening.json
@@ -57,7 +62,7 @@ lib/
   tests/validate.js       structural checks every Listening test must pass
   tests/public.js         strips answers before tests are sent to the browser
   tests/sealed.js         encrypts generated tests into tokens; tests/resolve.js finds a test for an API call
-  scoring/                band tables and rounding, answer-key marking
+  scoring/                band tables and rounding, answer-key marking, pauses and speaking rate
   ai/                     provider interface, prompts, schemas, rubric summaries, evaluator, evidence checks
   ai/generate/            AI test writers (Listening, Writing), topic seeds, the Listening reviewer
   storage/local.js        localStorage helpers (progress, reports, generated tests, clear-all)
@@ -72,7 +77,8 @@ tests/                    node:test suites
 - AI output is constrained to a Zod schema (structured outputs) and validated again before use.
 - Every quoted excerpt in an AI report is checked against the candidate's text; quotes that do not appear are removed and the report says how many were removed (`lib/ai/verify.js`).
 - The AI only produces criterion bands. Task and Writing bands are calculated by fixed rules in `lib/scoring/ielts-bands.js`.
-- Writing with no response is band 0; fewer than 20 words is not assessed.
+- Writing with no response is band 0; fewer than 20 words is not assessed. Speaking needs at least four answers and 60 words.
+- Pronunciation is scored only from audio evidence. No assessor ships with this version (see `lib/ai/pronunciation.js`), so it is reported as not assessed.
 - Prompts explicitly prohibit inflated scores, generic praise, invented evidence, rewarding vocabulary for its own sake, penalising varieties of English, and calling the result official. Candidate text is wrapped and treated as data.
 
 ## Daily Listening tests
@@ -125,7 +131,7 @@ Things to know before choosing:
 
 - **Free tiers change.** Limits, free models and terms are set by each provider and are often reduced without notice. When a limit is hit, users see a clear message; nothing breaks, and the daily tests already published stay available.
 - **Quality differs.** Smaller or free models follow the rubric less strictly and tend to be more generous. Every report still goes through the same safeguards: schema validation (with one automatic repair attempt), removal of quotes that do not appear in the candidate's text, and bands calculated by the site rather than the model. Each report names the model that assessed it.
-- **Privacy.** Some free tiers (Gemini's included) allow the provider to use submitted content to improve their products. Essays would be sent under those terms, so the privacy page says so.
+- **Privacy.** Some free tiers (Gemini's included) allow the provider to use submitted content to improve their products. Essays and Speaking transcripts would be sent under those terms, so the privacy page says so.
 - `AI_JSON_MODE` (`schema`, `object` or `none`) and `AI_MAX_OUTPUT_TOKENS` can be set if a model rejects the defaults.
 
 ## Adding an AI provider
@@ -134,28 +140,32 @@ Any OpenAI-compatible endpoint works through `AI_PROVIDER=openai-compatible`. Fo
 
 ## Test content
 
-All scripts, questions and prompts are original. Chart and table data is invented. `npm test` checks that:
+All scripts, questions and prompts are original. Charts, tables and maps are invented. `npm test` checks that:
 
 - every Listening test, ready-made or daily, passes `lib/tests/validate.js`: questions 1–40 exactly once, answers within the stated word limits, every reference pointing to a real script line with an audio timestamp, and the line containing the answer (questions marked `spokenDifferently`, such as spelled names or numbers said in words, are exempt);
+- every Speaking test has its three parts and a recording for every line the examiner says;
+- every Writing test has both versions of both tasks, and its figure is sound (pie charts add up to 100%, and a map's text description names every labelled feature);
 - the AI test writers and the reviewer, run against canned model output, behave as described above, and sealed tokens reject tampering.
 
-### Recording ready-made Listening tests
+### Recording ready-made tests
 
 Audio is produced with [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) (Apache 2.0 weights) in Node, through `kokoro-js` and `lamejs`; no Python or ffmpeg is needed. These packages are large, so they are not in `package.json` and are not installed on deploys. The model (about 90 MB) downloads into `scripts/tts-models/` on first use.
 
 ```bash
 npm install --no-save kokoro-js@1.2.1 @breezystack/lamejs@1.2.7
-node scripts/generate-audio.mjs listening-2
+node --import ./tests/register.mjs scripts/generate-audio.mjs listening-2
+node --import ./tests/register.mjs scripts/generate-audio.mjs speaking-4
 ```
 
-This writes `public/audio/<test-id>/part1-4.mp3` and regenerates `lib/tests/data/<test-id>.timings.json`, which links questions to audio timestamps. It takes roughly as long as the audio itself on a laptop CPU.
+For Listening, this writes `public/audio/<test-id>/part1-4.mp3` and regenerates `lib/tests/data/<test-id>.timings.json`, which links questions to audio timestamps. For Speaking, it writes one MP3 per examiner line. It takes roughly as long as the audio itself on a laptop CPU.
 
-To add a ready-made test: write its data file and `.script.json`, register it in `lib/tests/test-data.js`, record the audio, then run `npm test`.
+To add a ready-made test, write its data file in `lib/tests/data/` (Listening also needs a `.script.json`), register it in `lib/tests/test-data.js`, record the audio (Listening and Speaking), then run `npm test`.
 
 ## Known limitations
 
 - Listening audio is synthetic, so voices are less natural than in the real exam, and ready-made tests are about 16–18 minutes long, shorter than the real 30 minutes.
 - Daily tests are checked automatically and by a second AI model, but not by a person, and they are not calibrated; occasional weak questions are possible. Map and plan labelling appear only in the ready-made tests.
 - Raw-to-band tables are indicative, not calibrated for these tests.
+- Speaking has no Pronunciation score and therefore no overall band.
 - AI bands are not validated against certified examiners. Free models are likely to be less accurate than the default.
 - Rate limiting is in-memory and per instance.

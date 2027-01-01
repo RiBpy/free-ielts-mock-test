@@ -9,9 +9,9 @@ import { Badge } from "@/components/ui/Badge";
 import { deleteReport } from "@/lib/storage/local";
 import { SITE } from "@/lib/site";
 
-// Reading and Speaking are no longer offered, but reports saved earlier still open.
+// Reading is no longer offered, but reports saved earlier still open.
 const MODULE_NAMES = { listening: "Listening", reading: "Reading", writing: "Writing", speaking: "Speaking" };
-const CURRENT_MODULES = ["listening", "writing"];
+const CURRENT_MODULES = ["listening", "writing", "speaking"];
 
 function downloadJSON(report) {
   const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
@@ -31,7 +31,7 @@ export function ReportShell({ report, children }) {
   const date = new Date(report.createdAt);
   // A generated test cannot be retaken: its content exists only in the report.
   const generated = report.generated || report.testId?.startsWith("gen-");
-  // Daily tests are replaced after a day, and Reading and Speaking are no longer offered.
+  // Daily tests are replaced after a day, and Reading is no longer offered.
   const retakable = !generated && !report.testId?.startsWith("daily-") && CURRENT_MODULES.includes(report.module);
   const otherTests = CURRENT_MODULES.includes(report.module) ? `/mock-test#${report.module}` : "/mock-test";
 

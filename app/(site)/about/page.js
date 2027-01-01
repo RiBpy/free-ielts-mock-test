@@ -7,14 +7,14 @@ export default function AboutPage() {
     <div className="mx-auto max-w-3xl px-4 py-12 leading-7 sm:px-6">
       <h1 className="text-3xl font-semibold tracking-tight">About {SITE.name}</h1>
       <p className="mt-4 text-ink-soft">
-        {SITE.name} is a free practice site for the IELTS exam. It lets anyone take full Listening and Writing mock tests under realistic conditions and get
+        {SITE.name} is a free practice site for the IELTS exam. It lets anyone take full Listening, Writing and Speaking mock tests under realistic conditions and get
         strict, specific feedback without creating an account.
       </p>
       <h2 className="mt-10 text-xl font-semibold">Test materials</h2>
       <p className="mt-2 text-ink-soft">
-        All listening scripts, questions and writing prompts were written for this site in the format of the IELTS test. No official or copyrighted
-        exam papers are used. Chart and table data in writing tasks is invented for practice. Listening recordings are produced with Kokoro, an
-        open-source speech-synthesis model released under the Apache 2.0 licence.
+        All listening scripts, questions, and writing and speaking prompts were written for this site in the format of the IELTS test. No official or copyrighted
+        exam papers are used. Charts, tables and maps in writing tasks are invented for practice. Listening recordings and the Speaking
+        examiner&apos;s questions are produced with Kokoro, an open-source speech-synthesis model released under the Apache 2.0 licence.
       </p>
       <p className="mt-2 text-ink-soft">
         Two new Listening tests are published every day. Each is written by AI, checked automatically (every answer must be in the recording, in

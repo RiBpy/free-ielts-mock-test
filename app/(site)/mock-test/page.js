@@ -14,6 +14,7 @@ export const metadata = { title: "Choose a mock test" };
 function questionLabel(test) {
   if (test.questionCount) return `${test.questionCount} questions`;
   if (test.module === "writing") return "Task 1 (150+ words) and Task 2 (250+ words)";
+  if (test.module === "speaking") return `${test.parts.length} parts, recorded`;
   return "";
 }
 

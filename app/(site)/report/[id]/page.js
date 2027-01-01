@@ -5,13 +5,15 @@ import { loadReport } from "@/lib/storage/local";
 import { ReportShell } from "@/components/report/ReportShell";
 import { ObjectiveReport } from "@/components/report/ObjectiveReport";
 import { WritingReport } from "@/components/report/WritingReport";
+import { SpeakingReport } from "@/components/report/SpeakingReport";
 import { ButtonLink } from "@/components/ui/Button";
 
-// Reading reports saved before Reading was retired still open; Speaking reports cannot.
+// Reading reports saved before Reading was retired still open.
 const VIEWS = {
   listening: ObjectiveReport,
   reading: ObjectiveReport,
   writing: WritingReport,
+  speaking: SpeakingReport,
 };
 
 export default function ReportPage({ params }) {
@@ -41,11 +43,7 @@ export default function ReportPage({ params }) {
   const View = VIEWS[state.report.module];
   return (
     <ReportShell report={state.report}>
-      {View ? (
-        <View report={state.report} />
-      ) : (
-        <p className="text-ink-soft">The Speaking test is no longer offered on this site, so this report can no longer be shown. Use Download data to keep a copy of it.</p>
-      )}
+      <View report={state.report} />
     </ReportShell>
   );
 }

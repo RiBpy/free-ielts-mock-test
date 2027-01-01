@@ -74,6 +74,20 @@ export default function ScoringPage() {
         </section>
 
         <section>
+          <h2 className="text-xl font-semibold">Speaking</h2>
+          <p className="mt-2 text-ink-soft">
+            Your recordings are transcribed by a speech-recognition service that also returns the time of every word. From those timings we measure your
+            speech rate and every pause of one second or longer. The transcripts and measurements are then assessed by an AI model on Fluency and
+            Coherence, Lexical Resource, and Grammatical Range and Accuracy.
+          </p>
+          <p className="mt-2 text-ink-soft">
+            Pronunciation is different. Word stress, rhythm, intonation and individual sounds are not visible in a transcript, so the AI is not allowed to
+            score Pronunciation from text, and it is reported as not assessed. Because it is one of four equally weighted criteria, no overall Speaking
+            band is calculated.
+          </p>
+        </section>
+
+        <section>
           <h2 className="text-xl font-semibold">Rounding</h2>
           <p className="mt-2 text-ink-soft">
             Averages are rounded to the nearest half band: an average ending in .25 rounds up to .5, and one ending in .75 rounds up to the next whole band.

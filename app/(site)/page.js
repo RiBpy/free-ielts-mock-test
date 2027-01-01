@@ -14,8 +14,8 @@ const STEPS = [
   },
   {
     Icon: Scale,
-    title: "Criteria-based assessment for Writing",
-    text: "An AI model is given the exact task, your complete response and the four public assessment criteria. It must award a band for each criterion and justify every band with evidence from what you actually wrote.",
+    title: "Criteria-based assessment for Writing and Speaking",
+    text: "An AI model is given the exact task, your complete response and the four public assessment criteria. It must award a band for each criterion and justify every band with evidence from what you actually wrote or said.",
   },
   {
     Icon: ScanSearch,
@@ -25,7 +25,7 @@ const STEPS = [
   {
     Icon: ShieldCheck,
     title: "Limits are stated, not hidden",
-    text: "If a response is too short to assess, or a criterion cannot be judged from the evidence available, the report says so instead of producing a number.",
+    text: "If a response is too short to assess, or a criterion such as pronunciation cannot be judged from the evidence available, the report says so instead of producing a number.",
   },
 ];
 
@@ -40,8 +40,8 @@ export default function HomePage() {
               Prepare for IELTS. Know Your Real Band Score.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-8 text-ink-soft">
-              Practise IELTS Listening and Writing for free, under exam conditions, with two new Listening tests every day. Get strict,
-              criterion-by-criterion Writing feedback that tells you what is holding your score back.
+              Practise IELTS Listening, Writing and Speaking for free, under exam conditions, with two new Listening tests every day. Get
+              strict, criterion-by-criterion feedback that tells you what is holding your score back.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/mock-test" size="lg">
@@ -61,6 +61,7 @@ export default function HomePage() {
               {[
                 ["Listening", "Raw score out of 40, estimated band, every answer explained and marked in the script"],
                 ["Writing", "Four criterion bands per task, error table quoting your own sentences, revised example"],
+                ["Speaking", "Transcript, measured pauses and speaking rate, bands for three of the four criteria with quoted evidence"],
               ].map(([k, v]) => (
                 <li key={k} className="rounded-md border border-line bg-surface px-4 py-3">
                   <p className="font-medium">{k}</p>
@@ -74,7 +75,7 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6" aria-labelledby="modules-heading">
         <h2 id="modules-heading" className="text-2xl font-semibold tracking-tight">
-          Two modules, each in the real exam format
+          Three modules, each in the real exam format
         </h2>
         <p className="mt-2 max-w-2xl text-ink-soft">
           Timers, question navigation and instructions follow the computer-delivered test. Answers are not revealed until you submit.

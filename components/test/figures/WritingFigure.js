@@ -1,4 +1,6 @@
-/** Charts and tables for Academic Writing Task 1. Each includes a screen-reader table. */
+/** Charts, tables, diagrams and maps for Academic Writing Task 1. Each can also be read by a screen reader. */
+import { MapFigure } from "./MapFigure";
+import { ProcessFigure } from "./ProcessFigure";
 
 // Series colours are theme tokens (see app/globals.css), so charts work in light and dark mode.
 const SERIES_FILL = ["fill-chart-1", "fill-chart-2", "fill-chart-3", "fill-chart-4"];
@@ -94,6 +96,86 @@ function LineChart({ figure }) {
   );
 }
 
+const PIE = { w: 320, h: 256, r: 72, line: 14, labelChars: 12 };
+
+/** Break a label into lines, so that long ones fit beside the pie. */
+function wrapLabel(text) {
+  const lines = [];
+  for (const word of text.split(" ")) {
+    if (lines.length && lines.at(-1).length + word.length < PIE.labelChars) lines.push(`${lines.pop()} ${word}`);
+    else lines.push(word);
+  }
+  return lines;
+}
+
+/** One pie per series. Every slice is labelled, so it can be read without relying on colour. */
+function PieCharts({ figure }) {
+  const several = figure.series.length > 1;
+  return (
+    <>
+      <div className="@container" aria-hidden="true">
+        <div className={several ? "grid justify-items-center gap-4 @lg:grid-cols-2" : "grid justify-items-center"}>
+          {figure.series.map((s) => (
+            <div key={s.name} className="w-full max-w-sm">
+              {several && <p className="text-center text-sm font-semibold">{s.name}</p>}
+              <Pie categories={figure.categories} values={s.values} unit={figure.unit} />
+            </div>
+          ))}
+        </div>
+      </div>
+      <SeriesTable figure={figure} />
+    </>
+  );
+}
+
+function Pie({ categories, values, unit }) {
+  const total = values.reduce((t, v) => t + v, 0);
+  // A point at a fraction of the circle, clockwise from the top.
+  const at = (fraction, radius) => {
+    const a = fraction * 2 * Math.PI;
+    return [PIE.w / 2 + radius * Math.sin(a), PIE.h / 2 - radius * Math.cos(a)];
+  };
+  let used = 0;
+  const slices = values.map((v, i) => {
+    const from = used / total;
+    used += v;
+    const to = used / total;
+    const [x1, y1] = at(from, PIE.r);
+    const [x2, y2] = at(to, PIE.r);
+    const middle = (from + to) / 2;
+    const [lx, ly] = at(middle, PIE.r + 16);
+    const side = Math.sin(middle * 2 * Math.PI);
+    const up = Math.cos(middle * 2 * Math.PI);
+    const lines = [...wrapLabel(categories[i]), `${v}${unit}`];
+    // Above the pie the last line sits next to the slice, below it the first line does, and at the sides the middle one.
+    const shift = ((lines.length - 1) * (1 + up)) / 2;
+    return {
+      name: categories[i],
+      lines,
+      path: `M${PIE.w / 2} ${PIE.h / 2} L${x1} ${y1} A${PIE.r} ${PIE.r} 0 ${to - from > 0.5 ? 1 : 0} 1 ${x2} ${y2} Z`,
+      lx,
+      ly: ly + 4 - shift * PIE.line,
+      anchor: Math.abs(side) < 0.25 ? "middle" : side > 0 ? "start" : "end",
+    };
+  });
+  return (
+    <svg viewBox={`0 0 ${PIE.w} ${PIE.h}`} className="w-full">
+      {slices.map((s, i) => (
+        <path key={s.name} d={s.path} className={`${SERIES_FILL[i % SERIES_FILL.length]} stroke-surface`} strokeWidth="2" />
+      ))}
+      {slices.map((s) => (
+        <text key={s.name} textAnchor={s.anchor} fontSize="12" className="fill-ink">
+          {s.lines.map((line, i) => (
+            <tspan key={line} x={s.lx} y={s.ly + i * PIE.line} fontWeight={i === s.lines.length - 1 ? 600 : undefined}>
+              {line}
+            </tspan>
+          ))}
+        </text>
+      ))}
+    </svg>
+  );
+}
+
 function SeriesFigure({ figure, Chart }) {
   return (
     <>
@@ -106,7 +188,16 @@ function SeriesFigure({ figure, Chart }) {
           </li>
         ))}
       </ul>
-      <table className="sr-only">
+      <SeriesTable figure={figure} />
+    </>
+  );
+}
+
+/** The chart's data for screen readers. A table cannot be made smaller than its text, so the hidden box goes around it. */
+function SeriesTable({ figure }) {
+  return (
+    <div className="sr-only">
+      <table>
         <caption>{figure.title}</caption>
         <thead>
           <tr>
@@ -132,7 +223,7 @@ function SeriesFigure({ figure, Chart }) {
           ))}
         </tbody>
       </table>
-    </>
+    </div>
   );
 }
 
@@ -143,6 +234,16 @@ export function WritingFigure({ figure }) {
       <figcaption className="mb-3 text-center text-sm font-semibold">{figure.title}</figcaption>
       {figure.kind === "grouped-bar" && <SeriesFigure figure={figure} Chart={GroupedBar} />}
       {figure.kind === "line" && <SeriesFigure figure={figure} Chart={LineChart} />}
+      {figure.kind === "pie" && <PieCharts figure={figure} />}
+      {figure.kind === "process" && <ProcessFigure figure={figure} />}
+      {figure.kind === "map" && <MapFigure figure={figure} />}
+      {figure.kind === "mixed" && (
+        <div className="space-y-4">
+          {figure.figures.map((f) => (
+            <WritingFigure key={f.title} figure={f} />
+          ))}
+        </div>
+      )}
       {figure.kind === "table" && (
         <div className="relative overflow-x-auto">
           <table className="w-full min-w-[28rem] border-collapse text-sm">

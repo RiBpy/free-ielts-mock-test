@@ -24,10 +24,21 @@ export default function PrivacyPage() {
           Writing: when you submit, your two responses are sent through this site&apos;s server to an AI provider for assessment. They are not stored by
           this site.
         </li>
+        <li>
+          Speaking: recordings stay in your browser tab during the test. Only if you choose to submit them are they uploaded, one at a time, to a
+          speech-to-text provider. The resulting transcripts are then sent to an AI provider for assessment. This site does not store recordings or
+          transcripts, and does not log their content.
+        </li>
       </ul>
       <p className="mt-2 text-ink-soft">
-        The AI provider processes the data under its own terms. If a site runs on a free tier, those terms may allow the provider to use submitted content to improve its services. Do not include personal information you would not want processed by a
+        The AI and speech-to-text providers process the data under their own terms. If a site runs on a free tier, those terms may allow the provider to use submitted content to improve its services. Do not include personal information you would not want processed by a
         third party in your answers.
+      </p>
+
+      <h2 className="mt-10 text-xl font-semibold">Microphone</h2>
+      <p className="mt-2 text-ink-soft">
+        The Speaking test asks for microphone access so it can record your answers. The microphone is used only while a Speaking test is open, and you can
+        revoke permission in your browser settings at any time.
       </p>
     </div>
   );
