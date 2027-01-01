@@ -1,5 +1,1614 @@
 [
  {
+  "id": "daily-listening-2027-01-02-1",
+  "module": "listening",
+  "title": "Daily Listening Test 1 · 2 January 2027",
+  "summary": "Booking a Celebration Dinner · Briefing for the Highbridge Coach Tour · Research project on cycling to work · History of the Bicycle",
+  "questionCount": 40,
+  "durationMinutes": 25,
+  "durationLabel": "About 23 minutes of audio, plus 2 minutes to review",
+  "difficulty": "British English · written and checked by AI (not calibrated)",
+  "accent": "british",
+  "layouts": [
+   "1D",
+   "2B",
+   "3A",
+   "4D"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2027-01-02-1",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a telephone conversation between a restaurant manager, Rosie, and a customer, Mark, who is booking a family celebration dinner. First, you have some time to look at questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 5.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Good morning, The Riverside Bistro, Rosie speaking. How can I help you?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Hello, Rosie. I'd like to book a table for a family get-together next month to celebrate my mother's birthday.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Of course! Let me take down a few details first. May I have your name, please?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Yes, it's Mark Ormerod.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Could you spell your surname for me, please?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Certainly, it is O-R-M-E-R-O-D.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Thank you, Mr Ormerod. And what date were you thinking of?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Well, her birthday is actually on the sixteenth of May, but we've decided to hold the dinner on the eighteenth because it's a Saturday.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Right, the eighteenth of May. What time would you like to arrive?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "We were thinking seven o'clock initially, but some guests are driving down from York, so seven thirty would be much better for everyone.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Seven thirty is booked. And how many guests will there be in total?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "We originally planned for fourteen, but two of my cousins can't make it, so there will definitely be twelve of us.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Twelve people, that's fine. Could I also take a contact number?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Yes, my mobile is oh seven seven zero zero, nine zero zero, five two eight.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Lovely, let me just check that... 07700 900528. Now, let's talk about the room arrangements and menu options.",
+       "voice": "bf_isabella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 6 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "For a party of twelve, we usually recommend our private dining space. We have the Garden Room or the Terrace Suite.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "I think the Terrace Suite sounds lovely, especially if the weather is mild.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Excellent choice. We also offer table decorations. We can provide fresh flowers or printed name cards on request.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "We'll do our own place cards, but some flowers in the middle of the table would look wonderful.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Consider it done. Now, regarding the three-course set dinner, we have two options: the standard menu at thirty-two pounds per head, or our seasonal deluxe menu at forty pounds.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Since it's a special milestone, let's go with the deluxe menu at forty pounds per person.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Great. Are there any particular dietary requirements we should note down?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Yes, my sister has an allergy to seafood, so please ensure her meals are completely free of that.",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Not a problem at all; our chef will prepare an alternative. And are you bringing your own birthday cake?",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Yes, we've ordered one from a local bakery. Can we drop it off in the morning?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Certainly, we can store it in the kitchen fridge for you until it's time for dessert.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "That's wonderful. Do I need to pay a deposit today to secure the booking?",
+       "voice": "bm_daniel"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Rosie",
+       "gender": "female",
+       "text": "Yes, we ask for a fifty-pound deposit now, and the remaining balance is paid on the night.",
+       "voice": "bf_isabella"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Mark",
+       "gender": "male",
+       "text": "Perfect, I have my credit card ready.",
+       "voice": "bm_daniel"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a tour leader giving a briefing to visitors before a coach excursion around the historic city of Highbridge. First, you have some time to look at questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 14.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "Good morning, everyone, and welcome aboard the Highbridge Discovery coach excursion. Before our driver, Keith, pulls out of the bay, I'd like to run through a few essential house rules and practicalities for our journey today. First of all, although there is air conditioning on board, the forecast is for unseasonably warm weather, so please feel free to ask me to adjust the temperature if you get too warm. You'll notice there's a restroom towards the rear of the vehicle, but I'd like to remind everyone that it's strictly for emergency use while the coach is moving; we'll be making regular comfort stops throughout the morning anyway.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "Safety regulations require that seat belts are fastened whenever the vehicle is in motion, even when we are driving slowly through the historic centre. Many of you have bought takeaway coffees from the station concourse; while drinks in secure, lidded containers are perfectly fine, we do ask that you don't eat hot meals or greasy snacks in your seats, as crumbs and spills can be tricky to clean up between excursions. Cold snacks and confectionery are totally fine, however. Finally, whilst we don't mind you taking photos from the windows, please don't lean into the central aisle to do so, and please ensure your mobile phones are switched to silent so everyone can hear the commentary.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "Now, regarding the cost of the trip, your standard booking includes the guided journey itself and entry to the castle grounds. A few people asked at reception whether the botanical gardens required a supplement; happily, admission there is covered by your ticket, and we've also arranged access to the riverside cloister walk without any surcharge. However, if you wish to go inside the cathedral crypt, there is an extra fee of four pounds fifty payable at their ticket desk, and the museum audio handset is not included in our group rate either.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "You might also be wondering about lunch arrangements. While a hot soup and roll lunch was historically included in the package, rising costs mean we no longer offer that, though you will be given a voucher for a complimentary cup of tea or coffee at the Priory Tea Rooms. If you fancy a full meal or slice of cake there, that will need to be paid for independently. I should also mention that the souvenir guidebook is a separate purchase at the visitor centre, but all passengers receive a free illustrated city map upon arrival.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 15 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "Let me outline our itinerary for the day so you know what to expect at each stop. Our first destination this morning will be the Old Guildhall. This magnificent medieval timber building has stood for over five centuries, but you'll notice scaffolding around the frontage; restoration work is currently taking place on the timber frames, so we'll be admiring the interior chambers rather than the outer courtyard.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "Next on the schedule is St Jude's Tower. For anyone feeling energetic, the view from the battlements across the estuary is second to none, but do be warned that the stone spiral staircase is extremely steep and narrow, so it requires a fair amount of physical effort to reach the top. If you have mobility issues or dislike heights, I suggest exploring the tranquil garden below instead.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "After that, we'll head across to the Victorian Foundry. This former ironworks was nearly demolished in the 1980s, but it was rescued and repurposed by local volunteers. Today, it hosts a superb craft market, and you'll find wonderful handmade ceramics, jewellery, and knitwear, making it the perfect spot to pick up unique gifts and local souvenirs.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "By midday, we'll reach the Northgate Quay. This was once a bustling commercial dock handling timber and grain from across Europe. There is a fascinating historical display along the wharf with archive photos showing dockers unloading cargo; it offers a real window into the industrial heritage of the town, which many visitors find surprisingly moving.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "Our penultimate stop is the Highbridge Silk Mill. Now, this venue has a very strict policy on visitor numbers due to the delicacy of the antique looms still operating inside. As a result, we have had to pre-book a specific entry slot, and anyone wishing to go inside must enter strictly at that assigned time; you won't be admitted if you turn up independently later.",
+       "voice": "bm_lewis"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Dominic",
+       "gender": "male",
+       "text": "Finally, late this afternoon, we will stop at the Priory Gardens. These extensive walled grounds are famous for their collection of rare medicinal herbs and formal box hedges. However, because of their size and the maze of winding gravel paths, it's very easy to lose your sense of direction, so please make sure you keep an eye on your watch and follow the posted route markers so we don't leave anyone behind.",
+       "voice": "bm_lewis"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Amelia and Laura, discussing their joint research project on commuting by bicycle. First, you have some time to look at questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 26.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "Hi Laura, shall we go over our initial plan for the commuting study?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Yes, let's. We need to finalize which demographic groups we're going to focus on for our questionnaire.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "Right. I know last week we thought about interviewing university students, but they mostly live near campus and walk everywhere.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "True, so we agreed to leave them out. We also considered senior citizens who have retired, but our focus is strictly on commuting.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "Exactly. However, office workers in the city centre are perfect because they have fixed daily journeys, so they are definitely in.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Agreed. And what about shift workers at the local hospital? I know some cycle, but their irregular hours make them hard to survey.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "That's a good point, let's drop them. But we definitely ought to include local council staff, as many of them participate in the council's cycle-to-work scheme.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Great, so we'll target office workers and council employees. Now, let's look at the different sections of our review.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "First is the section on local infrastructure, like cycle lanes and junction safety.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "I've drafted that, but honestly, it turned out much longer than planned because there was so much data.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "Okay, we'll need to trim that down. What about the section on health benefits?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Well, the statistics on cardiovascular fitness and mental well-being were very straightforward, so writing that part was effortless.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "That's good to hear. Next up is financial savings, like avoiding parking fees and bus fares.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "I found that section really confusing because the cost calculations varied so widely between participants.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "I can help you reframe those statistics. Finally, what about environmental impact?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "I thought it would take a few hours, but gathering clear carbon emission figures took far more time than expected.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 27 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "Now, Laura, let's talk about the methodology for collecting survey responses next week.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "I was thinking we could hand out paper questionnaires outside the central train station during peak hour.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "I'm worried people rushing to work won't stop. It would be much better to email an online link directly to office administrators to distribute.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "You're right, digital distribution will give us a higher completion rate without bothering commuters on the street.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "What sample size should we aim for?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Our tutor suggested fifty respondents per group, but I think a total of two hundred completed surveys across all target workplaces will give us reliable data.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-23",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "Two hundred sounds ideal and completely manageable within our timeframe.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-24",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "How should we present the key findings in our final presentation to the seminar group?",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-25",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "We could read out case studies, or show a video clip, but standard bar charts will convey the percentage comparisons most effectively.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-26",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "I agree, visual charts are much clearer for comparing motivational factors.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-27",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "Finally, what should our main recommendation be in the conclusion?",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-28",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Many people mentioned the high cost of buying a good bicycle, but employer incentives already address that.",
+       "voice": "bf_lily"
+      },
+      {
+       "id": "p3-29",
+       "speaker": "Amelia",
+       "gender": "female",
+       "text": "True, and while expanding cycle paths is useful, our main takeaway should be advocating for secure bike storage facilities at workplaces.",
+       "voice": "bf_emma"
+      },
+      {
+       "id": "p3-30",
+       "speaker": "Laura",
+       "gender": "female",
+       "text": "Definitely, theft concerns were the biggest deterrent highlighted in our pilot feedback.",
+       "voice": "bf_lily"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a lecture about the history of the bicycle. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Good morning, everyone. Today we shall be looking at the historical evolution of the bicycle. Early designs in the early nineteenth century were rather primitive. The earliest recognisable precursor to the modern bicycle was invented around eighteen seventeen. Known as the running machine or dandy horse, it lacked any pedals altogether. Riders moved forward by using their feet to push against the ground. Although some historians suggested hand cranks were experimented with first, historical evidence confirms that direct contact with the soil provided the sole means of propulsion.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "By the eighteen sixties, French inventors developed the velocipede, often dubbed the boneshaker. This model introduced pedals connected directly to the front wheel hub. However, because the frame was made of solid iron rather than wood, riding on cobblestone streets caused intense vibration. While critics complained about the uncomfortable saddle, it was actually the heavy frame that caused the most discomfort and earned the vehicle its famous nickname.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "The next major development was the high-wheeler, or penny-farthing, which became popular in the eighteen seventies. Designers realised that a larger front wheel allowed the rider to travel further with a single turn of the pedals. The front wheel grew to enormous proportions, but this created serious safety hazards. The high position made it very difficult for riders to maintain their balance, leading to frequent forward falls. Although speed was initially considered the main drawback by casual observers, safety records show that balance was the primary struggle for cyclists.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "To address these safety concerns, John Kemp Starley introduced the safety bicycle in eighteen eighty-five. This design featured two wheels of equal size and used a chain drive connected to the rear wheel. To further enhance comfort and efficiency, Dunlop invented the pneumatic tyre a few years later. The addition of rubber filled with air transformed the cycling experience, offering a remarkably smooth ride compared to solid rubber tires.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Now let us examine how the bicycle impacted society in the late Victorian era. One of the most profound effects was on personal freedom and transport for working-class citizens. Before the bicycle became affordable, cheap public transport was limited. Trains were useful for long journeys, but for daily travel within towns, people relied on buses or simply walked. The bicycle enabled workers to live further from factories, improving living standards significantly.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Furthermore, the bicycle played a pivotal role in women's emancipation. Traditional Victorian attire, such as heavy skirts and corsets, made cycling virtually impossible. Consequently, the popularity of cycling encouraged the adoption of rational dress, most notably bloomers. Some conservative commentators pushed for smaller skirts instead, but loose trousers proved far more practical for women on two wheels.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Road infrastructure also improved as a direct consequence of the cycling boom. Long before motorists demanded paved roads, cycling organisations campaigned vigorously for smoother surfaces. In many countries, the earliest highway improvements were funded not by municipal authorities, but by local cycling clubs that lobbied government bodies to repair rural routes.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In the mid-twentieth century, the rise of affordable automobiles led to a temporary decline in utility cycling in Western nations. However, in recent decades, cities have witnessed a major revival. Urban planners now view cycling as a essential component of sustainable transport networks. To encourage commuters, municipalities are constructing dedicated paths completely separated from motor traffic.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "In addition to dedicated infrastructure, modern cities are implementing bike-sharing schemes. These networks allow users to rent a bicycle from automated stations for short trips. While some cities required user registration via a website, most modern systems now rely on a mobile phone application to unlock bicycles quickly and efficiently.",
+       "voice": "bm_george"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "male",
+       "text": "Finally, technological advances continue to reshape cycling today. Lightweight materials such as aluminium and carbon fibre have replaced traditional steel frames. Moreover, the rapid rise of electric bicycles has made cycling accessible to older adults and those living in hilly areas. Electric assistance reduces physical strain, making daily commuting feasible for a much wider demographic.",
+       "voice": "bm_george"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A telephone conversation between a customer and a restaurant manager about booking a family celebration dinner.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-1/part1-85dfmNsQoHOWvcuGyI3C4TYZGGy34w.mp3",
+     "duration": 265,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 28.35,
+      "p1-01": 33.9,
+      "p1-02": 39.8,
+      "p1-03": 47.15,
+      "p1-04": 52.95,
+      "p1-05": 55.9,
+      "p1-06": 59.58,
+      "p1-07": 63.35,
+      "p1-08": 68.2,
+      "p1-09": 76.58,
+      "p1-10": 81.5,
+      "p1-11": 90.05,
+      "p1-12": 95.45,
+      "p1-13": 102.62,
+      "p1-14": 107.85,
+      "p1-15": 114.5,
+      "p1-n3": 127.52,
+      "p1-n4": 145.57,
+      "p1-16": 151.1,
+      "p1-17": 158.92,
+      "p1-18": 164.33,
+      "p1-19": 172.98,
+      "p1-20": 179,
+      "p1-21": 190.78,
+      "p1-22": 197.03,
+      "p1-23": 202.45,
+      "p1-24": 209.33,
+      "p1-25": 216.6,
+      "p1-26": 222,
+      "p1-27": 228.05,
+      "p1-28": 233.25,
+      "p1-29": 240,
+      "p1-n5": 245.15
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 1–5",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "The Riverside Bistro - Booking Form",
+      "lines": [
+       "Customer surname: {1}",
+       "Date of reservation: {2} May",
+       "Arrival time: {3}",
+       "Number of diners: {4}",
+       "Contact telephone: {5}"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "Ormerod"
+        ],
+        "ref": "p1-04",
+        "explanation": "Mark spells out his surname as O-R-M-E-R-O-D."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "18th",
+         "18",
+         "eighteenth"
+        ],
+        "ref": "p1-08",
+        "explanation": "Mark mentions her birthday is the 16th, but confirms the dinner will be held on the 18th."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "7.30",
+         "7:30"
+        ],
+        "ref": "p1-10",
+        "spokenDifferently": true,
+        "explanation": "They considered 7.00, but settled on 7.30 to allow guests to travel."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "12",
+         "twelve"
+        ],
+        "ref": "p1-12",
+        "explanation": "They originally thought 14, but two cannot attend, leaving 12."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "07700 900528",
+         "07700900528"
+        ],
+        "ref": "p1-15",
+        "explanation": "Mark provides his mobile phone number as 07700 900528."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "sentences",
+      "title": "Questions 6–10",
+      "instructions": "Complete the sentences below.",
+      "wordLimit": {
+       "words": 2,
+       "number": true
+      },
+      "wordLimitLabel": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "heading": "Arrangements and Requirements",
+      "lines": [
+       "The party will be seated in the {6}.",
+       "The restaurant will provide {7} for decorating the tables.",
+       "The customer chose the deluxe menu priced at £ {8} a person.",
+       "One of the guests has a severe allergy to {9}.",
+       "The required deposit to secure the reservation is £ {10}."
+      ],
+      "questions": [
+       {
+        "number": 6,
+        "answer": [
+         "Terrace Suite"
+        ],
+        "ref": "p1-17",
+        "explanation": "Rosie mentions the Garden Room or the Terrace Suite, and Mark chooses the Terrace Suite."
+       },
+       {
+        "number": 7,
+        "answer": [
+         "flowers",
+         "fresh flowers"
+        ],
+        "ref": "p1-19",
+        "explanation": "Mark decides to do his own place cards, but asks for flowers on the table."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "40",
+         "forty"
+        ],
+        "ref": "p1-21",
+        "explanation": "Rosie offers the standard menu for £32 and the deluxe for £40; Mark chooses the deluxe."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "seafood"
+        ],
+        "ref": "p1-23",
+        "explanation": "Mark states that his sister has an allergy to seafood."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "50",
+         "fifty"
+        ],
+        "ref": "p1-28",
+        "explanation": "Rosie confirms that a deposit of £50 is required."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A tour leader briefing visitors before setting off on a coach tour of Highbridge.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-1/part2-7fHTph3I9244IekWOpwtnawzN3MCgt.mp3",
+     "duration": 413.91,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 27.3,
+      "p2-01": 33.28,
+      "p2-02": 76.61,
+      "p2-03": 123.79,
+      "p2-04": 161.54,
+      "p2-n3": 201.1,
+      "p2-n4": 219,
+      "p2-05": 224.9,
+      "p2-06": 254.06,
+      "p2-07": 282.1,
+      "p2-08": 308.52,
+      "p2-09": 335.41,
+      "p2-10": 362.87,
+      "p2-n5": 394.14
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 11–12",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO rules must passengers follow while on the coach?",
+      "select": 2,
+      "numbers": [
+       11,
+       12
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "Wear seat belts at all times during travel"
+       },
+       {
+        "key": "B",
+        "text": "Keep mobile phones completely switched off"
+       },
+       {
+        "key": "C",
+        "text": "Avoid bringing any drinks on board"
+       },
+       {
+        "key": "D",
+        "text": "Refrain from consuming hot food"
+       },
+       {
+        "key": "E",
+        "text": "Remain seated whenever taking photographs"
+       }
+      ],
+      "answer": [
+       "A",
+       "D"
+      ],
+      "ref": "p2-02",
+      "explanation": "Dominic states that 'seat belts are fastened whenever the vehicle is in motion' (A) and asks passengers not to 'eat hot meals or greasy snacks in your seats' (D). Phones need only be set to silent, not turned off (B is wrong). Drinks with lids are allowed (C is wrong). For photos, he asks them not to lean into the central aisle, not that they must remain seated (E is wrong).",
+      "questions": []
+     },
+     {
+      "id": "g2-2",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 13–14",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO items or activities are included in the price of today's tour ticket?",
+      "select": 2,
+      "numbers": [
+       13,
+       14
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "An audio guide at the museum"
+       },
+       {
+        "key": "B",
+        "text": "Entry to the botanical gardens"
+       },
+       {
+        "key": "C",
+        "text": "Access to the cathedral crypt"
+       },
+       {
+        "key": "D",
+        "text": "A hot lunch at the tea rooms"
+       },
+       {
+        "key": "E",
+        "text": "An illustrated map of the city"
+       }
+      ],
+      "answer": [
+       "B",
+       "E"
+      ],
+      "ref": "p2-03",
+      "explanation": "In line 3, Dominic confirms 'admission there [botanical gardens] is covered by your ticket' (B). In line 4, he confirms that 'all passengers receive a free illustrated city map' (E). The crypt costs £4.50 extra (C is wrong), the museum audio guide is not included (A is wrong), and lunch is no longer included, only a hot beverage voucher (D is wrong).",
+      "questions": []
+     },
+     {
+      "id": "g2-3",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 15–20",
+      "instructions": "What does the tour leader say about each of the following places? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "optionsTitle": "Features and Advice",
+      "options": [
+       {
+        "key": "A",
+        "text": "It requires climbing a demanding set of steps."
+       },
+       {
+        "key": "B",
+        "text": "It is temporarily undergoing repair work."
+       },
+       {
+        "key": "C",
+        "text": "It provides insights into past trade and industry."
+       },
+       {
+        "key": "D",
+        "text": "It has recently reduced its opening hours."
+       },
+       {
+        "key": "E",
+        "text": "It is an excellent place to buy craft goods."
+       },
+       {
+        "key": "F",
+        "text": "It is easy to get disorientated in the grounds."
+       },
+       {
+        "key": "G",
+        "text": "It requires pre-arranged group entry at a set time."
+       },
+       {
+        "key": "H",
+        "text": "It charges an unexpected entry surcharge."
+       }
+      ],
+      "questions": [
+       {
+        "number": 15,
+        "prompt": "Old Guildhall",
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-05",
+        "explanation": "Dominic explains that 'restoration work is currently taking place on the timber frames' (matches B: 'It is temporarily undergoing repair work')."
+       },
+       {
+        "number": 16,
+        "prompt": "St Jude's Tower",
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-06",
+        "explanation": "Dominic notes that 'the stone spiral staircase is extremely steep and narrow, so it requires a fair amount of physical effort' (matches A: 'It requires climbing a demanding set of steps')."
+       },
+       {
+        "number": 17,
+        "prompt": "Victorian Foundry",
+        "answer": [
+         "E"
+        ],
+        "ref": "p2-07",
+        "explanation": "Dominic describes the craft market with handmade ceramics, jewellery, and knitwear, making it 'the perfect spot to pick up unique gifts and local souvenirs' (matches E: 'It is an excellent place to buy craft goods')."
+       },
+       {
+        "number": 18,
+        "prompt": "Northgate Quay",
+        "answer": [
+         "C"
+        ],
+        "ref": "p2-08",
+        "explanation": "Dominic talks about the archive photos of cargo unloading offering 'a real window into the industrial heritage of the town' (matches C: 'It provides insights into past trade and industry')."
+       },
+       {
+        "number": 19,
+        "prompt": "Highbridge Silk Mill",
+        "answer": [
+         "G"
+        ],
+        "ref": "p2-09",
+        "explanation": "Dominic states 'we have had to pre-book a specific entry slot, and anyone wishing to go inside must enter strictly at that assigned time' (matches G: 'It requires pre-arranged group entry at a set time')."
+       },
+       {
+        "number": 20,
+        "prompt": "Priory Gardens",
+        "answer": [
+         "F"
+        ],
+        "ref": "p2-10",
+        "explanation": "Dominic points out that due to 'the maze of winding gravel paths, it's very easy to lose your sense of direction' (matches F: 'It is easy to get disorientated in the grounds')."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Amelia and Laura, are discussing their research project on why people choose to cycle to work.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-1/part3-dO4xU3TdEnmDEu12eqJO97DXVRBnvm.mp3",
+     "duration": 306.73,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 28.13,
+      "p3-01": 34.35,
+      "p3-02": 39.55,
+      "p3-03": 46.7,
+      "p3-04": 55.08,
+      "p3-05": 64.03,
+      "p3-06": 72.75,
+      "p3-07": 81.68,
+      "p3-08": 92.15,
+      "p3-09": 100.12,
+      "p3-10": 106.7,
+      "p3-11": 113.65,
+      "p3-12": 119.52,
+      "p3-13": 128.4,
+      "p3-14": 135.67,
+      "p3-15": 143.92,
+      "p3-16": 150.57,
+      "p3-n3": 159.48,
+      "p3-n4": 177.93,
+      "p3-17": 184.1,
+      "p3-18": 190.55,
+      "p3-19": 197.85,
+      "p3-20": 207.4,
+      "p3-21": 215.1,
+      "p3-22": 218.57,
+      "p3-23": 230,
+      "p3-24": 235.6,
+      "p3-25": 241.9,
+      "p3-26": 251.1,
+      "p3-27": 257.02,
+      "p3-28": 261.82,
+      "p3-29": 269.5,
+      "p3-30": 279.2,
+      "p3-n5": 286.83
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "multi-select",
+      "inputType": "choice",
+      "title": "Questions 21–22",
+      "instructions": "Choose TWO letters, A–E.",
+      "prompt": "Which TWO groups of people did Amelia and Laura decide to include in their survey?",
+      "select": 2,
+      "numbers": [
+       21,
+       22
+      ],
+      "options": [
+       {
+        "key": "A",
+        "text": "University students"
+       },
+       {
+        "key": "B",
+        "text": "Office workers"
+       },
+       {
+        "key": "C",
+        "text": "Retired citizens"
+       },
+       {
+        "key": "D",
+        "text": "Hospital shift workers"
+       },
+       {
+        "key": "E",
+        "text": "Council employees"
+       }
+      ],
+      "answer": [
+       "B",
+       "E"
+      ],
+      "ref": "p3-07",
+      "explanation": "Amelia confirms in line 5 that office workers are 'definitely in' (B) and in line 7 states they 'definitely ought to include local council staff' (E), which Laura agrees to in line 8. Students (A) were ruled out in line 4, retired citizens (C) were excluded in line 4, and hospital shift workers (D) were dropped in line 7.",
+      "questions": []
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 23–26",
+      "instructions": "What comment do the students make about each of the following sections of their draft report? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "It was surprisingly easy to write."
+       },
+       {
+        "key": "B",
+        "text": "It took far more time than expected."
+       },
+       {
+        "key": "C",
+        "text": "It turned out to be unexpectedly hard to understand."
+       },
+       {
+        "key": "D",
+        "text": "It contained contradictory opinions."
+       },
+       {
+        "key": "E",
+        "text": "It needs to be made significantly shorter."
+       }
+      ],
+      "questions": [
+       {
+        "number": 23,
+        "prompt": "Infrastructure development",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-10",
+        "explanation": "Laura states the section on infrastructure 'turned out much longer than planned' and Amelia says 'we'll need to trim that down', matching option E."
+       },
+       {
+        "number": 24,
+        "prompt": "Health benefits",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-12",
+        "explanation": "Laura notes that the statistics were straightforward, 'so writing that part was effortless', which matches option A (easy to write)."
+       },
+       {
+        "number": 25,
+        "prompt": "Financial savings",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-13",
+        "explanation": "Laura found the section 'really confusing because the cost calculations varied so widely', which matches option C (hard to understand)."
+       },
+       {
+        "number": 26,
+        "prompt": "Environmental impact",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-16",
+        "explanation": "Laura explains that gathering emission figures 'took far more time than expected', directly matching option B."
+       }
+      ]
+     },
+     {
+      "id": "g3-3",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 27–30",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 27,
+        "prompt": "How do the students decide to distribute their questionnaire?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By handing out printed copies near the station"
+         },
+         {
+          "key": "B",
+          "text": "By emailing a link to workplace administrators"
+         },
+         {
+          "key": "C",
+          "text": "By conducting face-to-face street interviews"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-19",
+        "explanation": "Amelia suggests emailing an online link directly to office administrators (B), which Laura agrees is better than handing out paper copies outside the station (A)."
+       },
+       {
+        "number": 28,
+        "prompt": "What is the students' target number for total completed surveys?",
+        "options": [
+         {
+          "key": "A",
+          "text": "50"
+         },
+         {
+          "key": "B",
+          "text": "100"
+         },
+         {
+          "key": "C",
+          "text": "200"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-22",
+        "explanation": "Although the tutor suggested 50 per group (A), Laura proposes a total of 200 completed surveys (C), which Amelia agrees is ideal."
+       },
+       {
+        "number": 29,
+        "prompt": "How do the students plan to display their results during the presentation?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Using bar charts"
+         },
+         {
+          "key": "B",
+          "text": "Showing a video clip"
+         },
+         {
+          "key": "C",
+          "text": "Reading case studies"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-25",
+        "explanation": "Amelia mentions case studies and a video clip, but concludes that standard bar charts (A) will convey comparisons most effectively, which Laura agrees with."
+       },
+       {
+        "number": 30,
+        "prompt": "What primary recommendation will the students make in their conclusion?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Lowering the retail price of bicycles"
+         },
+         {
+          "key": "B",
+          "text": "Building more cycle paths in the city"
+         },
+         {
+          "key": "C",
+          "text": "Providing secure workplace bike parking"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-29",
+        "explanation": "Amelia states that their main takeaway should be advocating for secure bike storage facilities at workplaces (C). Price (A) and cycle paths (B) are mentioned but dismissed as the main focus."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about the history and development of the bicycle.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-1/part4-PlbR3KqpHYva2Vly8C0kceB9lXGmjv.mp3",
+     "duration": 404.54,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 33.53,
+      "p4-01": 39.6,
+      "p4-02": 86.12,
+      "p4-03": 119.96,
+      "p4-04": 163.56,
+      "p4-05": 197.95,
+      "p4-06": 234.83,
+      "p4-07": 266.86,
+      "p4-08": 295.6,
+      "p4-09": 328.21,
+      "p4-10": 355.9,
+      "p4-n3": 389.76
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "sentences",
+      "title": "Questions 31–34",
+      "instructions": "Complete the sentences below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Early Bicycle Models",
+      "lines": [
+       "Early running machines required riders to push their {31} against the ground to move.",
+       "The boneshaker was uncomfortable mainly due to its rigid iron {32}.",
+       "Riders of the penny-farthing often struggled to keep their {33} on the large front wheel.",
+       "The invention of the pneumatic tyre provided a smoother ride because it was filled with {34}."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "feet"
+        ],
+        "ref": "p4-01",
+        "explanation": "The speaker mentions that riders moved forward by using their 'feet' to push against the ground. Hand cranks were mentioned as a distractor."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "frame"
+        ],
+        "ref": "p4-02",
+        "explanation": "The lecturer states that while critics complained about the saddle, it was actually the heavy iron 'frame' that caused the most discomfort."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "balance"
+        ],
+        "ref": "p4-03",
+        "explanation": "The speaker explains that maintaining 'balance' was the primary struggle, whereas speed was just considered a drawback by casual observers."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "air"
+        ],
+        "ref": "p4-04",
+        "explanation": "The speaker notes that Dunlop invented tyres made of rubber filled with 'air'."
+       }
+      ]
+     },
+     {
+      "id": "g4-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 35–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Societal and Modern Impact of Bicycles",
+      "lines": [
+       "## Social Effects in the Victorian Era",
+       "Allowed workers greater choice over their {35} relative to factory locations.",
+       "Encouraged women to wear practical {36} instead of restrictive skirts.",
+       "Early road maintenance was often organized by cycling {37}.",
+       "## Modern Developments",
+       "Towns are building segregated {38} to protect cyclists from cars.",
+       "Bike-sharing schemes usually require a mobile {39} to release bikes.",
+       "Electric bikes help riders by minimizing physical {40} on journeys."
+      ],
+      "questions": [
+       {
+        "number": 35,
+        "answer": [
+         "living"
+        ],
+        "ref": "p4-05",
+        "explanation": "The lecturer states that bicycles allowed workers to live further from factories, thereby improving 'living' standards."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "trousers",
+         "bloomers"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer notes that loose 'trousers' (also mentioning bloomers) proved far more practical than smaller skirts."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "clubs"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer says highway improvements were funded by local cycling 'clubs' rather than municipal authorities."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "paths"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker mentions that municipalities are constructing dedicated 'paths' separated from motor traffic."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "application",
+         "app"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker states that modern bike-sharing systems rely on a mobile phone 'application' to unlock bicycles, discounting websites."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "strain"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer explains that electric assistance reduces physical 'strain' for commuters."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2027-01-02",
+  "slot": 1
+ },
+ {
   "id": "daily-listening-2027-01-01-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 1 January 2027",
@@ -3242,1536 +4851,6 @@
   ],
   "daily": "2027-01-01",
   "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-31-1",
-  "module": "listening",
-  "title": "Daily Listening Test 1 · 31 December 2026",
-  "summary": "Registering for a charity cycle ride · Charity Fun Run Briefing · University Library Study · The Economics of Fair-trade Coffee",
-  "questionCount": 40,
-  "durationMinutes": 23,
-  "durationLabel": "About 21 minutes of audio, plus 2 minutes to review",
-  "difficulty": "British English · written and checked by AI (not calibrated)",
-  "accent": "british",
-  "layouts": [
-   "1D",
-   "2B",
-   "3D",
-   "4C"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-31-1",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a man telephoning a charity cycle ride organiser to register for an upcoming event. First, you have some time to look at questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 5.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Hello, Community Cycle Challenge office, Charlie speaking. How can I help you?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Hi, I'd like to register for the charity cycle ride next month, please.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Great! I just need to take a few details. Could I have your full name, please?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Yes, it's Ben Nettleton. That's N E T T L E T O N.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Thanks, Ben. And what is your contact phone number?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "My home phone is oh-one-six-three-two, nine-six-oh-one-eight-two, but my mobile is oh-seven-seven-hundred, nine-hundred-four-one-two. It's best to reach me on that one.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Got it. Next, which route would you like to take? We have the twenty-mile local route or the fifty-mile challenge.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "I was thinking about the short one, but I've done plenty of training lately, so put me down for the fifty-mile route.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Excellent. And how many people will be riding with you?",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Originally four of my colleagues wanted to join, but two had to drop out, so there will be three of us in total.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Understood. Now, regarding the registration fee, the standard entry is twenty-five pounds, but if you sign up as a team of three or more, it's reduced to twenty pounds per rider.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Oh, that's good news. So twenty pounds each for us.",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "That's right. I'll send the confirmation form over to your email.",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 6 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Now, about the day of the event. All participants need to gather at the sports centre by half past eight in the morning.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Okay, so eight thirty at the sports centre. What time does the actual ride begin?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "The safety talk is at nine o'clock, and the ride starts promptly at nine fifteen.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Fine. Is there parking available near the start area?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "The main car park at the venue gets full very quickly, so we recommend using the underground car park near the station.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "That's good to know. What gear should we bring with us?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Helmets are compulsory, of course. Also, while we provide water refill points along the track, every cyclist must carry their own repair kit in case of punctures.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Right, I'll make sure we all pack one. Are there places to eat along the route?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "Yes, there's a rest stop halfway where free fruit and snacks are supplied, but participants usually stop for lunch at the riverside cafe.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "Sounds lovely. What happens at the end of the ride?",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "When you cross the finish line, every participant receives a medal, and the person who raises the most sponsorship money will win a brand new bike.",
-       "voice": "bm_george"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Ben",
-       "gender": "male",
-       "text": "That's a fantastic incentive. Thanks for all the information!",
-       "voice": "bm_fable"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Charlie",
-       "gender": "male",
-       "text": "You're very welcome, Ben. See you next month!",
-       "voice": "bm_george"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a charity event organiser named Declan giving a briefing to participants before a charity fun run. First, you have some time to look at questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 14.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Good morning, everyone, and welcome to this year's Riverside Charity Fun Run! Before we head to the starting line, I'd like to highlight a couple of changes we've made for today's event. First, we've set up a dedicated warm-up zone near the main stage where professional trainers will lead stretches before the start. Also, to make sure everyone stays hydrated, we've added extra water stations along the course, so you won't have to wait long for a drink.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "We considered offering an outdoor luggage storage area, but due to space restrictions, runners should still use the main indoor cloakroom. We had also hoped to launch a live mobile tracking app today, but technical issues mean that won't be available until next year. Finally, the post-race massage tent remains in the exact same location as last year, right beside the finish line.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Now, regarding your registration packs, which you should all have collected by now. Inside, you will find your official runner number, which must be pinned clearly to your front. You'll also find colored wristbands that indicate your starting wave time.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Please note that commemorative medals are not inside the packs; those will be handed out individually at the finish line once you complete the race. Safety pins for your numbers are available at the information desk rather than in the packs, and although energy bars were included in previous years, this year you can pick them up free from the refreshments kiosk.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 15 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Let me briefly walk you through the key points along the route today so you know what to expect. First is the Old Stone Bridge. It's quite narrow, so please be cautious and take your time when crossing to prevent any crowding or tripping.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Next, as you approach the Park Avenue Entrance, our volunteer marshals will be standing there to direct runners and ensure you stay on the correct path.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "When you reach the Meadow Hill Section, be prepared for a steep incline. It can be quite demanding, so pace yourself accordingly.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Further along, at the Riverside Path, the views of the river are stunning, but the ground can be uneven and wet, so keep an eye out for slippery surface conditions.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "As you pass the Community Centre, listen out for the live music performance set up outdoors to boost your spirits as you head into the final leg.",
-       "voice": "bm_lewis"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Declan",
-       "gender": "male",
-       "text": "Finally, the Finish Line Precinct is where spectators will be gathered to cheer you on, and where you'll receive your finisher medals and hot drinks.",
-       "voice": "bm_lewis"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two university students, Abigail and Imogen, discussing a research project about how students use the university library. First, you have some time to look at questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 24.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Hi Imogen. Have you had a chance to review the initial findings from our survey on how students use the university library?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "Yes, I have. I was surprised by the main reason people gave for coming in. I assumed most were here to borrow printed textbooks.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "I thought so too, or to use the quiet study spaces. But the data actually shows that finding a quiet space to focus on assignments was what the majority selected as their primary purpose.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "That makes sense. What about the feedback on the computer facilities?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Well, some students mentioned that there aren't enough printing stations, but the biggest issue raised was the lack of available desktop computers during peak afternoon hours.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "Right, although internet connectivity is fine overall, not being able to find a vacant terminal is a major source of frustration.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Exactly. Now, regarding our research methodology, do you think we should focus only on undergraduates?",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "We considered including postgraduate researchers, but gathering data from across all academic disciplines would give us a much broader perspective.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "I agree. Including students from diverse subject areas will ensure our sample is representative.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "Great. Finally, when should we aim to complete the first draft of our survey report?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "I know the absolute final deadline for submission is next Friday, but I think we should have the preliminary draft finished by Wednesday so we can review it together.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "I agree, Wednesday works perfectly for me. Let's make sure we wrap it up by then.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 25 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Now let's look at the specific library zones and what recommendations we should make for each one.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "Starting with the Ground Floor Atrium, it's always noisy because of the café.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Yes, so we should suggest installing soundproof partitions there to reduce background noise.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "Good idea. What about the Silent Study Hall on the first floor?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Students mentioned it gets very dim in the evenings, so improving the lighting levels is essential there.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "Moving on to the Group Work Rooms on the second floor. They're heavily booked, but people complained about the temperature.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Right, upgrading the air conditioning system would make those rooms much more comfortable.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "What about the Periodicals Archive section?",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "It's rarely visited because the shelving layout is confusing, so extending opening hours won't help; reorganising the shelf signage is what's needed.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "That makes sense. Then there's the Computer Suite.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Apart from needing more PCs, students asked if opening hours could be lengthened so they can work late into the night.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "Yes, extending opening hours is definitely the priority for the Computer Suite.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "And finally, the Multimedia Resource Centre.",
-       "voice": "bf_lily"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Imogen",
-       "gender": "female",
-       "text": "A lot of students don't even know what equipment is available in there, so providing clear user guides for the devices would be ideal.",
-       "voice": "bf_alice"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Abigail",
-       "gender": "female",
-       "text": "Agreed. That covers all the main library zones on our list.",
-       "voice": "bf_lily"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture about the economics of fair-trade coffee. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Good morning, everyone. Today we will be examining the global coffee market, with a particular focus on the economics of fair-trade certification. In standard commercial coffee supply chains, small-scale farmers often face extreme price volatility. While consumers in urban centres might assume that transport costs account for the majority of market fluctuations, it is actually the weather in major exporting regions that primarily drives global price swings. Droughts or unexpected frosts in key producer countries can cause immediate supply shortages, leaving smallholders vulnerable to sudden downturns when global yields recover.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "To protect smallholders from these harsh fluctuations, fair-trade organisations establish a guaranteed baseline price. Many people mistakenly think this price is set by the state, but in reality, it is determined directly by a specialized committee of agricultural economists and producer representatives. This price floor ensures that farmers can cover their basic production costs regardless of how low the market rate drops. When global market prices rise above this baseline, fair-trade producers receive the higher market price, allowing them to participate fairly in economic booms.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "In addition to the minimum price per kilogram, fair-trade cooperatives receive a financial allocation known as the social premium. While some buyers believe this funding is reserved strictly for agricultural equipment, the money is actually earmarked for local community infrastructure. The cooperative members meet annually to decide democratically how these funds are allocated. Historically, a large portion of this money went toward constructing bridges to link isolated farms to markets, but recently, building a local school has become the primary project funded by these premiums in most rural farming areas.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Joining a fair-trade scheme is not without costs for the coffee producers themselves. Cooperatives must pay substantial fees to achieve and maintain certification. Although the annual audit fee can be high, it is the initial fee for inspection that presents the greatest financial barrier for newly formed groups. Independent inspectors visit the farms to verify compliance with labour laws and environmental guidelines. Without overcoming this financial hurdle, small cooperatives cannot access the lucrative fair-trade consumer markets in Europe and North America.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Environmental criteria play a crucial role in fair-trade auditing. Producers are required to phase out harmful synthetic chemicals and adopt sustainable land management techniques. While reducing soil erosion is a key objective, auditors place special emphasis on protecting soil fertility over the long term. Farmers are encouraged to use organic composting and crop diversification rather than relying on heavy synthetic fertilisers. Maintaining healthy, nutrient-rich soil ensures that coffee bushes remain productive for decades without degrading the local ecosystem.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Another essential environmental rule concerns water management during coffee bean processing. Harvesting coffee berries requires washing and pulping, processes that traditionally consume vast quantities of fresh water and generate untreated wastewater. Under fair-trade regulations, processing plants must implement systems that prevent the pollution of local rivers. Farmers are required to install filtration systems so that discharged water does not harm downstream communities or aquatic life, protecting the local hydrology.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Now let us turn to the consumer side of the supply chain. In Western supermarkets, fair-trade coffee commands a price premium. Retailers often point to packaging or shipping costs as the main reason for higher prices, but economic studies show that retailer profit margins are responsible for the largest share of the retail markup. Supermarkets recognize that ethical consumers are willing to pay more, and they adjust their pricing strategies accordingly, which sometimes limits the total volume of fair-trade coffee sold.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Economic analysts have raised several critiques regarding the long-term impact of fair-trade certification. One concern is that guaranteeing a minimum price can artificially distort local markets. By insulating farmers from falling prices, it may accidentally encourage overproduction of coffee beans. When supply vastly exceeds demand, non-certified farmers in the same region suffer even lower prices, while certified farmers continue producing surpluses rather than diversifying into other crops that might be more economically viable.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Furthermore, fair-trade certification has geographic limitations that affect its overall economic impact. Obtaining certification requires well-organized cooperative structures and stable local governance. Consequently, most fair-trade coffee originates from South America, where agricultural co-ops have long traditions. In contrast, producers in Africa often struggle to meet the strict organizational and financial criteria required for entry, meaning the benefits of fair-trade certification are unevenly distributed across the developing world.",
-       "voice": "bm_daniel"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "In conclusion, fair-trade coffee represents an innovative mechanism for connecting conscious consumers with rural producers. However, to maximize its positive impact, future reforms must address certifying costs and provide better support for marginalized regions. Recent research suggests that improving training for young farmers will be essential for ensuring long-term agricultural sustainability and economic independence in these rural farming communities. Thank you for your attention.",
-       "voice": "bm_daniel"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A man is telephoning an event organiser to register for a charity cycle ride.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-1/part1-SAQuyk8NOywpYaan03P3oIIM3k5dQa.mp3",
-     "duration": 263.5,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 26.08,
-      "p1-01": 31.63,
-      "p1-02": 38.13,
-      "p1-03": 43.95,
-      "p1-04": 50.3,
-      "p1-05": 55.48,
-      "p1-06": 59.98,
-      "p1-07": 71.38,
-      "p1-08": 79.9,
-      "p1-09": 87.3,
-      "p1-10": 91.77,
-      "p1-11": 99.27,
-      "p1-12": 112.77,
-      "p1-13": 117.4,
-      "p1-n3": 124.7,
-      "p1-n4": 142.75,
-      "p1-14": 148.27,
-      "p1-15": 157.3,
-      "p1-16": 163.65,
-      "p1-17": 170.7,
-      "p1-18": 175.45,
-      "p1-19": 185.1,
-      "p1-20": 189.3,
-      "p1-21": 201.72,
-      "p1-22": 207.5,
-      "p1-23": 217.77,
-      "p1-24": 222.12,
-      "p1-25": 232.75,
-      "p1-26": 238,
-      "p1-n5": 243.65
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 1–5",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Charity Cycle Ride Registration Form",
-      "lines": [
-       "Surname: {1}",
-       "Mobile number: {2}",
-       "Chosen distance: {3} miles",
-       "Total number of riders in group: {4}",
-       "Entry fee per person: £ {5}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "Nettleton"
-        ],
-        "ref": "p1-04",
-        "explanation": "Ben states his full name and spells out his surname as N-E-T-T-L-E-T-O-N."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "07700900412"
-        ],
-        "ref": "p1-06",
-        "spokenDifferently": true,
-        "explanation": "Ben mentions his home landline first, but clarifies that his mobile is 07700900412 and that it is best to reach him on that."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "50",
-         "fifty"
-        ],
-        "ref": "p1-08",
-        "explanation": "Ben considers the 20-mile route first, but decides on the 50-mile route due to his training."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "3",
-         "three"
-        ],
-        "ref": "p1-10",
-        "explanation": "Ben mentions four colleagues originally planned to join, but two dropped out, leaving three riders in total."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "20",
-         "twenty"
-        ],
-        "ref": "p1-11",
-        "explanation": "Charlie mentions the standard fee is £25, but because they have a team of three, the fee drops to £20 per rider."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 6–10",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 2,
-       "number": true
-      },
-      "wordLimitLabel": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
-      "heading": "Event Details and Instructions",
-      "lines": [
-       "Cyclists must start the event at {6} am after attending a brief safety talk.",
-       "It is advisable to park vehicles in the car park located close to the {7}.",
-       "In addition to helmets, every rider is required to have a {8} with them.",
-       "Riders typically have lunch at a cafe situated by the {9}.",
-       "The top fundraiser will be rewarded with a new {10} at the finish line."
-      ],
-      "questions": [
-       {
-        "number": 6,
-        "answer": [
-         "9.15",
-         "9:15",
-         "nine fifteen"
-        ],
-        "ref": "p1-16",
-        "explanation": "Charlie notes that 8.30 is the gathering time and 9.00 is the safety talk, but the ride itself starts at 9.15."
-       },
-       {
-        "number": 7,
-        "answer": [
-         "station"
-        ],
-        "ref": "p1-18",
-        "explanation": "Charlie warns that the main car park fills up quickly and recommends the car park near the station."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "repair kit"
-        ],
-        "ref": "p1-20",
-        "explanation": "Charlie explains that water is provided along the track, but each rider must carry a repair kit."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "riverside"
-        ],
-        "ref": "p1-22",
-        "explanation": "Charlie mentions that fruit is provided at the rest stop, but riders usually eat lunch at the riverside cafe."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "bike",
-         "bicycle"
-        ],
-        "ref": "p1-24",
-        "explanation": "Charlie states that everyone gets a medal, but the highest fundraiser wins a new bike."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "An organiser, Declan, is briefing runners before a charity fun run.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-1/part2-kKUva1EBsdDzJfThbvQJnRHJvkNEh2.mp3",
-     "duration": 253.45,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 27.18,
-      "p2-01": 33.15,
-      "p2-02": 66.26,
-      "p2-03": 93.9,
-      "p2-04": 112.61,
-      "p2-n3": 138.43,
-      "p2-n4": 156.33,
-      "p2-05": 162.23,
-      "p2-06": 179.68,
-      "p2-07": 190.65,
-      "p2-08": 199.9,
-      "p2-09": 211.72,
-      "p2-10": 222.25,
-      "p2-n5": 233.68
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 11–12",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO new features have been introduced for this year's run?",
-      "select": 2,
-      "numbers": [
-       11,
-       12
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "A warm-up zone"
-       },
-       {
-        "key": "B",
-        "text": "Extra water stations"
-       },
-       {
-        "key": "C",
-        "text": "Outdoor luggage storage"
-       },
-       {
-        "key": "D",
-        "text": "A live mobile tracking app"
-       },
-       {
-        "key": "E",
-        "text": "A post-race massage tent"
-       }
-      ],
-      "answer": [
-       "A",
-       "B"
-      ],
-      "ref": "p2-01",
-      "explanation": "Declan states they added a dedicated warm-up zone (A) and extra water stations (B). Outdoor luggage storage (C) was considered but not implemented; the tracking app (D) was delayed until next year; and the post-race massage tent (E) remains in the same location as last year.",
-      "questions": []
-     },
-     {
-      "id": "g2-2",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 13–14",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO items are included in the runners' registration packs?",
-      "select": 2,
-      "numbers": [
-       13,
-       14
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "Safety pins"
-       },
-       {
-        "key": "B",
-        "text": "A runner number"
-       },
-       {
-        "key": "C",
-        "text": "An energy bar"
-       },
-       {
-        "key": "D",
-        "text": "Coloured wristbands"
-       },
-       {
-        "key": "E",
-        "text": "A commemorative medal"
-       }
-      ],
-      "answer": [
-       "B",
-       "D"
-      ],
-      "ref": "p2-03",
-      "explanation": "Declan confirms that registration packs contain the runner number (B) and coloured wristbands (D). Commemorative medals (E) are handed out at the finish line, safety pins (A) are at the information desk, and energy bars (C) are available at the refreshments kiosk.",
-      "questions": []
-     },
-     {
-      "id": "g2-3",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 15–20",
-      "instructions": "What does the speaker say about each of the following locations on the race route? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
-      "optionsTitle": "Descriptions",
-      "options": [
-       {
-        "key": "A",
-        "text": "A steep incline"
-       },
-       {
-        "key": "B",
-        "text": "A narrow passage requiring extra care"
-       },
-       {
-        "key": "C",
-        "text": "A location with volunteer marshals"
-       },
-       {
-        "key": "D",
-        "text": "Slippery surface conditions"
-       },
-       {
-        "key": "E",
-        "text": "Live music performance"
-       },
-       {
-        "key": "F",
-        "text": "A medal distribution point"
-       },
-       {
-        "key": "G",
-        "text": "A medical first-aid station"
-       },
-       {
-        "key": "H",
-        "text": "A photo opportunity spot"
-       }
-      ],
-      "questions": [
-       {
-        "number": 15,
-        "prompt": "Old Stone Bridge",
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-05",
-        "explanation": "Declan mentions the bridge is narrow and runners should be cautious, which matches 'A narrow passage requiring extra care'."
-       },
-       {
-        "number": 16,
-        "prompt": "Park Avenue Entrance",
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-06",
-        "explanation": "Declan states volunteer marshals will be there to direct runners, matching 'A location with volunteer marshals'."
-       },
-       {
-        "number": 17,
-        "prompt": "Meadow Hill Section",
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-07",
-        "explanation": "Declan notes a steep incline where runners should pace themselves, matching 'A steep incline'."
-       },
-       {
-        "number": 18,
-        "prompt": "Riverside Path",
-        "answer": [
-         "D"
-        ],
-        "ref": "p2-08",
-        "explanation": "Declan warns that the ground is uneven and wet, so watch for 'Slippery surface conditions'."
-       },
-       {
-        "number": 19,
-        "prompt": "Community Centre",
-        "answer": [
-         "E"
-        ],
-        "ref": "p2-09",
-        "explanation": "Declan mentions a live music performance outdoors by the centre, matching 'Live music performance'."
-       },
-       {
-        "number": 20,
-        "prompt": "Finish Line Precinct",
-        "answer": [
-         "F"
-        ],
-        "ref": "p2-10",
-        "explanation": "Declan says runners receive their finisher medals here, matching 'A medal distribution point'."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two students, Abigail and Imogen, discuss their project on university library usage.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-1/part3-oh7rPDHZiEt6uPgMOmyWsUjevegRRG.mp3",
-     "duration": 286.15,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 29.33,
-      "p3-01": 35.6,
-      "p3-02": 44.23,
-      "p3-03": 53.43,
-      "p3-04": 66.6,
-      "p3-05": 71.92,
-      "p3-06": 83.27,
-      "p3-07": 92.72,
-      "p3-08": 99.97,
-      "p3-09": 110.35,
-      "p3-10": 118.02,
-      "p3-11": 123.97,
-      "p3-12": 134.7,
-      "p3-n3": 142.37,
-      "p3-n4": 160.9,
-      "p3-13": 166.97,
-      "p3-14": 173.77,
-      "p3-15": 180,
-      "p3-16": 186.82,
-      "p3-17": 191.97,
-      "p3-18": 199.42,
-      "p3-19": 207.35,
-      "p3-20": 213.75,
-      "p3-21": 217.62,
-      "p3-22": 228.07,
-      "p3-23": 232.27,
-      "p3-24": 240.52,
-      "p3-25": 246.77,
-      "p3-26": 250.82,
-      "p3-27": 260.02,
-      "p3-n5": 266.25
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 21–24",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 21,
-        "prompt": "What was the main reason students visited the library?",
-        "options": [
-         {
-          "key": "A",
-          "text": "To borrow printed textbooks"
-         },
-         {
-          "key": "B",
-          "text": "To find a quiet study space"
-         },
-         {
-          "key": "C",
-          "text": "To access online journals"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-03",
-        "explanation": "Abigail notes that although borrowing textbooks was considered, finding a quiet space to focus on assignments was the primary purpose chosen by the majority."
-       },
-       {
-        "number": 22,
-        "prompt": "What was the most common complaint regarding the computer facilities?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Unreliable internet connection"
-         },
-         {
-          "key": "B",
-          "text": "A lack of available desktop computers"
-         },
-         {
-          "key": "C",
-          "text": "Insufficient printing stations"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-05",
-        "explanation": "Abigail highlights that the biggest issue raised by students was the lack of available desktop computers during peak afternoon hours."
-       },
-       {
-        "number": 23,
-        "prompt": "How do the students decide to expand their research sample?",
-        "options": [
-         {
-          "key": "A",
-          "text": "By focusing solely on undergraduate students"
-         },
-         {
-          "key": "B",
-          "text": "By targeting postgraduate research candidates"
-         },
-         {
-          "key": "C",
-          "text": "By surveying students from various academic disciplines"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-08",
-        "explanation": "Imogen suggests gathering data from across all academic disciplines to gain a broader perspective, which Abigail agrees with."
-       },
-       {
-        "number": 24,
-        "prompt": "When do both students agree to finish the first draft of their report?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Monday"
-         },
-         {
-          "key": "B",
-          "text": "Wednesday"
-         },
-         {
-          "key": "C",
-          "text": "Friday"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-12",
-        "explanation": "Abigail suggests completing the preliminary draft by Wednesday, and Imogen explicitly agrees that Wednesday works perfectly."
-       }
-      ]
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 25–30",
-      "instructions": "What recommendation do the students make for each of the following library zones? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
-      "optionsTitle": "Recommendations",
-      "options": [
-       {
-        "key": "A",
-        "text": "- Extend opening hours"
-       },
-       {
-        "key": "B",
-        "text": "- Improve lighting levels"
-       },
-       {
-        "key": "C",
-        "text": "- Install soundproof partitions"
-       },
-       {
-        "key": "D",
-        "text": "- Provide clear user guides"
-       },
-       {
-        "key": "E",
-        "text": "- Reorganise shelf signage"
-       },
-       {
-        "key": "F",
-        "text": "- Replace old furniture"
-       },
-       {
-        "key": "G",
-        "text": "- Upgrade air conditioning system"
-       },
-       {
-        "key": "H",
-        "text": "- Add extra power sockets"
-       }
-      ],
-      "questions": [
-       {
-        "number": 25,
-        "prompt": "Ground Floor Atrium",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-15",
-        "explanation": "Abigail suggests installing soundproof partitions in the Ground Floor Atrium to cut down on noise from the café."
-       },
-       {
-        "number": 26,
-        "prompt": "Silent Study Hall",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-17",
-        "explanation": "Abigail states that improving the lighting levels in the Silent Study Hall is essential because it gets dim."
-       },
-       {
-        "number": 27,
-        "prompt": "Group Work Rooms",
-        "answer": [
-         "G"
-        ],
-        "ref": "p3-19",
-        "explanation": "Abigail recommends upgrading the air conditioning system to solve the temperature issues in the Group Work Rooms."
-       },
-       {
-        "number": 28,
-        "prompt": "Periodicals Archive",
-        "answer": [
-         "E"
-        ],
-        "ref": "p3-21",
-        "explanation": "Abigail explains that reorganising the shelf signage in the Periodicals Archive is required to fix the confusing layout."
-       },
-       {
-        "number": 29,
-        "prompt": "Computer Suite",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-24",
-        "explanation": "Imogen confirms that extending opening hours is the main priority recommendation for the Computer Suite."
-       },
-       {
-        "number": 30,
-        "prompt": "Multimedia Resource Centre",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-26",
-        "explanation": "Imogen suggests providing clear user guides for the devices in the Multimedia Resource Centre."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about the economic principles and impacts of fair-trade coffee production.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-1/part4-rcDwTOzFoDZZMBTbrQMrT4A7wOSJNt.mp3",
-     "duration": 433.64,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.1,
-      "p4-01": 41.18,
-      "p4-02": 84.28,
-      "p4-03": 123.32,
-      "p4-04": 162.82,
-      "p4-05": 200.55,
-      "p4-06": 240.06,
-      "p4-07": 275.7,
-      "p4-08": 309.46,
-      "p4-09": 346.24,
-      "p4-10": 383.88,
-      "p4-n3": 418.86
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 31–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "The Economics of Fair-trade Coffee",
-      "lines": [
-       "## Standard Supply Chains",
-       "Market price volatility is mainly caused by changes in the {31} in producing regions.",
-       "## Fair-trade Price Mechanisms",
-       "The baseline price is set by a special {32} rather than the state.",
-       "Social premiums are currently used primarily to build a local {33}",
-       "## Certification Requirements",
-       "The biggest financial obstacle for new co-ops is the {34} fee.",
-       "Environmental standards place particular emphasis on preserving soil {35}",
-       "Regulations require measures to avoid contaminating local {36}",
-       "## Consumer Pricing and Retail",
-       "Higher retail prices are largely driven by supermarket {37} margins.",
-       "## Criticisms and Limitations",
-       "Guaranteed prices can lead to the problem of {38} in the coffee market.",
-       "Producers in {39} frequently struggle to meet organizational criteria.",
-       "Future development relies heavily on providing effective {40} for young farmers."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "weather"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer notes that while people might think transport costs cause price swings, it is actually the weather in exporting regions that drives market fluctuations."
-       },
-       {
-        "number": 32,
-        "answer": [
-         "committee"
-        ],
-        "ref": "p4-02",
-        "explanation": "The speaker explicitly states that the price floor is determined directly by a specialized committee, contrasting this with the belief that it is set by the state."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "school"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer explains that while money previously went toward building bridges, building a school has become the primary project funded by these premiums."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "inspection"
-        ],
-        "ref": "p4-04",
-        "explanation": "Although annual audit fees are mentioned as high, the lecturer states that the initial inspection fee presents the greatest financial barrier."
-       },
-       {
-        "number": 35,
-        "answer": [
-         "fertility"
-        ],
-        "ref": "p4-05",
-        "explanation": "The lecturer mentions reducing soil erosion, but highlights that auditors place special emphasis on protecting soil fertility."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "rivers"
-        ],
-        "ref": "p4-06",
-        "explanation": "The speaker explains that fair-trade regulations require filtration systems to prevent the pollution of local rivers."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "profit"
-        ],
-        "ref": "p4-07",
-        "explanation": "Retailers may cite shipping or packaging, but economic studies confirm that retailer profit margins account for the largest share of the retail markup."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "overproduction"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer notes that insulating farmers from price drops may accidentally encourage overproduction of coffee beans."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "Africa"
-        ],
-        "ref": "p4-09",
-        "explanation": "The speaker contrasts South America (where most fair-trade coffee originates) with Africa, where producers often struggle to meet entry criteria."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "training"
-        ],
-        "ref": "p4-10",
-        "explanation": "The lecturer concludes by citing research that improving training for young farmers will be essential for long-term sustainability."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-31",
-  "slot": 1
  },
  {
   "id": "daily-listening-2026-12-31-2",
