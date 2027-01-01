@@ -1609,6 +1609,1541 @@
   "slot": 1
  },
  {
+  "id": "daily-listening-2027-01-02-2",
+  "module": "listening",
+  "title": "Daily Listening Test 2 · 2 January 2027",
+  "summary": "Enrolling in an Evening Language Class · Orientation Tour of the University Library · Water Conservation Project in Campus Residence Halls · Desert Animal Adaptations",
+  "questionCount": 40,
+  "durationMinutes": 25,
+  "durationLabel": "About 23 minutes of audio, plus 2 minutes to review",
+  "difficulty": "North American English · written and checked by AI (not calibrated)",
+  "accent": "american",
+  "layouts": [
+   "1E",
+   "2C",
+   "3B",
+   "4A"
+  ],
+  "conversionTable": "listening",
+  "reviewSeconds": 120,
+  "script": {
+   "id": "daily-listening-2027-01-02-2",
+   "parts": [
+    {
+     "id": "part1",
+     "lines": [
+      {
+       "id": "p1-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 1. You will hear a woman called Brooke contacting a community college administrator named Logan to inquire about enrolling in an evening language class. First, you have some time to look at questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p1-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 1 to 6.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-01",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Good morning, Northfield Community College Continuing Education. Logan speaking, how can I help you today?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-02",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Hi Logan. I'm calling to inquire about enrolling in one of your evening conversational language classes starting this fall.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-03",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Great! We have several language programs running this semester. Were you interested in Spanish, French, or perhaps Japanese?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-04",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "I was originally debating between Italian and Spanish, but I have decided on Spanish since I need it for work.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-05",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Excellent choice. We offer beginner, intermediate, and advanced levels for that. Have you studied any Spanish before?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-06",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Just a little on an app, but I want to build a solid foundation, so I'd like to take the beginner level.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-07",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "All right. The beginner course is twelve weeks long, and sessions run once a week on Tuesdays. They start at six thirty and finish at eight thirty in the evening.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-08",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "That timing works really well with my work schedule. What is the fee for the course?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-09",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "The full tuition is two hundred and forty dollars, but because you are registering before the priority deadline, it is discounted to two hundred and ten dollars.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-10",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "That's great! Does that include course materials?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-11",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "The handouts and online audio files are covered, but each student will need to purchase a textbook separately. The instructor recommends getting it online before the first class.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-12",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Understood. Where are the classes held on campus?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-13",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "They take place in the science hall normally, but this term all language classes have been moved to the library building to give students easier access to the media resources.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-14",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Oh, that's convenient. Is there parking available nearby?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-15",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Yes, there is student parking right behind the sports complex, but the lot closest to the library is permit-only after five. However, you can park for free in the garage on Maple Street.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-16",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Terrific. And what size are the classes usually?",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-17",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "We cap each group at fifteen people, though the current group has twelve registered, so there are only three spots left.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-18",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "In that case, I'd definitely like to sign up right now before it fills up.",
+       "voice": "af_heart"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p1-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 7 to 10.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p1-19",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Wonderful. Let me open the registration form on my computer. Could I have your full name, please?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-20",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Yes, it's Brooke Okonkwo. That's spelled O-K-O-N-K-W-O.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-21",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Thank you, Brooke. And could you give me your contact phone number?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-22",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Sure, my cell phone number is five five five, zero one eight four.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-23",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Got it. And what is your current home address?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-24",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "It's four seventeen Crestview Avenue, apartment six.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-25",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Is that in Northfield?",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-26",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "Yes, that's right.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-27",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "Great. Lastly, which payment method would you prefer to use for the deposit? We accept credit card, electronic check, or cash in person.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p1-28",
+       "speaker": "Brooke",
+       "gender": "female",
+       "text": "I'd prefer to pay by credit card over the phone, if that's all right.",
+       "voice": "af_heart"
+      },
+      {
+       "id": "p1-29",
+       "speaker": "Logan",
+       "gender": "male",
+       "text": "That's perfectly fine. I'll just transfer you to our secure payment line to finalize everything.",
+       "voice": "am_eric"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p1-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 1. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part2",
+     "lines": [
+      {
+       "id": "p2-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 2. You will hear a librarian giving an orientation talk to new students at a North American university library. First, you have some time to look at questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p2-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 11 to 15.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-01",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Good morning, everyone, and welcome to the central university library. My name is Alexis, and I'll be guiding you through our main facilities and policies today before you begin your semester. While the front doors open at seven thirty for facility staff, students can scan their IDs to enter from eight in the morning, which continues right through to midnight every weekday.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-02",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "To activate your borrowing privileges, you will need your official campus card. Although your driver's license or passport proved your identity during general registration, our library system strictly requires your student ID card to be scanned at the front circulation desk. Once that's registered in our database, you won't need to present any secondary proof of address.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-03",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Now, about borrowing limits: undergraduate students are permitted to check out up to fifteen items simultaneously. Graduate researchers can take out up to twenty-five, but for everyone attending today's undergraduate orientation, the maximum loan limit is fifteen books. Please remember that textbooks in high demand can only be taken out for three days rather than the usual three-week period.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-04",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "If an item you need is already on loan, you can place a hold online through the library catalog. You'll receive an automated notification as soon as it arrives, and we ask that you pick it up within three business days. Some universities hold reservations for five days or even a full week, but here, items are returned to the open shelves after seventy-two hours.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-05",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "We also have a media lab on the second floor with specialized technology. While anyone may drop in to use the standard desktop computers, the high-end digital editing stations must be reserved via our online calendar. You don't need to pay an additional fee or obtain written permission from your instructor, but advance reservation is essential.",
+       "voice": "af_aoede"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p2-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 16 to 20.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p2-06",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Moving on to study environments, we offer several different zones across the building. The ground floor houses our collaborative study area, where you can work on group assignments and discuss projects at a normal volume. The third floor, however, is designated entirely for silence, so please turn off ringers on your cell phone before entering.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-07",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "For private group study, we have eight soundproof rooms available along the eastern corridor. These rooms are equipped with whiteboards and large monitors, and they can be booked for blocks of up to two hours per session. Groups may book a room up to two weeks ahead of their scheduled project meetings.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-08",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "When it comes to refreshments, we try to strike a reasonable balance. Drinks in covered containers, like travel mugs or screw-cap water bottles, are allowed throughout the building. Solid food, however, can only be eaten in the designated basement cafe, not at study carrels or computer terminals.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-09",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Printing services are fully automated using your campus card account. A black-and-white print costs ten cents per page, while color copies run at twenty-five cents. You can top up your balance online using a debit card, or pay with cash at the self-service kiosk beside the main elevators.",
+       "voice": "af_aoede"
+      },
+      {
+       "id": "p2-10",
+       "speaker": "Alexis",
+       "gender": "female",
+       "text": "Finally, don't hesitate to take advantage of our research consultations. Subject librarians are available every weekday afternoon at the help desk to assist you with locating reliable journal databases. If you need in-depth help formatting a bibliography, you can schedule a thirty-minute one-on-one session online.",
+       "voice": "af_aoede"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p2-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 2. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part3",
+     "lines": [
+      {
+       "id": "p3-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 3. You will hear two university students, Lauren and Scott, discussing a group project about water use in student halls. First, you have some time to look at questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      },
+      {
+       "id": "p3-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 21 to 25.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-01",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "Hi Scott, thanks for meeting up to organize our environmental studies project. Have you had a chance to review why our department asked us to investigate water usage across campus dorms?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-02",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "Hey Lauren. Yes, I was looking into that yesterday. I initially thought the city had passed new municipal restrictions, but it turns out the campus facilities manager requested this specific study because of a recent spike in utility costs for the residence halls.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-03",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "Right, even though the student council had surveyed residents earlier, it was definitely that sudden surge in running costs that prompted the facility department's request. So, what focus area should we select for our main case study?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-04",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "Well, we could examine laundry facility efficiency, or maybe look into cafeteria dishwasher systems. But I think analyzing bathroom fixture flow rates would yield the most practical data for reducing daily waste.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-05",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "I agree completely. Focusing on showerhead and faucet flow rates will give us much clearer metrics to work with. How should we gather our primary data from students living in the halls?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-06",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "Some groups are conducting focus group interviews, and others suggested checking water meters directly. However, distributing an online questionnaire will allow us to reach hundreds of residents very quickly.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-07",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "That makes total sense; digital surveys will save us a lot of time. Now, regarding our research timeline, when should we complete the draft of our preliminary report?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-08",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "The professor mentioned the final submission is due on Friday the twenty-fourth, but she strongly advised having our draft ready by Tuesday the fourteenth so we can receive peer feedback.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-09",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "Great, let's target the fourteenth for the draft then. Finally, what about the budget for printing our presentation posters and promotional flyers?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-10",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "The department allocated seventy-five dollars per student group initially, but since we are sharing software tools, our revised total allowance for materials comes to fifty dollars.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-11",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "Fifty dollars will be plenty if we print at the campus copy center. Let's start organizing the questionnaire questions.",
+       "voice": "af_kore"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 12
+      },
+      {
+       "id": "p3-n4",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 26 to 30.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p3-12",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "Now let's review the five campus residence halls we need to evaluate for our project proposal. What did you find out about North Hall?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-13",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "North Hall had high-efficiency low-flow taps fitted throughout the building last summer, so its plumbing infrastructure is completely modernized.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-14",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "That's good to know. What about West Complex? I remember hearing that residents there complained about leak issues.",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-15",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "Actually, maintenance fixed the piping last term. The main issue at West Complex now is that residents lack basic awareness about water-saving practices.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-16",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "We should definitely recommend an educational campaign for them. How about East Tower?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-17",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "East Tower has automated sensors on all taps and showers, but technical glitches mean water keeps running constantly in several units.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-18",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "Ah, so system malfunctions are causing significant wastage there. Next is South Suites-how are things looking over there?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-19",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "South Suites is currently undergoing a full interior remodel, so access to their shower facilities is strictly restricted right now.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-20",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "Okay, so limited access will affect our sampling there. Finally, what about Central Quad?",
+       "voice": "af_kore"
+      },
+      {
+       "id": "p3-21",
+       "speaker": "Scott",
+       "gender": "male",
+       "text": "Central Quad has metered washing machines in every wing, and their current usage records show they consume far more water per person than any other hall on campus.",
+       "voice": "am_eric"
+      },
+      {
+       "id": "p3-22",
+       "speaker": "Lauren",
+       "gender": "female",
+       "text": "That gives us a great variety of locations to analyze in our report. Let's start drafting the survey questions right away.",
+       "voice": "af_kore"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p3-n5",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 3. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 15
+      }
+     ]
+    },
+    {
+     "id": "part4",
+     "lines": [
+      {
+       "id": "p4-n1",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Part 4. You will hear a university lecture about how animals survive in extreme desert environments. First, you have some time to look at questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 25
+      },
+      {
+       "id": "p4-n2",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "Now listen carefully and answer questions 31 to 40.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 1.5
+      },
+      {
+       "id": "p4-01",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Good morning, everyone. In today's biology seminar, we are examining the remarkable strategies animals use to survive in arid desert environments, focusing particularly on species found across the American Southwest. Survival here requires dealing with intense solar radiation and minimal moisture. While many assume that thick scales or specialized fur are the primary line of defense, behavioral adaptations are often the most crucial. Instead of remaining active through the blistering midday, most small mammals choose underground burrows where temperatures stay remarkably stable, offering essential shelter from the harsh surface heat.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-02",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "For species that do venture out during daylight hours, physical positioning becomes key. Lizards, for instance, cannot regulate their body temperature internally like mammals do. When the desert soil heats up dramatically by noon, lizards will frequently climb onto boulders or small bushes to avoid the baking ground. By lifting themselves off the hot dirt, they can take advantage of the breeze, which enhances cooling through natural convection, rather than relying on shade that may simply not be available in open landscapes.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-03",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Now, let us examine anatomical modifications that manage heat dissipation. In animals like the jackrabbit, body appendages have evolved to act like miniature radiators. While popular myth suggests their long legs primarily help disperse body warmth, it is actually their oversized ears that perform this vital function. These structures are packed with an extensive network of blood vessels. When the rabbit becomes overheated, circulation increases in these thin flaps of skin, allowing excess heat to radiate into the cooler evening air without losing any vital bodily moisture.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-04",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Fur coat color also plays a far more nuanced role than simple camouflage against predators. You might imagine that pure white fur would be optimal because it reflects light so well, but field studies reveal that a lighter pale coat has a different protective effect: it prevents solar energy from penetrating straight to the skin. Interestingly, the density of the coat matters just as much as its shade. A dense barrier creates an insulating pocket of air that keeps the scorching ambient heat away from internal tissues.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-05",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Turning now to physiological adaptations, water conservation is inextricably linked to thermal survival. In fact, many small desert rodents, such as the kangaroo rat, almost never drink free water in the wild. People often assume these animals depend entirely on succulent plants like cacti, but in reality, their primary source of hydration comes directly from the seeds they consume. Through efficient metabolic processes, their bodies convert the dry carbohydrates in these food items into water molecules, sufficient to sustain them indefinitely.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-06",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Furthermore, these rodents have extraordinarily specialized internal organs designed to prevent liquid waste. While the digestive tract absorbs nearly every drop of moisture from food, it is the structure of the kidney that truly sets desert specialists apart. The mammalian kidney contains microscopic filtration tubes, and in desert creatures, the loops within these structures are exceptionally long. This allows them to produce concentrated urine that is almost paste-like, preventing the fatal dehydration that would occur in other mammals under equivalent conditions.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-07",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Even the respiration of desert wildlife has evolved to minimize water loss while dispersing heat. Larger mammals, like desert bighorn sheep and coyotes, rely on panting to release warmth. When breathing rapidly, moisture evaporates from the tongue and mouth lining. Crucially, the moist tissue inside the nasal passage acts as a heat exchanger, chilling the blood before it reaches delicate brain tissues. By cooling the blood circulating around the head, the animal avoids critical organ failure during intense daytime exertion.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-08",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Birds facing these hostile conditions encounter their own unique thermal obstacles. Unlike mammals, birds have no sweat glands and cannot perspire to cool off. While some species flap their wings to generate airflow, many desert birds employ a rapid vibration of the throat muscles known as gular fluttering. This rapid movement accelerates evaporation across the moist lining of the upper esophagus, cooling the bird down efficiently while consuming far less muscular energy than panting or full-body shivering would require.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-09",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "During prolonged periods of extreme drought and record heat waves, temporary cooling measures may prove insufficient. Some reptiles and amphibians therefore resort to estivation, a state of prolonged dormancy analogous to winter hibernation. Animals like the desert tortoise will retreat into deep underground cavities, where they slow their breathing and enter a dormant cycle until rainfall arrives. In this state, their heart rate drops significantly, dropping overall metabolic demand to a tiny fraction of its normal rate.",
+       "voice": "af_bella"
+      },
+      {
+       "id": "p4-10",
+       "speaker": "Lecturer",
+       "gender": "female",
+       "text": "Finally, we should consider behavioral cooperation among social desert animals. In colonies of desert ants, for example, individual foragers face lethal ground temperatures if they linger in the open sun for more than several minutes. Instead of working solo, worker ants take short turns outdoors, rapidly exchanging duties so that no single worker collapses from thermal stress. By returning periodically to the colony nest, they share the physical burden of foraging and keep the community functioning smoothly even during peak summer periods.",
+       "voice": "af_bella"
+      },
+      {
+       "pause": 2
+      },
+      {
+       "id": "p4-n3",
+       "speaker": "Narrator",
+       "gender": "female",
+       "text": "That is the end of Part 4. You now have some time to check your answers.",
+       "voice": "bf_alice"
+      },
+      {
+       "pause": 10
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "part1",
+    "title": "Part 1",
+    "context": "A telephone conversation between a prospective student and a college administrator about enrolling in an evening language class.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-2/part1-9VjnIhx2TlAcO6W4SglWbWvoZCD7zV.mp3",
+     "duration": 270.05,
+     "lines": {
+      "p1-n1": 0,
+      "p1-n2": 28.78,
+      "p1-01": 34.3,
+      "p1-02": 41.8,
+      "p1-03": 50.93,
+      "p1-04": 58.75,
+      "p1-05": 66.63,
+      "p1-06": 74.1,
+      "p1-07": 81.22,
+      "p1-08": 90.48,
+      "p1-09": 96.35,
+      "p1-10": 106.37,
+      "p1-11": 110.35,
+      "p1-12": 121.17,
+      "p1-13": 125.25,
+      "p1-14": 135.7,
+      "p1-15": 140.55,
+      "p1-16": 151.82,
+      "p1-17": 155.87,
+      "p1-18": 163.12,
+      "p1-n3": 170.05,
+      "p1-n4": 188.25,
+      "p1-19": 193.87,
+      "p1-20": 200.37,
+      "p1-21": 205.72,
+      "p1-22": 210,
+      "p1-23": 215.35,
+      "p1-24": 218.9,
+      "p1-25": 223.45,
+      "p1-26": 226.17,
+      "p1-27": 228.62,
+      "p1-28": 237.27,
+      "p1-29": 242.2,
+      "p1-n5": 250.2
+     }
+    },
+    "groups": [
+     {
+      "id": "g1-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 1–6",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Spanish Evening Course Details",
+      "lines": [
+       "## Course Information",
+       "Level: {1}",
+       "Discounted tuition fee: $ {2}",
+       "Students must buy their own {3} before classes begin.",
+       "## Location and Facilities",
+       "Classes meet in the {4} building.",
+       "Free parking is located in the {5} on Maple Street.",
+       "Maximum class capacity: {6} students"
+      ],
+      "questions": [
+       {
+        "number": 1,
+        "answer": [
+         "beginner"
+        ],
+        "ref": "p1-06",
+        "explanation": "Brooke mentions she has used an app but states she wants to take the beginner level."
+       },
+       {
+        "number": 2,
+        "answer": [
+         "210"
+        ],
+        "ref": "p1-09",
+        "spokenDifferently": true,
+        "explanation": "Logan states that tuition is $240, but discounted to $210 for registering before the priority deadline."
+       },
+       {
+        "number": 3,
+        "answer": [
+         "textbook",
+         "text-book"
+        ],
+        "ref": "p1-11",
+        "explanation": "Logan explains that handouts and audio are covered, but each student must purchase a textbook separately."
+       },
+       {
+        "number": 4,
+        "answer": [
+         "library"
+        ],
+        "ref": "p1-13",
+        "explanation": "Logan explains classes were normally in the science hall, but moved to the library building for this term."
+       },
+       {
+        "number": 5,
+        "answer": [
+         "garage"
+        ],
+        "ref": "p1-15",
+        "explanation": "Logan mentions permit-only parking and the sports complex lot, but notes free parking is in the garage on Maple Street."
+       },
+       {
+        "number": 6,
+        "answer": [
+         "15",
+         "fifteen"
+        ],
+        "ref": "p1-17",
+        "explanation": "Logan explains they cap the group at 15 people; 12 are already registered with 3 spots left."
+       }
+      ]
+     },
+     {
+      "id": "g1-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "form",
+      "title": "Questions 7–10",
+      "instructions": "Complete the form below.",
+      "wordLimit": {
+       "words": 1,
+       "number": true
+      },
+      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
+      "heading": "Student Registration Form",
+      "lines": [
+       "Last name: {7}",
+       "Cell phone: {8}",
+       "Street address: 417 {9} Avenue, Apt 6",
+       "Payment method: credit {10}"
+      ],
+      "questions": [
+       {
+        "number": 7,
+        "answer": [
+         "Okonkwo"
+        ],
+        "ref": "p1-20",
+        "explanation": "Brooke spells her surname letter by letter as O-K-O-N-K-W-O."
+       },
+       {
+        "number": 8,
+        "answer": [
+         "555-0184",
+         "555 0184",
+         "5550184"
+        ],
+        "ref": "p1-22",
+        "spokenDifferently": true,
+        "explanation": "Brooke gives her cell phone number as 555-0184."
+       },
+       {
+        "number": 9,
+        "answer": [
+         "Crestview"
+        ],
+        "ref": "p1-24",
+        "explanation": "Brooke states her address is 417 Crestview Avenue, apartment 6."
+       },
+       {
+        "number": 10,
+        "answer": [
+         "card"
+        ],
+        "ref": "p1-28",
+        "explanation": "Logan lists electronic check, cash, and credit card, and Brooke chooses credit card."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part2",
+    "title": "Part 2",
+    "context": "A librarian talking to a group of new students during an orientation tour of a university library.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-2/part2-6X1Ffy3OIm9HEEhFLNhvCkpjNoZksK.mp3",
+     "duration": 314.85,
+     "lines": {
+      "p2-n1": 0,
+      "p2-n2": 26.98,
+      "p2-01": 32.92,
+      "p2-02": 58.49,
+      "p2-03": 83.63,
+      "p2-04": 111.22,
+      "p2-05": 137.26,
+      "p2-n3": 162.65,
+      "p2-n4": 180.58,
+      "p2-06": 186.52,
+      "p2-07": 210.19,
+      "p2-08": 229.7,
+      "p2-09": 250.47,
+      "p2-10": 270.96,
+      "p2-n5": 295.08
+     }
+    },
+    "groups": [
+     {
+      "id": "g2-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 11–15",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 11,
+        "prompt": "What time is the library open to students on weekdays?",
+        "options": [
+         {
+          "key": "A",
+          "text": "7:30 a.m."
+         },
+         {
+          "key": "B",
+          "text": "8:00 a.m."
+         },
+         {
+          "key": "C",
+          "text": "12:00 a.m."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-01",
+        "explanation": "Alexis states that while doors open at 7:30 for staff, students can scan their IDs to enter from 8:00 in the morning (midnight is closing time)."
+       },
+       {
+        "number": 12,
+        "prompt": "Which document must students present to activate their borrowing privileges?",
+        "options": [
+         {
+          "key": "A",
+          "text": "a student ID card"
+         },
+         {
+          "key": "B",
+          "text": "a driver's license"
+         },
+         {
+          "key": "C",
+          "text": "a proof of address"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-02",
+        "explanation": "Alexis explains that although a driver's license or passport was used for enrollment, the library strictly requires your student ID card to be scanned."
+       },
+       {
+        "number": 13,
+        "prompt": "Undergraduate students are allowed to borrow a maximum of",
+        "options": [
+         {
+          "key": "A",
+          "text": "3 items."
+         },
+         {
+          "key": "B",
+          "text": "15 items."
+         },
+         {
+          "key": "C",
+          "text": "25 items."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-03",
+        "explanation": "Graduate researchers can take out twenty-five items, but undergraduate students are limited to fifteen items."
+       },
+       {
+        "number": 14,
+        "prompt": "How long will a reserved book be held at the desk?",
+        "options": [
+         {
+          "key": "A",
+          "text": "3 days"
+         },
+         {
+          "key": "B",
+          "text": "5 days"
+         },
+         {
+          "key": "C",
+          "text": "7 days"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p2-04",
+        "explanation": "Alexis notes that other institutions give five days or a week, but their library requires collection within three business days (seventy-two hours)."
+       },
+       {
+        "number": 15,
+        "prompt": "To use the editing stations in the media lab, students must",
+        "options": [
+         {
+          "key": "A",
+          "text": "pay a small extra fee."
+         },
+         {
+          "key": "B",
+          "text": "book the station in advance."
+         },
+         {
+          "key": "C",
+          "text": "get approval from their instructor."
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p2-05",
+        "explanation": "Alexis explains that no extra fee or instructor permission is required, but reserving via the online calendar in advance is essential."
+       }
+      ]
+     },
+     {
+      "id": "g2-2",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 16–20",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Library Facilities and Guidelines",
+      "lines": [
+       "## Study Zones",
+       "Third floor: requires complete {16} at all times",
+       "Private rooms can be reserved for up to {17} hours per group",
+       "## Food and Drink",
+       "Snacks and meals must be consumed only in the {18}",
+       "## Printing and Copying",
+       "Account credit can be loaded using a card online or using {19} at the machine",
+       "## Research Support",
+       "Individual guidance is offered for creating a correct {20}"
+      ],
+      "questions": [
+       {
+        "number": 16,
+        "answer": [
+         "silence"
+        ],
+        "ref": "p2-06",
+        "explanation": "Alexis notes that the third floor is 'designated entirely for silence'."
+       },
+       {
+        "number": 17,
+        "answer": [
+         "two",
+         "2"
+        ],
+        "ref": "p2-07",
+        "explanation": "The rooms can be reserved for sessions of 'up to two hours'."
+       },
+       {
+        "number": 18,
+        "answer": [
+         "cafe",
+         "café"
+        ],
+        "ref": "p2-08",
+        "explanation": "Alexis states that solid food may only be eaten in the 'basement cafe'."
+       },
+       {
+        "number": 19,
+        "answer": [
+         "cash"
+        ],
+        "ref": "p2-09",
+        "explanation": "Alexis explains students can add funds with a debit card online or pay with 'cash' at the kiosk."
+       },
+       {
+        "number": 20,
+        "answer": [
+         "bibliography"
+        ],
+        "ref": "p2-10",
+        "explanation": "Alexis mentions one-on-one consultations are available if students need assistance formatting a 'bibliography'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part3",
+    "title": "Part 3",
+    "context": "Two university students, Lauren and Scott, are discussing their group research project on water use in student residence halls.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-2/part3-Dsc4y18oWGOi3RIsVtQ1mRGi5GeRht.mp3",
+     "duration": 318.54,
+     "lines": {
+      "p3-n1": 0,
+      "p3-n2": 27.93,
+      "p3-01": 34.28,
+      "p3-02": 47.98,
+      "p3-03": 65.41,
+      "p3-04": 81.86,
+      "p3-05": 95.18,
+      "p3-06": 107.88,
+      "p3-07": 120.43,
+      "p3-08": 132.31,
+      "p3-09": 143.46,
+      "p3-10": 153.83,
+      "p3-11": 165.11,
+      "p3-n3": 175.43,
+      "p3-n4": 193.83,
+      "p3-12": 199.86,
+      "p3-13": 209.91,
+      "p3-14": 218.63,
+      "p3-15": 226.73,
+      "p3-16": 236.48,
+      "p3-17": 243.38,
+      "p3-18": 252.23,
+      "p3-19": 261.78,
+      "p3-20": 270.51,
+      "p3-21": 277.74,
+      "p3-22": 287.81,
+      "p3-n5": 298.64
+     }
+    },
+    "groups": [
+     {
+      "id": "g3-1",
+      "kind": "mcq",
+      "inputType": "choice",
+      "title": "Questions 21–25",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+       {
+        "number": 21,
+        "prompt": "What was the main reason for initiating the water usage project?",
+        "options": [
+         {
+          "key": "A",
+          "text": "A local government water regulation"
+         },
+         {
+          "key": "B",
+          "text": "An increase in utility expenses for dormitories"
+         },
+         {
+          "key": "C",
+          "text": "A request from the student council"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-02",
+        "explanation": "Scott explains that although he thought city restrictions were responsible, the project was requested because of a sudden spike in utility costs for the residence halls."
+       },
+       {
+        "number": 22,
+        "prompt": "Which main area of research have the students chosen to focus on?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Laundry facility efficiency"
+         },
+         {
+          "key": "B",
+          "text": "Bathroom fixture flow rates"
+         },
+         {
+          "key": "C",
+          "text": "Cafeteria dishwasher systems"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-04",
+        "explanation": "Scott suggests analyzing bathroom fixture flow rates and Lauren agrees that showerhead and faucet flow rates offer the clearest metrics."
+       },
+       {
+        "number": 23,
+        "prompt": "How do the students plan to collect their primary data?",
+        "options": [
+         {
+          "key": "A",
+          "text": "By interviewing student focus groups"
+         },
+         {
+          "key": "B",
+          "text": "By monitoring building water meters"
+         },
+         {
+          "key": "C",
+          "text": "By circulating a digital survey"
+         }
+        ],
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-06",
+        "explanation": "Scott notes that distributing an online questionnaire allows them to reach hundreds of residents quickly, which Lauren agrees is the best approach."
+       },
+       {
+        "number": 24,
+        "prompt": "When must the students complete the initial draft of their report?",
+        "options": [
+         {
+          "key": "A",
+          "text": "Tuesday the 14th"
+         },
+         {
+          "key": "B",
+          "text": "Friday the 24th"
+         },
+         {
+          "key": "C",
+          "text": "Wednesday the 22nd"
+         }
+        ],
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-08",
+        "explanation": "Scott notes that while the final project is due on the 24th, the professor advised having the draft ready by Tuesday the 14th."
+       },
+       {
+        "number": 25,
+        "prompt": "What is the updated budget allocated for the group's presentation materials?",
+        "options": [
+         {
+          "key": "A",
+          "text": "$25"
+         },
+         {
+          "key": "B",
+          "text": "$50"
+         },
+         {
+          "key": "C",
+          "text": "$75"
+         }
+        ],
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-10",
+        "explanation": "Scott mentions that while $75 was initially allocated, their revised total allowance for materials is $50."
+       }
+      ]
+     },
+     {
+      "id": "g3-2",
+      "kind": "matching",
+      "inputType": "choice",
+      "title": "Questions 26–30",
+      "instructions": "What comment does Scott make about each of the following residence halls? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionsTitle": "Comments",
+      "options": [
+       {
+        "key": "A",
+        "text": "Plumbing fixtures were recently upgraded"
+       },
+       {
+        "key": "B",
+        "text": "Occupants show a lack of conservation awareness"
+       },
+       {
+        "key": "C",
+        "text": "Sensor malfunctions lead to continuous water loss"
+       },
+       {
+        "key": "D",
+        "text": "Facility access is currently limited"
+       },
+       {
+        "key": "E",
+        "text": "Water consumption levels are higher than elsewhere"
+       },
+       {
+        "key": "F",
+        "text": "Substantial water charges have been unpaid"
+       },
+       {
+        "key": "G",
+        "text": "Rainwater harvesting systems require repair"
+       }
+      ],
+      "questions": [
+       {
+        "number": 26,
+        "prompt": "North Hall",
+        "answer": [
+         "A"
+        ],
+        "ref": "p3-13",
+        "explanation": "Scott mentions that North Hall had high-efficiency low-flow taps fitted last summer, meaning its plumbing infrastructure is modernized."
+       },
+       {
+        "number": 27,
+        "prompt": "West Complex",
+        "answer": [
+         "B"
+        ],
+        "ref": "p3-15",
+        "explanation": "Scott states that residents at West Complex lack basic awareness about water-saving practices."
+       },
+       {
+        "number": 28,
+        "prompt": "East Tower",
+        "answer": [
+         "C"
+        ],
+        "ref": "p3-17",
+        "explanation": "Scott explains that automated sensors have technical glitches, causing water to run constantly."
+       },
+       {
+        "number": 29,
+        "prompt": "South Suites",
+        "answer": [
+         "D"
+        ],
+        "ref": "p3-19",
+        "explanation": "Scott notes that because of remodeling work, access to shower facilities is strictly restricted."
+       },
+       {
+        "number": 30,
+        "prompt": "Central Quad",
+        "answer": [
+         "E"
+        ],
+        "ref": "p3-21",
+        "explanation": "Scott points out that usage records show Central Quad consumes far more water per person than any other hall on campus."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "part4",
+    "title": "Part 4",
+    "context": "A university lecture about how animals survive extreme desert temperatures.",
+    "audio": {
+     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2027-01-02-2/part4-cEl1dqjiq5CW1G7jg1fXQD4cW2WyRj.mp3",
+     "duration": 462.04,
+     "lines": {
+      "p4-n1": 0,
+      "p4-n2": 36.23,
+      "p4-01": 42.3,
+      "p4-02": 89.35,
+      "p4-03": 126.59,
+      "p4-04": 170.07,
+      "p4-05": 207.13,
+      "p4-06": 247.81,
+      "p4-07": 288.55,
+      "p4-08": 327.76,
+      "p4-09": 366.72,
+      "p4-10": 405.43,
+      "p4-n3": 447.26
+     }
+    },
+    "groups": [
+     {
+      "id": "g4-1",
+      "kind": "completion",
+      "inputType": "text",
+      "layout": "notes",
+      "title": "Questions 31–40",
+      "instructions": "Complete the notes below.",
+      "wordLimit": {
+       "words": 1,
+       "number": false
+      },
+      "wordLimitLabel": "ONE WORD ONLY",
+      "heading": "Animal Survival in Desert Environments",
+      "lines": [
+       "## Behavioral Responses",
+       "Small mammals seek underground {31} to avoid daytime heat.",
+       "Lizards rest on rocks or shrubs so that passing {32} can help cool their bodies.",
+       "## Physical Adaptations",
+       "Jackrabbits release body warmth through blood vessels in their large {33}",
+       "Light-colored fur protects the {34} beneath from solar radiation.",
+       "## Physiological Processes",
+       "Kangaroo rats extract necessary water by digesting dry {35}",
+       "The specialised structure of the {36} allows rodents to retain water by producing concentrated waste.",
+       "Inhaling and exhaling through the nose protects the {37} by chilling circulating blood.",
+       "## Coping with Severe Conditions",
+       "Desert birds use rapid movement of the {38} to cool down without sweating.",
+       "During dormant periods of estivation, an animal's {39} slows to decrease energy usage.",
+       "Desert ants prevent heatstroke by frequently retreating into the {40} between foraging trips."
+      ],
+      "questions": [
+       {
+        "number": 31,
+        "answer": [
+         "burrows"
+        ],
+        "ref": "p4-01",
+        "explanation": "The lecturer explains that small mammals choose underground burrows where temperatures remain stable."
+       },
+       {
+        "number": 32,
+        "answer": [
+         "breeze"
+        ],
+        "ref": "p4-02",
+        "explanation": "The speaker mentions that lizards climb off the hot ground to take advantage of the breeze, which enhances cooling."
+       },
+       {
+        "number": 33,
+        "answer": [
+         "ears"
+        ],
+        "ref": "p4-03",
+        "explanation": "While legs are mentioned as a popular myth, the lecturer states that their oversized ears perform the function of dissipating heat."
+       },
+       {
+        "number": 34,
+        "answer": [
+         "skin"
+        ],
+        "ref": "p4-04",
+        "explanation": "The lecturer clarifies that a pale coat prevents solar energy from penetrating directly to the skin."
+       },
+       {
+        "number": 35,
+        "answer": [
+         "seeds"
+        ],
+        "ref": "p4-05",
+        "explanation": "Although plants like cacti are mentioned, their primary source of hydration comes directly from the seeds they consume."
+       },
+       {
+        "number": 36,
+        "answer": [
+         "kidney"
+        ],
+        "ref": "p4-06",
+        "explanation": "The lecturer identifies the kidney and its elongated filtration loops as enabling the production of highly concentrated urine."
+       },
+       {
+        "number": 37,
+        "answer": [
+         "brain"
+        ],
+        "ref": "p4-07",
+        "explanation": "The lecturer explains that cooled blood protects delicate brain tissues from dangerous heat."
+       },
+       {
+        "number": 38,
+        "answer": [
+         "throat"
+        ],
+        "ref": "p4-08",
+        "explanation": "The speaker mentions gular fluttering, which is a rapid vibration of the throat muscles."
+       },
+       {
+        "number": 39,
+        "answer": [
+         "heart"
+        ],
+        "ref": "p4-09",
+        "explanation": "The speaker explains that in dormant cycles, the animal's heart rate drops significantly to lower metabolic demand."
+       },
+       {
+        "number": 40,
+        "answer": [
+         "nest"
+        ],
+        "ref": "p4-10",
+        "explanation": "The lecturer notes that ants return periodically to the colony nest to cool down and share foraging tasks."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "daily": "2027-01-02",
+  "slot": 2
+ },
+ {
   "id": "daily-listening-2027-01-01-1",
   "module": "listening",
   "title": "Daily Listening Test 1 · 1 January 2027",
@@ -4850,1617 +6385,6 @@
    }
   ],
   "daily": "2027-01-01",
-  "slot": 2
- },
- {
-  "id": "daily-listening-2026-12-31-2",
-  "module": "listening",
-  "title": "Daily Listening Test 2 · 31 December 2026",
-  "summary": "Joining a Community Theatre Group · Welcome to Oakridge Sports Center · Urban Beekeeping Project · Accidental Inventions in Science and Industry",
-  "questionCount": 40,
-  "durationMinutes": 22,
-  "durationLabel": "About 20 minutes of audio, plus 2 minutes to review",
-  "difficulty": "North American English · written and checked by AI (not calibrated)",
-  "accent": "american",
-  "layouts": [
-   "1E",
-   "2C",
-   "3A",
-   "4D"
-  ],
-  "conversionTable": "listening",
-  "reviewSeconds": 120,
-  "script": {
-   "id": "daily-listening-2026-12-31-2",
-   "parts": [
-    {
-     "id": "part1",
-     "lines": [
-      {
-       "id": "p1-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 1. You will hear a woman phoning a representative of a local community theatre group to ask about membership and upcoming activities. First, you have some time to look at questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p1-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 1 to 6.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-01",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Hello, Fairview Community Theatre, Aaron speaking. How can I help you today?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-02",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Hi Aaron. I'm interested in joining the theatre group and wanted to get some information about membership and meetings.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-03",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "That's great! We're always looking for new members. First off, our regular weekly meetings are held every Tuesday evening.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-04",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Oh, wonderful. Where do you usually meet?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-05",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "We used to meet at the local library, but now all our rehearsals and weekly meetings take place at the community center downtown.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-06",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Okay, got it. And what time do the evening meetings start?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-07",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "They start at seven thirty PM and usually run for about two hours.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-08",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Perfect. What kind of roles or activities can new members get involved in?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-09",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Well, everyone thinks of acting first, of course, but right now we really need extra help with lighting for our upcoming show.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-10",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "I actually have some technical background, so working on lighting sounds fantastic!",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-11",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Awesome. We also ask all members to assist with publicity, like hanging posters around town.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-12",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Sure, I can definitely help with that. Are there any upcoming events I should know about?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-13",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Yes, we're having an open workshop next month on October fourteenth. It's a great opportunity to meet everyone.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-14",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Great, I'll mark October fourteenth in my calendar. Is there an annual membership fee?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-15",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Yes, for individual adults, the regular fee is sixty dollars, but for active participating members it's reduced to forty-five dollars per year.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-16",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "That's very reasonable. Sign me up!",
-       "voice": "af_bella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p1-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 7 to 10.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p1-17",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Great! Let me take down your details to register you in our system.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-18",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Sure. My first name is Mackenzie, and my last name is Fitzgerald. That's F I T Z G E R A L D.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-19",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Got it, Mackenzie Fitzgerald. And what is your street address?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-20",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "I live at 428 Maple Street, Apartment 4B.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-21",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Okay, 428 Maple Street. What city and zip code is that?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-22",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Fairview, and the zip code is 90210.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-23",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Thank you. And what is the best cell phone number to reach you at?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-24",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "My cell phone is 555-0194.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-25",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "555-0194. Perfect. Lastly, what item or specialty area would you like to list as your primary interest?",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p1-26",
-       "speaker": "Mackenzie",
-       "gender": "female",
-       "text": "Put down costumes, please. I love designing and sewing them.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p1-27",
-       "speaker": "Aaron",
-       "gender": "male",
-       "text": "Fantastic! Welcome to the group, Mackenzie.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p1-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 1. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part2",
-     "lines": [
-      {
-       "id": "p2-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 2. You will hear a manager introducing a new sports center to members. First, you have some time to look at questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p2-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 11 to 15.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-01",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "Hello everyone, my name is Dustin and I'm the facility director here at Oakridge Sports Center. We're thrilled to finally open our doors to the community today after two years of construction. Before you explore the gym floor, I want to give you a quick overview of our layout and operating guidelines.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-02",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "First, regarding opening hours, we initially considered closing at ten o'clock on weeknights. However, based on member feedback during our pre-opening survey, we decided to stay open until eleven in the evening on weekdays. On weekends, we close a bit earlier at eight.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-03",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "If you are planning to park your car, please note that the main parking lot directly in front of the building is restricted to staff. Members should use the south lot located right behind the outdoor tennis courts, which has over two hundred spaces. There is also street parking, but it has a two-hour limit, so it's not ideal for longer workouts.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-04",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "For those interested in swimming, our Olympic-sized pool is heated year-round. While individual leisure swimming is permitted anytime, lane reservations are required if you want to swim laps between six and eight in the morning. Children's swimming lessons take place in the smaller training pool on Saturday afternoons.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-05",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "We also offer a variety of fitness classes in studio A and studio B. You can register for these through our mobile app up to seven days in advance. While group spin classes are included in your monthly membership fee, specialized yoga and pilates sessions require a small extra payment of five dollars per class.",
-       "voice": "am_eric"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p2-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 16 to 20.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p2-06",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "Now, let's go over a few important gym floor rules to ensure everyone has a pleasant experience. First of all, footwear is strictly enforced. You must wear clean athletic sneakers; work boots, sandals, and dress shoes are not allowed in the exercise area.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-07",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "To keep the equipment clean, we ask every member to wipe down machines after use. Sanitizing wipes are available in dispensers near every exit door, so please take one and wipe down your bench or treadmill when finished.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-08",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "Lockers are available free of charge in both changing rooms. You do not need to bring your own padlock because each locker is equipped with an electronic keypad where you can set your own temporary four-digit code.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-09",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "If you plan to use the sauna, please remember that a large towel is mandatory for entry. Sitting directly on the wooden benches without a barrier is prohibited for hygienic reasons.",
-       "voice": "am_eric"
-      },
-      {
-       "id": "p2-10",
-       "speaker": "Dustin",
-       "gender": "male",
-       "text": "Finally, if you lose any personal items while visiting us, please check with staff at the reception desk. All items left behind are kept in our lost property bin for a maximum of thirty days before being donated.",
-       "voice": "am_eric"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p2-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 2. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part3",
-     "lines": [
-      {
-       "id": "p3-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 3. You will hear two students, Taylor and Mallory, discussing their research project on urban beekeeping. First, you have some time to look at questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      },
-      {
-       "id": "p3-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 21 to 26.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-01",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Hi Mallory, thanks for meeting up to work on our presentation for urban agriculture class.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-02",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Sure thing, Taylor! I reviewed the survey results from local city residents regarding rooftop beehives.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-03",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Great! Were there any findings that really caught us off guard?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-04",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Well, I expected people to complain about stings, but that barely came up. Instead, what really surprised me was how many people thought city honey would taste polluted, even though studies show it's extremely pure.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-05",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "That's fascinating. I was also amazed by the huge number of respondents who expressed interest in taking a training course themselves; I thought it would be a niche hobby.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-06",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Right! Many did mention cost concerns regarding equipment, though that was somewhat predictable, as was the confusion over local zoning ordinances.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-07",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "So our main unexpected findings were the public misconception about honey purity and the high level of personal interest in learning beekeeping.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-08",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Exactly. Now, let's divide up the sections of our literature review on urban bee habitats.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-09",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Sounds good. What about the section on commercial rooftop gardens?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-10",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "I can take that one. I want to highlight how those sites offer a remarkably varied mix of plant species compared to traditional parks.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-11",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Perfect. How about community vegetable plots?",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-12",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "They seem ideal, but my notes show that pesticide exposure remains a major issue in those shared spaces, so I'll write about those risks.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-13",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Okay, then I'll handle suburban backyards. I noticed recent data shows their contribution to overall honey yield is dropping significantly.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-14",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "That leaves public park flowerbeds. What's the main takeaway there?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-15",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "I'll cover how blooming schedules in city parks are becoming far less predictable due to urban heat conditions.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-16",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Awesome, that covers all four site types.",
-       "voice": "af_heart"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 12
-      },
-      {
-       "id": "p3-n4",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 27 to 30.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p3-17",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Now, let's talk about the practical grant application we're submitting to the university sustainability fund.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-18",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Right. We need to finalize the budget for the educational center rooftop hive.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-19",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Initial estimates for the starter kit were two hundred dollars, but the supplier gave us a discount down to one hundred and fifty dollars.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-20",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Great! But with the mandatory safety gear and protective suits included, the final total comes to one hundred and seventy-five dollars.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-21",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Got it, I'll write down one hundred and seventy-five dollars for the total equipment cost.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-22",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "What about the guest speaker for our opening workshop? Professor Davis recommended a commercial coordinator.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-23",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "I contacted her, but she was unavailable. Then I thought about asking a local hobbyist, but we really needed professional authority.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-24",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "So who did we secure?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-25",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "An inspector from the state department of agriculture agreed to give the talk.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-26",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "That's ideal! For the project timeline, when do we start monthly data collection?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-27",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "We originally planned for March, but the hive installation got pushed to April. So our monitoring will officially start in May.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-28",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Finally, how will we share our research findings with the wider student body?",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-29",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "A podcast was suggested, but editing takes too long. We decided against a printed pamphlet as well due to paper waste.",
-       "voice": "af_bella"
-      },
-      {
-       "id": "p3-30",
-       "speaker": "Mallory",
-       "gender": "female",
-       "text": "Right, so we settled on creating an interactive website dashboard.",
-       "voice": "af_heart"
-      },
-      {
-       "id": "p3-31",
-       "speaker": "Taylor",
-       "gender": "female",
-       "text": "Exactly. That will keep everyone updated efficiently.",
-       "voice": "af_bella"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p3-n5",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 3. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 15
-      }
-     ]
-    },
-    {
-     "id": "part4",
-     "lines": [
-      {
-       "id": "p4-n1",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Part 4. You will hear a university lecture about the history of accidental inventions. First, you have some time to look at questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 25
-      },
-      {
-       "id": "p4-n2",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "Now listen carefully and answer questions 31 to 40.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 1.5
-      },
-      {
-       "id": "p4-01",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Good morning, everyone. Today, we're going to examine accidental inventions-technologies that came about not through deliberate design, but through chance discoveries and keen observation. In science, we often imagine a linear process moving smoothly from an initial hypothesis directly to a lab result. However, history demonstrates that serendipity plays an enormous role. The crucial factor is not simply the accident itself, but rather the researcher's curiosity, which enables them to recognize an anomaly and transform an apparent mistake into an innovative application.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-02",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "A classic illustration involves safety glass. In the early twentieth century, French scientist Édouard Bénédictus accidentally knocked a glass flask off a shelf. Instead of shattering into sharp shards across the floor, the vessel cracked but held its shape. He realized that a solution of liquid plastic had evaporated inside, leaving behind a transparent cellulose coating on the interior surface. Seeing this, Bénédictus recognized that this durable composite could dramatically reduce severe injuries in automobile accidents.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-03",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Another prominent example is the microwave oven. In 1945, engineer Percy Spencer was working on radar equipment at Raytheon Corporation. While standing near an active magnetron tube, he felt a strange warmth and noticed that a candy bar in his pocket had turned to mush. Though some rumors suggested he was heating eggs, it was specifically chocolate that triggered his curiosity. Spencer immediately tested other foods, such as corn kernels, realizing the potential for rapid culinary heating.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-04",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Similarly, the non-stick coating Teflon emerged entirely unexpectedly. Roy Plunkett, an American chemist at DuPont, was researching nontoxic coolants for refrigeration systems. He stored tetrafluoroethylene gas in small steel cylinders packed in dry ice. When he opened the valve on one cylinder, nothing emerged, yet the container remained heavy. Plunkett sawed the metal open and discovered a slippery white powder that possessed extreme chemical stability and heat resistance.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-05",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Now, let's turn to several case studies showing how accidental creations transition into viable commercial products. A fascinating case is the creation of synthetic dyes. In 1856, an eighteen-year-old student named William Perkin was attempting to synthesize artificial quinine to treat malaria. Instead of generating a colorless medicine, his experiment yielded a thick, dark residue. When he cleaned his glassware using alcohol, the substance dissolved and produced a striking purple liquid.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-06",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Perkin named the vibrant color mauve. At the time, dyes were extracted expensively from natural sources like plants and insects, making brightly colored garments a privilege reserved for wealthy elites. Perkin quickly realized that this artificial dye bonded remarkably well with silk, without fading when washed or exposed to sunlight. He patented the chemical formula and opened an industrial factory, revolutionizing global textile manufacturing and sparking modern organic chemistry.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-07",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Next, let's consider superglue, scientifically known as cyanoacrylate. In 1942, Harry Coover led a team searching for clear plastics to build optical gunsights for soldiers in wartime. The compounds they synthesized were exceptionally adhesive and bonded instantly to laboratory equipment. While the military dismissed the substance as entirely unsuitable for weapons, Coover noted its tremendous binding capability.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-08",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "It was not until nine years later, during work on heat-resistant jet canopies, that Coover recognized the commercial value of cyanoacrylates. Unlike other adhesives requiring moisture evaporation or heat activation, this formula bonded upon contact with ambient humidity. Interestingly, during subsequent military conflicts, medics utilized spray forms of the adhesive as an emergency treatment to stop bleeding on battlefields before hospital transfer.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-09",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "Finally, we must look at the ubiquitous Post-it Note. In 1968, Spencer Silver was attempting to formulate a super-strong adhesive for aerospace applications at the 3M company in Minnesota. Instead, he created an adhesive that formed tiny microspheres, allowing items to stick lightly to paper surfaces without tearing them upon removal. Silver promoted his invention internally for years, but colleagues saw little utility in an adhesive that lacked permanent grip.",
-       "voice": "am_liam"
-      },
-      {
-       "id": "p4-10",
-       "speaker": "Lecturer",
-       "gender": "male",
-       "text": "The breakthrough occurred when a fellow researcher, Art Fry, grew frustrated when the paper scraps marking hymns in his choir book continuously fell out. Fry recalled Silver's unusual adhesive and applied it to small paper slips. Finding they stayed securely in place yet peeled away without leaving any damage, 3M tested the stationery in local offices. The overwhelming user enthusiasm convinced the company to launch the product worldwide, demonstrating how accidental discoveries require vision and collaboration to succeed.",
-       "voice": "am_liam"
-      },
-      {
-       "pause": 2
-      },
-      {
-       "id": "p4-n3",
-       "speaker": "Narrator",
-       "gender": "female",
-       "text": "That is the end of Part 4. You now have some time to check your answers.",
-       "voice": "bf_alice"
-      },
-      {
-       "pause": 10
-      }
-     ]
-    }
-   ]
-  },
-  "sections": [
-   {
-    "id": "part1",
-    "title": "Part 1",
-    "context": "A woman contacts a local community theatre group representative to inquire about joining.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-2/part1-k6UeO4zKpccQaaJvRYmhpD9FlPpvIy.mp3",
-     "duration": 249.45,
-     "lines": {
-      "p1-n1": 0,
-      "p1-n2": 27.88,
-      "p1-01": 33.4,
-      "p1-02": 38.9,
-      "p1-03": 47.53,
-      "p1-04": 55.2,
-      "p1-05": 59.2,
-      "p1-06": 67.47,
-      "p1-07": 72.75,
-      "p1-08": 77.85,
-      "p1-09": 83.97,
-      "p1-10": 91.8,
-      "p1-11": 98.37,
-      "p1-12": 105.07,
-      "p1-13": 111.65,
-      "p1-14": 119.05,
-      "p1-15": 125.97,
-      "p1-16": 135.27,
-      "p1-n3": 140.27,
-      "p1-n4": 158.47,
-      "p1-17": 164.1,
-      "p1-18": 168.85,
-      "p1-19": 178.02,
-      "p1-20": 182.75,
-      "p1-21": 188.32,
-      "p1-22": 193.97,
-      "p1-23": 199.1,
-      "p1-24": 203.47,
-      "p1-25": 209.45,
-      "p1-26": 219,
-      "p1-27": 224.4,
-      "p1-n5": 229.6
-     }
-    },
-    "groups": [
-     {
-      "id": "g1-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 1–6",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "Fairview Community Theatre Information",
-      "lines": [
-       "## General Details",
-       "Meeting location: the downtown community {1}",
-       "Weekly meeting start time: {2} PM",
-       "## Member Roles",
-       "Current area of need: {3} crew",
-       "All members assist with: {4}",
-       "## Upcoming Events",
-       "Date of next workshop: October {5}",
-       "Annual membership fee: $ {6}"
-      ],
-      "questions": [
-       {
-        "number": 1,
-        "answer": [
-         "center",
-         "centre"
-        ],
-        "ref": "p1-05",
-        "explanation": "Aaron mentions that meetings used to be at the library, but now take place at the community center downtown."
-       },
-       {
-        "number": 2,
-        "answer": [
-         "7.30",
-         "7:30"
-        ],
-        "ref": "p1-07",
-        "spokenDifferently": true,
-        "explanation": "Aaron states that the evening meetings start at seven thirty PM."
-       },
-       {
-        "number": 3,
-        "answer": [
-         "lighting"
-        ],
-        "ref": "p1-09",
-        "explanation": "Aaron says that while people think of acting, they currently really need help with lighting."
-       },
-       {
-        "number": 4,
-        "answer": [
-         "publicity"
-        ],
-        "ref": "p1-11",
-        "explanation": "Aaron mentions that all members are asked to assist with publicity."
-       },
-       {
-        "number": 5,
-        "answer": [
-         "14",
-         "14th",
-         "fourteenth"
-        ],
-        "ref": "p1-13",
-        "explanation": "Aaron says the open workshop is on October fourteenth, distinct from other possible dates."
-       },
-       {
-        "number": 6,
-        "answer": [
-         "45",
-         "forty-five"
-        ],
-        "ref": "p1-15",
-        "explanation": "Aaron states the regular fee is sixty dollars, but for participating members like Mackenzie it is reduced to forty-five dollars."
-       }
-      ]
-     },
-     {
-      "id": "g1-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "form",
-      "title": "Questions 7–10",
-      "instructions": "Complete the form below.",
-      "wordLimit": {
-       "words": 1,
-       "number": true
-      },
-      "wordLimitLabel": "ONE WORD AND/OR A NUMBER",
-      "heading": "New Member Registration Form",
-      "lines": [
-       "Last name: {7}",
-       "Street address: 428 {8} Street",
-       "Cell phone number: {9}",
-       "Primary area of interest: {10}"
-      ],
-      "questions": [
-       {
-        "number": 7,
-        "answer": [
-         "Fitzgerald"
-        ],
-        "ref": "p1-18",
-        "explanation": "Mackenzie states her last name and spells it out as F I T Z G E R A L D."
-       },
-       {
-        "number": 8,
-        "answer": [
-         "Maple"
-        ],
-        "ref": "p1-20",
-        "explanation": "Mackenzie confirms her address as 428 Maple Street."
-       },
-       {
-        "number": 9,
-        "answer": [
-         "555-0194",
-         "555 0194",
-         "5550194"
-        ],
-        "ref": "p1-24",
-        "explanation": "Mackenzie gives her cell phone number as 555-0194."
-       },
-       {
-        "number": 10,
-        "answer": [
-         "costumes"
-        ],
-        "ref": "p1-26",
-        "explanation": "Mackenzie requests to list costumes as her main area of interest."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part2",
-    "title": "Part 2",
-    "context": "A manager gives a talk to new members about the facilities and rules at a local sports center.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-2/part2-d9TEgxnzAzRqMhuKJIbiBz657Xil7I.mp3",
-     "duration": 239.81,
-     "lines": {
-      "p2-n1": 0,
-      "p2-n2": 24.2,
-      "p2-01": 30.15,
-      "p2-02": 48.57,
-      "p2-03": 66.11,
-      "p2-04": 86.9,
-      "p2-05": 106.23,
-      "p2-n3": 128,
-      "p2-n4": 145.92,
-      "p2-06": 151.87,
-      "p2-07": 168.36,
-      "p2-08": 182.06,
-      "p2-09": 194.41,
-      "p2-10": 205.53,
-      "p2-n5": 220.03
-     }
-    },
-    "groups": [
-     {
-      "id": "g2-1",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 11–15",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 11,
-        "prompt": "What are the center's weekday closing hours?",
-        "options": [
-         {
-          "key": "A",
-          "text": "8:00 p.m."
-         },
-         {
-          "key": "B",
-          "text": "10:00 p.m."
-         },
-         {
-          "key": "C",
-          "text": "11:00 p.m."
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-02",
-        "explanation": "Dustin mentions they initially considered closing at 10:00 p.m., but decided to stay open until 11:00 p.m. on weekdays. 8:00 p.m. is the closing time on weekends."
-       },
-       {
-        "number": 12,
-        "prompt": "Where should members park their vehicles?",
-        "options": [
-         {
-          "key": "A",
-          "text": "In the lot directly in front of the main building"
-         },
-         {
-          "key": "B",
-          "text": "In the south lot behind the tennis courts"
-         },
-         {
-          "key": "C",
-          "text": "Along the main street outside the center"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-03",
-        "explanation": "The front lot is for staff only, and street parking has a time limit. Members are instructed to use the south lot behind the tennis courts."
-       },
-       {
-        "number": 13,
-        "prompt": "When are lane reservations necessary for the main pool?",
-        "options": [
-         {
-          "key": "A",
-          "text": "During morning lap swimming hours"
-         },
-         {
-          "key": "B",
-          "text": "On Saturday afternoons during lessons"
-         },
-         {
-          "key": "C",
-          "text": "At any time during peak evening hours"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p2-04",
-        "explanation": "Lane reservations are specifically required for lap swimming between 6:00 a.m. and 8:00 a.m. Saturday afternoons are when children's lessons happen in the smaller pool."
-       },
-       {
-        "number": 14,
-        "prompt": "Which classes require an additional fee?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Spinning"
-         },
-         {
-          "key": "B",
-          "text": "Yoga"
-         },
-         {
-          "key": "C",
-          "text": "Leisure swimming"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p2-05",
-        "explanation": "Spin classes are included in the membership fee, but specialized yoga (and pilates) sessions cost an extra five dollars."
-       },
-       {
-        "number": 15,
-        "prompt": "How far in advance can members book fitness classes using the app?",
-        "options": [
-         {
-          "key": "A",
-          "text": "24 hours"
-         },
-         {
-          "key": "B",
-          "text": "3 days"
-         },
-         {
-          "key": "C",
-          "text": "7 days"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p2-05",
-        "explanation": "Dustin explicitly states that members can register for classes via the app up to seven days in advance."
-       }
-      ]
-     },
-     {
-      "id": "g2-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 16–20",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Oakridge Sports Center Rules and Amenities",
-      "lines": [
-       "## Gym Floor Guidelines",
-       "Proper footwear required: only athletic {16} are permitted on the gym floor.",
-       "Equipment maintenance: members must use a sanitizing {17} after using machines.",
-       "## Facilities & Lockers",
-       "Locker access: operated using a digital {18} system.",
-       "Sauna entry: bringing a {19} is compulsory.",
-       "## General Information",
-       "Unclaimed items: stored at reception for {20} days before donation."
-      ],
-      "questions": [
-       {
-        "number": 16,
-        "answer": [
-         "sneakers"
-        ],
-        "ref": "p2-06",
-        "explanation": "Dustin explicitly states members must wear clean athletic sneakers."
-       },
-       {
-        "number": 17,
-        "answer": [
-         "wipe"
-        ],
-        "ref": "p2-07",
-        "explanation": "Dustin states that members should use sanitizing wipes available from dispensers to wipe down machines."
-       },
-       {
-        "number": 18,
-        "answer": [
-         "keypad"
-        ],
-        "ref": "p2-08",
-        "explanation": "Dustin mentions that padlocks are not needed because lockers feature an electronic keypad."
-       },
-       {
-        "number": 19,
-        "answer": [
-         "towel"
-        ],
-        "ref": "p2-09",
-        "explanation": "Dustin specifies that a large towel is mandatory when entering the sauna."
-       },
-       {
-        "number": 20,
-        "answer": [
-         "30",
-         "thirty"
-        ],
-        "ref": "p2-10",
-        "explanation": "Dustin explains that lost items are kept for a maximum of thirty days."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part3",
-    "title": "Part 3",
-    "context": "Two university students, Taylor and Mallory, discussing their joint research project on urban beekeeping.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-2/part3-umoX3Eus3ngvozhelwyJXIBMUMwDes.mp3",
-     "duration": 320.2,
-     "lines": {
-      "p3-n1": 0,
-      "p3-n2": 26.45,
-      "p3-01": 32.67,
-      "p3-02": 39.8,
-      "p3-03": 47.78,
-      "p3-04": 52.83,
-      "p3-05": 67.55,
-      "p3-06": 79.43,
-      "p3-07": 89.98,
-      "p3-08": 100.48,
-      "p3-09": 107.7,
-      "p3-10": 113.27,
-      "p3-11": 122.75,
-      "p3-12": 127.12,
-      "p3-13": 137.1,
-      "p3-14": 148.17,
-      "p3-15": 153.25,
-      "p3-16": 161.62,
-      "p3-n3": 166.75,
-      "p3-n4": 185.2,
-      "p3-17": 191.37,
-      "p3-18": 199.35,
-      "p3-19": 205.6,
-      "p3-20": 215.1,
-      "p3-21": 225,
-      "p3-22": 231.97,
-      "p3-23": 239.37,
-      "p3-24": 249.32,
-      "p3-25": 251.87,
-      "p3-26": 258.27,
-      "p3-27": 264.5,
-      "p3-28": 273.85,
-      "p3-29": 279.47,
-      "p3-30": 288.8,
-      "p3-31": 293.98,
-      "p3-n5": 300.3
-     }
-    },
-    "groups": [
-     {
-      "id": "g3-1",
-      "kind": "multi-select",
-      "inputType": "choice",
-      "title": "Questions 21–22",
-      "instructions": "Choose TWO letters, A–E.",
-      "prompt": "Which TWO findings from the resident survey surprised the students?",
-      "select": 2,
-      "numbers": [
-       21,
-       22
-      ],
-      "options": [
-       {
-        "key": "A",
-        "text": "fear of insect stings in residential areas"
-       },
-       {
-        "key": "B",
-        "text": "concern about the purity of urban honey"
-       },
-       {
-        "key": "C",
-        "text": "high interest in attending training workshops"
-       },
-       {
-        "key": "D",
-        "text": "the expensive price of essential equipment"
-       },
-       {
-        "key": "E",
-        "text": "confusion regarding local municipal regulations"
-       }
-      ],
-      "answer": [
-       "B",
-       "C"
-      ],
-      "ref": "p3-04",
-      "explanation": "Mallory mentions being surprised by the worry that city honey tastes polluted (B), and Taylor notes her amazement at how many respondents wanted to take a training course (C). Stings (A), equipment costs (D), and zoning confusion (E) were mentioned but described as predictable or expected.",
-      "questions": []
-     },
-     {
-      "id": "g3-2",
-      "kind": "matching",
-      "inputType": "choice",
-      "title": "Questions 23–26",
-      "instructions": "What issue does the student mention for each of the following urban bee habitats? Choose FOUR answers from the box and write the correct letter, A–E, next to questions 23–26.",
-      "optionsTitle": "Issues",
-      "options": [
-       {
-        "key": "A",
-        "text": "Unpredictable flowering seasons"
-       },
-       {
-        "key": "B",
-        "text": "High levels of chemical exposure"
-       },
-       {
-        "key": "C",
-        "text": "Wide variety of plant species"
-       },
-       {
-        "key": "D",
-        "text": "Declining honey production"
-       },
-       {
-        "key": "E",
-        "text": "Limited public access"
-       }
-      ],
-      "questions": [
-       {
-        "number": 23,
-        "prompt": "Commercial rooftop gardens",
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-10",
-        "explanation": "Mallory notes that commercial rooftop gardens offer a remarkably varied mix of plant species (C)."
-       },
-       {
-        "number": 24,
-        "prompt": "Community vegetable plots",
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-12",
-        "explanation": "Mallory mentions that pesticide exposure (chemical exposure) remains a major issue in community vegetable plots (B)."
-       },
-       {
-        "number": 25,
-        "prompt": "Suburban backyards",
-        "answer": [
-         "D"
-        ],
-        "ref": "p3-13",
-        "explanation": "Taylor notes that honey yield (production) from suburban backyards is dropping significantly (D)."
-       },
-       {
-        "number": 26,
-        "prompt": "Public park flowerbeds",
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-15",
-        "explanation": "Taylor mentions that blooming schedules (flowering seasons) in city parks are becoming far less predictable (A)."
-       }
-      ]
-     },
-     {
-      "id": "g3-3",
-      "kind": "mcq",
-      "inputType": "choice",
-      "title": "Questions 27–30",
-      "instructions": "Choose the correct letter, A, B or C.",
-      "questions": [
-       {
-        "number": 27,
-        "prompt": "What is the final total cost for the required equipment?",
-        "options": [
-         {
-          "key": "A",
-          "text": "$150"
-         },
-         {
-          "key": "B",
-          "text": "$175"
-         },
-         {
-          "key": "C",
-          "text": "$200"
-         }
-        ],
-        "answer": [
-         "B"
-        ],
-        "ref": "p3-20",
-        "explanation": "Mallory states that with safety gear added to the discounted price, the final total comes to $175 (B). $200 was the initial estimate and $150 was the discounted kit price before safety gear."
-       },
-       {
-        "number": 28,
-        "prompt": "Who has been confirmed as the speaker for the opening workshop?",
-        "options": [
-         {
-          "key": "A",
-          "text": "A commercial coordinator"
-         },
-         {
-          "key": "B",
-          "text": "A local hobbyist"
-         },
-         {
-          "key": "C",
-          "text": "A government inspector"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-25",
-        "explanation": "Taylor states that an inspector from the state department of agriculture (a government inspector, C) agreed to give the talk. The coordinator was unavailable and the hobbyist was considered but not chosen."
-       },
-       {
-        "number": 29,
-        "prompt": "When will the monthly data collection begin?",
-        "options": [
-         {
-          "key": "A",
-          "text": "March"
-         },
-         {
-          "key": "B",
-          "text": "April"
-         },
-         {
-          "key": "C",
-          "text": "May"
-         }
-        ],
-        "answer": [
-         "C"
-        ],
-        "ref": "p3-27",
-        "explanation": "Taylor explains that monitoring will officially start in May (C). March was the original plan and April is when the hive is installed."
-       },
-       {
-        "number": 30,
-        "prompt": "How do the students plan to present their findings to other students?",
-        "options": [
-         {
-          "key": "A",
-          "text": "Via an online dashboard"
-         },
-         {
-          "key": "B",
-          "text": "Through a series of podcasts"
-         },
-         {
-          "key": "C",
-          "text": "In printed information pamphlets"
-         }
-        ],
-        "answer": [
-         "A"
-        ],
-        "ref": "p3-30",
-        "explanation": "Mallory confirms they settled on creating an interactive website dashboard (A). Podcasts were rejected due to editing time and pamphlets were rejected due to paper waste."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "id": "part4",
-    "title": "Part 4",
-    "context": "A university lecture about famous accidental inventions and how they were commercialized.",
-    "audio": {
-     "src": "https://fiftvnezlgjj1qnq.public.blob.vercel-storage.com/listening/daily-listening-2026-12-31-2/part4-gu9u6Fiy4RcgORJPsjv4pkA90mKksg.mp3",
-     "duration": 383.11,
-     "lines": {
-      "p4-n1": 0,
-      "p4-n2": 35.3,
-      "p4-01": 41.38,
-      "p4-02": 79.01,
-      "p4-03": 113.04,
-      "p4-04": 146.36,
-      "p4-05": 178.27,
-      "p4-06": 211.8,
-      "p4-07": 243.51,
-      "p4-08": 271.42,
-      "p4-09": 301.01,
-      "p4-10": 332.32,
-      "p4-n3": 368.33
-     }
-    },
-    "groups": [
-     {
-      "id": "g4-1",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "sentences",
-      "title": "Questions 31–34",
-      "instructions": "Complete the sentences below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Early Accidental Discoveries",
-      "lines": [
-       "The lecturer explains that an inventor's {31} is essential for turning accidental lab results into useful products.",
-       "Bénédictus observed that a transparent {32} prevented broken glass from scattering across his workspace.",
-       "Percy Spencer suspected radar microwaves could cook food when the {33} in his pocket melted.",
-       "Roy Plunkett found an unexpected white {34} inside a steel gas cylinder while developing refrigerants."
-      ],
-      "questions": [
-       {
-        "number": 31,
-        "answer": [
-         "curiosity"
-        ],
-        "ref": "p4-01",
-        "explanation": "The lecturer says that 'the researcher\\'s curiosity... enables them to recognize an anomaly and transform an apparent mistake into an innovative application.'"
-       },
-       {
-        "number": 32,
-        "answer": [
-         "coating"
-        ],
-        "ref": "p4-02",
-        "explanation": "The lecturer states that a solution evaporated inside, leaving behind a 'transparent cellulose coating on the interior surface' that held the cracked glass together."
-       },
-       {
-        "number": 33,
-        "answer": [
-         "chocolate"
-        ],
-        "ref": "p4-03",
-        "explanation": "The lecturer points out that although eggs were mentioned as a rumor, it was specifically 'chocolate' in a candy bar that melted and caught his attention."
-       },
-       {
-        "number": 34,
-        "answer": [
-         "powder"
-        ],
-        "ref": "p4-04",
-        "explanation": "The lecturer explains that Plunkett cut open the cylinder and discovered 'a slippery white powder' that turned out to be Teflon."
-       }
-      ]
-     },
-     {
-      "id": "g4-2",
-      "kind": "completion",
-      "inputType": "text",
-      "layout": "notes",
-      "title": "Questions 35–40",
-      "instructions": "Complete the notes below.",
-      "wordLimit": {
-       "words": 1,
-       "number": false
-      },
-      "wordLimitLabel": "ONE WORD ONLY",
-      "heading": "Commercialization of Accidental Inventions",
-      "lines": [
-       "## Synthetic Mauve Dye",
-       "Perkin initially attempted to create a treatment for {35} before producing synthetic dye.",
-       "The artificial color was particularly effective because it adhered well to {36} fabric.",
-       "## Cyanoacrylate (Superglue)",
-       "Harry Coover first synthesized cyanoacrylate while designing optical {37} for the military.",
-       "Battlefield medics found the substance helpful for controlling heavy {38} in wounded patients.",
-       "## Post-it Notes",
-       "Silver's adhesive was unique because it consisted of microscopic {39} that allowed easy removal.",
-       "Art Fry realized the adhesive's practical value after using it as a bookmark in a {40} book."
-      ],
-      "questions": [
-       {
-        "number": 35,
-        "answer": [
-         "malaria"
-        ],
-        "ref": "p4-05",
-        "explanation": "Perkin was attempting to synthesize artificial quinine to treat 'malaria' when his experiment unexpectedly yielded the purple dye."
-       },
-       {
-        "number": 36,
-        "answer": [
-         "silk"
-        ],
-        "ref": "p4-06",
-        "explanation": "The lecturer explains that Perkin realized the artificial dye bonded remarkably well with 'silk'."
-       },
-       {
-        "number": 37,
-        "answer": [
-         "gunsights"
-        ],
-        "ref": "p4-07",
-        "explanation": "The team was originally searching for clear plastics to build 'optical gunsights for soldiers'."
-       },
-       {
-        "number": 38,
-        "answer": [
-         "bleeding"
-        ],
-        "ref": "p4-08",
-        "explanation": "The lecturer mentions that medics used the spray adhesive to stop 'bleeding' before hospital transfer."
-       },
-       {
-        "number": 39,
-        "answer": [
-         "microspheres"
-        ],
-        "ref": "p4-09",
-        "explanation": "The lecturer states that the adhesive formed tiny 'microspheres', which allowed paper to peel away without damage."
-       },
-       {
-        "number": 40,
-        "answer": [
-         "choir"
-        ],
-        "ref": "p4-10",
-        "explanation": "Art Fry grew frustrated when bookmarks slipped out of his 'choir' book, prompting him to try Silver's adhesive."
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "daily": "2026-12-31",
   "slot": 2
  }
 ]
